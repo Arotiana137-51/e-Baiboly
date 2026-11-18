@@ -136,7 +136,8 @@ const ReadingReminderScreen = () => {
   const [editorVisible, setEditorVisible] = useState(false);
   const [editingSlotId, setEditingSlotId] = useState<string | null>(null);
   const [draftKind, setDraftKind] = useState<ReminderSlot['kind']>(undefined);
-  const [draftProminent, setDraftProminent] = useState(false);
+  // A new verse reminder rings: "Mangina" stays one tap away.
+  const [draftProminent, setDraftProminent] = useState(true);
   const [draftFrequency, setDraftFrequency] = useState<ReminderFrequency>('daily');
   const [draftDayOfWeek, setDraftDayOfWeek] = useState(0);
   const [draftTime, setDraftTime] = useState('07:00');
@@ -197,7 +198,7 @@ const ReadingReminderScreen = () => {
     if (slots.length >= MAX_REMINDER_SLOTS) return;
     setEditingSlotId(null);
     setDraftKind(undefined);
-    setDraftProminent(false);
+    setDraftProminent(true);
     setDraftFrequency('daily');
     setDraftDayOfWeek(new Date().getDay());
     setDraftTime('07:00');
