@@ -597,4 +597,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildBible, main };
+module.exports = { buildBible, main, buildVersification };
