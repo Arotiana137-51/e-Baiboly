@@ -317,7 +317,7 @@ mg1865::mg_18::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka ny aizina sy ny aloky ny fahafatesana hahalasa azy indray*; Aoka ny rahona hitatao eo amboniny; Aoka izay zavatra mahamaizina ny andro hampahatsiravina azy. [*Na:handoto azy]'
+  verse_text: 'Aoka ny aizina sy ny aloky ny fahafatesana hahalasa azy indray*; Aoka ny rahona hitatao eo amboniny; Aoka izay zavatra mahamaizina ny andro hampahatsiravina azy. [*Na: handoto azy]'
 mg1865::mg_18::3::6:
   verse_version: mg1865
   verse_book: mg_18
@@ -1349,7 +1349,7 @@ mg1865::mg_18::8::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: '(Fa vao omaly isika ka tsy mba mahalala, fa aloka ihany ny androntsika ety ambonin''ny tany)'
+  verse_text: '(Fa vao omaly isika ka tsy mba mahalala, fa aloka ihany ny androntsika ety ambonin''ny tany);'
 mg1865::mg_18::8::10:
   verse_version: mg1865
   verse_book: mg_18
@@ -5797,7 +5797,7 @@ mg1865::mg_18::31::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: '(Enga anie ka holanjain''Andriamanitra eo amin''ny mizanan''ny fahamarinana aho! Dia ho fantany ny tsy fananako tsiny)'
+  verse_text: '(Enga anie ka holanjain''Andriamanitra eo amin''ny mizanan''ny fahamarinana aho! Dia ho fantany ny tsy fananako tsiny);'
 mg1865::mg_18::31::7:
   verse_version: mg1865
   verse_book: mg_18
@@ -5893,7 +5893,7 @@ mg1865::mg_18::31::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: '(Fa tsy izany, fa hatry ny fony mbola tanora aho, dia notezaina teo amiko tahaka ny zanaka ny kamboty, Ary nitondra ny mpitondratena hatrany an-kibon-dreniko aho)'
+  verse_text: '(Fa tsy izany, fa hatry ny fony mbola tanora aho, dia notezaina teo amiko tahaka ny zanaka ny kamboty, Ary nitondra ny mpitondratena hatrany an-kibon-dreniko aho);'
 mg1865::mg_18::31::19:
   verse_version: mg1865
   verse_book: mg_18
@@ -5973,7 +5973,7 @@ mg1865::mg_18::31::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: '(Dia heloka hanamelohan''ny mpitsara koa izany; Fa ho nihatsaravelatsihy tamin''Andriamanitra Izay any ambony aho)'
+  verse_text: '(Dia heloka hanamelohan''ny mpitsara koa izany; Fa ho nihatsaravelatsihy tamin''Andriamanitra Izay any ambony aho);'
 mg1865::mg_18::31::29:
   verse_version: mg1865
   verse_book: mg_18
@@ -5989,7 +5989,7 @@ mg1865::mg_18::31::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: '(Tsia, fa tsy navelako hanota akory ny vavako hangataka ozona hanjo azy)'
+  verse_text: '(Tsia, fa tsy navelako hanota akory ny vavako hangataka ozona hanjo azy);'
 mg1865::mg_18::31::31:
   verse_version: mg1865
   verse_book: mg_18

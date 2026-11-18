@@ -45,7 +45,7 @@ mg1865::mg_7::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa nandositra Adoni-bezeka;ary nanenjika azy izy ireto ka nisambotra azy, dia nanapaka ny ankihiben-tanany sy ny ankihiben-tongony.'
+  verse_text: 'Nefa nandositra Adoni-bezeka; ary nanenjika azy izy ireto ka nisambotra azy, dia nanapaka ny ankihiben-tanany sy ny ankihiben-tongony.'
 mg1865::mg_7::1::7:
   verse_version: mg1865
   verse_book: mg_7
@@ -181,7 +181,7 @@ mg1865::mg_7::1::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia naniraka hisafo an''i Betela ny taranak''i Josefa (Lozy no anaran''ny tanàna taloha)'
+  verse_text: 'Dia naniraka hisafo an''i Betela ny taranak''i Josefa (Lozy no anaran''ny tanàna taloha);'
 mg1865::mg_7::1::24:
   verse_version: mg1865
   verse_book: mg_7
@@ -221,7 +221,7 @@ mg1865::mg_7::1::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa rehefa nihahery kosa ny Isiraely, dia nampanaoviny fanompoana ny Kananita. fa tsy nandroaka azy rehetra izy.'
+  verse_text: 'Fa rehefa nihahery kosa ny Isiraely, dia nampanaoviny fanompoana ny Kananita, fa tsy nandroaka azy rehetra izy.'
 mg1865::mg_7::1::29:
   verse_version: mg1865
   verse_book: mg_7
@@ -229,7 +229,7 @@ mg1865::mg_7::1::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Efraima tsy nandroaka ny Kananita. izay nonina tany Gazera; fa nonina teo aminy tany Gazera ny Kananita.'
+  verse_text: 'Ary Efraima tsy nandroaka ny Kananita, izay nonina tany Gazera; fa nonina teo aminy tany Gazera ny Kananita.'
 mg1865::mg_7::1::30:
   verse_version: mg1865
   verse_book: mg_7
@@ -245,7 +245,7 @@ mg1865::mg_7::1::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Asera tsy nandroaka ny mponina tany Ako, na ny mponina tany Sidona, na ny tany Alaba, na ny tany Akziba, na ny tany Helba, na ny tany Afika. na ny tany Rehoba;'
+  verse_text: 'Asera tsy nandroaka ny mponina tany Ako, na ny mponina tany Sidona, na ny tany Alaba, na ny tany Akziba, na ny tany Helba, na ny tany Afika, na ny tany Rehoba;'
 mg1865::mg_7::1::32:
   verse_version: mg1865
   verse_book: mg_7
@@ -1693,7 +1693,7 @@ mg1865::mg_7::8::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy Gideona taminy: Zinona izao nataoko izao. raha oharina amin''izay nataonareo? Tsy tsara va ny fitsimponam-boalobok''i Efraima noho ny fiotazam-boalobok''i Abiezera?'
+  verse_text: 'Fa hoy Gideona taminy: Zinona izao nataoko izao, raha oharina amin''izay nataonareo? Tsy tsara va ny fitsimponam-boalobok''i Efraima noho ny fiotazam-boalobok''i Abiezera?'
 mg1865::mg_7::8::3:
   verse_version: mg1865
   verse_book: mg_7
@@ -1933,7 +1933,7 @@ mg1865::mg_7::8::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia maty Gideona. zanak''i Joasy, rehefa tratrantitra tsara, ka nalevina tao amin''ny fasan''i Joasy rainy tao Ofran''ny Abiezrita izy.'
+  verse_text: 'Dia maty Gideona, zanak''i Joasy, rehefa tratrantitra tsara, ka nalevina tao amin''ny fasan''i Joasy rainy tao Ofran''ny Abiezrita izy.'
 mg1865::mg_7::8::33:
   verse_version: mg1865
   verse_book: mg_7
@@ -1997,7 +1997,7 @@ mg1865::mg_7::9::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nankany an-tranon-drainy tany Ofra izy ka namono ny rahalahiny fito-polo lahy, zanak''i Jerobala, teo ambonin''ny vato iray; ary Jotama, faralahin''i Jerobala, no sisa velona. satria niery izy.'
+  verse_text: 'Dia nankany an-tranon-drainy tany Ofra izy ka namono ny rahalahiny fito-polo lahy, zanak''i Jerobala, teo ambonin''ny vato iray; ary Jotama, faralahin''i Jerobala, no sisa velona, satria niery izy.'
 mg1865::mg_7::9::6:
   verse_version: mg1865
   verse_book: mg_7
@@ -2293,7 +2293,7 @@ mg1865::mg_7::9::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony ampitson''iny dia nivoaka ho  any an-tsaha ny olona; ary nolazaina tamin''i Abimeleka izany,'
+  verse_text: 'Ary nony ampitson''iny dia nivoaka ho any an-tsaha ny olona; ary nolazaina tamin''i Abimeleka izany,'
 mg1865::mg_7::9::43:
   verse_version: mg1865
   verse_book: mg_7
@@ -4581,7 +4581,7 @@ mg1865::mg_7::20::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: '(ary Finehasa, zanak''i Eleazara, zanak''i Arona, nijanona teo anoloany tamin''izany andro izany) ka nanao hoe : Mbola hivoaka indray va aho hiady amin''ny taranak''i Benjamina rahalahiko, sa hitsahatra? Ary hoy Jehovah: Miakara, fa rahampitso dia hatolotro ho eo an-tananao izy.'
+  verse_text: '(ary Finehasa, zanak''i Eleazara, zanak''i Arona, nijanona teo anoloany tamin''izany andro izany) ka nanao hoe: Mbola hivoaka indray va aho hiady amin''ny taranak''i Benjamina rahalahiko, sa hitsahatra? Ary hoy Jehovah: Miakara, fa rahampitso dia hatolotro ho eo an-tananao izy.'
 mg1865::mg_7::20::29:
   verse_version: mg1865
   verse_book: mg_7

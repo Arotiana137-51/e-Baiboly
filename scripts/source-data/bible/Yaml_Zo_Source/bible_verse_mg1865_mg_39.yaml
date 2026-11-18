@@ -45,7 +45,7 @@ mg1865::mg_39::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zanaka manaja ny rainy, ary ny mpanompo ny tompony; koa raha Ray Aho, aiza ary izay hajako? ary raha Tompo Aho, aiza izay tahotra Ahy? hoy Jehovah, Tompon''ny maro, aminareo, ry mpisorona, izay manamavo ny anarako. nefa manao hoe: Amin''inona no anamavoanay ny anaranao?'
+  verse_text: 'Ny zanaka manaja ny rainy, ary ny mpanompo ny tompony; koa raha Ray Aho, aiza ary izay hajako? ary raha Tompo Aho, aiza izay tahotra Ahy? hoy Jehovah, Tompon''ny maro, aminareo, ry mpisorona, izay manamavo ny anarako, nefa manao hoe: Amin''inona no anamavoanay ny anaranao?'
 mg1865::mg_39::1::7:
   verse_version: mg1865
   verse_book: mg_39
@@ -53,7 +53,7 @@ mg1865::mg_39::1::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Amin''ny fitondrana hanina voaloto ho eo amin''ny alitarako. Nefa ianareo manao hoe: Amin''inona no andotoanay Anao ? Amin''ny fanaovanareo hoe: Ny latabatr''i Jehovah dia fanazimbazimba.'
+  verse_text: 'Amin''ny fitondrana hanina voaloto ho eo amin''ny alitarako. Nefa ianareo manao hoe: Amin''inona no andotoanay Anao? Amin''ny fanaovanareo hoe: Ny latabatr''i Jehovah dia fanazimbazimba.'
 mg1865::mg_39::1::8:
   verse_version: mg1865
   verse_book: mg_39
@@ -101,7 +101,7 @@ mg1865::mg_39::1::13:
   verse_number: 13
   verse_date_revised: '2022-07-22T06:01:11+0000'
   verse_title: null
-  verse_text: 'Hoy koa ianareo: Tsy mba hasasarana lahy ! ary ikifinanareo izany, hoy Jehovah, Tompon''ny maro; entinareo ny nalaina an-keriny sy ny mandringa sy ny marary, ka dia aterinareo ho fanatitra; moa ta-handray izany amin''ny tenanareo va Aho ? hoy Jehovah.'
+  verse_text: 'Hoy koa ianareo: Tsy mba hasasarana lahy! ary ikifinanareo izany, hoy Jehovah, Tompon''ny maro; entinareo ny nalaina an-keriny sy ny mandringa sy ny marary, ka dia aterinareo ho fanatitra; moa ta-handray izany amin''ny tenanareo va Aho? hoy Jehovah.'
 mg1865::mg_39::1::14:
   verse_version: mg1865
   verse_book: mg_39
@@ -189,7 +189,7 @@ mg1865::mg_39::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: 'Fananarana ny olona noho ny fisaoram-bady nataony sy ny nifanambadiany tamin''ny jentilisa'
-  verse_text: 'Tsy mpiombon-dray va isika rehetra? Tsy Andriamanitra iray ihany va no nahary antsika ? Koa nahoana no samy mivadika amin''ny rahalahintsika avy isika ka mamadika ny fanekena tamin''ny razantsika?'
+  verse_text: 'Tsy mpiombon-dray va isika rehetra? Tsy Andriamanitra iray ihany va no nahary antsika? Koa nahoana no samy mivadika amin''ny rahalahintsika avy isika ka mamadika ny fanekena tamin''ny razantsika?'
 mg1865::mg_39::2::11:
   verse_version: mg1865
   verse_book: mg_39
@@ -229,7 +229,7 @@ mg1865::mg_39::2::15:
   verse_number: 15
   verse_date_revised: '2022-07-24T03:56:26+0000'
   verse_title: null
-  verse_text: 'Moa tsy nisy anankiray nanao izany va, nefa mbola nanam-panahy ihany ? Fa inona anefa no notadiavin''ilay anankiray? Taranaka araka an''Andriamanitra*. Koa dia tandremo ny fanahinareo, ary aoka tsy hisy hamitaka ny vadin''ny fahatanorany. [*Na: moa tsy iray va no nataony? Nefa nanana fanahy sisa ihany Izy. Ary nahoana no iray? Nitady taranaka araka an''Andriamanitra Izy]'
+  verse_text: 'Moa tsy nisy anankiray nanao izany va, nefa mbola nanam-panahy ihany? Fa inona anefa no notadiavin''ilay anankiray? Taranaka araka an''Andriamanitra*. Koa dia tandremo ny fanahinareo, ary aoka tsy hisy hamitaka ny vadin''ny fahatanorany. [*Na: moa tsy iray va no nataony? Nefa nanana fanahy sisa ihany Izy. Ary nahoana no iray? Nitady taranaka araka an''Andriamanitra Izy]'
 mg1865::mg_39::2::16:
   verse_version: mg1865
   verse_book: mg_39
@@ -245,7 +245,7 @@ mg1865::mg_39::2::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: 'Ny amin''ny andron''i Jehovah'
-  verse_text: 'Efa manasatra an''i Jehovah amin''ny teninareo ianareo. Nefa hoy ianareo: Amin''inona moa no anasaranay Azy ? Amin''ny fanaovanareo hoe: Izay rehetra manao ratsy dia tsara eo imason''i Jehovah ka ankasitrahany, na amin''ny hoe: Aiza Andriamanitry ny fitsarana ?'
+  verse_text: 'Efa manasatra an''i Jehovah amin''ny teninareo ianareo. Nefa hoy ianareo: Amin''inona moa no anasaranay Azy? Amin''ny fanaovanareo hoe: Izay rehetra manao ratsy dia tsara eo imason''i Jehovah ka ankasitrahany, na amin''ny hoe: Aiza Andriamanitry ny fitsarana?'
 mg1865::mg_39::3::1:
   verse_version: mg1865
   verse_book: mg_39
@@ -309,7 +309,7 @@ mg1865::mg_39::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Handroba an''Andriamanitra va ny olona, no mandroba Ahy ianareo ? Nefa hoy ianareo: Amin''inona moa no androbanay Anao ? Amin''ny fahafolon-karena sy ny fanatitra*. [*Hebreo: fanatitra asandratra]'
+  verse_text: 'Handroba an''Andriamanitra va ny olona, no mandroba Ahy ianareo? Nefa hoy ianareo: Amin''inona moa no androbanay Anao? Amin''ny fahafolon-karena sy ny fanatitra*. [*Hebreo: fanatitra asandratra]'
 mg1865::mg_39::3::9:
   verse_version: mg1865
   verse_book: mg_39

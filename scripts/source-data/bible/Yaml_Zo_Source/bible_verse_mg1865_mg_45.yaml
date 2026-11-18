@@ -589,7 +589,7 @@ mg1865::mg_45::3::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fasana misokatra ny tendany; Ny lelany no anaovany fitaka (Salamo 5:9) Ny poizin''ny menarana no ao ambanin''ny molony (Salamo 140:3)'
+  verse_text: 'Fasana misokatra ny tendany; Ny lelany no anaovany fitaka (Salamo 5:9) Ny poizin''ny menarana no ao ambanin''ny molony (Salamo 140:3);'
 mg1865::mg_45::3::14:
   verse_version: mg1865
   verse_book: mg_45
@@ -597,7 +597,7 @@ mg1865::mg_45::3::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Feno ozona sy fangidiana ny vavany (Salamo 10:7)'
+  verse_text: 'Feno ozona sy fangidiana ny vavany (Salamo 10:7);'
 mg1865::mg_45::3::15:
   verse_version: mg1865
   verse_book: mg_45
@@ -621,7 +621,7 @@ mg1865::mg_45::3::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lalan''ny fiadanana dia tsy fantany (Isaia 59:7-8)'
+  verse_text: 'Ary ny lalan''ny fiadanana dia tsy fantany (Isaia 59:7-8);'
 mg1865::mg_45::3::18:
   verse_version: mg1865
   verse_book: mg_45
@@ -1893,7 +1893,7 @@ mg1865::mg_45::9::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nolazaina tamin-dravehivavy hoe: Ny zokiny hanompo ny zandriny (Genesisy 25:23)'
+  verse_text: 'dia nolazaina tamin-dravehivavy hoe: Ny zokiny hanompo ny zandriny (Genesisy 25:23);'
 mg1865::mg_45::9::13:
   verse_version: mg1865
   verse_book: mg_45
@@ -1997,7 +1997,7 @@ mg1865::mg_45::9::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'araka izay lazainy eo amin''i Hosea hoe: Hiantso ny tsy oloko hoe oloko Aho; Ary ilay tsy malala hoe malala (Hosea 2:25)'
+  verse_text: 'araka izay lazainy eo amin''i Hosea hoe: Hiantso ny tsy oloko hoe oloko Aho; Ary ilay tsy malala hoe malala (Hosea 2:25);'
 mg1865::mg_45::9::26:
   verse_version: mg1865
   verse_book: mg_45
@@ -2021,7 +2021,7 @@ mg1865::mg_45::9::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa amin''ny fahatanterahana faingana no hanefan''i Jehovah ny teniny ambonin''ny tany (Isaia 10:22-23)'
+  verse_text: 'fa amin''ny fahatanterahana faingana no hanefan''i Jehovah ny teniny ambonin''ny tany (Isaia 10:22-23);'
 mg1865::mg_45::9::29:
   verse_version: mg1865
   verse_book: mg_45
@@ -3021,7 +3021,7 @@ mg1865::mg_45::15::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Andriamanitry ny faharetana sy ny fiononana anie hampiray hevitra anareo araka an ''i Kristy Jesoa,'
+  verse_text: 'Fa Andriamanitry ny faharetana sy ny fiononana anie hampiray hevitra anareo araka an''i Kristy Jesoa,'
 mg1865::mg_45::15::6:
   verse_version: mg1865
   verse_book: mg_45
@@ -3061,7 +3061,7 @@ mg1865::mg_45::15::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy koa Izy: Miravoravoa. ry jentilisa, mbamin''ny olony (Deoteronomia 32:43).'
+  verse_text: 'Ary hoy koa Izy: Miravoravoa, ry jentilisa, mbamin''ny olony (Deoteronomia 32:43).'
 mg1865::mg_45::15::11:
   verse_version: mg1865
   verse_book: mg_45
@@ -3229,7 +3229,7 @@ mg1865::mg_45::15::31:
   verse_number: 31
   verse_date_revised: '2022-08-18T06:31:36+0000'
   verse_title: null
-  verse_text: 'mba ho voavonjy amin''ny tsy mino any Jodia aho, ary mba hankasitrahan''ny  olona masina izay fanompoana hataoko any Jerosalema,'
+  verse_text: 'mba ho voavonjy amin''ny tsy mino any Jodia aho, ary mba hankasitrahan''ny olona masina izay fanompoana hataoko any Jerosalema,'
 mg1865::mg_45::15::32:
   verse_version: mg1865
   verse_book: mg_45
@@ -3437,7 +3437,7 @@ mg1865::mg_45::16::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: [*24 Ho aminareo rehetra anie ny fahasoavan''i Jesoa Kristy Tompontsika Amena]'
+  verse_text: '* [*Ampio hoe: 24 Ho aminareo rehetra anie ny fahasoavan''i Jesoa Kristy Tompontsika Amena]'
 mg1865::mg_45::16::25:
   verse_version: mg1865
   verse_book: mg_45

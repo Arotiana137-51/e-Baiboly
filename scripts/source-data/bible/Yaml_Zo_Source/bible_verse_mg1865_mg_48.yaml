@@ -301,7 +301,7 @@ mg1865::mg_48::2::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa rehefa hitako fa tsy nandeha mahitsy araka ny fahamarinan''ny filazantsara ireo, dia hoy izaho tamin''i Kefasy teo anatrehan''ny olona rehetra : Raha ianao izay tena Jiosy aza no manao tahaka ny fanaon''ny jentilisa, fa tsy tahaka ny fanaon''ny Jiosy, nahoana ny jentilisa no terenao hanao tahaka ny fanaon''ny Jiosy?'
+  verse_text: 'Fa rehefa hitako fa tsy nandeha mahitsy araka ny fahamarinan''ny filazantsara ireo, dia hoy izaho tamin''i Kefasy teo anatrehan''ny olona rehetra: Raha ianao izay tena Jiosy aza no manao tahaka ny fanaon''ny jentilisa, fa tsy tahaka ny fanaon''ny Jiosy, nahoana ny jentilisa no terenao hanao tahaka ny fanaon''ny Jiosy?'
 mg1865::mg_48::2::15:
   verse_version: mg1865
   verse_book: mg_48
@@ -421,7 +421,7 @@ mg1865::mg_48::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary satria hitan''ny Soratra Masina rahateo fa amin''ny finoana no anamarinan''Andriamanitra ny jentilisa, dia nitory ny filazantsara tamin''i Abrahama rahateo izy, nanao hoe: Aminao no hitahiana ny firenena rehetra (Genesisy 12:3)'
+  verse_text: 'Ary satria hitan''ny Soratra Masina rahateo fa amin''ny finoana no anamarinan''Andriamanitra ny jentilisa, dia nitory ny filazantsara tamin''i Abrahama rahateo izy, nanao hoe: Aminao no hitahiana ny firenena rehetra (Genesisy 12:3);'
 mg1865::mg_48::3::9:
   verse_version: mg1865
   verse_book: mg_48
@@ -445,7 +445,7 @@ mg1865::mg_48::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hita marimarina fa amin''ny lalàna dia tsy misy olona hamarinina eo anatrehan''Andriamanitra ; fa ny marina amin''ny finoana no ho velona* (Habakoka 2:4). [*Na: ny marina ho velon''ny finoana]'
+  verse_text: 'Ary hita marimarina fa amin''ny lalàna dia tsy misy olona hamarinina eo anatrehan''Andriamanitra; fa ny marina amin''ny finoana no ho velona* (Habakoka 2:4). [*Na: ny marina ho velon''ny finoana]'
 mg1865::mg_48::3::12:
   verse_version: mg1865
   verse_book: mg_48
@@ -461,7 +461,7 @@ mg1865::mg_48::3::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kristy nanavotra anay tamin''ny ozon''ny lalàna, satria tonga voaozona hamonjy anay Izy; fa voasoratra hoe : Voaozona izay rehetra mihantona amin''ny hazo (Deoteronomia 21:23),'
+  verse_text: 'Kristy nanavotra anay tamin''ny ozon''ny lalàna, satria tonga voaozona hamonjy anay Izy; fa voasoratra hoe: Voaozona izay rehetra mihantona amin''ny hazo (Deoteronomia 21:23),'
 mg1865::mg_48::3::14:
   verse_version: mg1865
   verse_book: mg_48
@@ -509,7 +509,7 @@ mg1865::mg_48::3::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Inona ary ny lalàna ? Nanampy noho ny fahadisoana izy ambara-pihavin''ny taranaka izay nomena ny teny fikasana; ary nalahatr''anjely teo an-tanan''ny mpanalalana izany.'
+  verse_text: 'Inona ary ny lalàna? Nanampy noho ny fahadisoana izy ambara-pihavin''ny taranaka izay nomena ny teny fikasana; ary nalahatr''anjely teo an-tanan''ny mpanalalana izany.'
 mg1865::mg_48::3::20:
   verse_version: mg1865
   verse_book: mg_48
@@ -1141,7 +1141,7 @@ mg1865::mg_48::6::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Na iza na iza te-hiseho ho tsara amin''ny nofo, dia ireo no manery anareo hoforana, nefa noho izao ihany : fandrao henjehina noho ny hazo fijalian''i Kristy izy.'
+  verse_text: 'Na iza na iza te-hiseho ho tsara amin''ny nofo, dia ireo no manery anareo hoforana, nefa noho izao ihany: fandrao henjehina noho ny hazo fijalian''i Kristy izy.'
 mg1865::mg_48::6::13:
   verse_version: mg1865
   verse_book: mg_48

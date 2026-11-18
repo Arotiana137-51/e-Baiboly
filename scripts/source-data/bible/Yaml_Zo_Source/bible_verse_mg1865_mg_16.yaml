@@ -245,7 +245,7 @@ mg1865::mg_16::2::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia namaly azy aho ka nanao taminy hoe: Andriamanitry ny lanitra, Izy no hanambina anay, ka dia hitsangana handrafitra izahay mpanompony; fa ianareo tsy manana anjara. na rariny, na fahatsiarovana akory, aty Jerosalema.'
+  verse_text: 'Dia namaly azy aho ka nanao taminy hoe: Andriamanitry ny lanitra, Izy no hanambina anay, ka dia hitsangana handrafitra izahay mpanompony; fa ianareo tsy manana anjara, na rariny, na fahatsiarovana akory, aty Jerosalema.'
 mg1865::mg_16::3::1:
   verse_version: mg1865
   verse_book: mg_16
@@ -317,7 +317,7 @@ mg1865::mg_16::3::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary manarakaraka io dia namboatra koa Refaia. zanak''i Hora, komandin''ny antsasaky ny fehin''i Jerosalema.'
+  verse_text: 'Ary manarakaraka io dia namboatra koa Refaia, zanak''i Hora, komandin''ny antsasaky ny fehin''i Jerosalema.'
 mg1865::mg_16::3::10:
   verse_version: mg1865
   verse_book: mg_16
@@ -333,7 +333,7 @@ mg1865::mg_16::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny sasany koa mbamin''ny tilikambo misy ny fatana fandoroana dia namboarin''i Malkia, zanak''i Harima, sy Hasoba. zanak''i Pahatamoaba.'
+  verse_text: 'Ny sasany koa mbamin''ny tilikambo misy ny fatana fandoroana dia namboarin''i Malkia, zanak''i Harima, sy Hasoba, zanak''i Pahatamoaba.'
 mg1865::mg_16::3::12:
   verse_version: mg1865
   verse_book: mg_16
@@ -517,7 +517,7 @@ mg1865::mg_16::3::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia niteny teo anatrehan''ny namany sy ny miaramilan''i Samaria hoe: Inona no ataon''ireo Jiosy osa ireo? Hahaleo tena va ireo? Hahavono zavatra hatao fanatitra va ireo? Hahatsangana indray andro va ireo ? Hahatsangana ny vato avy amin''ny lavenona miavosa va ireo?'
+  verse_text: 'dia niteny teo anatrehan''ny namany sy ny miaramilan''i Samaria hoe: Inona no ataon''ireo Jiosy osa ireo? Hahaleo tena va ireo? Hahavono zavatra hatao fanatitra va ireo? Hahatsangana indray andro va ireo? Hahatsangana ny vato avy amin''ny lavenona miavosa va ireo?'
 mg1865::mg_16::3::35:
   verse_version: mg1865
   verse_book: mg_16
@@ -1013,7 +1013,7 @@ mg1865::mg_16::7::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa hoy izaho tamin''ireo : Aza avela hovohana ny vavahadin''i Jerosalema mandra-pahafanan''ny andro; ary raha mbola mijanona eo ny mpiambina, dia aoka harindriny ny varavarana, ka hidionareo; ary manendre mpiambina avy amin''izay monina ato Jerosalema ihany samy ho eo amin''ny fiambenany avy, dia samy ho eo amin''ny tandrifin''ny tranony avy.'
+  verse_text: 'Koa hoy izaho tamin''ireo: Aza avela hovohana ny vavahadin''i Jerosalema mandra-pahafanan''ny andro; ary raha mbola mijanona eo ny mpiambina, dia aoka harindriny ny varavarana, ka hidionareo; ary manendre mpiambina avy amin''izay monina ato Jerosalema ihany samy ho eo amin''ny fiambenany avy, dia samy ho eo amin''ny tandrifin''ny tranony avy.'
 mg1865::mg_16::7::4:
   verse_version: mg1865
   verse_book: mg_16

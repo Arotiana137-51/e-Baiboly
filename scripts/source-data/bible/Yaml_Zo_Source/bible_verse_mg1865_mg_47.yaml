@@ -669,7 +669,7 @@ mg1865::mg_47::5::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: '(fa finoana no andehanantsika, fa tsy fahitana)'
+  verse_text: '(fa finoana no andehanantsika, fa tsy fahitana);'
 mg1865::mg_47::5::8:
   verse_version: mg1865
   verse_book: mg_47
@@ -765,7 +765,7 @@ mg1865::mg_47::5::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia izao : Andriamanitra ao amin''i Kristy no nampihavana izao tontolo izao taminy ka tsy nanisa ny fahadisoany; ary efa napetrany aminay ny teny fampihavanana.'
+  verse_text: 'dia izao: Andriamanitra ao amin''i Kristy no nampihavana izao tontolo izao taminy ka tsy nanisa ny fahadisoany; ary efa napetrany aminay ny teny fampihavanana.'
 mg1865::mg_47::5::20:
   verse_version: mg1865
   verse_book: mg_47
@@ -853,7 +853,7 @@ mg1865::mg_47::6::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tahaka ny tsy fantatra, nefa fantatra tsara ihany ; tahaka ny efa ho faty, nefa, indro, velona ihany; tahaka ny faizana, nefa tsy atao maty;'
+  verse_text: 'tahaka ny tsy fantatra, nefa fantatra tsara ihany; tahaka ny efa ho faty, nefa, indro, velona ihany; tahaka ny faizana, nefa tsy atao maty;'
 mg1865::mg_47::6::10:
   verse_version: mg1865
   verse_book: mg_47
@@ -909,7 +909,7 @@ mg1865::mg_47::6::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary inona no ikambanan''ny tempolin''Andriamanitra amin''ny sampy ? Fa isika no tempolin''Andriamanitra velona, araka ny nataon''Andriamanitra hoe: Honina eo aminy sy handeha eo aminy Aho, ary izy ho oloko (Levitikosy 26:11-12).'
+  verse_text: 'Ary inona no ikambanan''ny tempolin''Andriamanitra amin''ny sampy? Fa isika no tempolin''Andriamanitra velona, araka ny nataon''Andriamanitra hoe: Honina eo aminy sy handeha eo aminy Aho, ary izy ho oloko (Levitikosy 26:11-12).'
 mg1865::mg_47::6::17:
   verse_version: mg1865
   verse_book: mg_47
@@ -1069,7 +1069,7 @@ mg1865::mg_47::8::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa tamin''ny fahoriana be nizahan-toetra azy no nitomboan''ny hafaliany, ary ny hamafin*''ny fahantrany no nampitombo ny haren''ny hitsim-pony**. [*Grika:halalin''] [** Na: fahafoizany]'
+  verse_text: 'fa tamin''ny fahoriana be nizahan-toetra azy no nitomboan''ny hafaliany, ary ny hamafin*''ny fahantrany no nampitombo ny haren''ny hitsim-pony**. [*Grika: halalin''] [** Na: fahafoizany]'
 mg1865::mg_47::8::3:
   verse_version: mg1865
   verse_book: mg_47
@@ -1237,7 +1237,7 @@ mg1865::mg_47::8::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha ny amin''i Titosy, dia namako izy sady mpiara-miasa amiko ho anareo; ary ireo rahalahinay, dia iraky* ny fiangonana izy sady voninahitr''i Kristy. [*Grika:apostoly]'
+  verse_text: 'Raha ny amin''i Titosy, dia namako izy sady mpiara-miasa amiko ho anareo; ary ireo rahalahinay, dia iraky* ny fiangonana izy sady voninahitr''i Kristy. [*Grika: apostoly]'
 mg1865::mg_47::8::24:
   verse_version: mg1865
   verse_book: mg_47
@@ -1261,7 +1261,7 @@ mg1865::mg_47::9::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa fantatro ny fahazotoanareo, izay ataoko rehareha ny aminareo amin''ny Makedoniana hoe : Efa vonona hatry ny taon-itsy Akaia, ary ny zotom-ponareo dia namporisika ny maro.'
+  verse_text: 'fa fantatro ny fahazotoanareo, izay ataoko rehareha ny aminareo amin''ny Makedoniana hoe: Efa vonona hatry ny taon-itsy Akaia, ary ny zotom-ponareo dia namporisika ny maro.'
 mg1865::mg_47::9::3:
   verse_version: mg1865
   verse_book: mg_47
@@ -1397,7 +1397,7 @@ mg1865::mg_47::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: '(fa tsy avy amin''ny nofo ny fiadian''ny tafikay, fa mahery amin''Andriamanitra handrava fiarovana mafy)'
+  verse_text: '(fa tsy avy amin''ny nofo ny fiadian''ny tafikay, fa mahery amin''Andriamanitra handrava fiarovana mafy);'
 mg1865::mg_47::10::5:
   verse_version: mg1865
   verse_book: mg_47
@@ -1845,7 +1845,7 @@ mg1865::mg_47::12::9:
   verse_number: 9
   verse_date_revised: '2022-10-24T04:41:39+0000'
   verse_title: null
-  verse_text: 'Nefa hoy Izy tamiko: Ampy ho anao ny fahasoavako; fa ny heriko. dia tanterahina amin''ny fahalemena. Koa mainka sitrako ny hirehareha amin''ny fahalemeko, mba hitoeran''ny herin''i Kristy amiko.'
+  verse_text: 'Nefa hoy Izy tamiko: Ampy ho anao ny fahasoavako; fa ny heriko dia tanterahina amin''ny fahalemena. Koa mainka sitrako ny hirehareha amin''ny fahalemeko, mba hitoeran''ny herin''i Kristy amiko.'
 mg1865::mg_47::12::10:
   verse_version: mg1865
   verse_book: mg_47
@@ -1933,7 +1933,7 @@ mg1865::mg_47::12::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa matahotra aho, fandrao, rehefa tonga aho, dia hahita anareo ho toy izay tsy tiako, ary ho hitanareo aho ho toy izay tsy tianareo ; fandrao hisy fifandirana, fialonana, fiafonafonana, fifampiandaniana, fanaratsiana, fibitsibitsihana, fieboeboana, fikotranana, -'
+  verse_text: 'Fa matahotra aho, fandrao, rehefa tonga aho, dia hahita anareo ho toy izay tsy tiako, ary ho hitanareo aho ho toy izay tsy tianareo; fandrao hisy fifandirana, fialonana, fiafonafonana, fifampiandaniana, fanaratsiana, fibitsibitsihana, fieboeboana, fikotranana, -'
 mg1865::mg_47::12::21:
   verse_version: mg1865
   verse_book: mg_47
@@ -1981,7 +1981,7 @@ mg1865::mg_47::13::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Diniho ny tenanareo, na mitoetra amin''ny finoana ianareo, na tsia; izahao toetra ny tenanareo. Moa tsy fantatrareo va ny amin''ny tenanareo, fa ao anatinareo Jesoa Kristy, raha tsy olona nolavina ianareo ?'
+  verse_text: 'Diniho ny tenanareo, na mitoetra amin''ny finoana ianareo, na tsia; izahao toetra ny tenanareo. Moa tsy fantatrareo va ny amin''ny tenanareo, fa ao anatinareo Jesoa Kristy, raha tsy olona nolavina ianareo?'
 mg1865::mg_47::13::6:
   verse_version: mg1865
   verse_book: mg_47

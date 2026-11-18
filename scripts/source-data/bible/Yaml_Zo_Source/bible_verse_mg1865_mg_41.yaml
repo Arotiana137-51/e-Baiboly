@@ -13,7 +13,7 @@ mg1865::mg_41::1::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Araka izay voasoratra ao amin''Isaia mpaminany* hoe: Indro, Izaho maniraka ny irako hialoha Anao, Izay hamboatra ny lalanao (Malakia 3:1) [*Na: ao amin''ny mpaminany]'
+  verse_text: 'Araka izay voasoratra ao amin''Isaia mpaminany* hoe: Indro, Izaho maniraka ny irako hialoha Anao, Izay hamboatra ny lalanao (Malakia 3:1); [*Na: ao amin''ny mpaminany]'
 mg1865::mg_41::1::3:
   verse_version: mg1865
   verse_book: mg_41
@@ -485,7 +485,7 @@ mg1865::mg_41::2::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpanora-dalàna, izay isan''ny Fariseo*, raha nahita fa niara-nipetraka nihinana tamin''ny mpanota sy ny mpamory hetra Izy, dia niteny tamin''ny mpianatra hoe: Miara-mihinana sy misotro amin''ny mpamory hetra sy ny mpanota Izy! [*Na:Ary ny Mpanora-dalàna sy ny Fariseo]'
+  verse_text: 'Ary ny mpanora-dalàna, izay isan''ny Fariseo*, raha nahita fa niara-nipetraka nihinana tamin''ny mpanota sy ny mpamory hetra Izy, dia niteny tamin''ny mpianatra hoe: Miara-mihinana sy misotro amin''ny mpamory hetra sy ny mpanota Izy! [*Na: Ary ny Mpanora-dalàna sy ny Fariseo]'
 mg1865::mg_41::2::17:
   verse_version: mg1865
   verse_book: mg_41
@@ -588,7 +588,7 @@ mg1865::mg_41::3::1:
   verse_chapter: 3
   verse_number: 1
   verse_date_revised: null
-  verse_title: 'Ny nahasitranan''i Jesoa ny lehilahy anankiray maty tànana tamin''ny Sabata, sy ny fahatezeran''ny Fariseo tamin''izany.'
+  verse_title: 'Ny nahasitranan''i Jesoa ny lehilahy anankiray maty tànana tamin''ny Sabata, sy ny fahatezeran''ny Fariseo tamin''izany.'
   verse_text: 'Ary niditra tao amin''ny synagoga indray Jesoa: ary nisy lehilahy anankiray maty* tanana teo. [*Grika: efa maina, na malazo]'
 mg1865::mg_41::3::2:
   verse_version: mg1865
@@ -805,7 +805,7 @@ mg1865::mg_41::3::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lazaiko aminareo marina tokoa: Hahazo famelan-keloka ny zanak''olombelona amin''ny ota rehetra sy ny fitenenan-dratsy* rehetra izay ataony; [*Grika:blasfemia; izahao Matio 9:3]'
+  verse_text: 'Lazaiko aminareo marina tokoa: Hahazo famelan-keloka ny zanak''olombelona amin''ny ota rehetra sy ny fitenenan-dratsy* rehetra izay ataony; [*Grika: blasfemia; izahao Matio 9:3]'
 mg1865::mg_41::3::29:
   verse_version: mg1865
   verse_book: mg_41
@@ -2805,7 +2805,7 @@ mg1865::mg_41::9::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tonga tao an-trano Jesoa, dia nanontany Azy mangingina ny mpianany hoe: izahay* tsy nahavoaka azy. [*Na:Nahoana izahay no]'
+  verse_text: 'Ary rehefa tonga tao an-trano Jesoa, dia nanontany Azy mangingina ny mpianany hoe: izahay* tsy nahavoaka azy. [*Na: Nahoana izahay no]'
 mg1865::mg_41::9::29:
   verse_version: mg1865
   verse_book: mg_41
@@ -3964,7 +3964,7 @@ mg1865::mg_41::12::38:
   verse_chapter: 12
   verse_number: 38
   verse_date_revised: null
-  verse_title: 'Ny nilazan''i Jesoa ny faharatsian''ny mpanora-dalàna.'
+  verse_title: 'Ny nilazan''i Jesoa ny faharatsian''ny mpanora-dalàna.'
   verse_text: 'Ary hoy Izy amin''ny fampianarany: Mitandrema ny amin''ny mpanora-dalàna izay mazoto mandehandeha miakanjo akanjo lava sy te-hoharabain''olona eny an-tsena,'
 mg1865::mg_41::12::39:
   verse_version: mg1865
@@ -4181,7 +4181,7 @@ mg1865::mg_41::13::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amin''izay raha tàhiny misy olona manao aminareo hoe: Indro, ety Kristy, na: Indro, ery ; aza mino ianareo.'
+  verse_text: 'Ary amin''izay raha tàhiny misy olona manao aminareo hoe: Indro, ety Kristy, na: Indro, ery; aza mino ianareo.'
 mg1865::mg_41::13::22:
   verse_version: mg1865
   verse_book: mg_41
@@ -5341,7 +5341,7 @@ mg1865::mg_41::16::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Maria nandeha ka nilaza tamin''ireo efa nomba an''i Jesoa, izay mbola nisaona sy nitomany'
+  verse_text: 'Ary Maria nandeha ka nilaza tamin''ireo efa nomba an''i Jesoa, izay mbola nisaona sy nitomany.'
 mg1865::mg_41::16::11:
   verse_version: mg1865
   verse_book: mg_41
@@ -5349,7 +5349,7 @@ mg1865::mg_41::16::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy ireo, na dia nandre aza fa velona Izy sady efa hitan-dravehivavy, dia mbola tsy nety nino ihany'
+  verse_text: 'Ary izy ireo, na dia nandre aza fa velona Izy sady efa hitan-dravehivavy, dia mbola tsy nety nino ihany.'
 mg1865::mg_41::16::12:
   verse_version: mg1865
   verse_book: mg_41
@@ -5357,7 +5357,7 @@ mg1865::mg_41::16::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary taorian''izany Jesoa dia niseho tamin''ny endrika hafa tamin''ny roa lahy aminy, izay nankany an-tsaha'
+  verse_text: 'Ary taorian''izany Jesoa dia niseho tamin''ny endrika hafa tamin''ny roa lahy aminy, izay nankany an-tsaha.'
 mg1865::mg_41::16::13:
   verse_version: mg1865
   verse_book: mg_41
@@ -5365,7 +5365,7 @@ mg1865::mg_41::16::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy ireo nandeha ka nilaza tamin''ny namany; fa na dia ireo aza tsy ninoany koa'
+  verse_text: 'Ary izy ireo nandeha ka nilaza tamin''ny namany; fa na dia ireo aza tsy ninoany koa.'
 mg1865::mg_41::16::14:
   verse_version: mg1865
   verse_book: mg_41
@@ -5373,7 +5373,7 @@ mg1865::mg_41::16::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa afaka izany, dia niseho tamin''ny iraika ambin''ny folo lahy Jesoa, raha nipetraka nihinana ireo; ary izy nanome tsiny azy noho ny tsy finoany sy ny hamafin''ny fony, satria tsy ninoany ireo efa nahita Azy, rehefa nitsangana Izy'
+  verse_text: 'Rehefa afaka izany, dia niseho tamin''ny iraika ambin''ny folo lahy Jesoa, raha nipetraka nihinana ireo; ary izy nanome tsiny azy noho ny tsy finoany sy ny hamafin''ny fony, satria tsy ninoany ireo efa nahita Azy, rehefa nitsangana Izy.'
 mg1865::mg_41::16::15:
   verse_version: mg1865
   verse_book: mg_41
@@ -5381,7 +5381,7 @@ mg1865::mg_41::16::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Izy taminy: Mandehana any amin''izao tontolo izao ianareo, ka mitoria ny filazantsara amin''ny olombelona rehetra'
+  verse_text: 'Ary hoy Izy taminy: Mandehana any amin''izao tontolo izao ianareo, ka mitoria ny filazantsara amin''ny olombelona rehetra.'
 mg1865::mg_41::16::16:
   verse_version: mg1865
   verse_book: mg_41
@@ -5389,7 +5389,7 @@ mg1865::mg_41::16::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay mino sy atao batisa no hovonjena; fa izay tsy mety mino no hohelohina'
+  verse_text: 'Izay mino sy atao batisa no hovonjena; fa izay tsy mety mino no hohelohina.'
 mg1865::mg_41::16::17:
   verse_version: mg1865
   verse_book: mg_41
@@ -5405,7 +5405,7 @@ mg1865::mg_41::16::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'handray menarana izy; ary na dia misotro zava-mahafaty aza izy, dia tsy hampaninona azy izany; hametra-tanana amin''ny marary izy, dia ho sitrana ireny'
+  verse_text: 'handray menarana izy; ary na dia misotro zava-mahafaty aza izy, dia tsy hampaninona azy izany; hametra-tanana amin''ny marary izy, dia ho sitrana ireny.'
 mg1865::mg_41::16::19:
   verse_version: mg1865
   verse_book: mg_41
@@ -5413,7 +5413,7 @@ mg1865::mg_41::16::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jesoa Tompo, rehefa niteny taminy, dia nampiakarina ho any an-danitra ka nipetraka eo an-kavanan''Andriamanitra'
+  verse_text: 'Ary Jesoa Tompo, rehefa niteny taminy, dia nampiakarina ho any an-danitra ka nipetraka eo an-kavanan''Andriamanitra.'
 mg1865::mg_41::16::20:
   verse_version: mg1865
   verse_book: mg_41
@@ -5421,4 +5421,4 @@ mg1865::mg_41::16::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izy ireo kosa dia lasa ka nitori-teny eny tontolo eny, ary ny Tompo niara-niasa taminy ka nanamarina ny teny tamin''ny famantarana izay nomba azy. Amena'
+  verse_text: 'Fa izy ireo kosa dia lasa ka nitori-teny eny tontolo eny, ary ny Tompo niara-niasa taminy ka nanamarina ny teny tamin''ny famantarana izay nomba azy. Amena.'

@@ -4,7 +4,7 @@ mg1865::mg_25::1::1:
   verse_chapter: 1
   verse_number: 1
   verse_date_revised: null
-  verse_title: 'Alahelo noho ny nanjo ny :Joda sy Jerosalema'
+  verse_title: 'Alahelo noho ny nanjo ny Joda sy Jerosalema'
   verse_text: 'Indrisy, mitoetra manirery izao ilay tanàna feno olona! Efa tonga toy ny mpitondratena izy! Ilay nalaza tamin''ny firenena sy andriambavy tamin''ny tany samy hafa dia efa miankin-doha kosa izao!'
 mg1865::mg_25::1::2:
   verse_version: mg1865
@@ -61,7 +61,7 @@ mg1865::mg_25::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa nanota dia nanota Jerosalema. ka izany no nahatonga azy ho fahavetavetana; izay rehetra nanaja azy dia mamingavinga azy, satria efa nahita ny fitanjahany ireny; Eny, na ny tenany aza dia miferinaina sady miamboho.'
+  verse_text: 'Efa nanota dia nanota Jerosalema, ka izany no nahatonga azy ho fahavetavetana; izay rehetra nanaja azy dia mamingavinga azy, satria efa nahita ny fitanjahany ireny; Eny, na ny tenany aza dia miferinaina sady miamboho.'
 mg1865::mg_25::1::9:
   verse_version: mg1865
   verse_book: mg_25
@@ -293,7 +293,7 @@ mg1865::mg_25::2::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miteha-tanana anao izay rehetra mandalo eny an-dàlana; Misitrisitra sy mihifikifi-doha amin''i Jerosalema zanakavavy izy ka manao hoe: Ity va ilay tanàna nataony hoe Tena fahatsaran-tarehy Fifalian''ny tany rehetra ?'
+  verse_text: 'Miteha-tanana anao izay rehetra mandalo eny an-dàlana; Misitrisitra sy mihifikifi-doha amin''i Jerosalema zanakavavy izy ka manao hoe: Ity va ilay tanàna nataony hoe Tena fahatsaran-tarehy Fifalian''ny tany rehetra?'
 mg1865::mg_25::2::16:
   verse_version: mg1865
   verse_book: mg_25
@@ -333,7 +333,7 @@ mg1865::mg_25::2::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehovah ô, jereo ka izahao ny amin''ny olona izay nanaovanao izany. Ny vehivavy va hihinana ny ateraky na kibony, dia ny zanany madinika trotroiny? Hovonoina ao amin''ny fitoera-masin''i Jehovah va ny mpisorona sy ny mpaminany ?'
+  verse_text: 'Jehovah ô, jereo ka izahao ny amin''ny olona izay nanaovanao izany. Ny vehivavy va hihinana ny ateraky na kibony, dia ny zanany madinika trotroiny? Hovonoina ao amin''ny fitoera-masin''i Jehovah va ny mpisorona sy ny mpaminany?'
 mg1865::mg_25::2::21:
   verse_version: mg1865
   verse_book: mg_25
@@ -653,7 +653,7 @@ mg1865::mg_25::3::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy avy amin''ny vavan''ny Avo Indrindra va no ivoahan''ny soa sy ny loza ?'
+  verse_text: 'Tsy avy amin''ny vavan''ny Avo Indrindra va no ivoahan''ny soa sy ny loza?'
 mg1865::mg_25::3::39:
   verse_version: mg1865
   verse_book: mg_25
@@ -1213,7 +1213,7 @@ mg1865::mg_25::5::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ahoana no dia anadinoanao anay mandrakizay sy ahafoizanao anay andro lava ?'
+  verse_text: 'Ahoana no dia anadinoanao anay mandrakizay sy ahafoizanao anay andro lava?'
 mg1865::mg_25::5::21:
   verse_version: mg1865
   verse_book: mg_25

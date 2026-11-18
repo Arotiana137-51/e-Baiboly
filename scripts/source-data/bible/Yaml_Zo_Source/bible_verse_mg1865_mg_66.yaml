@@ -1645,7 +1645,7 @@ mg1865::mg_66::12::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary noho izany mifalia, ry lanitra sy ianareo izay monina ao aminy. Loza ho an''ny tany sy ny ranomasina ! Fa nidina ho aminareo ny devoly sady manana fahatezerana lehibe, Satria fantany fa kely sisa ny androny.'
+  verse_text: 'Ary noho izany mifalia, ry lanitra sy ianareo izay monina ao aminy. Loza ho an''ny tany sy ny ranomasina! Fa nidina ho aminareo ny devoly sady manana fahatezerana lehibe, Satria fantany fa kely sisa ny androny.'
 mg1865::mg_66::12::13:
   verse_version: mg1865
   verse_book: mg_66
@@ -2525,7 +2525,7 @@ mg1865::mg_66::18::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mifalia noho izay zavatra nanjo azy ianao. ry lanitra, sy ianareo olona masina sy ianareo Apostoly, ary ianareo mpaminany; fa Andriamanitra efa nitsara azy ka namaly azy noho ny taminareo.'
+  verse_text: 'Mifalia noho izay zavatra nanjo azy ianao, ry lanitra, sy ianareo olona masina sy ianareo Apostoly, ary ianareo mpaminany; fa Andriamanitra efa nitsara azy ka namaly azy noho ny taminareo.'
 mg1865::mg_66::18::21:
   verse_version: mg1865
   verse_book: mg_66
@@ -2637,7 +2637,7 @@ mg1865::mg_66::19::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niankohoka teo amin''ny tongony aho mba hivavaka aminy. Ary hoy izy tamiko: Tandremo. aza manao izao; fa mpanompo namanao ihany aho sady naman''ireo rahalahinao izay mitana ny filazana an''i Jesoa; Andriamanitra ihany no ivavaho; fa ny filazana an''i Jesoa no fanahin''ny faminaniana.'
+  verse_text: 'Dia niankohoka teo amin''ny tongony aho mba hivavaka aminy. Ary hoy izy tamiko: Tandremo, aza manao izao; fa mpanompo namanao ihany aho sady naman''ireo rahalahinao izay mitana ny filazana an''i Jesoa; Andriamanitra ihany no ivavaho; fa ny filazana an''i Jesoa no fanahin''ny faminaniana.'
 mg1865::mg_66::19::11:
   verse_version: mg1865
   verse_book: mg_66
@@ -2741,8 +2741,7 @@ mg1865::mg_66::20::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nisambotra ilay dragona izy (dia ilay menarana ela, ny devoly sy Satana izany) ka namatotra 
-azy arivo taona,'
+  verse_text: 'dia nisambotra ilay dragona izy (dia ilay menarana ela, ny devoly sy Satana izany) ka namatotra azy arivo taona,'
 mg1865::mg_66::20::3:
   verse_version: mg1865
   verse_book: mg_66

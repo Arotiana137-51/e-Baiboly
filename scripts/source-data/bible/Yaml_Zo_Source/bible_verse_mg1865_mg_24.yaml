@@ -1141,7 +1141,7 @@ mg1865::mg_24::5::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny mpaminany maminany lainga, ny mpisorona : manapaka araka izay atoron''ireny, ary ny oloko mankasitraka izany; Koa hanao ahoana re ianareo any amparany?'
+  verse_text: 'Ny mpaminany maminany lainga, ny mpisorona: manapaka araka izay atoron''ireny, ary ny oloko mankasitraka izany; Koa hanao ahoana re ianareo any amparany?'
 mg1865::mg_24::6::1:
   verse_version: mg1865
   verse_book: mg_24
@@ -3541,7 +3541,7 @@ mg1865::mg_24::18::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia tonga tamiko ny tenin''i Jehovah hoe :'
+  verse_text: 'Dia tonga tamiko ny tenin''i Jehovah hoe:'
 mg1865::mg_24::18::6:
   verse_version: mg1865
   verse_book: mg_24
@@ -5293,7 +5293,7 @@ mg1865::mg_24::27::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Zedekia, mpanjakan''ny Joda. koa dia efa nilazako araka izany teny rehetra izany hoe: Ampidiro eo amin''ny ziogan''ny mpanjakan''i Babylona ny vozonareo, ka manompoa azy sy ny vahoakany, dia ho velona ianareo.'
+  verse_text: 'Ary Zedekia, mpanjakan''ny Joda, koa dia efa nilazako araka izany teny rehetra izany hoe: Ampidiro eo amin''ny ziogan''ny mpanjakan''i Babylona ny vozonareo, ka manompoa azy sy ny vahoakany, dia ho velona ianareo.'
 mg1865::mg_24::27::13:
   verse_version: mg1865
   verse_book: mg_24
@@ -5325,7 +5325,7 @@ mg1865::mg_24::27::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpisorona sy ity firenena rehetra ity dia efa nilazako hoe: Izao no lazain''i Jehovah: Aza mihaino ny tenin''ny mpaminaninareo. izay maminany aminareo hoe: Indro, ny fanaky ny tranon''i Jehovah hampodina faingana avy any Babylona; fa lainga no vinaniny aminareo.'
+  verse_text: 'Ary ny mpisorona sy ity firenena rehetra ity dia efa nilazako hoe: Izao no lazain''i Jehovah: Aza mihaino ny tenin''ny mpaminaninareo, izay maminany aminareo hoe: Indro, ny fanaky ny tranon''i Jehovah hampodina faingana avy any Babylona; fa lainga no vinaniny aminareo.'
 mg1865::mg_24::27::17:
   verse_version: mg1865
   verse_book: mg_24
@@ -6885,7 +6885,7 @@ mg1865::mg_24::34::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nolazain''i Jeremia mpaminany tamin''i Zedekia, mpanjakan''ny Joda. tany Jerosalema izany teny rehetra izany.'
+  verse_text: 'Dia nolazain''i Jeremia mpaminany tamin''i Zedekia, mpanjakan''ny Joda, tany Jerosalema izany teny rehetra izany.'
 mg1865::mg_24::34::7:
   verse_version: mg1865
   verse_book: mg_24
@@ -7021,7 +7021,7 @@ mg1865::mg_24::35::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny Rekabita'
-  verse_text: 'Izao no teny tonga tamin''i Jeremia avy tamin''i Jehovah tamin''ny andron''i Joiakima, zanak''i Josia. mpanjakan''ny Joda, nanao hoe:'
+  verse_text: 'Izao no teny tonga tamin''i Jeremia avy tamin''i Jehovah tamin''ny andron''i Joiakima, zanak''i Josia, mpanjakan''ny Joda, nanao hoe:'
 mg1865::mg_24::35::2:
   verse_version: mg1865
   verse_book: mg_24
@@ -7133,7 +7133,7 @@ mg1865::mg_24::35::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nirahiko taminareo koa ny mpaminany mpanompoko rehetra, eny, nifoha maraina koa Aho ka naniraka azy hanao hoe: Samia miala amin''ny lalanareo ratsy ianareo ankehitriny, ary ataovy tsara ny ataonareo. ary aza manaraka andriamani-kafa hanompo azy, dia honina amin''ny tany izay nomeko anareo sy ny razanareo ianareo nefa tsy nanongilana ny sofinareo na nihaino Ahy ianareo.'
+  verse_text: 'Nirahiko taminareo koa ny mpaminany mpanompoko rehetra, eny, nifoha maraina koa Aho ka naniraka azy hanao hoe: Samia miala amin''ny lalanareo ratsy ianareo ankehitriny, ary ataovy tsara ny ataonareo, ary aza manaraka andriamani-kafa hanompo azy, dia honina amin''ny tany izay nomeko anareo sy ny razanareo ianareo nefa tsy nanongilana ny sofinareo na nihaino Ahy ianareo.'
 mg1865::mg_24::35::16:
   verse_version: mg1865
   verse_book: mg_24
@@ -10637,7 +10637,7 @@ mg1865::mg_24::51::64:
   verse_number: 64
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka ataovy hoe : Toy izao no hilentehan''i Babylona ka tsy hifongarany intsony noho ny loza hataoko mihatra aminy, ka dia ho reraka izy. Hatreto no tenin''i Jeremia.'
+  verse_text: 'ka ataovy hoe: Toy izao no hilentehan''i Babylona ka tsy hifongarany intsony noho ny loza hataoko mihatra aminy, ka dia ho reraka izy. Hatreto no tenin''i Jeremia.'
 mg1865::mg_24::52::1:
   verse_version: mg1865
   verse_book: mg_24

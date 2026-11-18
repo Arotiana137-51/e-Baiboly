@@ -141,7 +141,7 @@ mg1865::mg_43::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy nisy nahita an''Andriamanitra na oviana na oviana ; fa ny Zanakalahy Tokana, Izay ao an-tratran''ny Ray, Izy no nanambara [*Azy].'
+  verse_text: 'Tsy nisy nahita an''Andriamanitra na oviana na oviana; fa ny Zanakalahy Tokana, Izay ao an-tratran''ny Ray, Izy no nanambara [*Azy].'
 mg1865::mg_43::1::19:
   verse_version: mg1865
   verse_book: mg_43
@@ -453,7 +453,7 @@ mg1865::mg_43::2::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy siny vato enina mahalany rano indroa na intelon''ny vata* avy nipetraka teo ho fanadiovana araka ny fanaon''ny Jiosy. [*Grika:metatra]'
+  verse_text: 'Ary nisy siny vato enina mahalany rano indroa na intelon''ny vata* avy nipetraka teo ho fanadiovana araka ny fanaon''ny Jiosy. [*Grika: metatra]'
 mg1865::mg_43::2::7:
   verse_version: mg1865
   verse_book: mg_43
@@ -485,7 +485,7 @@ mg1865::mg_43::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao taminy hoe: Araka ny fanaon''ny olona dia ny divay tsara no arosony aloha; ary rehefa nisotro be* ny olona, dia vao izay ratsiratsy kokoa; fa ianao kosa dia efa nitahiry ny divay tsara ambaraka ankehitriny. [*Grika:mamo]'
+  verse_text: 'ka nanao taminy hoe: Araka ny fanaon''ny olona dia ny divay tsara no arosony aloha; ary rehefa nisotro be* ny olona, dia vao izay ratsiratsy kokoa; fa ianao kosa dia efa nitahiry ny divay tsara ambaraka ankehitriny. [*Grika: mamo]'
 mg1865::mg_43::2::11:
   verse_version: mg1865
   verse_book: mg_43
@@ -1349,7 +1349,7 @@ mg1865::mg_43::5::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tao no nandrian''ny marary maro, ny jamba, ny mandringa, ny mati-ila*. [*Grika: efa maina, na malazo. Ampio hoe: [*miandry ny fihetsehan''ny rano]'
+  verse_text: 'Tao no nandrian''ny marary maro, ny jamba, ny mandringa, ny mati-ila*. [*Grika: efa maina, na malazo] [*Ampio hoe: miandry ny fihetsehan''ny rano]'
 mg1865::mg_43::5::4:
   verse_version: mg1865
   verse_book: mg_43
@@ -1581,7 +1581,7 @@ mg1865::mg_43::5::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Misy Anankiray Izay manambara Ahy. ary fantatro fa marina ny fanambarana izay anambarany Ahy.'
+  verse_text: 'Misy Anankiray Izay manambara Ahy, ary fantatro fa marina ny fanambarana izay anambarany Ahy.'
 mg1865::mg_43::5::33:
   verse_version: mg1865
   verse_book: mg_43
@@ -1821,7 +1821,7 @@ mg1865::mg_43::6::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa fantatr''i Jesoa fa efa ho avy ny olona haka Azy an-keriny hataony mpanjaka, dia niala ka lasa indray Izy irery nankany an-tendrombohitra..'
+  verse_text: 'Ary rehefa fantatr''i Jesoa fa efa ho avy ny olona haka Azy an-keriny hataony mpanjaka, dia niala ka lasa indray Izy irery nankany an-tendrombohitra.'
 mg1865::mg_43::6::16:
   verse_version: mg1865
   verse_book: mg_43
@@ -2701,7 +2701,7 @@ mg1865::mg_43::8::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa Jesoa kosa nankany an-tendrombohitra Oliva'
+  verse_text: 'fa Jesoa kosa nankany an-tendrombohitra Oliva.'
 mg1865::mg_43::8::2:
   verse_version: mg1865
   verse_book: mg_43
@@ -2709,7 +2709,7 @@ mg1865::mg_43::8::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: 'Ny amin''ilay vehivavy azo nijangajanga'
-  verse_text: 'Ary nony maraina koa dia nankeo an-kianjan''ny tempoly indray Jesoa, ary ny vahoaka rehetra nanatona Azy, dia nipetraka Izy ka nampianatra azy'
+  verse_text: 'Ary nony maraina koa dia nankeo an-kianjan''ny tempoly indray Jesoa, ary ny vahoaka rehetra nanatona Azy, dia nipetraka Izy ka nampianatra azy.'
 mg1865::mg_43::8::3:
   verse_version: mg1865
   verse_book: mg_43
@@ -2725,7 +2725,7 @@ mg1865::mg_43::8::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hoy ireo taminy: Mpampianatra o, ity vehivavy ity azo olan-tanana nijangajanga'
+  verse_text: 'dia hoy ireo taminy: Mpampianatra o, ity vehivavy ity azo olan-tanana nijangajanga.'
 mg1865::mg_43::8::5:
   verse_version: mg1865
   verse_book: mg_43
@@ -2741,7 +2741,7 @@ mg1865::mg_43::8::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany no nolazainy hakany fanahy Azy, mba hahazoany izay hiampangany Azy. Fa Jesoa niondrika ka nanoratra teo amin''ny tany tamin''ny rantsan-tànany'
+  verse_text: 'Izany no nolazainy hakany fanahy Azy, mba hahazoany izay hiampangany Azy. Fa Jesoa niondrika ka nanoratra teo amin''ny tany tamin''ny rantsan-tànany.'
 mg1865::mg_43::8::7:
   verse_version: mg1865
   verse_book: mg_43
@@ -2749,7 +2749,7 @@ mg1865::mg_43::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha naharitra nanontany Azy ireo, dia nitraka Izy ka nanao taminy hoe: Izay tsy nanota eo aminareo no aoka hitora-bato azy voalohany'
+  verse_text: 'Ary raha naharitra nanontany Azy ireo, dia nitraka Izy ka nanao taminy hoe: Izay tsy nanota eo aminareo no aoka hitora-bato azy voalohany.'
 mg1865::mg_43::8::8:
   verse_version: mg1865
   verse_book: mg_43
@@ -2757,7 +2757,7 @@ mg1865::mg_43::8::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niondrika indray Izy ka nanoratra teo amin''ny tany tamin''ny rantsan-tànany'
+  verse_text: 'Dia niondrika indray Izy ka nanoratra teo amin''ny tany tamin''ny rantsan-tànany.'
 mg1865::mg_43::8::9:
   verse_version: mg1865
   verse_book: mg_43
@@ -2765,7 +2765,7 @@ mg1865::mg_43::8::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nandre izany izy, dia nivoaka tsirairay hatramin''ny zokinjokiny ka hatramin''ny zandrinjandriny; ary Jesoa irery ihany no sisa teo sy ilay vehivavy teo'
+  verse_text: 'Ary raha nandre izany izy, dia nivoaka tsirairay hatramin''ny zokinjokiny ka hatramin''ny zandrinjandriny; ary Jesoa irery ihany no sisa teo sy ilay vehivavy teo.'
 mg1865::mg_43::8::10:
   verse_version: mg1865
   verse_book: mg_43
@@ -2781,7 +2781,7 @@ mg1865::mg_43::8::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izy: Tsy misy, Tompoko. Dia hoy Jesoa: Izaho koa dia tsy manameloka anao; mandehana, ary amin''izao sisa izao dia aza manota intsony'
+  verse_text: 'Ary hoy izy: Tsy misy, Tompoko. Dia hoy Jesoa: Izaho koa dia tsy manameloka anao; mandehana, ary amin''izao sisa izao dia aza manota intsony.'
 mg1865::mg_43::8::12:
   verse_version: mg1865
   verse_book: mg_43
@@ -3029,7 +3029,7 @@ mg1865::mg_43::8::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hoy Jesoa taminy: Raha Andriamanitra no Rainareo, dia ho tia Ahy ianareo, satria avy tamin''Andriamanitra no nivoahako sy nankanesako aty ; fa Izaho tsy tonga ho Ahy, fa Izy no naniraka Ahy.'
+  verse_text: 'Hoy Jesoa taminy: Raha Andriamanitra no Rainareo, dia ho tia Ahy ianareo, satria avy tamin''Andriamanitra no nivoahako sy nankanesako aty; fa Izaho tsy tonga ho Ahy, fa Izy no naniraka Ahy.'
 mg1865::mg_43::8::43:
   verse_version: mg1865
   verse_book: mg_43
@@ -3413,7 +3413,7 @@ mg1865::mg_43::9::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fantatsika fa Andriamanitra tsy mihaino ny mpanota; fa izay mivavaka aminy sy manao ny sitrapony no henoiny..'
+  verse_text: 'Fantatsika fa Andriamanitra tsy mihaino ny mpanota; fa izay mivavaka aminy sy manao ny sitrapony no henoiny.'
 mg1865::mg_43::9::32:
   verse_version: mg1865
   verse_book: mg_43
@@ -6221,7 +6221,7 @@ mg1865::mg_43::18::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Pilato taminy: Mpanjaka va ary Ianao ? Jesoa namaly hoe: Voalazanao fa mpanjaka Aho. Izao no nahaterahako, ary izao no nihaviako amin''izao tontolo izao, dia ny hanambara ny marina. Izay rehetra avy amin''ny marina dia mihaino ny feoko.'
+  verse_text: 'Ary hoy Pilato taminy: Mpanjaka va ary Ianao? Jesoa namaly hoe: Voalazanao fa mpanjaka Aho. Izao no nahaterahako, ary izao no nihaviako amin''izao tontolo izao, dia ny hanambara ny marina. Izay rehetra avy amin''ny marina dia mihaino ny feoko.'
 mg1865::mg_43::18::38:
   verse_version: mg1865
   verse_book: mg_43

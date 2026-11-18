@@ -573,7 +573,7 @@ mg1865::mg_58::5::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia toy izany koa Kristy: tsy Izy no nanandratra ny tenany ho Mpisoronabe, fa Ilay nanao taminy hoe: "Zanako Ianao, Izaho niteraka Anao androany" (Salamo 2:7)'
+  verse_text: 'Dia toy izany koa Kristy: tsy Izy no nanandratra ny tenany ho Mpisoronabe, fa Ilay nanao taminy hoe: "Zanako Ianao, Izaho niteraka Anao androany" (Salamo 2:7);'
 mg1865::mg_58::5::6:
   verse_version: mg1865
   verse_book: mg_58
@@ -989,7 +989,7 @@ mg1865::mg_58::7::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa natao maro ireny mpisorona ireny. satria tsy navelan''ny fahafatesana haharitra izy;'
+  verse_text: 'Fa natao maro ireny mpisorona ireny, satria tsy navelan''ny fahafatesana haharitra izy;'
 mg1865::mg_58::7::24:
   verse_version: mg1865
   verse_book: mg_58
@@ -1509,7 +1509,7 @@ mg1865::mg_58::10::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: 'Teny famporisihana sy fananarana ho an''izay nihamalaina ka mila hihemotra'
-  verse_text: 'Koa amin''izany, ry rahalahy. satria manana fahatokiana hiditra ao amin''ny fitoerana masina isika noho ny ran''i Jesoa,'
+  verse_text: 'Koa amin''izany, ry rahalahy, satria manana fahatokiana hiditra ao amin''ny fitoerana masina isika noho ny ran''i Jesoa,'
 mg1865::mg_58::10::20:
   verse_version: mg1865
   verse_book: mg_58
@@ -1541,7 +1541,7 @@ mg1865::mg_58::10::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'aoka hohazonintsika mafy ny fanekena ny fanantenana mba tsy hihozongozonany (fa mahatoky Ilay efa nanao ny teny fikasana)'
+  verse_text: 'aoka hohazonintsika mafy ny fanekena ny fanantenana mba tsy hihozongozonany (fa mahatoky Ilay efa nanao ny teny fikasana);'
 mg1865::mg_58::10::24:
   verse_version: mg1865
   verse_book: mg_58
@@ -2101,7 +2101,7 @@ mg1865::mg_58::12::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miezaha mitady fihavanana amin''ny olona rehetra ary fahamasinana; fa izay. tsy manam-pahamasinana dia tsy hahita ny Tompo.'
+  verse_text: 'Miezaha mitady fihavanana amin''ny olona rehetra ary fahamasinana; fa izay tsy manam-pahamasinana dia tsy hahita ny Tompo.'
 mg1865::mg_58::12::15:
   verse_version: mg1865
   verse_book: mg_58

@@ -37,7 +37,7 @@ mg1865::mg_38::1::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny razanareo — aiza moa ireny izao ? Ary ny mpaminany — moa velona mandrakizay va ireny?'
+  verse_text: 'Ny razanareo — aiza moa ireny izao? Ary ny mpaminany — moa velona mandrakizay va ireny?'
 mg1865::mg_38::1::6:
   verse_version: mg1865
   verse_book: mg_38
@@ -45,7 +45,7 @@ mg1865::mg_38::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny teniko sy ny didiko, izay nandidiako ny mpaminany mpanompoko, tsy nahatratra ny razanareo va izany? Ary izy nitodika ka nanao hoe : Araka izay nosainin''i Jehovah, Tompon''ny maro, hatao amintsika, araka ny alehantsika sy ny ataontsika, dia araka izany no nataony tamintsika.'
+  verse_text: 'Fa ny teniko sy ny didiko, izay nandidiako ny mpaminany mpanompoko, tsy nahatratra ny razanareo va izany? Ary izy nitodika ka nanao hoe: Araka izay nosainin''i Jehovah, Tompon''ny maro, hatao amintsika, araka ny alehantsika sy ny ataontsika, dia araka izany no nataony tamintsika.'
 mg1865::mg_38::1::7:
   verse_version: mg1865
   verse_book: mg_38
@@ -405,7 +405,7 @@ mg1865::mg_38::4::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Iza moa ianao, ry tendrombohitra lehibe ? Ho tonga tany lemaka eo anoloan''i Zerobabela ianao*; ary ho entiny mivoaka ny vato hatao tendrony sady hisy fiantsoana hoe: Fahasoavana, fahasoavana anie ho aminy! [*Na: ry tendrombohitra lehibe eo anoloan''i Zerobabela? Ho tany lemaka ianao]'
+  verse_text: 'Iza moa ianao, ry tendrombohitra lehibe? Ho tonga tany lemaka eo anoloan''i Zerobabela ianao*; ary ho entiny mivoaka ny vato hatao tendrony sady hisy fiantsoana hoe: Fahasoavana, fahasoavana anie ho aminy! [*Na: ry tendrombohitra lehibe eo anoloan''i Zerobabela? Ho tany lemaka ianao]'
 mg1865::mg_38::4::8:
   verse_version: mg1865
   verse_book: mg_38
@@ -509,7 +509,7 @@ mg1865::mg_38::5::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy izaho: Inona moa io ? Ary hoy izy: Io ilay vata famarana* ''mivoaka. Hoy koa izy: Izao no tarehiny any amin''ny tany rehetra [*Hebreo: efaha]'
+  verse_text: 'Dia hoy izaho: Inona moa io? Ary hoy izy: Io ilay vata famarana* ''mivoaka. Hoy koa izy: Izao no tarehiny any amin''ny tany rehetra [*Hebreo: efaha]'
 mg1865::mg_38::5::7:
   verse_version: mg1865
   verse_book: mg_38
@@ -589,7 +589,7 @@ mg1865::mg_38::6::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ilay anjely namaly ka nilaza tamiko hoe: Ireo no rivotra efatry ny lanitra, izay mivoaka avy nitsangana teo anatrehan''ny Tompon''ny tany. rehetra.'
+  verse_text: 'Ary ilay anjely namaly ka nilaza tamiko hoe: Ireo no rivotra efatry ny lanitra, izay mivoaka avy nitsangana teo anatrehan''ny Tompon''ny tany rehetra.'
 mg1865::mg_38::6::6:
   verse_version: mg1865
   verse_book: mg_38
@@ -677,7 +677,7 @@ mg1865::mg_38::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Valin''ny fanontanian''ny avy any Betela ny amin''ny andro fifadiana, ary filazana ny loza hamelezan''i Jehovah ny olony, sy ny mbola hitahiany azy'
-  verse_text: 'Ary tamin''ny taona fahefatra nanjakan''i Dariosa no nahatongavan''ny tenin''i Jehovah tamin''i Zakaria, tamin''ny andro fahefatra tamin''ny volana fahasivy (Kisleva izany)'
+  verse_text: 'Ary tamin''ny taona fahefatra nanjakan''i Dariosa no nahatongavan''ny tenin''i Jehovah tamin''i Zakaria, tamin''ny andro fahefatra tamin''ny volana fahasivy (Kisleva izany);'
 mg1865::mg_38::7::2:
   verse_version: mg1865
   verse_book: mg_38
@@ -717,7 +717,7 @@ mg1865::mg_38::7::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha mihinana sy misotro ianareo. moa tsy mihinana sy misotro ho an''ny tenanareo ihany va ianareo*? [*Na: moa tsy ianareo ihany va no mihinana sy misotro]'
+  verse_text: 'Ary raha mihinana sy misotro ianareo, moa tsy mihinana sy misotro ho an''ny tenanareo ihany va ianareo*? [*Na: moa tsy ianareo ihany va no mihinana sy misotro]'
 mg1865::mg_38::7::7:
   verse_version: mg1865
   verse_book: mg_38
@@ -1549,7 +1549,7 @@ mg1865::mg_38::14::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amin''izany andro izany ny tongony hijoro eo an-Tendrombohitra Oliva. izay eo atsinanana tandrifin''i Jerosalema, ary ny Tendrombohitra Oliva hitresaka eo afovoany hiatsinanana sy hiankandrefana, ka hisy lohasaha lehibe; ary ny antsasaky ny tendrombohitra hifindra hianavaratra, fa ny an-tsasany kosa hianatsimo.'
+  verse_text: 'Ary amin''izany andro izany ny tongony hijoro eo an-Tendrombohitra Oliva, izay eo atsinanana tandrifin''i Jerosalema, ary ny Tendrombohitra Oliva hitresaka eo afovoany hiatsinanana sy hiankandrefana, ka hisy lohasaha lehibe; ary ny antsasaky ny tendrombohitra hifindra hianavaratra, fa ny an-tsasany kosa hianatsimo.'
 mg1865::mg_38::14::5:
   verse_version: mg1865
   verse_book: mg_38
