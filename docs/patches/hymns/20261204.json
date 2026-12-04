@@ -1,0 +1,26 @@
+{
+  "version": 20261204,
+  "appliesTo": "hymns",
+  "hymns": [
+    {
+      "id": "fifo_94",
+      "number": 94,
+      "category": "fifo",
+      "title": "O! ry zatovo teraky ny Nosy",
+      "title_plain": "o ry zatovo teraky ny nosy",
+      "authors": null,
+      "authors_plain": "",
+      "note": null
+    }
+  ],
+  "hymnVerses": [
+    {
+      "hymn_id": "antema_10",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Ziona!\nO! mihobia, ry vahoaka any Ziona!\nFa indro, ny Masina Jehovah\nMpanavotra,\nMitsangan-kitahy eo afovoanareo,\nHahatsara an'i Ziona mba ho tany\nhiadananareo.\nSambatra ao Ziona fonenanareo.\nEndre, ny tranom-panjakana ao Ziona!\nIzahao. Hotantaraina hatramin'ny\nfarany,\nsamy hahare izay taranakareo.\nO! mihobia, ry vahoaka any zona!\nFa indro, Jehovah eo afovoanareo.",
+      "text_plain": "ziona o mihobia ry vahoaka any ziona fa indro ny masina jehovah mpanavotra mitsangan kitahy eo afovoanareo hahatsara an i ziona mba ho tany hiadananareo sambatra ao ziona fonenanareo endre ny tranom panjakana ao ziona izahao hotantaraina hatramin ny farany samy hahare izay taranakareo o mihobia ry vahoaka any zona fa indro jehovah eo afovoanareo",
+      "is_chorus": 0
+    }
+  ]
+}
