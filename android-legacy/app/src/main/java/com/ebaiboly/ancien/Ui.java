@@ -49,6 +49,28 @@ final class Ui {
         return Math.round(Math.max(0.85f * n, Math.min(1.25f * n, v)));
     }
 
+    /**
+     * ThemeContext.tsx 8.1: in dark mode a warm veil rgba(255,200,120,0.05)
+     * covers the whole app (it doesn't take touches). Add it last.
+     */
+    static void blueLightVeil(android.widget.FrameLayout root, Palette p) {
+        if (!p.dark) return;
+        android.view.View veil = new android.view.View(root.getContext());
+        veil.setBackgroundColor(0x0DFFC878);
+        root.addView(veil, new android.widget.FrameLayout.LayoutParams(
+                android.view.ViewGroup.LayoutParams.FILL_PARENT, android.view.ViewGroup.LayoutParams.FILL_PARENT));
+    }
+
+    /** jesusName.ts: Jesosy or Jesoa, as the user chose, as a whole word in any casing. */
+    private static final java.util.regex.Pattern JESUS =
+            java.util.regex.Pattern.compile("(?<![A-Za-z0-9_])(Jesosy|Jesoa)(?![A-Za-z0-9_])",
+                    java.util.regex.Pattern.CASE_INSENSITIVE);
+
+    static String jesusName(String text, boolean jesoa) {
+        if (text == null) return null;
+        return JESUS.matcher(text).replaceAll(jesoa ? "Jesoa" : "Jesosy");
+    }
+
     /** Width or height of the screen in dp. */
     static float screenDp(Context c, boolean width) {
         android.util.DisplayMetrics m = c.getResources().getDisplayMetrics();

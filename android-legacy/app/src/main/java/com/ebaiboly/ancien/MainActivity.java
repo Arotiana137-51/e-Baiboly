@@ -74,6 +74,19 @@ public class MainActivity extends Activity implements Menu.Host {
         return fontScale;
     }
 
+    public boolean jesoa() {
+        return "jesoa".equals(prefs.getString("jesus_name", "jesosy"));
+    }
+
+    public void toggleJesusName() {
+        prefs.edit().putString("jesus_name", jesoa() ? "jesosy" : "jesoa").commit();
+        if (!hymnMode) {
+            int top = list.getFirstVisiblePosition();
+            show();
+            list.setSelection(top);
+        }
+    }
+
     public void toggleDark() {
         prefs.edit().putBoolean("dark", !p.dark).commit();
         rebuild();
@@ -117,6 +130,7 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         });
         root.addView(nav.view, nav.params());
+        Ui.blueLightVeil(root, p);
         return root;
     }
 
@@ -246,6 +260,7 @@ public class MainActivity extends Activity implements Menu.Host {
         int raise = Ui.dp(this, 3 * fontScale);
         int sectionColor = Palette.alpha(p.textSecondary, 0.62f);
 
+        boolean jesoa = jesoa();
         Cursor c = db.rawQuery("SELECT verse_number, text, title FROM Verses"
                         + " WHERE book_id = ? AND chapter = ? ORDER BY verse_number",
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
@@ -255,7 +270,8 @@ public class MainActivity extends Activity implements Menu.Host {
                 if (range && (number < verseFrom || number > verseTo)) continue;
                 if (verseTo > 0 && number == verseFrom) target = rows.size();
                 SpannableStringBuilder s = new SpannableStringBuilder();
-                String section = c.isNull(2) ? null : c.getString(2);
+                String section = c.isNull(2) ? null : Ui.jesusName(c.getString(2), jesoa);
+                String text = Ui.jesusName(c.getString(1), jesoa);
                 if (section != null && section.length() > 0) {
                     append(s, section + "\n", new StyleSpan(Typeface.ITALIC),
                             new ForegroundColorSpan(sectionColor), new AbsoluteSizeSpan(sp(titleSize)));
@@ -266,9 +282,9 @@ public class MainActivity extends Activity implements Menu.Host {
                 s.append(' ');
                 if (verseTo > 0 && !range && number == verseFrom) {
                     // 3.6: the chosen verse, selection blue behind its words.
-                    append(s, c.getString(1), new android.text.style.BackgroundColorSpan(0x290A84FF));
+                    append(s, text, new android.text.style.BackgroundColorSpan(0x290A84FF));
                 } else {
-                    s.append(c.getString(1));
+                    s.append(text);
                 }
 
                 TextView t = Ui.text(this, s, size, p.readerText, false);
@@ -501,6 +517,56 @@ public class MainActivity extends Activity implements Menu.Host {
         for (int i = 0; i < spans.length; i++) {
             s.setSpan(spans[i], start, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         }
+    }
+
+    // 2.3: a horizontal swipe on the reader changes mode: right = Fihirana, left = Baiboly.
+    private float downX, downY;
+    private long downAt;
+    private boolean swiping, swipeOff;
+
+    @Override
+    public boolean dispatchTouchEvent(android.view.MotionEvent e) {
+        float dpx = getResources().getDisplayMetrics().density;
+        switch (e.getAction()) {
+            case android.view.MotionEvent.ACTION_DOWN:
+                downX = e.getRawX();
+                downY = e.getRawY();
+                downAt = e.getEventTime();
+                swiping = false;
+                // Only on the reader, not on the bars.
+                int[] at = new int[2];
+                list.getLocationOnScreen(at);
+                int[] navAt = new int[2];
+                nav.view.getLocationOnScreen(navAt);
+                swipeOff = downY < at[1] || downY > navAt[1];
+                break;
+            case android.view.MotionEvent.ACTION_MOVE:
+                if (swipeOff || swiping) break;
+                float dx = (e.getRawX() - downX) / dpx, dy = (e.getRawY() - downY) / dpx;
+                if (Math.abs(dx) > 18) {
+                    // Captured only if it starts as a quick horizontal move, else it's a long press.
+                    if (Math.abs(dx) > 1.35f * Math.abs(dy) && Math.abs(dy) <= 80 && e.getEventTime() - downAt < 300) {
+                        swiping = true;
+                    } else {
+                        swipeOff = true;
+                    }
+                }
+                break;
+            case android.view.MotionEvent.ACTION_UP:
+                if (swiping) {
+                    float total = (e.getRawX() - downX) / dpx, vertical = Math.abs(e.getRawY() - downY) / dpx;
+                    swiping = false;
+                    if (vertical <= 80) {
+                        if (total >= 60) setMode(true);
+                        else if (total <= -60) setMode(false);
+                    }
+                    e.setAction(android.view.MotionEvent.ACTION_CANCEL);
+                }
+                break;
+            default:
+                break;
+        }
+        return super.dispatchTouchEvent(e);
     }
 
     @Override

@@ -88,6 +88,7 @@ public class BibleSelectActivity extends Activity {
         });
         nav.paint(false);
         root.addView(nav.view, nav.params());
+        Ui.blueLightVeil(root, p);
         setContentView(root);
         go(BOOK);
     }
@@ -225,7 +226,7 @@ public class BibleSelectActivity extends Activity {
         search.setHintTextColor(p.textSecondary);
         search.setTextColor(p.textPrimary);
         search.setTextSize(16);
-        search.setBackgroundDrawable(Ui.rounded(this, tertiary(), 12, 0));
+        search.setBackgroundDrawable(Ui.rounded(this, p.tertiary(), 12, 0));
         int fp = Ui.dp(this, 12);
         search.setPadding(fp, fp, fp, fp);
         search.addTextChangedListener(new TextWatcher() {
@@ -286,7 +287,7 @@ public class BibleSelectActivity extends Activity {
             b.setEllipsize(TextUtils.TruncateAt.END);
             b.setMinHeight(Ui.dp(this, 44));
             b.setPadding(Ui.dp(this, 10), Ui.dp(this, 12), Ui.dp(this, 10), Ui.dp(this, 12));
-            b.setBackgroundDrawable(Ui.rounded(this, tertiary(), 12, 0));
+            b.setBackgroundDrawable(Ui.rounded(this, p.tertiary(), 12, 0));
             b.setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
                     if (book != id) chapter = 0;
@@ -311,11 +312,6 @@ public class BibleSelectActivity extends Activity {
         TextView t = Ui.centered(this, label.toUpperCase(), 15, p.textSecondary, true);
         t.setPadding(0, Ui.dp(this, 4), 0, Ui.dp(this, 10));
         return t;
-    }
-
-    /** backgroundTertiary: light #FBF3E6, dark #2C2C2E. */
-    private int tertiary() {
-        return p.dark ? 0xFF2C2C2E : 0xFFFBF3E6;
     }
 
     // ---- 6.4 chapters, 6.5 verses ----
@@ -400,7 +396,7 @@ public class BibleSelectActivity extends Activity {
             final int number = n;
             boolean on = step == VERSE && n == armed;
             TextView t = Ui.centered(this, String.valueOf(n), textSp, on ? 0xFFFFFFFF : p.textPrimary, true);
-            t.setBackgroundDrawable(Ui.rounded(this, on ? p.accent : tertiary(), 14, 0));
+            t.setBackgroundDrawable(Ui.rounded(this, on ? p.accent : p.tertiary(), 14, 0));
             t.setPadding(0, Ui.dp(this, padV), 0, Ui.dp(this, padV));
             t.setMinHeight(Ui.dp(this, minH));
             t.setOnClickListener(new View.OnClickListener() {

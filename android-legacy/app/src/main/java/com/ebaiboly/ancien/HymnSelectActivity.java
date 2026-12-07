@@ -59,6 +59,7 @@ public class HymnSelectActivity extends Activity {
                 ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
         column.addView(area, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         veil.addView(column);
+        Ui.blueLightVeil(veil, p);
         setContentView(veil);
         select(book);
     }

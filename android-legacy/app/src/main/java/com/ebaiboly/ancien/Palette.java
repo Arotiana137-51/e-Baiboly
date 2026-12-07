@@ -35,6 +35,11 @@ final class Palette {
 
     static final String PREFS = "ancien";
 
+    /** backgroundTertiary: light #FBF3E6, dark #2C2C2E. */
+    int tertiary() {
+        return dark ? 0xFF2C2C2E : 0xFFFBF3E6;
+    }
+
     private Palette(Palette base, int primary) {
         dark = base.dark;
         backgroundPrimary = base.backgroundPrimary;
