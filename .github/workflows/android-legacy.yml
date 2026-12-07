@@ -65,7 +65,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [16, 23, 34]
+        api: [19, 23, 34]
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -91,6 +91,7 @@ jobs:
             mkdir -p shots
             adb exec-out screencap -p > shots/home-bible-api${{ matrix.api }}.png
             adb logcat -d -s AndroidRuntime:E > shots/crash-api${{ matrix.api }}.txt || true
+            cat shots/crash-api${{ matrix.api }}.txt
 
       - uses: actions/upload-artifact@v4
         if: always()

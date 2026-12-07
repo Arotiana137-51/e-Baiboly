@@ -37,5 +37,42 @@ final class Ui {
         return t;
     }
 
+    /** Sets the line height to lineHeightDp, as RN lineHeight does (text size must be set first). */
+    static void lineHeight(TextView t, float lineHeightDp) {
+        int natural = t.getPaint().getFontMetricsInt(null);
+        t.setLineSpacing(dp(t.getContext(), lineHeightDp) - natural, 1f);
+    }
+
+    /** responsive.ts scale(n) (width) and verticalScale(n) (height) on Android. */
+    static int scale(Context c, float n, boolean vertical) {
+        float v = n * (vertical ? screenDp(c, false) / 812f : screenDp(c, true) / 375f);
+        return Math.round(Math.max(0.85f * n, Math.min(1.25f * n, v)));
+    }
+
+    /** Width or height of the screen in dp. */
+    static float screenDp(Context c, boolean width) {
+        android.util.DisplayMetrics m = c.getResources().getDisplayMetrics();
+        return (width ? m.widthPixels : m.heightPixels) / m.density;
+    }
+
+    /** Raises text by a number of pixels, like the RN verse number's translateY. */
+    static final class Raise extends android.text.style.MetricAffectingSpan {
+        private final int px;
+
+        Raise(int px) {
+            this.px = px;
+        }
+
+        @Override
+        public void updateDrawState(android.text.TextPaint tp) {
+            tp.baselineShift -= px;
+        }
+
+        @Override
+        public void updateMeasureState(android.text.TextPaint tp) {
+            tp.baselineShift -= px;
+        }
+    }
+
     private Ui() {}
 }

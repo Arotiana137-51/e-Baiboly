@@ -10,9 +10,10 @@ import android.os.Build;
 import android.os.Bundle;
 import android.text.SpannableStringBuilder;
 import android.text.Spanned;
+import android.text.style.AbsoluteSizeSpan;
 import android.text.style.ForegroundColorSpan;
-import android.text.style.RelativeSizeSpan;
 import android.text.style.StyleSpan;
+import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -28,7 +29,8 @@ import java.util.List;
 
 /**
  * Home, as in MainScreen.tsx: the Bible or hymn reader under a top bar whose
- * title opens the selection, and the Baiboly / Fihirana pill at the bottom.
+ * title opens the selection, and the Baiboly / Fihirana pill floating at the
+ * bottom. Sizes come from docs/legacy-ui-spec.md (sections 1 to 4).
  */
 public class MainActivity extends Activity implements Menu.Host {
     static final int PICK_BIBLE = 1, PICK_HYMN = 2;
@@ -39,6 +41,7 @@ public class MainActivity extends Activity implements Menu.Host {
     private ListView list;
     private TextView bibleTab, hymnTab;
     private boolean hymnMode;
+    private String hymnCategory = "ffpm";
 
     @Override
     protected void onCreate(Bundle state) {
@@ -55,11 +58,18 @@ public class MainActivity extends Activity implements Menu.Host {
         show();
     }
 
+    /** MainScreen.tsx: steps of 0.1 between 0.8 and 1.6; only the readers change. */
     public void changeFontScale(float delta) {
         float next = Math.round((fontScale + delta) * 10) / 10f;
         fontScale = Math.max(Palette.FONT_SCALE_MIN, Math.min(Palette.FONT_SCALE_MAX, next));
         prefs.edit().putFloat("font_scale", fontScale).commit();
-        ((BaseAdapter) list.getAdapter()).notifyDataSetChanged();
+        int top = list.getFirstVisiblePosition();
+        show();
+        list.setSelection(top);
+    }
+
+    public float fontScale() {
+        return fontScale;
     }
 
     public void toggleDark() {
@@ -67,46 +77,64 @@ public class MainActivity extends Activity implements Menu.Host {
         rebuild();
     }
 
+    private boolean isSmall() {
+        return Ui.screenDp(this, true) <= 360;
+    }
+
+    private boolean isXSmall() {
+        return Ui.screenDp(this, true) <= 320;
+    }
+
     private View buildLayout() {
-        LinearLayout root = new LinearLayout(this);
-        root.setOrientation(LinearLayout.VERTICAL);
+        FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(p.readerBackground);
         // Android 15+ draws apps edge to edge; keep clear of the bars.
         if (Build.VERSION.SDK_INT >= 14) root.setFitsSystemWindows(true);
 
-        root.addView(buildTopBar(), new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 50)));
+        LinearLayout column = new LinearLayout(this);
+        column.setOrientation(LinearLayout.VERTICAL);
+        int toolbar = Math.max(56, Ui.scale(this, 52, false));
+        column.addView(buildTopBar(), new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, toolbar + 6)));
 
         list = new ListView(this);
         list.setDivider(null);
         list.setCacheColorHint(p.readerBackground);
         list.setBackgroundColor(p.readerBackground);
-        root.addView(list, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
+        list.setSelector(new android.graphics.drawable.ColorDrawable(0));
+        // BibleReaderView / HymnReaderView: padding 16 / 14, and room under
+        // the text for the floating pill: 28 + round(89 x 0.5) + 7.
+        list.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), Ui.dp(this, 28 + 45 + 7));
+        list.setClipToPadding(false);
+        column.addView(list, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
+        root.addView(column);
 
-        root.addView(buildBottomNav());
+        root.addView(buildBottomNav(), new FrameLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
         return root;
     }
 
     /** TopBar.tsx: ‹‹, the title (opens the selection), ››, search, menu. */
     private View buildTopBar() {
         LinearLayout bar = new LinearLayout(this);
-        bar.setGravity(Gravity.CENTER_VERTICAL);
         bar.setBackgroundColor(p.navBackground);
         int pad = Ui.dp(this, 10);
-        bar.setPadding(pad, 0, pad, 0);
+        bar.setPadding(pad, Ui.dp(this, 6), pad, 0);
 
-        bar.addView(arrow("‹‹", -1), square());
-        title = Ui.centered(this, "", 18, 0xFFFFFFFF, true);
+        bar.addView(arrow("‹‹", -1), button());
+        title = Ui.centered(this, "", isSmall() ? 16 : 18, 0xFFFFFFFF, true);
         title.setSingleLine(true);
+        title.setEllipsize(android.text.TextUtils.TruncateAt.END);
         title.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                startActivityForResult(new Intent(MainActivity.this,
-                        hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class),
-                        hymnMode ? PICK_HYMN : PICK_BIBLE);
+                Intent pick = new Intent(MainActivity.this,
+                        hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class);
+                pick.putExtra("category", hymnCategory);
+                startActivityForResult(pick, hymnMode ? PICK_HYMN : PICK_BIBLE);
             }
         });
         bar.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1));
-        bar.addView(arrow("››", 1), square());
+        bar.addView(arrow("››", 1), button());
 
         View search = new Icons.Search(this, 0xFFFFFFFF);
         search.setOnClickListener(new View.OnClickListener() {
@@ -116,7 +144,7 @@ public class MainActivity extends Activity implements Menu.Host {
                         "Ho avy tsy ho ela amin'ity version ity.", android.widget.Toast.LENGTH_SHORT).show();
             }
         });
-        bar.addView(search, square());
+        bar.addView(search, button());
 
         final View menu = new Icons.Hamburger(this, 0xFFFFFFFF);
         menu.setOnClickListener(new View.OnClickListener() {
@@ -124,16 +152,18 @@ public class MainActivity extends Activity implements Menu.Host {
                 Menu.show(MainActivity.this, MainActivity.this, menu);
             }
         });
-        bar.addView(menu, square());
+        bar.addView(menu, new LinearLayout.LayoutParams(Ui.dp(this, 55), ViewGroup.LayoutParams.FILL_PARENT));
         return bar;
     }
 
-    private LinearLayout.LayoutParams square() {
-        return new LinearLayout.LayoutParams(Ui.dp(this, 44), Ui.dp(this, 44));
+    /** iconButtonWidth: 40 on the smallest screens, otherwise max(40, scale(44)); full bar height. */
+    private LinearLayout.LayoutParams button() {
+        int w = isXSmall() ? 40 : Math.max(40, Ui.scale(this, 44, false));
+        return new LinearLayout.LayoutParams(Ui.dp(this, w), ViewGroup.LayoutParams.FILL_PARENT);
     }
 
     private TextView arrow(String label, final int step) {
-        TextView t = Ui.centered(this, label, 28, 0xFFFFFFFF, true);
+        TextView t = Ui.centered(this, label, isXSmall() ? 28 : 32, 0xFFFFFFFF, true);
         t.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 if (hymnMode) stepHymn(step);
@@ -143,22 +173,23 @@ public class MainActivity extends Activity implements Menu.Host {
         return t;
     }
 
-    /** CustomBottomNav.tsx: a rounded track with a pill under the active tab. */
+    /** CustomBottomNav.tsx: a translucent pill track with the active segment on navBackground. */
     private View buildBottomNav() {
         FrameLayout wrap = new FrameLayout(this);
-        int pad = Ui.dp(this, 8);
-        wrap.setPadding(Ui.dp(this, 16), pad, Ui.dp(this, 16), pad);
+        wrap.setPadding(Ui.dp(this, 16), Ui.dp(this, 8), Ui.dp(this, 16), Ui.dp(this, 12));
 
         LinearLayout track = new LinearLayout(this);
         track.setOrientation(LinearLayout.HORIZONTAL);
-        track.setBackgroundDrawable(Ui.rounded(this, p.backgroundSecondary, 999, p.divider));
+        track.setBackgroundDrawable(Ui.rounded(this, Palette.alpha(p.readerBackground, 0.85f), 999,
+                Palette.alpha(p.divider, p.dark ? 0.38f : 0.5f)));
         int inner = Ui.dp(this, 4);
         track.setPadding(inner, inner, inner, inner);
 
         bibleTab = tab("Baiboly", false);
         hymnTab = tab("Fihirana", true);
-        track.addView(bibleTab, new LinearLayout.LayoutParams(0, Ui.dp(this, 42), 1));
-        track.addView(hymnTab, new LinearLayout.LayoutParams(0, Ui.dp(this, 42), 1));
+        int h = Ui.dp(this, Math.max(38, Ui.scale(this, 42, true)));
+        track.addView(bibleTab, new LinearLayout.LayoutParams(0, h, 1));
+        track.addView(hymnTab, new LinearLayout.LayoutParams(0, h, 1));
 
         FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
                 Math.min(getResources().getDisplayMetrics().widthPixels - Ui.dp(this, 32), Ui.dp(this, 380)),
@@ -168,7 +199,7 @@ public class MainActivity extends Activity implements Menu.Host {
     }
 
     private TextView tab(String label, final boolean hymns) {
-        TextView t = Ui.centered(this, label, 16, p.textPrimary, true);
+        TextView t = Ui.centered(this, label, isSmall() ? 14 : 16, p.textPrimary, true);
         t.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 if (hymnMode == hymns) return;
@@ -182,7 +213,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
     private void paintTabs() {
         TextView on = hymnMode ? hymnTab : bibleTab, off = hymnMode ? bibleTab : hymnTab;
-        on.setBackgroundDrawable(Ui.rounded(this, p.accent, 999, 0));
+        on.setBackgroundDrawable(Ui.rounded(this, p.navBackground, 999, 0));
         on.setTextColor(0xFFFFFFFF);
         off.setBackgroundDrawable(null);
         off.setTextColor(p.textPrimary);
@@ -203,44 +234,62 @@ public class MainActivity extends Activity implements Menu.Host {
 
     private void showMessage(String message) {
         title.setText("e-Baiboly");
-        List<CharSequence> rows = new ArrayList<CharSequence>();
-        rows.add(message);
+        List<View> rows = new ArrayList<View>();
+        rows.add(Ui.text(this, message, Palette.BODY, p.readerText, false));
         list.setAdapter(new Rows(rows));
     }
 
-    // ---- Bible ----
+    private int sp(float sp) {
+        return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, sp, getResources().getDisplayMetrics());
+    }
+
+    // ---- Bible (spec section 3) ----
 
     private void showChapter(int book, int chapter) throws IOException {
         SQLiteDatabase db = Db.bible(this);
         String name = "";
-        Cursor b = db.rawQuery("SELECT name, chapters FROM Books WHERE id = ?",
-                new String[]{String.valueOf(book)});
+        Cursor b = db.rawQuery("SELECT name FROM Books WHERE id = ?", new String[]{String.valueOf(book)});
         try {
-            if (b.moveToFirst()) {
-                name = b.getString(0);
-            }
+            if (b.moveToFirst()) name = b.getString(0);
         } finally {
             b.close();
         }
-        title.setText(name + " " + chapter);
+        title.setText(BookNames.shortName(book, name) + " " + chapter);
 
-        List<CharSequence> rows = new ArrayList<CharSequence>();
+        List<View> rows = new ArrayList<View>();
+        // Chapter heading: 18 bold centered, fixed size (does not follow A+/A-).
+        TextView heading = Ui.centered(this, BookNames.chapterHeading(book, name, chapter), 18, p.textPrimary, true);
+        heading.setPadding(0, 0, 0, Ui.dp(this, 10));
+        rows.add(heading);
+
+        int size = Math.round(18 * fontScale);
+        int numberSize = Math.round(14 * fontScale);
+        int titleSize = Math.round(size * 1.03f);
+        int lineHeight = Math.round(size * 1.3f) + 3;
+        int raise = Ui.dp(this, 3 * fontScale);
+        int sectionColor = Palette.alpha(p.textSecondary, 0.62f);
+
         Cursor c = db.rawQuery("SELECT verse_number, text, title FROM Verses"
                         + " WHERE book_id = ? AND chapter = ? ORDER BY verse_number",
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
         try {
             while (c.moveToNext()) {
                 SpannableStringBuilder s = new SpannableStringBuilder();
-                String heading = c.isNull(2) ? null : c.getString(2);
-                if (heading != null && heading.length() > 0) {
-                    append(s, heading + "\n", new StyleSpan(Typeface.BOLD),
-                            new ForegroundColorSpan(p.textPrimary));
+                String section = c.isNull(2) ? null : c.getString(2);
+                if (section != null && section.length() > 0) {
+                    append(s, section + "\n", new StyleSpan(Typeface.ITALIC),
+                            new ForegroundColorSpan(sectionColor), new AbsoluteSizeSpan(sp(titleSize)));
                 }
-                append(s, c.getInt(0) + " ", new StyleSpan(Typeface.BOLD),
-                        new ForegroundColorSpan(p.verseNumber),
-                        new RelativeSizeSpan(Palette.SMALL / Palette.BODY));
-                s.append(c.getString(1));
-                rows.add(s);
+                append(s, String.valueOf(c.getInt(0)), new StyleSpan(Typeface.BOLD),
+                        new ForegroundColorSpan(p.verseNumber), new AbsoluteSizeSpan(sp(numberSize)),
+                        new Ui.Raise(raise));
+                s.append(' ').append(c.getString(1));
+
+                TextView t = Ui.text(this, s, size, p.readerText, false);
+                Ui.lineHeight(t, lineHeight);
+                if (Build.VERSION.SDK_INT >= 26) t.setJustificationMode(android.text.Layout.JUSTIFICATION_MODE_INTER_WORD);
+                t.setPadding(0, 0, 0, Ui.dp(this, 7));
+                rows.add(t);
             }
         } finally {
             c.close();
@@ -278,7 +327,7 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
-    /** ‹‹ / ››: the hymn numbered before or after, in the same hymn book. */
+    /** ‹‹ / ››: the nearest hymn number below or above, in the same hymn book. */
     private void stepHymn(int step) {
         String id = prefs.getString("hymn", "ffpm_1");
         try {
@@ -302,37 +351,37 @@ public class MainActivity extends Activity implements Menu.Host {
         show();
     }
 
-    // ---- Hymns ----
+    // ---- Hymns (spec section 4) ----
 
     private void showHymn(String hymnId) throws IOException {
         SQLiteDatabase db = Db.hymns(this);
-        List<CharSequence> rows = new ArrayList<CharSequence>();
-        Cursor h = db.rawQuery("SELECT number, category, title FROM Hymns WHERE id = ?",
+        List<View> rows = new ArrayList<View>();
+        Cursor h = db.rawQuery("SELECT number, category, title, note, authors FROM Hymns WHERE id = ?",
                 new String[]{hymnId});
         try {
             if (h.moveToFirst()) {
-                title.setText(Hymnals.label(h.getString(1)) + " " + h.getInt(0));
-                if (!h.isNull(2)) {
-                    SpannableStringBuilder s = new SpannableStringBuilder();
-                    append(s, h.getString(2), new StyleSpan(Typeface.BOLD));
-                    rows.add(s);
-                }
+                hymnCategory = h.isNull(1) ? "ffpm" : h.getString(1);
+                title.setText(Hymnals.topTitle(h.getString(1), h.getInt(0)));
+                View header = hymnHeader(h.isNull(2) ? null : h.getString(2),
+                        h.isNull(3) ? null : h.getString(3), h.isNull(4) ? null : h.getString(4));
+                if (header != null) rows.add(header);
             }
         } finally {
             h.close();
         }
 
         // HymnReaderView.tsx: stanzas in order, the chorus after each one.
-        List<String> chorus = new ArrayList<String>();
-        List<int[]> order = new ArrayList<int[]>();
+        String chorus = null;
+        List<Integer> numbers = new ArrayList<Integer>();
         List<String[]> stanzas = new ArrayList<String[]>();
         Cursor c = db.rawQuery("SELECT verse_number, heading, text, is_chorus FROM HymnVerses"
                 + " WHERE hymn_id = ? ORDER BY verse_number", new String[]{hymnId});
         try {
             while (c.moveToNext()) {
-                if (c.getInt(3) != 0) chorus.add(c.getString(2));
-                else {
-                    order.add(new int[]{c.getInt(0)});
+                if (c.getInt(3) != 0) {
+                    if (chorus == null) chorus = c.getString(2);
+                } else {
+                    numbers.add(Integer.valueOf(c.getInt(0)));
                     stanzas.add(new String[]{c.isNull(1) ? null : c.getString(1), c.getString(2)});
                 }
             }
@@ -340,28 +389,102 @@ public class MainActivity extends Activity implements Menu.Host {
             c.close();
         }
         for (int i = 0; i < stanzas.size(); i++) {
-            SpannableStringBuilder s = new SpannableStringBuilder();
-            String heading = stanzas.get(i)[0];
-            if (heading != null && heading.length() > 0) {
-                append(s, heading + "\n", new StyleSpan(Typeface.BOLD));
-            }
-            append(s, order.get(i)[0] + "\n", new StyleSpan(Typeface.BOLD),
-                    new ForegroundColorSpan(p.verseNumber));
-            s.append(stanzas.get(i)[1]);
-            rows.add(s);
-            for (int k = 0; k < chorus.size(); k++) rows.add(chorusRow(chorus.get(k)));
+            rows.add(stanzaBlock(numbers.get(i).intValue(), stanzas.get(i)[0], stanzas.get(i)[1], chorus));
         }
-        if (stanzas.isEmpty()) for (int k = 0; k < chorus.size(); k++) rows.add(chorusRow(chorus.get(k)));
+        if (stanzas.isEmpty() && chorus != null) rows.add(stanzaBlock(0, null, null, chorus));
         list.setAdapter(new Rows(rows));
         list.setSelection(0);
     }
 
-    private CharSequence chorusRow(String text) {
-        SpannableStringBuilder s = new SpannableStringBuilder();
-        append(s, Hymnals.CHORUS + "\n", new StyleSpan(Typeface.BOLD),
-                new ForegroundColorSpan(p.verseNumber));
-        append(s, text, new StyleSpan(Typeface.ITALIC));
-        return s;
+    /** Title 24 x s weight 800 (fixed line height 24), then note and authors 13 x s italic. */
+    private View hymnHeader(String hymnTitle, String note, String authors) {
+        if (empty(hymnTitle) && empty(note) && empty(authors)) return null;
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(Ui.dp(this, 2), Ui.dp(this, 2), Ui.dp(this, 2), Ui.dp(this, 14));
+        if (!empty(hymnTitle)) {
+            TextView t = Ui.text(this, hymnTitle, 24 * fontScale, p.readerText, true);
+            box.addView(t);
+        }
+        String[] small = {note, authors};
+        for (int i = 0; i < small.length; i++) {
+            if (empty(small[i])) continue;
+            TextView t = Ui.text(this, small[i], 13 * fontScale, p.textSecondary, false);
+            t.setTypeface(Typeface.DEFAULT, Typeface.ITALIC);
+            LinearLayout.LayoutParams lp = wrap();
+            lp.topMargin = Ui.dp(this, 6);
+            box.addView(t, lp);
+        }
+        return box;
+    }
+
+    /**
+     * A stanza card (number column 24, text column padded 8, radius 12,
+     * padding 10) and, under it, the chorus card when the hymn has one.
+     * number 0 = a hymn that is only a chorus.
+     */
+    private View stanzaBlock(int number, String heading, String text, String chorus) {
+        LinearLayout block = new LinearLayout(this);
+        block.setOrientation(LinearLayout.VERTICAL);
+        block.setPadding(0, 0, 0, Ui.dp(this, 20));
+        int pad = Ui.dp(this, 10);
+
+        if (text != null) {
+            LinearLayout card = new LinearLayout(this);
+            card.setBackgroundDrawable(Ui.rounded(this, p.dark ? 0x04FFFFFF : 0x03000000, 12, 0));
+            card.setPadding(pad, pad, pad, pad);
+            TextView n = Ui.text(this, String.valueOf(number), 18 * fontScale, p.verseNumber, true);
+            card.addView(n, new LinearLayout.LayoutParams(Ui.dp(this, 24), ViewGroup.LayoutParams.WRAP_CONTENT));
+
+            LinearLayout col = new LinearLayout(this);
+            col.setOrientation(LinearLayout.VERTICAL);
+            col.setPadding(Ui.dp(this, 8), 0, 0, 0);
+            if (!empty(heading)) {
+                TextView hd = Ui.text(this, heading, 13 * fontScale, p.textSecondary, false);
+                hd.setTypeface(Typeface.DEFAULT, Typeface.ITALIC);
+                LinearLayout.LayoutParams lp = wrap();
+                lp.bottomMargin = Ui.dp(this, 4);
+                col.addView(hd, lp);
+            }
+            col.addView(lines(text, false));
+            card.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            block.addView(card);
+        }
+
+        if (chorus != null) {
+            LinearLayout card = new LinearLayout(this);
+            card.setOrientation(LinearLayout.VERTICAL);
+            card.setBackgroundDrawable(Ui.rounded(this, p.dark ? 0x05FFFFFF : 0x04000000, 12, 0));
+            card.setPadding(pad, pad, pad, pad);
+            TextView label = Ui.text(this, Hymnals.CHORUS, 13 * fontScale, p.verseNumber, true);
+            LinearLayout.LayoutParams lp = wrap();
+            lp.bottomMargin = Ui.dp(this, 6);
+            card.addView(label, lp);
+            View body = lines(chorus, true);
+            body.setPadding(Ui.dp(this, 8), 0, 0, 0);
+            card.addView(body);
+            LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            if (text != null) cp.topMargin = Ui.dp(this, 10);
+            block.addView(card, cp);
+        }
+        return block;
+    }
+
+    /** Hymn lines: 18 x s, line height round(18 x s x 1.7), left aligned. */
+    private TextView lines(String text, boolean italic) {
+        TextView t = Ui.text(this, text, 18 * fontScale, p.readerText, false);
+        if (italic) t.setTypeface(Typeface.DEFAULT, Typeface.ITALIC);
+        Ui.lineHeight(t, Math.round(18 * fontScale * 1.7f));
+        return t;
+    }
+
+    private static LinearLayout.LayoutParams wrap() {
+        return new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+    }
+
+    private static boolean empty(String s) {
+        return s == null || s.trim().length() == 0;
     }
 
     private static void append(SpannableStringBuilder s, String text, Object... spans) {
@@ -383,11 +506,11 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
-    /** The reader's rows: verses or stanzas. */
-    private final class Rows extends BaseAdapter {
-        private final List<CharSequence> rows;
+    /** The reader's rows: the heading, then verses or stanza blocks, built once per chapter. */
+    private static final class Rows extends BaseAdapter {
+        private final List<View> rows;
 
-        Rows(List<CharSequence> rows) {
+        Rows(List<View> rows) {
             this.rows = rows;
         }
 
@@ -403,17 +526,23 @@ public class MainActivity extends Activity implements Menu.Host {
             return i;
         }
 
+        @Override
+        public int getItemViewType(int i) {
+            return IGNORE_ITEM_VIEW_TYPE;
+        }
+
+        @Override
+        public boolean areAllItemsEnabled() {
+            return false;
+        }
+
+        @Override
+        public boolean isEnabled(int i) {
+            return false;
+        }
+
         public View getView(int i, View old, ViewGroup parent) {
-            TextView t = old instanceof TextView ? (TextView) old : null;
-            if (t == null) {
-                t = Ui.text(MainActivity.this, "", Palette.BODY, p.readerText, false);
-                t.setLineSpacing(0, Palette.LINE_HEIGHT_BODY);
-                int h = Ui.dp(MainActivity.this, 16), v = Ui.dp(MainActivity.this, 6);
-                t.setPadding(h, v, h, v);
-            }
-            t.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, Palette.BODY * fontScale);
-            t.setText(rows.get(i));
-            return t;
+            return rows.get(i);
         }
     }
 }

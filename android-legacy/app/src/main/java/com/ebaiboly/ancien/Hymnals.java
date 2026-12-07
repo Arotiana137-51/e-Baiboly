@@ -12,5 +12,15 @@ final class Hymnals {
         return key;
     }
 
+    /** Top bar title, MainScreen.tsx: FFPM 12, F. Fifohazana 5, F.Fanampiny 12, ANTEMA 3. */
+    static String topTitle(String key, int number) {
+        String name;
+        if ("fifo".equals(key)) name = "F. Fifohazana";
+        else if ("ff".equals(key)) name = "F.Fanampiny";
+        else if (key == null || key.length() == 0) name = "Fihirana";
+        else name = key.toUpperCase();
+        return name + " " + number;
+    }
+
     private Hymnals() {}
 }

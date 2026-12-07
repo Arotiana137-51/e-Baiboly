@@ -35,9 +35,51 @@ final class Palette {
 
     static final String PREFS = "ancien";
 
-    /** The palette the user chose (menu: light / dark), as ThemeContext does. */
+    private Palette(Palette base, int primary) {
+        dark = base.dark;
+        backgroundPrimary = base.backgroundPrimary;
+        backgroundSecondary = base.backgroundSecondary;
+        readerBackground = base.readerBackground;
+        readerText = base.readerText;
+        textPrimary = base.textPrimary;
+        textSecondary = base.textSecondary;
+        divider = base.divider;
+        // ThemeContext.tsx: a primary color replaces exactly these three.
+        accent = primary;
+        navBackground = primary;
+        verseNumber = primary;
+    }
+
+    /**
+     * The palette the user chose (menu: light / dark), as ThemeContext does,
+     * with the primary color if one is saved (pref "primary_color", #RGB or
+     * #RRGGBB like primaryColorStorage.ts; anything else is ignored).
+     */
     static Palette of(Context c) {
-        return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("dark", false) ? DARK : LIGHT;
+        android.content.SharedPreferences prefs = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        Palette base = prefs.getBoolean("dark", false) ? DARK : LIGHT;
+        Integer primary = parseHex(prefs.getString("primary_color", null));
+        return primary == null ? base : new Palette(base, primary.intValue());
+    }
+
+    static Integer parseHex(String hex) {
+        if (hex == null || !hex.matches("#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})")) return null;
+        if (hex.length() == 4) {
+            hex = "#" + hex.charAt(1) + hex.charAt(1) + hex.charAt(2) + hex.charAt(2) + hex.charAt(3) + hex.charAt(3);
+        }
+        return Integer.valueOf(Color.parseColor(hex));
+    }
+
+    /** lightenColor in HymnSelectionModal.tsx: + round(2.55 x pct) per channel, capped at 255. */
+    static int lighten(int color, int pct) {
+        int add = Math.round(2.55f * pct);
+        return Color.rgb(Math.min(255, Color.red(color) + add), Math.min(255, Color.green(color) + add),
+                Math.min(255, Color.blue(color) + add));
+    }
+
+    /** The color at opacity a (0..1), as hexToRgba does. */
+    static int alpha(int color, float a) {
+        return (Math.round(a * 255) << 24) | (color & 0x00FFFFFF);
     }
 
     /** Reader text scale, readerFontScale.ts: 0.8 to 1.6 in steps of 0.1. */
@@ -50,5 +92,4 @@ final class Palette {
 
     // Typography.ts (sp)
     static final float H2 = 20, BODY = 18, SMALL = 14;
-    static final float LINE_HEIGHT_BODY = 1.65f;
 }
