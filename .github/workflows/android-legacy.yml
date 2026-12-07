@@ -55,3 +55,45 @@ jobs:
         with:
           name: e-Baiboly-Ancien-debug
           path: android-legacy/app/build/outputs/apk/debug/app-debug.apk
+
+  # Screenshots on old and new Android, to compare with the RN app
+  # (docs/legacy-parity.md). Downloadable as artifacts of the run.
+  screenshots:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [16, 23, 34]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: e-Baiboly-Ancien-debug
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run on the emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: ${{ matrix.api >= 30 && 'x86_64' || 'x86' }}
+          target: ${{ matrix.api >= 30 && 'google_apis' || 'default' }}
+          disable-animations: true
+          script: |
+            adb install -r app-debug.apk
+            adb shell am start -W -n com.ebaiboly.ancien/.MainActivity
+            sleep 25
+            mkdir -p shots
+            adb exec-out screencap -p > shots/home-bible-api${{ matrix.api }}.png
+            adb logcat -d -s AndroidRuntime:E > shots/crash-api${{ matrix.api }}.txt || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots-api${{ matrix.api }}
+          path: shots/

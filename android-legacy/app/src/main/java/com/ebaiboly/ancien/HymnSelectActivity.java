@@ -20,7 +20,7 @@ import java.util.List;
 
 /** HymnSelectionModal.tsx: a tab per hymn book, then its hymns by number. */
 public class HymnSelectActivity extends Activity {
-    private final Palette p = Palette.LIGHT;
+    private Palette p;
     private final List<String> ids = new ArrayList<String>();
     private final List<String> rows = new ArrayList<String>();
     private final TextView[] tabs = new TextView[Hymnals.KEYS.length];
@@ -29,6 +29,7 @@ public class HymnSelectActivity extends Activity {
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        p = Palette.of(this);
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(p.backgroundPrimary);

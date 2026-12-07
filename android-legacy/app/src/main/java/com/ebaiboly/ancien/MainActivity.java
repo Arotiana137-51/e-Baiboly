@@ -30,11 +30,10 @@ import java.util.List;
  * Home, as in MainScreen.tsx: the Bible or hymn reader under a top bar whose
  * title opens the selection, and the Baiboly / Fihirana pill at the bottom.
  */
-public class MainActivity extends Activity {
+public class MainActivity extends Activity implements Menu.Host {
     static final int PICK_BIBLE = 1, PICK_HYMN = 2;
-    private static final String PREFS = "ancien";
-
-    private final Palette p = Palette.LIGHT;
+    private Palette p;
+    private float fontScale;
     private SharedPreferences prefs;
     private TextView title;
     private ListView list;
@@ -44,10 +43,28 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
-        prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
+        prefs = getSharedPreferences(Palette.PREFS, MODE_PRIVATE);
         hymnMode = prefs.getBoolean("hymnMode", false);
+        rebuild();
+    }
+
+    private void rebuild() {
+        p = Palette.of(this);
+        fontScale = Palette.fontScale(this);
         setContentView(buildLayout());
         show();
+    }
+
+    public void changeFontScale(float delta) {
+        float next = Math.round((fontScale + delta) * 10) / 10f;
+        fontScale = Math.max(Palette.FONT_SCALE_MIN, Math.min(Palette.FONT_SCALE_MAX, next));
+        prefs.edit().putFloat("font_scale", fontScale).commit();
+        ((BaseAdapter) list.getAdapter()).notifyDataSetChanged();
+    }
+
+    public void toggleDark() {
+        prefs.edit().putBoolean("dark", !p.dark).commit();
+        rebuild();
     }
 
     private View buildLayout() {
@@ -57,23 +74,8 @@ public class MainActivity extends Activity {
         // Android 15+ draws apps edge to edge; keep clear of the bars.
         if (Build.VERSION.SDK_INT >= 14) root.setFitsSystemWindows(true);
 
-        title = Ui.centered(this, "", Palette.H2, p.textPrimary, true);
-        title.setBackgroundColor(p.backgroundPrimary);
-        int pad = Ui.dp(this, 14);
-        title.setPadding(pad, pad, pad, pad);
-        title.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                startActivityForResult(new Intent(MainActivity.this,
-                        hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class),
-                        hymnMode ? PICK_HYMN : PICK_BIBLE);
-            }
-        });
-        root.addView(title, new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-
-        View line = new View(this);
-        line.setBackgroundColor(p.divider);
-        root.addView(line, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 1));
+        root.addView(buildTopBar(), new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 50)));
 
         list = new ListView(this);
         list.setDivider(null);
@@ -83,6 +85,62 @@ public class MainActivity extends Activity {
 
         root.addView(buildBottomNav());
         return root;
+    }
+
+    /** TopBar.tsx: ‹‹, the title (opens the selection), ››, search, menu. */
+    private View buildTopBar() {
+        LinearLayout bar = new LinearLayout(this);
+        bar.setGravity(Gravity.CENTER_VERTICAL);
+        bar.setBackgroundColor(p.navBackground);
+        int pad = Ui.dp(this, 10);
+        bar.setPadding(pad, 0, pad, 0);
+
+        bar.addView(arrow("‹‹", -1), square());
+        title = Ui.centered(this, "", 18, 0xFFFFFFFF, true);
+        title.setSingleLine(true);
+        title.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                startActivityForResult(new Intent(MainActivity.this,
+                        hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class),
+                        hymnMode ? PICK_HYMN : PICK_BIBLE);
+            }
+        });
+        bar.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1));
+        bar.addView(arrow("››", 1), square());
+
+        View search = new Icons.Search(this, 0xFFFFFFFF);
+        search.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                // GlobalSearchScreen arrives with lot 7 (docs/legacy-parity.md).
+                android.widget.Toast.makeText(MainActivity.this,
+                        "Ho avy tsy ho ela amin'ity version ity.", android.widget.Toast.LENGTH_SHORT).show();
+            }
+        });
+        bar.addView(search, square());
+
+        final View menu = new Icons.Hamburger(this, 0xFFFFFFFF);
+        menu.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                Menu.show(MainActivity.this, MainActivity.this, menu);
+            }
+        });
+        bar.addView(menu, square());
+        return bar;
+    }
+
+    private LinearLayout.LayoutParams square() {
+        return new LinearLayout.LayoutParams(Ui.dp(this, 44), Ui.dp(this, 44));
+    }
+
+    private TextView arrow(String label, final int step) {
+        TextView t = Ui.centered(this, label, 28, 0xFFFFFFFF, true);
+        t.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                if (hymnMode) stepHymn(step);
+                else stepChapter(step);
+            }
+        });
+        return t;
     }
 
     /** CustomBottomNav.tsx: a rounded track with a pill under the active tab. */
@@ -155,13 +213,11 @@ public class MainActivity extends Activity {
     private void showChapter(int book, int chapter) throws IOException {
         SQLiteDatabase db = Db.bible(this);
         String name = "";
-        int chapters = 1;
         Cursor b = db.rawQuery("SELECT name, chapters FROM Books WHERE id = ?",
                 new String[]{String.valueOf(book)});
         try {
             if (b.moveToFirst()) {
                 name = b.getString(0);
-                chapters = b.getInt(1);
             }
         } finally {
             b.close();
@@ -189,33 +245,56 @@ public class MainActivity extends Activity {
         } finally {
             c.close();
         }
-        list.setAdapter(new Rows(rows, footer(book, chapter, chapters)));
+        list.setAdapter(new Rows(rows));
         list.setSelection(0);
     }
 
-    /** Previous / next chapter, at the end of the chapter. */
-    private View footer(final int book, final int chapter, final int chapters) {
-        LinearLayout row = new LinearLayout(this);
-        int pad = Ui.dp(this, 16);
-        row.setPadding(pad, pad, pad, pad * 2);
-        if (chapter > 1) row.addView(step("‹ " + (chapter - 1), book, chapter - 1),
-                new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        else row.addView(new View(this), new LinearLayout.LayoutParams(0, 1, 1));
-        if (chapter < chapters) row.addView(step((chapter + 1) + " ›", book, chapter + 1),
-                new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        return row;
+    /** ‹‹ / ››: the chapter before or after, across books (Genesisy 1 .. Apokalypsy 22). */
+    private void stepChapter(int step) {
+        int book = prefs.getInt("book", 1), chapter = prefs.getInt("chapter", 1) + step;
+        try {
+            SQLiteDatabase db = Db.bible(this);
+            if (chapter < 1) {
+                if (book <= 1) return;
+                book--;
+                chapter = chaptersOf(db, book);
+            } else if (chapter > chaptersOf(db, book)) {
+                if (book >= 66) return;
+                book++;
+                chapter = 1;
+            }
+        } catch (IOException e) {
+            return;
+        }
+        openChapter(book, chapter);
     }
 
-    private TextView step(String label, final int book, final int chapter) {
-        TextView t = Ui.centered(this, label, Palette.BODY, p.accent, true);
-        int pad = Ui.dp(this, 10);
-        t.setPadding(pad, pad, pad, pad);
-        t.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                openChapter(book, chapter);
+    private static int chaptersOf(SQLiteDatabase db, int book) {
+        Cursor c = db.rawQuery("SELECT chapters FROM Books WHERE id = ?", new String[]{String.valueOf(book)});
+        try {
+            return c.moveToFirst() ? c.getInt(0) : 1;
+        } finally {
+            c.close();
+        }
+    }
+
+    /** ‹‹ / ››: the hymn numbered before or after, in the same hymn book. */
+    private void stepHymn(int step) {
+        String id = prefs.getString("hymn", "ffpm_1");
+        try {
+            Cursor c = Db.hymns(this).rawQuery("SELECT n.id FROM Hymns h JOIN Hymns n ON n.category = h.category"
+                    + " WHERE h.id = ? AND " + (step > 0 ? "n.number > h.number ORDER BY n.number"
+                    : "n.number < h.number ORDER BY n.number DESC") + " LIMIT 1", new String[]{id});
+            try {
+                if (!c.moveToFirst()) return;
+                prefs.edit().putString("hymn", c.getString(0)).commit();
+            } finally {
+                c.close();
             }
-        });
-        return t;
+        } catch (IOException e) {
+            return;
+        }
+        show();
     }
 
     private void openChapter(int book, int chapter) {
@@ -304,44 +383,27 @@ public class MainActivity extends Activity {
         }
     }
 
-    /** The reader's rows (verses or stanzas), then an optional footer. */
+    /** The reader's rows: verses or stanzas. */
     private final class Rows extends BaseAdapter {
         private final List<CharSequence> rows;
-        private final View footer;
 
         Rows(List<CharSequence> rows) {
-            this(rows, null);
-        }
-
-        Rows(List<CharSequence> rows, View footer) {
             this.rows = rows;
-            this.footer = footer;
         }
 
         public int getCount() {
-            return rows.size() + (footer == null ? 0 : 1);
+            return rows.size();
         }
 
         public Object getItem(int i) {
-            return i < rows.size() ? rows.get(i) : null;
+            return rows.get(i);
         }
 
         public long getItemId(int i) {
             return i;
         }
 
-        @Override
-        public int getViewTypeCount() {
-            return 2;
-        }
-
-        @Override
-        public int getItemViewType(int i) {
-            return i < rows.size() ? 0 : 1;
-        }
-
         public View getView(int i, View old, ViewGroup parent) {
-            if (i >= rows.size()) return footer;
             TextView t = old instanceof TextView ? (TextView) old : null;
             if (t == null) {
                 t = Ui.text(MainActivity.this, "", Palette.BODY, p.readerText, false);
@@ -349,6 +411,7 @@ public class MainActivity extends Activity {
                 int h = Ui.dp(MainActivity.this, 16), v = Ui.dp(MainActivity.this, 6);
                 t.setPadding(h, v, h, v);
             }
+            t.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, Palette.BODY * fontScale);
             t.setText(rows.get(i));
             return t;
         }

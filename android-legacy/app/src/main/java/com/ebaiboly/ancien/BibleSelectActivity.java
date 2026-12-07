@@ -23,7 +23,7 @@ import java.util.List;
  * chosen book's chapters as a grid of numbers.
  */
 public class BibleSelectActivity extends Activity {
-    private final Palette p = Palette.LIGHT;
+    private Palette p;
     private final List<Integer> ids = new ArrayList<Integer>();
     private final List<Integer> chapterCounts = new ArrayList<Integer>();
     private final List<String> labels = new ArrayList<String>();
@@ -31,6 +31,7 @@ public class BibleSelectActivity extends Activity {
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        p = Palette.of(this);
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(p.backgroundPrimary);
