@@ -7,6 +7,7 @@ on:
     paths:
       - 'android-legacy/**'
       - 'scripts/buildLegacyDatabases.js'
+      - 'scripts/searchParityFixtures.mjs'
       - '.github/workflows/android-legacy.yml'
   workflow_dispatch:
 
@@ -43,6 +44,12 @@ jobs:
       - name: Build the APK
         working-directory: android-legacy
         run: ./gradlew --no-daemon assembleDebug
+
+      # JVM tests on the Ancien databases: the Java search must find what the
+      # RN app finds, in the same order (SearchParityTest, search-parity.txt).
+      - name: Unit tests
+        working-directory: android-legacy
+        run: ./gradlew --no-daemon testDebugUnitTest
 
       - name: Check minSdk and size
         run: |

@@ -61,6 +61,15 @@ preBuild.dependsOn "checkLegacyDb"
 
 // JVM tests only (nothing ships in the APK): Search.java against the real
 // databases over JDBC, compared with the RN results (SearchParityTest).
+// Show each failing query's RN and Java results in the CI log.
+tasks.withType(Test).configureEach {
+    testLogging {
+        events "failed"
+        exceptionFormat "full"
+        showStandardStreams true
+    }
+}
+
 dependencies {
     testImplementation "junit:junit:4.13.2"
     testImplementation "org.xerial:sqlite-jdbc:3.46.1.3"
