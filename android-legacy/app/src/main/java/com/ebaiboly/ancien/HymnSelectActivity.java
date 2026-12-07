@@ -62,6 +62,14 @@ public class HymnSelectActivity extends Activity {
         Ui.blueLightVeil(veil, p);
         setContentView(veil);
         select(book);
+        // 7.1: the keypad fades in and out over the reader.
+        if (Build.VERSION.SDK_INT >= 5) overridePendingTransition(android.R.anim.fade_in, 0);
+    }
+
+    @Override
+    public void finish() {
+        super.finish();
+        if (Build.VERSION.SDK_INT >= 5) overridePendingTransition(0, android.R.anim.fade_out);
     }
 
     /** 7.2: chips two by two (one row from 600 dp), then the range line. */

@@ -22,6 +22,9 @@ final class BottomNav {
     private final Palette p;
     private final TextView bible, hymns;
     private final Activity a;
+    private final View pill;
+    private final int trackWidth;
+    private int shown = -1;
 
     BottomNav(Activity a, Palette p, final Listener listener) {
         this.a = a;
@@ -29,10 +32,19 @@ final class BottomNav {
         FrameLayout wrap = new FrameLayout(a);
         wrap.setPadding(Ui.dp(a, 16), Ui.dp(a, 8), Ui.dp(a, 16), Ui.dp(a, 12));
 
-        LinearLayout track = new LinearLayout(a);
-        track.setBackgroundDrawable(Ui.rounded(a, Palette.alpha(p.readerBackground, 0.85f), 999,
+        trackWidth = Math.min(a.getResources().getDisplayMetrics().widthPixels - Ui.dp(a, 32), Ui.dp(a, 380));
+        FrameLayout frame = new FrameLayout(a);
+        frame.setBackgroundDrawable(Ui.rounded(a, Palette.alpha(p.readerBackground, 0.85f), 999,
                 Palette.alpha(p.divider, p.dark ? 0.38f : 0.5f)));
         int inner = Ui.dp(a, 4);
+        int h = Ui.dp(a, Math.max(38, Ui.scale(a, 42, true)));
+        // The active pill: absolute, top / bottom / left 4, width (track - 10) / 2.
+        pill = new View(a);
+        pill.setBackgroundDrawable(Ui.rounded(a, p.navBackground, 999, 0));
+        FrameLayout.LayoutParams pl = new FrameLayout.LayoutParams((trackWidth - Ui.dp(a, 10)) / 2, h);
+        pl.setMargins(inner, inner, 0, inner);
+        frame.addView(pill, pl);
+        LinearLayout track = new LinearLayout(a);
         track.setPadding(inner, inner, inner, inner);
 
         boolean small = Ui.screenDp(a, true) <= 360;
@@ -48,22 +60,36 @@ final class BottomNav {
                 listener.onMode(true);
             }
         });
-        int h = Ui.dp(a, Math.max(38, Ui.scale(a, 42, true)));
         track.addView(bible, new LinearLayout.LayoutParams(0, h, 1));
         track.addView(hymns, new LinearLayout.LayoutParams(0, h, 1));
 
-        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
-                Math.min(a.getResources().getDisplayMetrics().widthPixels - Ui.dp(a, 32), Ui.dp(a, 380)),
+        frame.addView(track, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT));
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(trackWidth,
                 ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL);
-        wrap.addView(track, lp);
+        wrap.addView(frame, lp);
         view = wrap;
     }
 
+    /** Slides the pill under the active label: 220 ms, ease out; no slide the first time. */
     void paint(boolean hymnMode) {
+        int index = hymnMode ? 1 : 0;
+        if (index == shown) return;
+        int segment = (trackWidth - Ui.dp(a, 8)) / 2;
+        FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) pill.getLayoutParams();
+        int from = lp.leftMargin, to = Ui.dp(a, 4) + index * segment;
+        lp.leftMargin = to;
+        pill.setLayoutParams(lp);
+        if (shown >= 0) {
+            android.view.animation.TranslateAnimation slide =
+                    new android.view.animation.TranslateAnimation(from - to, 0, 0, 0);
+            slide.setDuration(220);
+            slide.setInterpolator(new android.view.animation.DecelerateInterpolator(1.5f));
+            pill.startAnimation(slide);
+        }
+        shown = index;
         TextView on = hymnMode ? hymns : bible, off = hymnMode ? bible : hymns;
-        on.setBackgroundDrawable(Ui.rounded(a, p.navBackground, 999, 0));
         on.setTextColor(0xFFFFFFFF);
-        off.setBackgroundDrawable(null);
         off.setTextColor(p.textPrimary);
     }
 

@@ -110,7 +110,33 @@ final class Menu {
         popup.setHeight(ViewGroup.LayoutParams.FILL_PARENT);
         popup.setFocusable(true);
         popup.setBackgroundDrawable(new ColorDrawable(0));
+        if (anchor instanceof Icons.Hamburger) {
+            final Icons.Hamburger burger = (Icons.Hamburger) anchor;
+            burger.setOpen(true);
+            popup.setOnDismissListener(new PopupWindow.OnDismissListener() {
+                public void onDismiss() {
+                    burger.setOpen(false);
+                }
+            });
+        }
+        appear(block);
+        appear(veil.getChildAt(0));
         popup.showAtLocation(anchor, Gravity.TOP | Gravity.LEFT, 0, 0);
+    }
+
+    /** 5.1: opacity 0 to 1 in 140 ms, scale 0.96 to 1 with a light spring. */
+    private static void appear(View v) {
+        android.view.animation.AnimationSet set = new android.view.animation.AnimationSet(false);
+        android.view.animation.AlphaAnimation fade = new android.view.animation.AlphaAnimation(0, 1);
+        fade.setDuration(140);
+        android.view.animation.ScaleAnimation grow = new android.view.animation.ScaleAnimation(0.96f, 1, 0.96f, 1,
+                android.view.animation.Animation.RELATIVE_TO_SELF, 1f,
+                android.view.animation.Animation.RELATIVE_TO_SELF, 0f);
+        grow.setDuration(260);
+        grow.setInterpolator(new android.view.animation.OvershootInterpolator(1.2f));
+        set.addAnimation(fade);
+        set.addAnimation(grow);
+        v.startAnimation(set);
     }
 
     private static FrameLayout.LayoutParams position(int top, int right) {

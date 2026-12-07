@@ -43,11 +43,35 @@ final class Icons {
             paint.setStrokeWidth(Ui.dp(c, 2.48f));
         }
 
+        private float open; // 0 = bars, 1 = X
+        private long started;
+        private boolean opening;
+
+        /** 300 ms: the outer bars meet in the middle and turn 45 degrees, the middle one fades. */
+        void setOpen(boolean value) {
+            opening = value;
+            started = android.os.SystemClock.uptimeMillis();
+            invalidate();
+        }
+
         @Override
         protected void onDraw(Canvas canvas) {
+            float t = Math.min(1f, (android.os.SystemClock.uptimeMillis() - started) / 300f);
+            open = opening ? Math.max(open, t) : Math.min(open, 1 - t);
             float w = Ui.dp(getContext(), 31), gap = Ui.dp(getContext(), 7.75f + 2.48f);
-            float x0 = (getWidth() - w) / 2f, y = getHeight() / 2f;
-            for (int i = -1; i <= 1; i++) canvas.drawLine(x0, y + i * gap, x0 + w, y + i * gap, paint);
+            float x0 = (getWidth() - w) / 2f, cx = getWidth() / 2f, y = getHeight() / 2f;
+            int color = paint.getColor();
+            for (int i = -1; i <= 1; i += 2) {
+                canvas.save();
+                float by = y + i * gap * (1 - open);
+                canvas.rotate(-i * 45 * open, cx, by);
+                canvas.drawLine(x0, by, x0 + w, by, paint);
+                canvas.restore();
+            }
+            paint.setAlpha(Math.round(255 * (1 - open)));
+            canvas.drawLine(x0, y, x0 + w, y, paint);
+            paint.setColor(color);
+            if (t < 1) invalidate();
         }
     }
 
