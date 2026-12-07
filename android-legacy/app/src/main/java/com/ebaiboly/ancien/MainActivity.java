@@ -39,8 +39,10 @@ public class MainActivity extends Activity implements Menu.Host {
     private SharedPreferences prefs;
     private TextView title;
     private ListView list;
-    private TextView bibleTab, hymnTab;
+    private BottomNav nav;
     private boolean hymnMode;
+    /** Verses chosen in the selection: from..to (to == 0: none); a range shows only those verses. */
+    private int verseFrom, verseTo;
     private String hymnCategory = "ffpm";
 
     @Override
@@ -109,8 +111,12 @@ public class MainActivity extends Activity implements Menu.Host {
         column.addView(list, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         root.addView(column);
 
-        root.addView(buildBottomNav(), new FrameLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
+        nav = new BottomNav(this, p, new BottomNav.Listener() {
+            public void onMode(boolean hymns) {
+                setMode(hymns);
+            }
+        });
+        root.addView(nav.view, nav.params());
         return root;
     }
 
@@ -130,6 +136,8 @@ public class MainActivity extends Activity implements Menu.Host {
                 Intent pick = new Intent(MainActivity.this,
                         hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class);
                 pick.putExtra("category", hymnCategory);
+                pick.putExtra("book", prefs.getInt("book", 1));
+                pick.putExtra("chapter", prefs.getInt("chapter", 1));
                 startActivityForResult(pick, hymnMode ? PICK_HYMN : PICK_BIBLE);
             }
         });
@@ -173,54 +181,15 @@ public class MainActivity extends Activity implements Menu.Host {
         return t;
     }
 
-    /** CustomBottomNav.tsx: a translucent pill track with the active segment on navBackground. */
-    private View buildBottomNav() {
-        FrameLayout wrap = new FrameLayout(this);
-        wrap.setPadding(Ui.dp(this, 16), Ui.dp(this, 8), Ui.dp(this, 16), Ui.dp(this, 12));
-
-        LinearLayout track = new LinearLayout(this);
-        track.setOrientation(LinearLayout.HORIZONTAL);
-        track.setBackgroundDrawable(Ui.rounded(this, Palette.alpha(p.readerBackground, 0.85f), 999,
-                Palette.alpha(p.divider, p.dark ? 0.38f : 0.5f)));
-        int inner = Ui.dp(this, 4);
-        track.setPadding(inner, inner, inner, inner);
-
-        bibleTab = tab("Baiboly", false);
-        hymnTab = tab("Fihirana", true);
-        int h = Ui.dp(this, Math.max(38, Ui.scale(this, 42, true)));
-        track.addView(bibleTab, new LinearLayout.LayoutParams(0, h, 1));
-        track.addView(hymnTab, new LinearLayout.LayoutParams(0, h, 1));
-
-        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
-                Math.min(getResources().getDisplayMetrics().widthPixels - Ui.dp(this, 32), Ui.dp(this, 380)),
-                ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL);
-        wrap.addView(track, lp);
-        return wrap;
-    }
-
-    private TextView tab(String label, final boolean hymns) {
-        TextView t = Ui.centered(this, label, isSmall() ? 14 : 16, p.textPrimary, true);
-        t.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                if (hymnMode == hymns) return;
-                hymnMode = hymns;
-                prefs.edit().putBoolean("hymnMode", hymns).commit();
-                show();
-            }
-        });
-        return t;
-    }
-
-    private void paintTabs() {
-        TextView on = hymnMode ? hymnTab : bibleTab, off = hymnMode ? bibleTab : hymnTab;
-        on.setBackgroundDrawable(Ui.rounded(this, p.navBackground, 999, 0));
-        on.setTextColor(0xFFFFFFFF);
-        off.setBackgroundDrawable(null);
-        off.setTextColor(p.textPrimary);
+    private void setMode(boolean hymns) {
+        if (hymnMode == hymns) return;
+        hymnMode = hymns;
+        prefs.edit().putBoolean("hymnMode", hymns).commit();
+        show();
     }
 
     private void show() {
-        paintTabs();
+        nav.paint(hymnMode);
         try {
             if (hymnMode) showHymn(prefs.getString("hymn", "ffpm_1"));
             else showChapter(prefs.getInt("book", 1), prefs.getInt("chapter", 1));
@@ -258,9 +227,17 @@ public class MainActivity extends Activity implements Menu.Host {
 
         List<View> rows = new ArrayList<View>();
         // Chapter heading: 18 bold centered, fixed size (does not follow A+/A-).
-        TextView heading = Ui.centered(this, BookNames.chapterHeading(book, name, chapter), 18, p.textPrimary, true);
+        SpannableStringBuilder head = new SpannableStringBuilder(BookNames.chapterHeading(book, name, chapter));
+        boolean range = verseTo > 0 && verseTo != verseFrom;
+        if (verseTo > 0) {
+            append(head, range ? " :" + verseFrom + "\u2013" + verseTo : " :" + verseFrom,
+                    new ForegroundColorSpan(p.accent));
+        }
+        TextView heading = Ui.centered(this, head, 18, p.textPrimary, true);
         heading.setPadding(0, 0, 0, Ui.dp(this, 10));
         rows.add(heading);
+        if (range) rows.add(rangeBanner());
+        int target = 0;
 
         int size = Math.round(18 * fontScale);
         int numberSize = Math.round(14 * fontScale);
@@ -274,6 +251,9 @@ public class MainActivity extends Activity implements Menu.Host {
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
         try {
             while (c.moveToNext()) {
+                int number = c.getInt(0);
+                if (range && (number < verseFrom || number > verseTo)) continue;
+                if (verseTo > 0 && number == verseFrom) target = rows.size();
                 SpannableStringBuilder s = new SpannableStringBuilder();
                 String section = c.isNull(2) ? null : c.getString(2);
                 if (section != null && section.length() > 0) {
@@ -283,7 +263,13 @@ public class MainActivity extends Activity implements Menu.Host {
                 append(s, String.valueOf(c.getInt(0)), new StyleSpan(Typeface.BOLD),
                         new ForegroundColorSpan(p.verseNumber), new AbsoluteSizeSpan(sp(numberSize)),
                         new Ui.Raise(raise));
-                s.append(' ').append(c.getString(1));
+                s.append(' ');
+                if (verseTo > 0 && !range && number == verseFrom) {
+                    // 3.6: the chosen verse, selection blue behind its words.
+                    append(s, c.getString(1), new android.text.style.BackgroundColorSpan(0x290A84FF));
+                } else {
+                    s.append(c.getString(1));
+                }
 
                 TextView t = Ui.text(this, s, size, p.readerText, false);
                 Ui.lineHeight(t, lineHeight);
@@ -295,7 +281,28 @@ public class MainActivity extends Activity implements Menu.Host {
             c.close();
         }
         list.setAdapter(new Rows(rows));
-        list.setSelection(0);
+        list.setSelection(range ? 0 : target);
+    }
+
+    /** 3.7: shown over a verse range; its button brings back the whole chapter. */
+    private View rangeBanner() {
+        LinearLayout box = new LinearLayout(this);
+        box.setGravity(Gravity.CENTER);
+        box.setBackgroundDrawable(Ui.rounded(this, 0x1A0A84FF, 12, 0));
+        box.setPadding(Ui.dp(this, 14), Ui.dp(this, 8), Ui.dp(this, 14), Ui.dp(this, 8));
+        TextView all = Ui.text(this, "Asehoy ny toko manontolo", 13, p.accent, true);
+        all.setPadding(Ui.dp(this, 8), Ui.dp(this, 6), Ui.dp(this, 8), Ui.dp(this, 6));
+        all.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                verseFrom = verseTo = 0;
+                show();
+            }
+        });
+        box.addView(all);
+        FrameLayout wrap = new FrameLayout(this);
+        wrap.setPadding(0, 0, 0, Ui.dp(this, 10));
+        wrap.addView(box);
+        return wrap;
     }
 
     /** ‹‹ / ››: the chapter before or after, across books (Genesisy 1 .. Apokalypsy 22). */
@@ -347,6 +354,7 @@ public class MainActivity extends Activity implements Menu.Host {
     }
 
     private void openChapter(int book, int chapter) {
+        verseFrom = verseTo = 0;
         prefs.edit().putInt("book", book).putInt("chapter", chapter).commit();
         show();
     }
@@ -499,7 +507,15 @@ public class MainActivity extends Activity implements Menu.Host {
     protected void onActivityResult(int request, int result, Intent data) {
         if (result != RESULT_OK || data == null) return;
         if (request == PICK_BIBLE) {
-            openChapter(data.getIntExtra("book", 1), data.getIntExtra("chapter", 1));
+            if (data.getBooleanExtra("hymnMode", false)) {
+                setMode(true);
+                return;
+            }
+            prefs.edit().putInt("book", data.getIntExtra("book", 1))
+                    .putInt("chapter", data.getIntExtra("chapter", 1)).commit();
+            verseFrom = data.getIntExtra("verseFrom", 0);
+            verseTo = data.getIntExtra("verseTo", 0);
+            show();
         } else if (request == PICK_HYMN) {
             prefs.edit().putString("hymn", data.getStringExtra("hymn")).commit();
             show();

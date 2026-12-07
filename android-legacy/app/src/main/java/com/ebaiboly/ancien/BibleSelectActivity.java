@@ -5,13 +5,16 @@ import android.content.Intent;
 import android.database.Cursor;
 import android.os.Build;
 import android.os.Bundle;
+import android.text.Editable;
+import android.text.TextUtils;
+import android.text.TextWatcher;
+import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.AdapterView;
-import android.widget.ArrayAdapter;
-import android.widget.GridView;
+import android.widget.EditText;
+import android.widget.FrameLayout;
 import android.widget.LinearLayout;
-import android.widget.ListView;
+import android.widget.ScrollView;
 import android.widget.TextView;
 
 import java.io.IOException;
@@ -19,39 +22,43 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * BibleSelectionModal.tsx: the books, Old then New Testament, then the
- * chosen book's chapters as a grid of numbers.
+ * BibleSelectionModal.tsx with SelectionTopBar.tsx (docs/legacy-ui-spec.md
+ * section 6): Boky / Toko / Andininy tabs, a header with ← and ×, then the
+ * books in two testament columns, the chapter grid (6 columns) or the verse
+ * grid (7 columns: tap the first verse, then the last).
  */
 public class BibleSelectActivity extends Activity {
+    private static final int BOOK = 0, CHAPTER = 1, VERSE = 2;
+    private static final String[] TABS = {"Boky", "Toko", "Andininy"};
+
     private Palette p;
-    private final List<Integer> ids = new ArrayList<Integer>();
-    private final List<Integer> chapterCounts = new ArrayList<Integer>();
-    private final List<String> labels = new ArrayList<String>();
+    private final List<int[]> books = new ArrayList<int[]>(); // id, chapters, testament (0 old, 1 new)
+    private final List<String> names = new ArrayList<String>();
+    private final List<String> shortNames = new ArrayList<String>();
+    private final TextView[] tabs = new TextView[3];
+    private TextView back, title, subtitle;
+    private FrameLayout content;
+
+    private int step = BOOK;
+    private int book, chapter, armed;
+    private String filter = "";
+    private EditText search;
+    private LinearLayout oldColumn, newColumn;
 
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         p = Palette.of(this);
-        LinearLayout root = new LinearLayout(this);
-        root.setOrientation(LinearLayout.VERTICAL);
-        root.setBackgroundColor(p.backgroundPrimary);
-        if (Build.VERSION.SDK_INT >= 14) root.setFitsSystemWindows(true);
-
+        // The book and chapter being read, so Toko and Andininy go straight to them.
+        book = getIntent().getIntExtra("book", 0);
+        chapter = getIntent().getIntExtra("chapter", 0);
         try {
             Cursor c = Db.bible(this).rawQuery("SELECT id, name, testament, chapters FROM Books ORDER BY id", null);
-            String testament = null;
             try {
                 while (c.moveToNext()) {
-                    if (!c.getString(2).equals(testament)) {
-                        testament = c.getString(2);
-                        ids.add(-1);
-                        chapterCounts.add(0);
-                        // strings.ts: bible.oldTestament / bible.newTestament
-                        labels.add("old".equals(testament) ? "Testamenta taloha" : "Testamenta vaovao");
-                    }
-                    ids.add(c.getInt(0));
-                    chapterCounts.add(c.getInt(3));
-                    labels.add(c.getString(1));
+                    books.add(new int[]{c.getInt(0), c.getInt(3), "old".equals(c.getString(2)) ? 0 : 1});
+                    names.add(c.getString(1));
+                    shortNames.add(BookNames.shortName(c.getInt(0), c.getString(1)));
                 }
             } finally {
                 c.close();
@@ -61,76 +68,369 @@ public class BibleSelectActivity extends Activity {
             return;
         }
 
-        ListView books = new ListView(this);
-        books.setCacheColorHint(p.backgroundPrimary);
-        books.setDivider(null);
-        books.setAdapter(new ArrayAdapter<String>(this, 0, labels) {
-            @Override
-            public View getView(int i, View old, ViewGroup parent) {
-                boolean header = ids.get(i) < 0;
-                TextView t = Ui.text(BibleSelectActivity.this, labels.get(i),
-                        header ? Palette.SMALL : Palette.BODY,
-                        header ? p.textSecondary : p.textPrimary, header);
-                int h = Ui.dp(BibleSelectActivity.this, 16), v = Ui.dp(BibleSelectActivity.this, header ? 10 : 12);
-                t.setPadding(h, v, h, v);
-                if (header) t.setBackgroundColor(p.backgroundSecondary);
-                return t;
-            }
-
-            @Override
-            public boolean isEnabled(int i) {
-                return ids.get(i) >= 0;
-            }
-
-            @Override
-            public boolean areAllItemsEnabled() {
-                return false;
-            }
-        });
-        books.setOnItemClickListener(new AdapterView.OnItemClickListener() {
-            public void onItemClick(AdapterView<?> parent, View v, int i, long id) {
-                showChapters(ids.get(i), labels.get(i), chapterCounts.get(i));
-            }
-        });
-        root.addView(books, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.FILL_PARENT));
-        setContentView(root);
-    }
-
-    private void showChapters(final int book, String name, int chapters) {
-        LinearLayout root = new LinearLayout(this);
-        root.setOrientation(LinearLayout.VERTICAL);
-        root.setBackgroundColor(p.backgroundPrimary);
+        FrameLayout root = new FrameLayout(this);
+        root.setBackgroundColor(p.backgroundSecondary);
         if (Build.VERSION.SDK_INT >= 14) root.setFitsSystemWindows(true);
-        TextView title = Ui.centered(this, name, Palette.H2, p.textPrimary, true);
-        int pad = Ui.dp(this, 14);
-        title.setPadding(pad, pad, pad, pad);
-        root.addView(title);
+        LinearLayout column = new LinearLayout(this);
+        column.setOrientation(LinearLayout.VERTICAL);
+        column.addView(buildTabs(), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 62)));
+        column.addView(buildHeader());
+        content = new FrameLayout(this);
+        column.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
+        root.addView(column);
 
-        List<String> numbers = new ArrayList<String>();
-        for (int i = 1; i <= chapters; i++) numbers.add(String.valueOf(i));
-        GridView grid = new GridView(this);
-        grid.setNumColumns(5);
-        grid.setCacheColorHint(p.backgroundPrimary);
-        int gap = Ui.dp(this, 8);
-        grid.setHorizontalSpacing(gap);
-        grid.setVerticalSpacing(gap);
-        grid.setPadding(gap * 2, gap, gap * 2, gap);
-        grid.setAdapter(new ArrayAdapter<String>(this, 0, numbers) {
-            @Override
-            public View getView(int i, View old, ViewGroup parent) {
-                TextView t = Ui.centered(BibleSelectActivity.this, getItem(i), Palette.BODY, p.textPrimary, true);
-                t.setBackgroundDrawable(Ui.rounded(BibleSelectActivity.this, p.backgroundSecondary, 12, p.divider));
-                t.setHeight(Ui.dp(BibleSelectActivity.this, 48));
-                return t;
-            }
-        });
-        grid.setOnItemClickListener(new AdapterView.OnItemClickListener() {
-            public void onItemClick(AdapterView<?> parent, View v, int i, long id) {
-                setResult(RESULT_OK, new Intent().putExtra("book", book).putExtra("chapter", i + 1));
+        BottomNav nav = new BottomNav(this, p, new BottomNav.Listener() {
+            public void onMode(boolean hymns) {
+                if (!hymns) return;
+                setResult(RESULT_OK, new Intent().putExtra("hymnMode", true));
                 finish();
             }
         });
-        root.addView(grid, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.FILL_PARENT));
+        nav.paint(false);
+        root.addView(nav.view, nav.params());
         setContentView(root);
+        go(BOOK);
+    }
+
+    /** 6.1: three equal tabs on navBackground, the active one lightenColor(accent, 25). */
+    private View buildTabs() {
+        LinearLayout bar = new LinearLayout(this);
+        bar.setBackgroundColor(p.navBackground);
+        bar.setPadding(0, Ui.dp(this, 6), 0, 0);
+        for (int i = 0; i < tabs.length; i++) {
+            final int k = i;
+            tabs[i] = Ui.centered(this, TABS[i], 16, 0xFFFFFFFF, true);
+            tabs[i].setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    // Toko needs a book; Andininy needs a book and a chapter.
+                    if (k == CHAPTER && book == 0) return;
+                    if (k == VERSE && (book == 0 || chapter == 0)) return;
+                    go(k);
+                }
+            });
+            bar.addView(tabs[i], new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1));
+            if (i < tabs.length - 1) {
+                View sep = new View(this);
+                sep.setBackgroundColor(0x47FFFFFF);
+                bar.addView(sep, new LinearLayout.LayoutParams(1, ViewGroup.LayoutParams.FILL_PARENT));
+            }
+        }
+        return bar;
+    }
+
+    /** 6.2: ←, title and subtitle, × in a light circle; divider underneath. */
+    private View buildHeader() {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        LinearLayout row = new LinearLayout(this);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        int pad = Ui.dp(this, 16);
+        row.setPadding(pad, pad, pad, pad);
+
+        back = Ui.centered(this, "←", 52, p.accent, true);
+        back.setIncludeFontPadding(false);
+        back.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                if (step > BOOK) go(step - 1);
+            }
+        });
+        row.addView(back, new LinearLayout.LayoutParams(Ui.dp(this, 56), Ui.dp(this, 56)));
+
+        LinearLayout titles = new LinearLayout(this);
+        titles.setOrientation(LinearLayout.VERTICAL);
+        title = Ui.centered(this, "", 17, p.textPrimary, true);
+        title.setSingleLine(true);
+        subtitle = Ui.centered(this, "", 13, p.textSecondary, true);
+        subtitle.setSingleLine(true);
+        subtitle.setEllipsize(TextUtils.TruncateAt.END);
+        titles.addView(title);
+        LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        sp.topMargin = Ui.dp(this, 2);
+        titles.addView(subtitle, sp);
+        row.addView(titles, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+
+        TextView close = Ui.centered(this, "×", 26, p.textPrimary, false);
+        close.setBackgroundDrawable(Ui.rounded(this, 0x0F000000, 20, 0));
+        close.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                finish();
+            }
+        });
+        row.addView(close, new LinearLayout.LayoutParams(Ui.dp(this, 40), Ui.dp(this, 40)));
+        box.addView(row);
+        box.addView(rule(), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 1)));
+        return box;
+    }
+
+    private View rule() {
+        View v = new View(this);
+        v.setBackgroundColor(p.divider);
+        return v;
+    }
+
+    private void go(int next) {
+        step = next;
+        if (step < VERSE) armed = 0;
+        for (int i = 0; i < tabs.length; i++) {
+            tabs[i].setBackgroundColor(i == step ? Palette.lighten(p.accent, 25) : 0);
+            tabs[i].setTextColor(i == step ? 0xFFFFFFFF : 0xEBFFFFFF);
+        }
+        back.setTextColor(step == BOOK ? Palette.alpha(p.accent, 0.25f) : p.accent);
+        content.removeAllViews();
+        if (step == BOOK) showBooks();
+        else if (step == CHAPTER) showChapters();
+        else showVerses();
+        setTitles();
+    }
+
+    private void setTitles() {
+        String name = book > 0 ? shortNames.get(indexOf(book)) : "";
+        if (step == BOOK) {
+            title.setText("Fisafidianana boky");
+            subtitle.setVisibility(View.GONE);
+            return;
+        }
+        subtitle.setVisibility(View.VISIBLE);
+        if (step == CHAPTER) {
+            title.setText("Fisafidianana toko");
+            subtitle.setText(name);
+        } else if (armed == 0) {
+            title.setText("Fisafidianana andininy");
+            subtitle.setText(name + " " + chapter);
+        } else {
+            title.setText("Fisafidianana andininy farany");
+            subtitle.setText(name + " " + chapter + " (manomboka " + armed + ")");
+        }
+    }
+
+    private int indexOf(int bookId) {
+        for (int i = 0; i < books.size(); i++) if (books.get(i)[0] == bookId) return i;
+        return 0;
+    }
+
+    // ---- 6.3 books ----
+
+    private void showBooks() {
+        LinearLayout page = new LinearLayout(this);
+        page.setOrientation(LinearLayout.VERTICAL);
+
+        LinearLayout searchBox = new LinearLayout(this);
+        int pad = Ui.dp(this, 16);
+        searchBox.setPadding(pad, pad, pad, pad);
+        search = new EditText(this);
+        search.setSingleLine(true);
+        search.setText(filter);
+        search.setHint("Anaran'ny boky karohana...");
+        search.setHintTextColor(p.textSecondary);
+        search.setTextColor(p.textPrimary);
+        search.setTextSize(16);
+        search.setBackgroundDrawable(Ui.rounded(this, tertiary(), 12, 0));
+        int fp = Ui.dp(this, 12);
+        search.setPadding(fp, fp, fp, fp);
+        search.addTextChangedListener(new TextWatcher() {
+            public void beforeTextChanged(CharSequence s, int a, int b, int c) {
+            }
+
+            public void onTextChanged(CharSequence s, int a, int b, int c) {
+            }
+
+            public void afterTextChanged(Editable s) {
+                filter = s.toString();
+                fillBooks();
+            }
+        });
+        searchBox.addView(search, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT));
+        page.addView(searchBox);
+        page.addView(rule(), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 1)));
+
+        // Two columns side by side, each scrolling on its own.
+        LinearLayout columns = new LinearLayout(this);
+        int gap = Ui.dp(this, 12);
+        columns.setPadding(gap, gap, gap, 0);
+        oldColumn = new LinearLayout(this);
+        newColumn = new LinearLayout(this);
+        LinearLayout.LayoutParams left = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1);
+        left.rightMargin = gap / 2;
+        LinearLayout.LayoutParams right = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1);
+        right.leftMargin = gap / 2;
+        columns.addView(scroll(oldColumn), left);
+        columns.addView(scroll(newColumn), right);
+        page.addView(columns, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
+        content.addView(page);
+        fillBooks();
+    }
+
+    private ScrollView scroll(LinearLayout inner) {
+        inner.setOrientation(LinearLayout.VERTICAL);
+        inner.setPadding(0, 0, 0, Ui.dp(this, 80)); // room above the floating pill
+        ScrollView s = new ScrollView(this);
+        s.addView(inner);
+        return s;
+    }
+
+    private void fillBooks() {
+        oldColumn.removeAllViews();
+        newColumn.removeAllViews();
+        oldColumn.addView(columnTitle("Testamenta Taloha"));
+        newColumn.addView(columnTitle("Testamenta Vaovao"));
+        String q = filter.trim().toLowerCase();
+        int shown = 0;
+        for (int i = 0; i < books.size(); i++) {
+            if (q.length() > 0 && names.get(i).toLowerCase().indexOf(q) < 0
+                    && shortNames.get(i).toLowerCase().indexOf(q) < 0) continue;
+            final int id = books.get(i)[0];
+            TextView b = Ui.centered(this, shortNames.get(i), 15, p.textPrimary, true);
+            b.setSingleLine(true);
+            b.setEllipsize(TextUtils.TruncateAt.END);
+            b.setMinHeight(Ui.dp(this, 44));
+            b.setPadding(Ui.dp(this, 10), Ui.dp(this, 12), Ui.dp(this, 10), Ui.dp(this, 12));
+            b.setBackgroundDrawable(Ui.rounded(this, tertiary(), 12, 0));
+            b.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    if (book != id) chapter = 0;
+                    book = id;
+                    go(CHAPTER);
+                }
+            });
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            lp.bottomMargin = Ui.dp(this, 8);
+            (books.get(i)[2] == 0 ? oldColumn : newColumn).addView(b, lp);
+            shown++;
+        }
+        if (shown == 0) {
+            TextView none = Ui.centered(this, "Tsy misy valiny.", 15, p.textSecondary, false);
+            none.setPadding(0, Ui.dp(this, 18), 0, Ui.dp(this, 18));
+            oldColumn.addView(none);
+        }
+    }
+
+    private TextView columnTitle(String label) {
+        TextView t = Ui.centered(this, label.toUpperCase(), 15, p.textSecondary, true);
+        t.setPadding(0, Ui.dp(this, 4), 0, Ui.dp(this, 10));
+        return t;
+    }
+
+    /** backgroundTertiary: light #FBF3E6, dark #2C2C2E. */
+    private int tertiary() {
+        return p.dark ? 0xFF2C2C2E : 0xFFFBF3E6;
+    }
+
+    // ---- 6.4 chapters, 6.5 verses ----
+
+    private void showChapters() {
+        int count = books.get(indexOf(book))[1];
+        LinearLayout grid = grid(count, 6, 16, 14, 50);
+        grid.setPadding(Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 80));
+        ScrollView s = new ScrollView(this);
+        s.addView(grid);
+        content.addView(s);
+    }
+
+    private void showVerses() {
+        int count = 0;
+        try {
+            Cursor c = Db.bible(this).rawQuery("SELECT MAX(verse_number) FROM Verses WHERE book_id = ? AND chapter = ?",
+                    new String[]{String.valueOf(book), String.valueOf(chapter)});
+            try {
+                if (c.moveToFirst()) count = c.getInt(0);
+            } finally {
+                c.close();
+            }
+        } catch (IOException e) {
+            finish();
+            return;
+        }
+        LinearLayout page = new LinearLayout(this);
+        page.setOrientation(LinearLayout.VERTICAL);
+        page.setPadding(Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 80));
+
+        LinearLayout head = new LinearLayout(this);
+        head.setOrientation(LinearLayout.VERTICAL);
+        head.setPadding(Ui.dp(this, 6), 0, Ui.dp(this, 6), Ui.dp(this, 12));
+        if (armed == 0 && count > 0) {
+            TextView whole = Ui.centered(this, "Toko manontolo (1–" + count + ")", 16, 0xFFFFFFFF, true);
+            whole.setBackgroundDrawable(Ui.rounded(this, p.accent, 14, 0));
+            whole.setPadding(0, Ui.dp(this, 14), 0, Ui.dp(this, 14));
+            whole.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    done(0, 0);
+                }
+            });
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            lp.bottomMargin = Ui.dp(this, 8);
+            head.addView(whole, lp);
+        }
+        TextView hint = Ui.centered(this, armed == 0 ? "Tsindrio ny andininy voalohany."
+                : "Tsindrio ny andininy farany (na ny voalohany indray raha andininy tokana).", 14, p.textSecondary, false);
+        Ui.lineHeight(hint, 20);
+        head.addView(hint);
+        page.addView(head);
+        if (count == 0) {
+            TextView none = Ui.centered(this, "Tsy misy andininy.", 15, p.textSecondary, false);
+            none.setPadding(0, Ui.dp(this, 18), 0, Ui.dp(this, 18));
+            page.addView(none);
+        } else {
+            page.addView(grid(count, 7, 14, 12, 45));
+        }
+        ScrollView s = new ScrollView(this);
+        s.addView(page);
+        content.addView(s);
+    }
+
+    /**
+     * Numbered cells, cols per row, flex 1 with margin 6 (so the last, shorter
+     * row stretches to fill), radius 14, on backgroundTertiary.
+     */
+    private LinearLayout grid(int count, int cols, float textSp, int padV, int minH) {
+        LinearLayout grid = new LinearLayout(this);
+        grid.setOrientation(LinearLayout.VERTICAL);
+        int m = Ui.dp(this, 6);
+        LinearLayout row = null;
+        for (int n = 1; n <= count; n++) {
+            if ((n - 1) % cols == 0) {
+                row = new LinearLayout(this);
+                LinearLayout.LayoutParams rp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                        ViewGroup.LayoutParams.WRAP_CONTENT);
+                grid.addView(row, rp);
+            }
+            final int number = n;
+            boolean on = step == VERSE && n == armed;
+            TextView t = Ui.centered(this, String.valueOf(n), textSp, on ? 0xFFFFFFFF : p.textPrimary, true);
+            t.setBackgroundDrawable(Ui.rounded(this, on ? p.accent : tertiary(), 14, 0));
+            t.setPadding(0, Ui.dp(this, padV), 0, Ui.dp(this, padV));
+            t.setMinHeight(Ui.dp(this, minH));
+            t.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    tap(number);
+                }
+            });
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+            lp.setMargins(m, m, m, m);
+            row.addView(t, lp);
+        }
+        return grid;
+    }
+
+    private void tap(int n) {
+        if (step == CHAPTER) {
+            chapter = n;
+            go(VERSE);
+        } else if (armed == 0) {
+            armed = n;
+            go(VERSE);
+        } else {
+            done(Math.min(armed, n), Math.max(armed, n));
+        }
+    }
+
+    /** from..to = 0: the whole chapter; from == to: one verse; otherwise a range. */
+    private void done(int from, int to) {
+        setResult(RESULT_OK, new Intent().putExtra("book", book).putExtra("chapter", chapter)
+                .putExtra("verseFrom", from).putExtra("verseTo", to));
+        finish();
     }
 }

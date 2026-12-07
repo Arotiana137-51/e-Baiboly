@@ -64,8 +64,8 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 
 Valeurs : `docs/legacy-ui-spec.md` (tirée du code de `main`, commit 304ffd4).
 
-- Fait : titres de la barre du haut (1.4), barre du haut et barre du bas flottante (1, 2), lecteur Bible : en-tête de chapitre, versets, numéros remontés, titres de section (3.3–3.5), lecteur cantiques : en-tête, cartes de strophe, refrain après chaque strophe (4.2–4.4), pavé des cantiques et ses règles (7), couleur principale (8.2, sans écran de choix : lot 15), menu : bouton rond `?`, pastille A+ / % / A−, carte (5).
-- À faire : sélecteur Bible avec `SelectionTopBar` et étape des versets (6) ; icônes dessinées du menu, interrupteur soleil / lune et Jesosy / Jesoa (5.3–5.5) ; voile sombre anti-lumière bleue (8.1) ; glissement horizontal Baiboly / Fihirana (2.3) ; animations (pastille, menu).
+- Fait : titres de la barre du haut (1.4), barre du haut et barre du bas flottante (1, 2), lecteur Bible : en-tête de chapitre, versets, numéros remontés, titres de section (3.3–3.5), lecteur cantiques : en-tête, cartes de strophe, refrain après chaque strophe (4.2–4.4), pavé des cantiques et ses règles (7), couleur principale (8.2, sans écran de choix : lot 15), menu : bouton rond `?`, pastille A+ / % / A−, carte (5), sélecteur Bible : onglets Boky / Toko / Andininy, en-tête ← / ×, deux colonnes de livres avec filtre, grille des chapitres, étape des versets, verset seul surligné ou plage avec bandeau `Asehoy ny toko manontolo` (6, 3.3, 3.6, 3.7).
+- À faire : recherche dans le texte du sélecteur Bible (6.3, avec la recherche du lot 7) ; icônes dessinées du menu, interrupteur soleil / lune et Jesosy / Jesoa (5.3–5.5) ; voile sombre anti-lumière bleue (8.1) ; glissement horizontal Baiboly / Fihirana (2.3) ; animations (pastille, menu).
 - Écarts voulus : la pastille A+ / A− est en haut du menu au lieu d'être dans la barre du haut ; pas de texte justifié avant Android 8 (l'API n'existe pas).
 - Gestes des lecteurs (double-tap = feuille d'actions, appui long = surlignage) : arrivent avec le lot 8, avec les écrans qu'ils ouvrent.
 
