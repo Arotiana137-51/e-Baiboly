@@ -2,7 +2,6 @@ import React, {useMemo} from 'react';
 import {StyleSheet, Text} from 'react-native';
 import {useIsFocused} from '@react-navigation/native';
 import {t} from '../i18n/strings';
-import {isDirectBuild} from '../utils/distribution';
 import {useTheme} from '../contexts/ThemeContext';
 import {SheetButton, SheetModal} from './SheetModal';
 
@@ -37,7 +36,7 @@ export const UpdatePromptModal = ({visible, onUpdate, onLater}: Props) => {
           <SheetButton label={t('update.go')} variant="filled" onPress={onUpdate} />
         </>
       }>
-      <Text style={styles.body}>{t(isDirectBuild() ? 'update.bodySite' : 'update.body')}</Text>
+      <Text style={styles.body}>{t('update.body')}</Text>
     </SheetModal>
   );
 };

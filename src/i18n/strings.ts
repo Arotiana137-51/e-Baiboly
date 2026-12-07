@@ -132,7 +132,6 @@ type TranslationKey =
   | 'dictionary.seeAlso'
   | 'update.title'
   | 'update.body'
-  | 'update.bodySite'
   | 'update.later'
   | 'update.go';
 
@@ -295,11 +294,10 @@ const translations: Translations = {
     'dictionary.recent': 'Vao nojerena',
     // The book's own "see also" wording.
     'dictionary.seeAlso': 'Jereo koa',
-    // Android only: the Play update prompt.
+    // Android only: the update prompt. One wording for the Play copy and the
+    // site copy alike (same UI everywhere); "Havaozina" opens Play or the site.
     'update.title': 'Misy version vaovao',
-    'update.body': "Misy fanavaozana ny e-Baiboly ao amin'ny Play Store.",
-    // Copies installed from the official site, not from Play.
-    'update.bodySite': "Misy fanavaozana ny e-Baiboly ao amin'ny tranonkala.",
+    'update.body': 'Misy fanavaozana ny e-Baiboly.',
     'update.later': 'Avy eo',
     'update.go': 'Havaozina',
   },
