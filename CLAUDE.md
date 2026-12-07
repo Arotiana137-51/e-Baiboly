@@ -86,3 +86,15 @@ errors, typos, dropped words. They do not retranslate it.
   (Malakia 3:22 = Malachi 4:4).
 - Edit `scripts/source-data/bible/Yaml_Zo_Source/*.yaml` (single-quoted
   strings, apostrophes doubled), then follow the build and patch flow above.
+
+## Distribution outside Google Play
+Old phones can't reach Play, so the app is also offered as APKs on the
+official site (GitHub Pages `docs/` + GitHub Releases). Plan, in lots:
+Android 7.0+ gets the same RN app as site APKs; Android 1.6–6.0 gets a
+native Java "Ancien" app with the same features and look, released only at
+full parity.
+- `-Pdistribution=play|direct` in android/app/build.gradle (default play).
+  `direct` = one APK per processor + universal, same applicationId and
+  versionCode, signed with the upload key (Google holds the Play key).
+- `yarn build:direct` builds them into dist/site/ with SHA256SUMS.txt.
+- Never upload a direct build to Play; Gradle refuses to bundle it.

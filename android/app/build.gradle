@@ -72,6 +72,34 @@ def enableProguardInReleaseBuilds = true
  */
 def jscFlavor = 'io.github.react-native-community:jsc-android:2026004.+'
 
+/**
+ * Distribution channel, chosen with -Pdistribution=<play|direct> (default play).
+ *
+ * - play:   the Google Play build, unchanged (AAB, Play splits it per device).
+ * - direct: the APKs offered on the official site (GitHub Releases) for phones
+ *           where Play is missing or no longer opens: one APK per processor
+ *           plus a universal one. Same applicationId and versionCode as Play,
+ *           signed with the upload key (Google holds the Play key), so a Play
+ *           copy and a site copy cannot update each other.
+ *
+ * A property rather than product flavors on purpose: flavors would rename
+ * every variant (debug -> playDebug), which breaks `yarn android`,
+ * `./gradlew bundleRelease` and the React Native plugin's debuggable-variant
+ * list. Build the site APKs with `yarn build:direct`.
+ */
+def distribution = (project.findProperty("distribution") ?: "play").toString()
+if (!(distribution in ["play", "direct"])) {
+    throw new GradleException("Unknown -Pdistribution=${distribution}: use play or direct.")
+}
+def isDirect = distribution == "direct"
+// Every ABI the app ships for; must match reactNativeArchitectures in
+// android/gradle.properties (see the ndk block below for why).
+def shippedAbis = ["armeabi-v7a", "arm64-v8a", "x86", "x86_64"]
+if (isDirect && gradle.startParameter.taskNames.any { it.toLowerCase().contains("bundle") }) {
+    // A direct build is never meant for Play: stop it reaching an AAB upload.
+    throw new GradleException("-Pdistribution=direct builds APKs for the site; build the Play AAB without it.")
+}
+
 def keystorePropertiesFile = rootProject.file("keystore.properties")
 def keystoreProperties = new Properties()
 if (keystorePropertiesFile.exists()) {
@@ -125,21 +153,35 @@ android {
         // architecture (e.g. react-native-gesture-handler). x86 / x86_64 are included
         // for Chromebooks, Intel tablets and Android Automotive; AAB per-ABI splits
         // mean ARM users never download these extra libs.
-        ndk {
-            abiFilters "armeabi-v7a", "arm64-v8a", "x86", "x86_64"
+        // AGP refuses ndk.abiFilters together with ABI splits, so the direct
+        // build lists the same ABIs in splits.abi below instead.
+        if (!isDirect) {
+            ndk {
+                abiFilters(*shippedAbis)
+            }
         }
 
         // NDK r28+ automatically aligns to 16KB page size
+
+        // Read by the JS side (later) to swap Play-only calls (update check,
+        // review prompt, store links) for the site's equivalents.
+        buildConfigField "String", "DISTRIBUTION", "\"${distribution}\""
     }
-    // Disabled for AAB builds (Play Store). AAB format handles ABI splits automatically.
-    // splits {
-    //     abi {
-    //         enable true
-    //         reset()
-    //         include "armeabi-v7a", "arm64-v8a"
-    //         universalApk false
-    //     }
-    // }
+    buildFeatures {
+        buildConfig true
+    }
+    // Direct (site) build only: one small APK per processor, so an old 32-bit
+    // phone downloads only what it runs, plus a universal APK for people who
+    // don't know their processor or share the file to another phone. The Play
+    // AAB ignores this block; Play does the split itself.
+    splits {
+        abi {
+            enable isDirect
+            reset()
+            include(*shippedAbis)
+            universalApk true
+        }
+    }
     signingConfigs {
         debug {
             storeFile file('debug.keystore')

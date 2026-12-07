@@ -18,6 +18,7 @@
     "check:db": "node scripts/checkDevDb.js",
     "bump:db-version": "node scripts/bumpDbVersion.js",
     "build:patch": "node scripts/buildPatch.js",
+    "build:direct": "node scripts/buildDirectApks.js",
     "generate:theme-colors": "node scripts/generateAndroidThemeColors.js"
   },
   "dependencies": {

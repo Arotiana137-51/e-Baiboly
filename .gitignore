@@ -89,3 +89,6 @@ ebaiboly_claude_code_instructions.md
 
 # App Store Connect API key - never commit
 *.p8
+
+# Site APKs from yarn build:direct
+dist/
