@@ -3,6 +3,7 @@ import {Linking, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {useFocusEffect, useNavigation} from '@react-navigation/native';
 import {maybeRequestReview} from '../utils/appReview';
+import {isDirectBuild} from '../utils/distribution';
 import type {NativeStackNavigationProp} from '@react-navigation/native-stack';
 import {t} from '../i18n/strings';
 import {useTheme, useLowEndMode} from '../contexts/ThemeContext';
@@ -146,7 +147,9 @@ const AboutScreen = () => {
     }
   };
 
-  const canRate = Platform.OS === 'android' || iosAppStoreId.trim().length > 0;
+  // A site copy (no Play) has no store listing to rate it on.
+  const canRate =
+    (Platform.OS === 'android' && !isDirectBuild()) || iosAppStoreId.trim().length > 0;
 
   return (
     <SafeAreaView style={[styles.container, {backgroundColor: theme.colors.backgroundPrimary}]}>

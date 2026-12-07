@@ -132,6 +132,7 @@ type TranslationKey =
   | 'dictionary.seeAlso'
   | 'update.title'
   | 'update.body'
+  | 'update.bodySite'
   | 'update.later'
   | 'update.go';
 
@@ -297,6 +298,8 @@ const translations: Translations = {
     // Android only: the Play update prompt.
     'update.title': 'Misy version vaovao',
     'update.body': "Misy fanavaozana ny e-Baiboly ao amin'ny Play Store.",
+    // Copies installed from the official site, not from Play.
+    'update.bodySite': "Misy fanavaozana ny e-Baiboly ao amin'ny tranonkala.",
     'update.later': 'Avy eo',
     'update.go': 'Havaozina',
   },

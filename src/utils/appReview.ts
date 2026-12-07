@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import NetInfo from '@react-native-community/netinfo';
 import InAppReview from 'react-native-in-app-review';
 import packageJson from '../../package.json';
+import {isDirectBuild} from './distribution';
 
 // Native in-app rating prompt: Play In-App Review on Android,
 // SKStoreReviewController on iOS. Both stores decide for themselves whether the
@@ -59,6 +60,9 @@ const usedForAtLeast = async (days: number): Promise<boolean> => {
 // (a deliberate visit) asks without it.
 export const maybeRequestReview = async (minDays = 0): Promise<void> => {
   if (inFlight) return;
+  // A site copy has no store to rate it in: Play's review flow is a no-op
+  // there, so don't even stamp the asked flags.
+  if (isDirectBuild()) return;
   inFlight = true;
   try {
     if (minDays > 0 && !(await usedForAtLeast(minDays))) {

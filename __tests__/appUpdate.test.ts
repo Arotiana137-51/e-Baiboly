@@ -1,5 +1,7 @@
 import {NativeModules, Platform} from 'react-native';
-import {ASK_AGAIN_DAYS, shouldOffer, updateToOffer} from '../src/utils/appUpdate';
+import {Linking} from 'react-native';
+import {ASK_AGAIN_DAYS, openStorePage, shouldOffer, siteVersionCode, updateToOffer} from '../src/utils/appUpdate';
+import {SITE_DOWNLOAD_URL, SITE_LATEST_URL} from '../src/utils/distribution';
 
 jest.mock('../src/utils/appReview', () => ({isOnline: () => Promise.resolve(true)}));
 
@@ -31,5 +33,45 @@ describe('update prompt', () => {
     NativeModules.AppUpdate = {availableVersion};
     expect(await Promise.all([updateToOffer(), updateToOffer()])).toEqual([31, 31]);
     expect(availableVersion).toHaveBeenCalledTimes(1);
+  });
+
+  describe('copy installed from the official site', () => {
+    afterEach(() => {
+      jest.restoreAllMocks();
+      delete NativeModules.AppUpdate;
+    });
+
+    it('reads a newer versionCode from latest.json', () => {
+      expect(siteVersionCode({versionCode: 33, versionName: '1.4.6'}, 32)).toBe(33);
+    });
+
+    it('offers nothing for the same or an older version, or a broken file', () => {
+      expect(siteVersionCode({versionCode: 32}, 32)).toBeNull();
+      expect(siteVersionCode({versionCode: 31}, 32)).toBeNull();
+      expect(siteVersionCode({versionCode: '33'}, 32)).toBeNull();
+      expect(siteVersionCode(null, 32)).toBeNull();
+      expect(siteVersionCode('<html>', 32)).toBeNull();
+      expect(siteVersionCode({versionCode: 33}, null)).toBeNull();
+    });
+
+    it('asks the site, never Play', async () => {
+      jest.replaceProperty(Platform, 'OS', 'android');
+      const availableVersion = jest.fn(() => Promise.resolve(40));
+      NativeModules.AppUpdate = {distribution: 'direct', versionCode: 32, availableVersion};
+      const fetchMock = jest
+        .spyOn(global, 'fetch')
+        .mockResolvedValue({ok: true, json: () => Promise.resolve({versionCode: 33})} as Response);
+      expect(await updateToOffer()).toBe(33);
+      expect(fetchMock.mock.calls[0][0]).toBe(SITE_LATEST_URL);
+      expect(availableVersion).not.toHaveBeenCalled();
+    });
+
+    it('sends "update" to the download page, not the Play listing', async () => {
+      jest.replaceProperty(Platform, 'OS', 'android');
+      NativeModules.AppUpdate = {distribution: 'direct', versionCode: 32};
+      const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+      await openStorePage();
+      expect(openURL).toHaveBeenCalledWith(SITE_DOWNLOAD_URL);
+    });
   });
 });
