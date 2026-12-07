@@ -139,6 +139,14 @@ public class SearchParityTest {
                     }
                 }
                 actual = b.toString();
+            } else if ("highlight".equals(c[0])) {
+                // searchHighlight.ts: c[2] is the text, the results are start,end ranges.
+                StringBuilder b = new StringBuilder();
+                for (int[] r : Search.highlightRanges(c[2], Search.normalizeContent(query), whole)) {
+                    if (b.length() > 0) b.append(';');
+                    b.append(r[0]).append(',').append(r[1]);
+                }
+                actual = b.toString();
             } else {
                 StringBuilder b = new StringBuilder();
                 for (Search.BibleVerse v : Search.versesOfBook(jdbc(bible), Integer.parseInt(c[2]), query, whole)) {
@@ -149,7 +157,9 @@ public class SearchParityTest {
             }
             checked++;
             if (!expected.equals(actual)) {
-                failures.add(c[0] + (whole ? " (whole)" : "") + " \"" + query + "\"\n  RN:   " + cut(expected)
+                failures.add(c[0] + (whole ? " (whole)" : "") + " \"" + query + "\""
+                        + ("highlight".equals(c[0]) ? " in \"" + cut(c[2]) + "\"" : "")
+                        + "\n  RN:   " + cut(expected)
                         + "\n  Java: " + cut(actual) + "\n  first difference at result " + firstDiff(expected, actual));
             }
         }

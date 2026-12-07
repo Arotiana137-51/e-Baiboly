@@ -14,6 +14,7 @@ import android.view.ViewGroup;
 import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
@@ -44,6 +45,8 @@ public class BibleSelectActivity extends Activity {
     private String filter = "";
     private EditText search;
     private LinearLayout oldColumn, newColumn;
+    private FrameLayout contentResults;
+    private final Background background = new Background();
 
     @Override
     protected void onCreate(Bundle state) {
@@ -173,6 +176,7 @@ public class BibleSelectActivity extends Activity {
     private void go(int next) {
         step = next;
         if (step < VERSE) armed = 0;
+        if (step != BOOK) background.cancel();
         for (int i = 0; i < tabs.length; i++) {
             tabs[i].setBackgroundColor(i == step ? Palette.lighten(p.accent, 25) : 0);
             tabs[i].setTextColor(i == step ? 0xFFFFFFFF : 0xEBFFFFFF);
@@ -239,12 +243,15 @@ public class BibleSelectActivity extends Activity {
             public void afterTextChanged(Editable s) {
                 filter = s.toString();
                 fillBooks();
+                contentSearch();
             }
         });
         searchBox.addView(search, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT));
         page.addView(searchBox);
         page.addView(rule(), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 1)));
+        contentResults = new FrameLayout(this);
+        page.addView(contentResults);
 
         // Two columns side by side, each scrolling on its own.
         LinearLayout columns = new LinearLayout(this);
@@ -261,6 +268,101 @@ public class BibleSelectActivity extends Activity {
         page.addView(columns, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         content.addView(page);
         fillBooks();
+        contentSearch();
+    }
+
+    /**
+     * 6.3: 300 ms after typing, the verses that match the words, as in the
+     * global search; one opens the verse step with that verse armed.
+     */
+    private void contentSearch() {
+        contentResults.removeAllViews();
+        if (filter.trim().length() == 0) {
+            background.cancel();
+            return;
+        }
+        final String q = filter;
+        background.later(new Background.Task() {
+            public void loading() {
+                ProgressBar spin = new ProgressBar(BibleSelectActivity.this);
+                if (Build.VERSION.SDK_INT >= 21) {
+                    spin.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(p.accent));
+                }
+                FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(Ui.dp(BibleSelectActivity.this, 36),
+                        Ui.dp(BibleSelectActivity.this, 36), Gravity.CENTER);
+                lp.topMargin = lp.bottomMargin = Ui.dp(BibleSelectActivity.this, 16);
+                contentResults.removeAllViews();
+                contentResults.addView(spin, lp);
+            }
+
+            public Object work() throws Exception {
+                return Search.bible(Background.sql(Db.bible(BibleSelectActivity.this)), q, false);
+            }
+
+            @SuppressWarnings("unchecked")
+            public void show(Object result) {
+                contentResults.removeAllViews();
+                if (result == null || ((List<Search.BibleBook>) result).isEmpty()) return;
+                LinearLayout rows = new LinearLayout(BibleSelectActivity.this);
+                rows.setOrientation(LinearLayout.VERTICAL);
+                for (Search.BibleBook b : (List<Search.BibleBook>) result) rows.addView(contentRow(b));
+                ScrollView scroll = new ScrollView(BibleSelectActivity.this) {
+                    @Override
+                    protected void onMeasure(int w, int h) {
+                        // maxHeight 240 (View.setMaxHeight doesn't exist before Android 7.0).
+                        super.onMeasure(w, MeasureSpec.makeMeasureSpec(Ui.dp(getContext(), 240), MeasureSpec.AT_MOST));
+                    }
+                };
+                scroll.addView(rows);
+                LinearLayout wrap = new LinearLayout(BibleSelectActivity.this);
+                wrap.setOrientation(LinearLayout.VERTICAL);
+                wrap.addView(scroll);
+                wrap.addView(rule(), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                        Ui.dp(BibleSelectActivity.this, 1)));
+                contentResults.addView(wrap);
+            }
+        }, 300);
+    }
+
+    private View contentRow(final Search.BibleBook b) {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.VERTICAL);
+        row.setPadding(Ui.dp(this, 16), Ui.dp(this, 10), Ui.dp(this, 16), Ui.dp(this, 10));
+        TextView ref = Ui.text(this, BookNames.shortName(b.bookId, b.bookName) + " " + b.chapter + ":" + b.verse,
+                14, p.accent, true);
+        ref.setPadding(0, 0, 0, Ui.dp(this, 2));
+        row.addView(ref);
+        if (b.text != null && b.text.length() > 0) {
+            TextView t = Ui.text(this, b.text, 13, p.textSecondary, false);
+            Ui.lineHeight(t, 18);
+            t.setMaxLines(2);
+            t.setEllipsize(TextUtils.TruncateAt.END);
+            row.addView(t);
+        }
+        row.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                if (b.chapter <= 0 || b.verse <= 0) return;
+                background.cancel();
+                book = b.bookId;
+                chapter = b.chapter;
+                armed = b.verse;
+                go(VERSE);
+            }
+        });
+        // A hairline under each row.
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.addView(row);
+        View line = new View(this);
+        line.setBackgroundColor(p.divider);
+        box.addView(line, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 1));
+        return box;
+    }
+
+    @Override
+    protected void onDestroy() {
+        background.cancel();
+        super.onDestroy();
     }
 
     private ScrollView scroll(LinearLayout inner) {

@@ -26,6 +26,9 @@
             </intent-filter>
         </activity>
         <activity android:name=".BibleSelectActivity" android:exported="false" />
+        <activity android:name=".GlobalSearchActivity" android:exported="false"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+        <activity android:name=".VerseListActivity" android:exported="false" />
         <activity android:name=".HymnSelectActivity" android:exported="false"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
     </application>

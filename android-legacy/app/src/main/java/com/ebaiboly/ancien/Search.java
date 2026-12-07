@@ -117,10 +117,57 @@ final class Search {
     private static final String BASE =
             "aaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijklllnnnooorrrssssttuuuuuuwyzzzouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooyabbbcdddddeeeeefghhhhhiikkkllllmmmnnnnoooopprrrrsssssttttuuuuuvvwwwwwxxyzzzhtwyaaaaaaaaaaaaeeeeeeeeiioooooooooooouuuuuuuyyyy";
 
-    private static char baseLetter(char c) {
+    static char baseLetter(char c) {
         if (c < 0xC0) return c;
         int i = ACCENTED.indexOf(c);
         return i < 0 ? c : BASE.charAt(i);
+    }
+
+    // ---- Highlight (searchHighlight.ts) ----
+
+    /**
+     * findHighlightRanges: where the words of the query fall in text, as
+     * {start, end} pairs, each widened to its whole word, merged when they
+     * touch. With wholeWord, only words the query covers exactly.
+     * normalizedQuery is normalizeForHighlight(query), i.e. normalizeContent.
+     */
+    static List<int[]> highlightRanges(String text, String normalizedQuery, boolean wholeWord) {
+        List<int[]> raw = new ArrayList<int[]>();
+        if (text == null || text.length() == 0 || normalizedQuery == null) return raw;
+        // One folded char per char of text: a-z / 0-9 or a space.
+        char[] folded = new char[text.length()];
+        for (int i = 0; i < folded.length; i++) {
+            char c = baseLetter(Character.toLowerCase(text.charAt(i)));
+            folded[i] = (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') ? c : ' ';
+        }
+        String flat = new String(folded);
+        for (String token : normalizedQuery.split(" ")) {
+            if (token.length() == 0) continue;
+            int from = 0;
+            while (from <= flat.length()) {
+                int idx = flat.indexOf(token, from);
+                if (idx < 0) break;
+                int start = idx, end = idx + token.length();
+                while (start > 0 && folded[start - 1] != ' ') start--;
+                while (end < folded.length && folded[end] != ' ') end++;
+                if (end > start && (!wholeWord || (start == idx && end == idx + token.length()))) {
+                    raw.add(new int[]{start, end});
+                }
+                from = idx + token.length();
+            }
+        }
+        Collections.sort(raw, new Comparator<int[]>() {
+            public int compare(int[] a, int[] b) {
+                return a[0] - b[0];
+            }
+        });
+        List<int[]> merged = new ArrayList<int[]>();
+        for (int[] r : raw) {
+            int[] last = merged.isEmpty() ? null : merged.get(merged.size() - 1);
+            if (last != null && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]);
+            else merged.add(new int[]{r[0], r[1]});
+        }
+        return merged;
     }
 
     // ---- Query expressions (makeFtsPrefixQuery and friends) ----

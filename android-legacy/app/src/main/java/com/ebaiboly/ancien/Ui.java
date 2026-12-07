@@ -96,5 +96,75 @@ final class Ui {
         }
     }
 
+    /**
+     * The RN stack header (RootNavigator headerOptions): 56 dp on navBackground,
+     * back arrow, title 18 bold white, an optional view on the right. Back finishes.
+     */
+    static android.view.View stackHeader(final android.app.Activity a, Palette p, String title,
+                                         android.view.View right) {
+        android.widget.LinearLayout bar = new android.widget.LinearLayout(a);
+        bar.setBackgroundColor(p.navBackground);
+        bar.setGravity(Gravity.CENTER_VERTICAL);
+        android.view.View back = new Icons.Back(a, 0xFFFFFFFF);
+        back.setContentDescription("Hiverina");
+        back.setOnClickListener(new android.view.View.OnClickListener() {
+            public void onClick(android.view.View v) {
+                a.finish();
+            }
+        });
+        bar.addView(back, new android.widget.LinearLayout.LayoutParams(dp(a, 56), dp(a, 56)));
+        TextView t = text(a, title, 18, 0xFFFFFFFF, true);
+        t.setSingleLine(true);
+        t.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        t.setPadding(dp(a, 16), 0, dp(a, 8), 0);
+        bar.addView(t, new android.widget.LinearLayout.LayoutParams(0,
+                android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        if (right != null) {
+            android.widget.LinearLayout.LayoutParams lp = new android.widget.LinearLayout.LayoutParams(
+                    android.view.ViewGroup.LayoutParams.WRAP_CONTENT, android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
+            lp.rightMargin = dp(a, 12);
+            bar.addView(right, lp);
+        }
+        if (android.os.Build.VERSION.SDK_INT >= 21) {
+            a.getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
+            a.getWindow().setStatusBarColor(p.navBackground);
+        }
+        return bar;
+    }
+
+    /** A rounded fill that turns to pressedFill while touched, like the RN Pressable styles. */
+    static android.graphics.drawable.Drawable pressable(Context c, int fill, int pressedFill, float radiusDp) {
+        android.graphics.drawable.StateListDrawable d = new android.graphics.drawable.StateListDrawable();
+        d.addState(new int[]{android.R.attr.state_pressed}, rounded(c, pressedFill, radiusDp, 0));
+        d.addState(new int[0], rounded(c, fill, radiusDp, 0));
+        return d;
+    }
+
+    /**
+     * The RN highlight(): the words of the query in color and bold
+     * (Search.highlightRanges, i.e. searchHighlight.ts).
+     */
+    static CharSequence highlight(String text, String query, boolean wholeWord, int color) {
+        if (text == null) return "";
+        android.text.SpannableString s = new android.text.SpannableString(text);
+        String q = Search.normalizeContent(query);
+        if (q.length() == 0) return s;
+        for (int[] r : Search.highlightRanges(text, q, wholeWord)) {
+            s.setSpan(new android.text.style.ForegroundColorSpan(color), r[0], r[1], 0);
+            s.setSpan(new android.text.style.StyleSpan(Typeface.BOLD), r[0], r[1], 0);
+        }
+        return s;
+    }
+
+    /** A view in a box with padding, standing in for margins inside a ListView row. */
+    static android.view.View inset(android.view.View v, int l, int t, int r, int b) {
+        android.widget.FrameLayout box = new android.widget.FrameLayout(v.getContext());
+        Context c = v.getContext();
+        box.setPadding(dp(c, l), dp(c, t), dp(c, r), dp(c, b));
+        box.addView(v, new android.widget.FrameLayout.LayoutParams(
+                android.view.ViewGroup.LayoutParams.FILL_PARENT, android.view.ViewGroup.LayoutParams.WRAP_CONTENT));
+        return box;
+    }
+
     private Ui() {}
 }

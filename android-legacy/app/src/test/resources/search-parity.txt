@@ -83,3 +83,82 @@ book	0	1	aminny	1,6;1,9;1,11;1,12;1,14;1,15;1,17;1,20;1,21;1,22;1,25;1,26;1,28;1
 book	1	1	aminny	
 book	0	46	tia	2,9;4,21;7,7;7,32;7,39;8,3;10,1;10,20;11,3;11,16;12,1;14,5;14,35;16,22
 book	1	46	tia	2,9;8,3;11,16;16,22
+highlight	0	ary amin'ny toe-panahinareo araka an'Andriamanitra dia fitiavana ny rahalahy, ary amin'ny fitiavanareo ny rahalahy dia fitiavana ny olona rehetra.	fitiavana	55,64;90,102;119,128
+highlight	0	Tsy manan-tahotra ny fitiavana; fa ny fitiavana tanteraka mandroaka ny tahotra; fa mampahory ny tahotra. Fa izay matahotra dia tsy mbola tanteraka amin'ny fitiavana.	fitiavana	21,30;38,47;155,164
+highlight	0	Fa mpiara-miasa amin'Andriamanitra izahay; ary sahan'Andriamanitra sy trano arafitr'Andriamanitra ianareo.	Andriamanitra	21,34;53,66;84,97
+highlight	0	Mpitsara marina Andriamanitra, eny Andriamanitra Izay tezitra isan'andro.	Andriamanitra	16,29;35,48
+highlight	0	Ary Pilato nanoratra anarana, ka napetany teo amin'ny hazo fijaliana. Ary izao no voasoratra: JESOSY AVY ANY NAZARETA, MPANJAKAN'NY JIOSY.	Jesosy	94,100
+highlight	0	Paoly, Apostolin'i Kristy Jesoa araka ny didin'Andriamanitra, Mpamonjy antsika, sy Kristy Jesoa fanantenantsika,	Jesosy	
+highlight	0	Ary Pilato nanoratra anarana, ka napetany teo amin'ny hazo fijaliana. Ary izao no voasoratra: JESOSY AVY ANY NAZARETA, MPANJAKAN'NY JIOSY.	Jesoa	
+highlight	0	Paoly, Apostolin'i Kristy Jesoa araka ny didin'Andriamanitra, Mpamonjy antsika, sy Kristy Jesoa fanantenantsika,	Jesoa	26,31;90,95
+highlight	0	Ary Pilato nanoratra anarana, ka napetany teo amin'ny hazo fijaliana. Ary izao no voasoratra: JESOSY AVY ANY NAZARETA, MPANJAKAN'NY JIOSY.	jeso	94,100
+highlight	0	Paoly, Apostolin'i Kristy Jesoa araka ny didin'Andriamanitra, Mpamonjy antsika, sy Kristy Jesoa fanantenantsika,	jeso	26,31;90,95
+highlight	0	Paoly, Apostolin'i Kristy Jesoa araka ny didin'Andriamanitra, Mpamonjy antsika, sy Kristy Jesoa fanantenantsika,	Jesosy Kristy	19,25;83,89
+highlight	0	Simona Petera, mpanompo sy Apostolin'i Jesoa Kristy, mamangy izay efa nahazo finoana soa tahaka ny anay amin'ny fahamarinan'i Jesoa Kristy, Andriamanitsika sy Mpamonjy: [*Na: ny fahamarinan'Andriamanitra sy Jesoa Kristy, Mpamonjy antsika]	Jesosy Kristy	45,51;132,138;213,219
+highlight	0	mba hanana fiainana mandrakizay izay rehetra mino Azy.	fiainana mandrakizay	11,19;20,31
+highlight	0	Ary izao no fanambarany: Fiainana mandrakizay no omen'Andriamanitra antsika, ary ao amin'ny Zanany izany fiainana izany.	fiainana mandrakizay	25,33;34,45;105,113
+highlight	0	amin'ny kapoka, amin'ny fatorana, amin'ny tabataba, amin'ny fisasarana, amin'ny tsy fahitan-tory, amin'ny fifadian-kanina,	aminny	
+highlight	0	Aoka isika hitondra tena tsara toy ny amin'ny andro; tsy amin'ny filalaovan-dratsy, na amin'ny fahamamoana, tsy amin'ny fijangajangana, na amin'ny fijejojejoana, tsy amin'ny fifandirana, na amin'ny fialonana.	aminny	
+highlight	0	ary amin'ny toe-panahinareo araka an'Andriamanitra dia fitiavana ny rahalahy, ary amin'ny fitiavanareo ny rahalahy dia fitiavana ny olona rehetra.	fitiavnaa	
+highlight	0	Tsy manan-tahotra ny fitiavana; fa ny fitiavana tanteraka mandroaka ny tahotra; fa mampahory ny tahotra. Fa izay matahotra dia tsy mbola tanteraka amin'ny fitiavana.	fitiavnaa	
+highlight	0	Izaho no Mpiandry Tsara; ny Mpiandry Tsara manolotra ny ainy hamonjy ny ondry.	mpiandry	9,17;28,36
+highlight	0	Ary hanangana Mpiandry iray ho azy Aho, Izy no hiandry azy, dia Davida Mpanompoko, ka Izy no hitondra azy sy ho Mpiandry azy.	mpiandry	14,22;112,120
+highlight	0	Raha misy olona mangalatra omby, na ondry, na osy, ka mamono azy, na mivarotra azy, dia hanonitra omby dimy ho solon'ny omby iray izy ary ondry na osy efatra ho solon'ny ondry na osy iray.	ô	10,15;27,31;36,41;46,49;54,60;69,78;88,97;98,102;108,110;111,116;120,124;138,143;147,150;158,160;161,166;170,175;179,182
+highlight	0	vantotr'ombilahy iray, ondrilahy iray, zanak'ondry iray izay iray taona, ho fanatitra odorana;	ô	0,7;8,16;23,32;45,50;66,71;73,75;86,93
+highlight	0	Raha misy olona mangalatra omby, na ondry, na osy, ka mamono azy, na mivarotra azy, dia hanonitra omby dimy ho solon'ny omby iray izy ary ondry na osy efatra ho solon'ny ondry na osy iray.	o	10,15;27,31;36,41;46,49;54,60;69,78;88,97;98,102;108,110;111,116;120,124;138,143;147,150;158,160;161,166;170,175;179,182
+highlight	0	vantotr'ombilahy iray, ondrilahy iray, zanak'ondry iray izay iray taona, ho fanatitra odorana;	o	0,7;8,16;23,32;45,50;66,71;73,75;86,93
+highlight	0	Ao ny andro amonoana, ary ao ny andro anasitranana; Ao ny andro andravana, ary ao ny andro ananganana;	a b	0,2;6,11;12,20;22,25;26,28;32,37;38,50;52,54;58,63;64,73;75,78;79,81;85,90;91,101
+highlight	0	Ary ho tonga avy any atsinanana sy avy any andrefana ary avy any avaratra sy avy any atsimo ireny ka hipetraka hihinana eo amin'ny fanjakan'Andriamanitra.	a b	0,3;7,12;13,16;17,20;21,31;35,38;39,42;43,52;53,56;57,60;61,64;65,73;77,80;81,84;85,91;98,100;101,110;111,119;123,127;131,139;140,153
+highlight	0	Isika tia, satria Izy efa tia antsika taloha.	tia	6,9;26,29
+highlight	0	Fa raha izay tia anareo ihany no tianareo, inona moa no soa tokony ho azonareo? fa na dia ny mpanota koa aza mba tia izay tia azy.	tia	13,16;33,41;113,116;122,125
+highlight	0	Miderà ny Tompon'ny tompo; Fa mandrakizay ny famindram-pony;	TOMPO ô!	10,16;20,25;55,59
+highlight	0	Fa nisy anjelin'Andriamanitra, Izay Tompoko sady tompoiko, nitsangana teo anilako halina	TOMPO ô!	36,43;49,57;70,73;74,81
+highlight	0	ary ny kintana hiraraka avy eny amin'ny lanitra, ary hohozongozonina ny hery izay ao amin'ny lanitra.	amin'ny lanitra	4,6;28,31;32,36;37,39;40,47;69,71;85,89;90,92;93,100
+highlight	0	Indro, an'i Jehovah Andriamanitrao ny lanitra sy ny lanitry ny lanitra ary ny tany mbamin'izay rehetra eo aminy.	amin'ny lanitra	35,37;38,45;49,51;60,62;63,70;75,77;78,82;83,89;106,111
+highlight	0	Ary hamasino ireo mba ho masina indrindra; ary ho masina izay rehetra manendry azy.	masina indrindra	25,31;32,41;50,56
+highlight	0	Ny hanin'Andriamaniny, izay avy amin'ny zavatra masina indrindra sy ny zavatra masina, dia azony hanina ihany;	masina indrindra	48,54;55,64;79,85
+highlight	0	Fa tsarovinareo, ry malala, ny teny voalazan'ny Apostolin'i Jesoa Kristy Tompontsika fahiny;	ry Jeso malala	17,19;20,26;60,65
+highlight	0	Andriamanitra Andriananahary, dia Jehovah eny Andriamanitra Andriananahary, dia Jehovah, Izy no mahalala, ary ny Isiraely hahalala koa; raha fiodinana na fahadisoana amin'i Jehovah (aza mba mamonjy anay akory Ianao anio),	zanahary	
+highlight	0	Salamo nataon'i Asafa. Andriamanitra Andriananahary, dia Jehovah, no miteny ka miantso ny tany hatramin'ny fiposahan'ny masoandro ka hatramin'ny filentehany.	zanahary	
+highlight	0	Ary samy feno ny Fanahy Masina izy rehetra, ka dia niteny tamin'ny fiteny maro samy hafa, araka ny nampitenenan'ny Fanahy Masina azy.	fanahy masina	17,23;24,30;115,121;122,128
+highlight	0	Ary dia feno ny Fanahy Masina Zakaria rainy ka naminany hoe:	fanahy masina	16,22;23,29
+highlight	0	Kanefa ao amin'ny Tompo tsy misy vehivavy raha tsy misy lehilahy, ary tsy misy lehilahy raha tsy misy vehivavy.	tsy misy	24,27;28,32;47,50;51,55;70,73;74,78;93,96;97,101
+highlight	0	Tsy misy masina tahaka an'i Jehovah, fa tsy misy afa-tsy Ianao; ary tsy misy vatolampy tahaka an'Andriamanitsika.	tsy misy	0,3;4,8;40,43;44,48;53,56;68,71;72,76
+highlight	0	Manan-tsandry mahery Ianao; Mahery ny tananao, avo ny tananao ankavanana.	mahery	14,20;28,34
+highlight	0	ary na dia izay mahery ka manana fo tahaka ny fon'ny liona aza dia ho ketraka tokoa; fa fantatry ny Isiraely rehetra fa lehilahy mahery rainao, sady lehilahy mahery koa ireny manaraka azy ireny.	mahery	16,22;129,135;158,164
+highlight	0	Dia nisy fifaliana lehibe tao amin'izany tanàna izany.	fifaliana lehibe	9,18;19,25
+highlight	0	Ary hoy ny anjely taminy: Aza matahotra; fa, indro, milaza teny soa mahafaly aminareo aho, dia fifaliana lehibe izay ho an'ny olona rehetra;	fifaliana lehibe	95,104;105,111
+highlight	0	Nisarona rahona Ianao, ka dia voasakana ny vavaka.	vavaka	43,49
+highlight	0	Ry Mpihaino vavaka o, Ianao no hohatonin'ny nofo rehetra.	vavaka	12,18
+highlight	0	Koa ankehitriny, indro, maniraka olona mahay zavatra sady manana fahalalana aho, dia Hiram-aby*, [*Na: Ikaky Hirama]	hira	85,90;109,115
+highlight	0	Atsaharo ny finaonaonan'ny hiranareo*, fa maharenina Ahy; Fa tsy hihaino ny fanenon'ny lokanganareo* Aho. [*Hebreo: Hiranao, lokanganao]	hira	27,36;116,123
+highlight	0	Aoka hotahina ny loharanonao, Ary mifalia amin'ny vadin'ny fahatanoranao.	loharanon	17,28
+highlight	0	Fa ao aminao no misy loharanon'aina; ny fahazavanao no hahitanay fahazavana.	loharanon	21,30
+highlight	0	Midera an'Andriamanitra Avo Indrindra*; Fa mandrakizay ny famindram-pony. [*Hebreo: Andriamanitry ny andriamanitra]	andriaman	10,23;84,97;101,114
+highlight	0	Fa mpiara-miasa amin'Andriamanitra izahay; ary sahan'Andriamanitra sy trano arafitr'Andriamanitra ianareo.	andriaman	21,34;53,66;84,97
+highlight	0	Teo amin'izao tontolo izao Izy, ary Izy no nanaovana izao tontolo izao, nefa izao tontolo izao tsy nahalala Azy.	izao tontolo izao	9,13;14,21;22,26;53,57;58,65;66,70;77,81;82,89;90,94
+highlight	0	Isan'izao tontolo izao ireny, ka dia miteny araka ny an'izao tontolo izao izy, ary mihaino azy izao tontolo izao.	izao tontolo izao	5,9;10,17;18,22;56,60;61,68;69,73;95,99;100,107;108,112
+highlight	0	Ary hinono amin'ny jentilisa ianao sady hinono amin'ny mpanjaka; ka dia ho fantatrao fa Izaho Jehovah no Mpamonjy anao, ary Ilay Maherin'i Jakoba no Mpanavotra anao.	ilay mpamonjy	105,113;124,128
+highlight	0	Miomana, ka mandrosoa eo ankavanana ianao, mijoroa, ka mandrosoa eo an-kavia, amin'izay voatendry hamelezanao na aiza na aiza.	mandrosoa	12,21;55,64
+highlight	0	Mitaova amin'ny ampinga kely sy ny ampinga lehibe, ka mandrosoa hiady;	mandrosoa	54,63
+highlight	0	Ary ny vahoaka izay nialoha Azy sy izay nanaraka dia niantso hoe: Hosana* ho an'ny Zanak'i Davida! Isaorana anie Izay avy amin'ny anaran'i Jehovah! Hosana* any amin'ny avo indrindra (Salamo 118:26). [*Hosana = vonjeo re!]	hosana	66,72;148,154;201,207
+highlight	0	Hotahina anie ny fanjakana izay avy, dia ny an'i Davida raintsika! Hosana any amin'ny avo indrindra (Salamo 118:26).	hosana	67,73
+highlight	1	Isika tia, satria Izy efa tia antsika taloha.	tia	6,9;26,29
+highlight	1	Izay tia fananarana no tia fahalalana; Fa izay mandà anatra dia biby.	tia	5,8;23,26
+highlight	1	Ary Pilato nanoratra anarana, ka napetany teo amin'ny hazo fijaliana. Ary izao no voasoratra: JESOSY AVY ANY NAZARETA, MPANJAKAN'NY JIOSY.	Jesosy	94,100
+highlight	1	Tsy manan-tahotra ny fitiavana; fa ny fitiavana tanteraka mandroaka ny tahotra; fa mampahory ny tahotra. Fa izay matahotra dia tsy mbola tanteraka amin'ny fitiavana.	fitiavana	21,30;38,47;155,164
+highlight	1	Ny fitiavana tsy manisy ratsy ny namana; koa dia ny fitiavana no fahatanterahana ny lalàna.	fitiavana	3,12;52,61
+highlight	1	Ary hamasino ireo mba ho masina indrindra; ary ho masina izay rehetra manendry azy.	masina indrindra	25,31;32,41;50,56
+highlight	1	Ny hanin'Andriamaniny, izay avy amin'ny zavatra masina indrindra sy ny zavatra masina, dia azony hanina ihany;	masina indrindra	48,54;55,64;79,85
+highlight	1	Mifona aminao aho, Jehovah ô, vonjeo o! Mifona aminao aho, Jehovah ô, ambino o!	o	27,28;37,38;67,68;77,78
+highlight	1	Tompo o, mandrenesa, Tompo o, mamelà heloka; Tompo o, mihainoa, ka miasà; aza ela Ianao, ry Andriamanitro o noho ny aminao; fa ny tanànanao sy ny olonao dia nantsoina amin'ny anaranao.	o	6,7;27,28;51,52;106,107
+highlight	0	Ô ry Jeso malala ô! Jesosy Kristy Tompo	ry jeso	2,4;5,9;20,26
+highlight	1	Ô ry Jeso malala ô! Jesosy Kristy Tompo	ry jeso	2,4;5,9
+highlight	0	TOMPO ô! mihainoa ahy, Tompo.	TOMPO ô!	0,5;6,7;9,17;23,28
+highlight	1	TOMPO ô! mihainoa ahy, Tompo.	TOMPO ô!	0,5;6,7;23,28
+highlight	0	Fitiavan'Andriamanitra sy ny fitiavana	fitiavana	29,38
+highlight	1	Fitiavan'Andriamanitra sy ny fitiavana	fitiavana	29,38
+highlight	0	amin'ny lanitra sy amin'ny tany	amin'ny	0,4;5,7;19,23;24,26;27,31
+highlight	1	amin'ny lanitra sy amin'ny tany	amin'ny	0,4;5,7;19,23;24,26
+highlight	0	Àry nàhita azy Izy, ka hoy Izy: Hosana!	ary hosana	0,3;32,38
+highlight	1	Àry nàhita azy Izy, ka hoy Izy: Hosana!	ary hosana	0,3;32,38

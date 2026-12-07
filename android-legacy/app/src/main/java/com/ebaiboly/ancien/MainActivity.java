@@ -33,7 +33,7 @@ import java.util.List;
  * bottom. Sizes come from docs/legacy-ui-spec.md (sections 1 to 4).
  */
 public class MainActivity extends Activity implements Menu.Host {
-    static final int PICK_BIBLE = 1, PICK_HYMN = 2;
+    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3;
     private Palette p;
     private float fontScale;
     private SharedPreferences prefs;
@@ -161,9 +161,7 @@ public class MainActivity extends Activity implements Menu.Host {
         View search = new Icons.Search(this, 0xFFFFFFFF);
         search.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                // GlobalSearchScreen arrives with lot 7 (docs/legacy-parity.md).
-                android.widget.Toast.makeText(MainActivity.this,
-                        "Ho avy tsy ho ela amin'ity version ity.", android.widget.Toast.LENGTH_SHORT).show();
+                startActivityForResult(new Intent(MainActivity.this, GlobalSearchActivity.class), SEARCH);
             }
         });
         bar.addView(search, button());
@@ -584,6 +582,20 @@ public class MainActivity extends Activity implements Menu.Host {
             show();
         } else if (request == PICK_HYMN) {
             prefs.edit().putString("hymn", data.getStringExtra("hymn")).commit();
+            show();
+        } else if (request == SEARCH) {
+            // A hymn, or a verse from the verse list (navigate('Home', ...) in the RN app).
+            String hymn = data.getStringExtra("hymn");
+            if (hymn != null) {
+                prefs.edit().putString("hymn", hymn).putBoolean("hymnMode", true).commit();
+                hymnMode = true;
+            } else {
+                prefs.edit().putInt("book", data.getIntExtra("book", 1))
+                        .putInt("chapter", data.getIntExtra("chapter", 1)).putBoolean("hymnMode", false).commit();
+                hymnMode = false;
+                verseFrom = data.getIntExtra("verseFrom", 0);
+                verseTo = data.getIntExtra("verseTo", 0);
+            }
             show();
         }
     }

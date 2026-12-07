@@ -32,6 +32,27 @@ final class Icons {
         }
     }
 
+    /** The native stack header's back arrow (Material arrow_back, 24 dp, 2 dp strokes). */
+    static final class Back extends View {
+        private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+        Back(Context c, int color) {
+            super(c);
+            paint.setColor(color);
+            paint.setStyle(Paint.Style.STROKE);
+            paint.setStrokeWidth(Ui.dp(c, 2));
+        }
+
+        @Override
+        protected void onDraw(Canvas canvas) {
+            float u = Ui.dp(getContext(), 1);
+            float x0 = (getWidth() - 24 * u) / 2f, y0 = (getHeight() - 24 * u) / 2f;
+            canvas.drawLine(x0 + 4.7f * u, y0 + 12 * u, x0 + 20 * u, y0 + 12 * u, paint);
+            canvas.drawLine(x0 + 5 * u, y0 + 11.3f * u, x0 + 12.7f * u, y0 + 4.7f * u, paint);
+            canvas.drawLine(x0 + 5 * u, y0 + 12.7f * u, x0 + 12.7f * u, y0 + 19.3f * u, paint);
+        }
+    }
+
     /** AnimatedHamburger.tsx: three bars 31 x 2.48 dp, 7.75 dp apart. */
     static final class Hamburger extends View {
         private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);

@@ -37,8 +37,8 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | Accueil : Bible et cantiques, barre du bas, menu | `MainScreen.tsx`, `CustomBottomNav`, `TopBar`, `HamburgerMenuPopover` | 6 |◐ |
 | Lecteur Bible (le lecteur n'utilise ni `ScrollViewWithThumb` ni `MagnifyingGlass`) | `BibleReaderView`, `BibleSelectionModal` | 6 |◐ |
 | Lecteur cantiques | `HymnReaderView`, `HymnSelectionModal`, `HymnActionPopover` | 6 |◐ |
-| Recherche globale (7a : moteur `Search.java`, mêmes résultats que l'appli RN sur 84 recherches, vérifié en CI ; 7b : écran) | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch` | 7 | ◐ |
-| Liste de versets | `VerseListScreen.tsx` | 7 | ☐ |
+| Recherche globale : moteur `Search.java` (mêmes résultats que l'appli RN sur 84 recherches, même surlignage sur 79 textes, vérifié en CI) ; écran `GlobalSearchActivity` (Tsotra / Isan-tsokajiny, Teny manontolo, accordéon, grandes tuiles), ouvert par la loupe ; recherche hors du fil d'affichage | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch`, `searchHighlight.ts` | 7 | ◐ (à valider sur captures) |
+| Liste de versets (`VerseListActivity`) | `VerseListScreen.tsx` | 7 | ◐ (à valider sur captures) |
 | Favoris | `FavoritesScreen.tsx`, `useFavorites`, `useHymnFavorites` | 8 | ☐ |
 | Historique | `HistoryScreen.tsx`, `useBibleHistory`, `useHymnHistory` | 8 | ☐ |
 | Notes et marques | `NotesScreen.tsx`, `NotesContext`, `NoteBubble`, `ChapterEditorModal`, `useChapterMarks` | 8 | ☐ |
@@ -67,7 +67,8 @@ Valeurs : `docs/legacy-ui-spec.md` (tirée du code de `main`, commit 304ffd4).
 - Fait : titres de la barre du haut (1.4), barre du haut et barre du bas flottante (1, 2), lecteur Bible : en-tête de chapitre, versets, numéros remontés, titres de section (3.3–3.5), lecteur cantiques : en-tête, cartes de strophe, refrain après chaque strophe (4.2–4.4), pavé des cantiques et ses règles (7), couleur principale (8.2, sans écran de choix : lot 15), menu : bouton rond `?`, pastille A+ / % / A−, carte (5), sélecteur Bible : onglets Boky / Toko / Andininy, en-tête ← / ×, deux colonnes de livres avec filtre, grille des chapitres, étape des versets, verset seul surligné ou plage avec bandeau `Asehoy ny toko manontolo` (6, 3.3, 3.6, 3.7).
 - Fait ensuite : menu complet (5) : voile, flèche, carte, tuiles et lignes avec leurs icônes dessinées, choix Jesosy / Jesoa appliqué au texte de la Bible, interrupteur soleil / lune, pastille A+ / % / A− dans la barre du haut ; voile chaud du mode sombre (8.1) ; glissement horizontal Baiboly / Fihirana (2.3) ; loupe et hamburger aux mesures de la spec (1.5).
 - Animations : pastille du bas qui glisse (220 ms), menu qui apparaît (140 ms, léger rebond), hamburger qui devient X (300 ms), pavé des cantiques en fondu.
-- À faire : recherche dans le texte du sélecteur Bible (6.3, avec la recherche du lot 7) ; glissement animé des curseurs Jesosy / Jesoa et soleil / lune (180 ms) ; mode « téléphone lent » sans animation ; captures côte à côte.
+- Fait au lot 7b : recherche dans le texte du sélecteur Bible (6.3).
+- À faire : glissement animé des curseurs Jesosy / Jesoa et soleil / lune (180 ms) ; mode « téléphone lent » sans animation ; captures côte à côte.
 - Écarts voulus : pas de texte justifié avant Android 8 (l'API n'existe pas).
 - Gestes des lecteurs (double-tap = feuille d'actions, appui long = surlignage) : arrivent avec le lot 8, avec les écrans qu'ils ouvrent.
 
