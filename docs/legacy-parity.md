@@ -37,7 +37,7 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | Accueil : Bible et cantiques, barre du bas, menu | `MainScreen.tsx`, `CustomBottomNav`, `TopBar`, `HamburgerMenuPopover` | 6 |◐ |
 | Lecteur Bible (le lecteur n'utilise ni `ScrollViewWithThumb` ni `MagnifyingGlass`) | `BibleReaderView`, `BibleSelectionModal` | 6 |◐ |
 | Lecteur cantiques | `HymnReaderView`, `HymnSelectionModal`, `HymnActionPopover` | 6 |◐ |
-| Recherche globale | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch` | 7 | ☐ |
+| Recherche globale (7a : moteur `Search.java`, pas encore vérifié ; 7b : écran) | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch` | 7 | ◐ |
 | Liste de versets | `VerseListScreen.tsx` | 7 | ☐ |
 | Favoris | `FavoritesScreen.tsx`, `useFavorites`, `useHymnFavorites` | 8 | ☐ |
 | Historique | `HistoryScreen.tsx`, `useBibleHistory`, `useHymnHistory` | 8 | ☐ |

@@ -58,3 +58,10 @@ tasks.register("checkLegacyDb") {
     }
 }
 preBuild.dependsOn "checkLegacyDb"
+
+// JVM tests only (nothing ships in the APK): Search.java against the real
+// databases over JDBC, compared with the RN results (SearchParityTest).
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.xerial:sqlite-jdbc:3.46.1.3"
+}
