@@ -97,4 +97,10 @@ full parity.
   `direct` = one APK per processor + universal, same applicationId and
   versionCode, signed with the upload key (Google holds the Play key).
 - `yarn build:direct` builds them into dist/site/ with SHA256SUMS.txt.
+- `yarn build:download-page` writes docs/download/ (page + latest.json, which
+  the site copy reads for updates) from those sums.
+- Release: bump version + versionCode, then run the manual workflow
+  "Android site release" on main. It builds, publishes GitHub Release
+  v<version>, and commits docs/download/. Needs the ANDROID_KEYSTORE_*
+  secrets (listed in .github/workflows/android-site-release.yml).
 - Never upload a direct build to Play; Gradle refuses to bundle it.

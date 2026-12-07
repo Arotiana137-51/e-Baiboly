@@ -1,0 +1,120 @@
+name: Android site release
+
+# Builds the APKs for the official site (phones where Google Play is missing
+# or no longer opens), publishes them as GitHub Release v<version>, then
+# regenerates docs/download/ so the page and the app's update check point at
+# them. Manual only: a release should be deliberate. Run it on main, where
+# GitHub Pages serves docs/ from.
+#
+# Repository secrets (Settings → Secrets and variables → Actions), the same
+# upload key as the Play build:
+#   ANDROID_KEYSTORE_BASE64   base64 of the .keystore file (base64 -w0 upload.keystore)
+#   ANDROID_KEYSTORE_PASSWORD
+#   ANDROID_KEY_ALIAS
+#   ANDROID_KEY_PASSWORD
+#
+# Bump package.json version and versionCode in android/app/build.gradle
+# before running: a version already released is refused, never overwritten.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-site-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Read the version
+        id: version
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if gh release view "v$VERSION" >/dev/null 2>&1; then
+            echo "Release v$VERSION already exists: bump package.json version and versionCode first."
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'yarn'
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      # The NDK the build pins (ndkVersion in android/build.gradle).
+      - name: Install the NDK
+        run: sdkmanager --install "ndk;$(sed -n 's/.*ndkVersion = "\(.*\)".*/\1/p' android/build.gradle)"
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+
+      - name: Build databases
+        run: yarn build:database
+
+      - name: Restore the upload key
+        run: |
+          test -n "$KEYSTORE_BASE64" || { echo "Secret ANDROID_KEYSTORE_BASE64 is missing"; exit 1; }
+          echo "$KEYSTORE_BASE64" | base64 -d > android/app/upload.keystore
+          {
+            echo "storeFile=upload.keystore"
+            echo "storePassword=$KEYSTORE_PASSWORD"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "keyPassword=$KEY_PASSWORD"
+          } > android/keystore.properties
+          FP=$(keytool -list -v -keystore android/app/upload.keystore -alias "$KEY_ALIAS" \
+                 -storepass "$KEYSTORE_PASSWORD" | sed -n 's/^[[:space:]]*SHA256: //p')
+          test -n "$FP" || { echo "Could not read the certificate fingerprint"; exit 1; }
+          echo "SIGNING_CERT_SHA256=$FP" >> "$GITHUB_ENV"
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+
+      - name: Build the site APKs
+        run: yarn build:direct
+
+      - name: Publish GitHub Release
+        run: |
+          V=${{ steps.version.outputs.version }}
+          gh release create "v$V" dist/site/*.apk dist/site/SHA256SUMS.txt \
+            --target "$GITHUB_SHA" \
+            --title "e-Baiboly $V (Android 7.0+, hors Google Play)" \
+            --notes "APK ho an'ny finday tsy manana Google Play. APK pour les téléphones sans Google Play. Page: https://arotiana137-51.github.io/e-Baiboly/download/ — SHA-256 dans SHA256SUMS.txt. Certificat : $SIGNING_CERT_SHA256"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # Only now that the files are public does the page link them and
+      # latest.json offer the update to site copies of the app.
+      - name: Update the download page
+        run: |
+          yarn build:download-page
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add docs/download/
+          git commit -m "Site: download page for ${{ steps.version.outputs.version }}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Remove the key from the runner
+        if: always()
+        run: rm -f android/app/upload.keystore android/keystore.properties
