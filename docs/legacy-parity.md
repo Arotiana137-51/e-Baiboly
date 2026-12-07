@@ -16,6 +16,8 @@ passe par SMS ou e-mail.
 
 États : ☐ à faire · ◐ en cours · ✔ égal (fonction + aspect)
 
+Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « Android Ancien build », minSdk 4). Accueil, lecteurs et sélections sont en place, mais **pas encore égaux** : il manque le menu, le zoom du texte, la barre de défilement, les actions sur les versets et cantiques, le mode sombre, et la comparaison des captures avec l'appli React Native.
+
 ## Données
 
 | Élément | Source React Native | Ancien | État |
@@ -32,9 +34,9 @@ passe par SMS ou e-mail.
 
 | Écran | Source React Native | Lot | État |
 |---|---|---|---|
-| Accueil : Bible et cantiques, barre du bas, menu | `MainScreen.tsx`, `CustomBottomNav`, `TopBar`, `HamburgerMenuPopover` | 6 | ☐ |
-| Lecteur Bible | `BibleReaderView`, `BibleSelectionModal`, `ScrollViewWithThumb`, `MagnifyingGlass` | 6 | ☐ |
-| Lecteur cantiques | `HymnReaderView`, `HymnSelectionModal`, `HymnActionPopover` | 6 | ☐ |
+| Accueil : Bible et cantiques, barre du bas, menu | `MainScreen.tsx`, `CustomBottomNav`, `TopBar`, `HamburgerMenuPopover` | 6 |◐ |
+| Lecteur Bible | `BibleReaderView`, `BibleSelectionModal`, `ScrollViewWithThumb`, `MagnifyingGlass` | 6 |◐ |
+| Lecteur cantiques | `HymnReaderView`, `HymnSelectionModal`, `HymnActionPopover` | 6 |◐ |
 | Recherche globale | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch` | 7 | ☐ |
 | Liste de versets | `VerseListScreen.tsx` | 7 | ☐ |
 | Favoris | `FavoritesScreen.tsx`, `useFavorites`, `useHymnFavorites` | 8 | ☐ |
@@ -71,6 +73,7 @@ passe par SMS ou e-mail.
 ## Points à surveiller
 
 - **Taille :** la base Bible fait 30 Mo une fois installée (dont 15 Mo de références croisées). Les téléphones Android 1.6–2.2 ont parfois moins de 200 Mo libres. Il faudra vérifier l'espace avant la copie et afficher un message clair si ça ne passe pas.
+- **Taille de l'APK :** les bases non compressées donnent un APK de 33 Mo (lot 6). Avec la copie au premier lancement, cela fait environ 65 Mo sur le téléphone. Piste : compresser les bases par morceaux de moins de 1 Mo et les décompresser à la copie.
 - **Fichiers dans l'APK :** sous Android 2.3, un fichier compressé dans l'APK ne peut pas dépasser 1 Mo. Les bases sont donc stockées **non compressées** (`noCompress "db"`), ou découpées en morceaux.
 - **FTS3 :** il manque peut-être sur certains SQLite d'Android 1.6–2.1. L'appli le teste au lancement et se rabat sur `LIKE`, avec les mêmes résultats mais plus lentement.
 - **Données de l'utilisateur :** la version Ancien a son propre identifiant. Elle ne reprend pas les notes ni les favoris d'une copie React Native du même téléphone. C'est rarement un problème, car un téléphone sous Android 7 n'a pas besoin de la version Ancien.
