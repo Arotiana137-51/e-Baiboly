@@ -354,21 +354,45 @@ final class Search {
         return out;
     }
 
-    /** fts5_aux.c bm25: -(sum idf * f (k1 + 1) / (f + k1 (1 - b + b D / avgdl))), k1 = 1.2, b = 0.75. */
-    static double bm25(String[] columns, List<Expr> phrases, double[] idf, double avgdl) {
+    /**
+     * fts5_aux.c bm25: -(sum idf * f (k1 + 1) / (f + k1 (1 - b + b D / avgdl))), k1 = 1.2, b = 0.75.
+     * f counts a phrase's hits in the row, but only where its branch of the
+     * expression matches the row: FTS5 clears the others (fts5ExprClearPoslists).
+     */
+    static double bm25(String[] columns, Expr e, List<Expr> phrases, double[] idf, double avgdl) {
         int size = 0;
         String[][] words = new String[columns.length][];
         for (int c = 0; c < columns.length; c++) {
             words[c] = columns[c] == null || columns[c].length() == 0 ? new String[0] : columns[c].split(" ");
             size += words[c].length;
         }
+        double[] f = new double[phrases.size()];
+        eval(e, words, f, new int[1]);
         double d = size, score = 0;
         for (int i = 0; i < phrases.size(); i++) {
-            double f = 0;
-            for (int c = 0; c < columns.length; c++) f += hits(words[c], phrases.get(i));
-            score += idf[i] * ((f * (1.2 + 1.0)) / (f + 1.2 * (1 - 0.75 + 0.75 * d / avgdl)));
+            score += idf[i] * ((f[i] * (1.2 + 1.0)) / (f[i] + 1.2 * (1 - 0.75 + 0.75 * d / avgdl)));
         }
         return -1.0 * score;
+    }
+
+    /** Fills f with e's phrase hits (from next[0] on); a branch that doesn't match keeps zeros. */
+    private static boolean eval(Expr e, String[][] words, double[] f, int[] next) {
+        int first = next[0];
+        boolean matched;
+        if (e.kind == 0) {
+            int n = 0;
+            for (int c = 0; c < words.length; c++) n += hits(words[c], e);
+            f[next[0]++] = n;
+            matched = n > 0;
+        } else {
+            matched = e.kind == 1;
+            for (int i = 0; i < e.parts.size(); i++) {
+                boolean m = eval(e.parts.get(i), words, f, next);
+                matched = e.kind == 1 ? matched && m : matched || m;
+            }
+        }
+        if (!matched) for (int i = first; i < next[0]; i++) f[i] = 0;
+        return matched;
     }
 
     private static int hits(String[] row, Expr phrase) {
@@ -416,7 +440,7 @@ final class Search {
                 m.key = r.text(1);
                 m.plain = new String[t.columns.length];
                 for (int i = 0; i < m.plain.length; i++) m.plain[i] = r.isNull(2 + i) ? "" : r.text(2 + i);
-                m.score = bm25(m.plain, phrases, idf, st[1]);
+                m.score = bm25(m.plain, e, phrases, idf, st[1]);
                 out.add(m);
             }
         } finally {
