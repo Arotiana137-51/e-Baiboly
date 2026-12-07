@@ -19,6 +19,7 @@
     "bump:db-version": "node scripts/bumpDbVersion.js",
     "build:patch": "node scripts/buildPatch.js",
     "build:direct": "node scripts/buildDirectApks.js",
+    "build:download-page": "node scripts/buildDownloadPage.js",
     "generate:theme-colors": "node scripts/generateAndroidThemeColors.js"
   },
   "dependencies": {

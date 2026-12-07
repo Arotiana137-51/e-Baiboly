@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haka ny e-Baiboly / Télécharger e-Baiboly</title>
+  <meta name="description" content="Alaivo maimaimpoana ny e-Baiboly ho an'ny finday Android rehetra. Téléchargez e-Baiboly pour tous les téléphones Android.">
+  <style>
+    body { margin: 0 auto; padding: 24px 12px; max-width: 680px; font-family: sans-serif; font-size: 17px; line-height: 1.5; color: #222; background: #fff; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #ddd; }
+    small { color: #555; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; vertical-align: top; }
+    tr.here td { background: #fff3c4; font-weight: bold; }
+    .hash { font-family: monospace; font-size: 11px; word-wrap: break-word; word-break: break-all; }
+    .pick, .soon, .note { background: #f2f6fb; border: 1px solid #c9d8ea; padding: 10px; }
+    a { color: #0b57d0; }
+    footer { margin-top: 40px; font-size: 14px; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>e-Baiboly</h1>
+  <p>Ny Baiboly malagasy (1865) sy ny fihirana, tsy mila Internet, ho an'ny finday Android rehetra.<br>
+    <small>La Bible malgache et les cantiques, hors ligne, pour tous les téléphones Android.</small></p>
+  <p id="you"></p>
+
+  <h2 id="android7">Android 7.0 na vaovao kokoa / et plus récent — version 1.4.5</h2>
+  <p class="soon">Ho avy tsy ho ela. Mandritra izany, ampiasao ny <a href="https://play.google.com/store/apps/details?id=com.ebaiboly.app">Google Play</a>.<br>
+    <small>Bientôt disponible. En attendant, utilisez Google Play.</small></p>
+  <p class="note">Ny e-Baiboly avy amin'ny Google Play sy ny avy eto dia tsy afaka manavao ny iray sy ny iray.<br>
+    <small>La copie installée depuis Google Play et celle de ce site ne peuvent pas se mettre à jour l'une l'autre.</small></p>
+
+  <h2 id="ancien">Android 1.6 hatramin'ny / à 6.0</h2>
+  <p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
+    <small>La version pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>
+
+  <h2>Ahoana no fametrahana azy? / Comment l'installer ?</h2>
+  <ol>
+    <li>Tsindrio ny rakitra .apk mifanaraka amin'ny findainao.<br><small>Touchez le fichier .apk qui correspond à votre téléphone.</small></li>
+    <li>Rehefa vita ny fakana azy, sokafy ilay rakitra.<br><small>Une fois téléchargé, ouvrez le fichier.</small></li>
+    <li>Raha mangataka alalana ny finday, avelao ny « Loharano tsy fantatra » (Sources inconnues), dia tsindrio « Installer ».<br><small>Si le téléphone le demande, autorisez les « sources inconnues », puis touchez « Installer ».</small></li>
+  </ol>
+
+  <h2>Zarao / Partagez</h2>
+  <p>Tsy mila Internet ny namanao: alefaso aminy amin'ny Bluetooth, Xender, SHAREit na karatra SD ilay rakitra .apk.<br>
+    <small>Votre entourage n'a pas besoin d'Internet : envoyez-lui le fichier .apk par Bluetooth, Xender, SHAREit ou carte SD.</small></p>
+
+  <h2>Fiarovana / Sécurité</h2>
+  <p>Raiso eto ihany ny e-Baiboly. Ny SHA-256 eo amin'ny tabilao no hanamarinana fa tsy niova ilay rakitra.<br>
+    <small>Ne téléchargez e-Baiboly qu'ici. Le SHA-256 du tableau permet de vérifier que le fichier n'a pas été modifié.</small></p>
+
+  <footer><a href="../">e-Baiboly</a> · <a href="https://github.com/arotiana137-51/e-Baiboly/releases">GitHub Releases</a></footer>
+
+  <script>
+    // ES3 only: this must run on Android 2.x browsers. Works without it too.
+    (function () {
+      var ua = navigator.userAgent || '';
+      var m = /Android (\d+)(?:\.(\d+))?/.exec(ua);
+      if (!m) return;
+      var major = parseInt(m[1], 10), minor = parseInt(m[2] || '0', 10);
+      var you = document.getElementById('you');
+      if (you) you.innerHTML = 'Android ' + major + '.' + minor + ' no ananao. <small>Votre téléphone : Android ' + major + '.' + minor + '.</small>';
+      if (major < 7) { location.hash = 'ancien'; return; }
+      // navigator.platform says the processor most phone browsers run on;
+      // armv8l is a 64-bit chip running 32-bit Android, which needs armv7.
+      var p = (navigator.platform || '').toLowerCase(), abi = 'universal';
+      if (p.indexOf('aarch64') >= 0 || p.indexOf('arm64') >= 0) abi = 'arm64-v8a';
+      else if (p.indexOf('arm') >= 0) abi = 'armeabi-v7a';
+      else if (p.indexOf('x86_64') >= 0) abi = 'x86_64';
+      else if (p.indexOf('i686') >= 0 || p.indexOf('x86') >= 0) abi = 'x86';
+      var row = document.getElementById('apk-' + abi);
+      if (row) row.className = 'here';
+    })();
+  </script>
+</body>
+</html>
