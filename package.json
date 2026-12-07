@@ -20,6 +20,7 @@
     "build:patch": "node scripts/buildPatch.js",
     "build:direct": "node scripts/buildDirectApks.js",
     "build:download-page": "node scripts/buildDownloadPage.js",
+    "build:legacy-db": "node scripts/buildLegacyDatabases.js",
     "generate:theme-colors": "node scripts/generateAndroidThemeColors.js"
   },
   "dependencies": {

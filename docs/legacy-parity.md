@@ -1,0 +1,76 @@
+# e-Baiboly « Ancien » — liste d'égalité
+
+Version native Java pour **Android 1.6 → 6.0** (`com.ebaiboly.ancien`). Elle doit avoir
+**les mêmes fonctions et le même aspect** que l'appli React Native. Elle n'est publiée
+que lorsque **toutes** les lignes ci-dessous sont ✔.
+
+Une ligne n'est ✔ que si :
+
+1. la fonction se comporte comme dans l'appli React Native ;
+2. les captures côte à côte (mêmes émulateurs) montrent le même écran ;
+3. les tests de référence partagés (`__tests__/fixtures/parity/`) passent en Jest et en JUnit.
+
+Seule exception, décidée par le mainteneur le 7 déc. 2026 : **sous Android 4.1**, pas de
+réseau. Les corrections de texte arrivent par nouvel APK, et le signalement d'erreur
+passe par SMS ou e-mail.
+
+États : ☐ à faire · ◐ en cours · ✔ égal (fonction + aspect)
+
+## Données
+
+| Élément | Source React Native | Ancien | État |
+|---|---|---|---|
+| Base Bible (versets, livres, références croisées, dictionnaire, vocabulaire) | `assets/data/*/BibleMG65.*` | `yarn build:legacy-db` → `dist/legacy-db/BibleMG65.db` | ✔ (contenu) |
+| Base cantiques (cantiques, strophes, vocabulaire) | `assets/data/*/Hymns.*` | `dist/legacy-db/Hymns.db` | ✔ (contenu) |
+| Recherche plein texte (FTS5) | `VersesFts`, `HymnsFts`, `HymnVersesFts` | tables `*Plain` (même normalisation) + FTS3 si présent, sinon `LIKE` | ☐ |
+| Recherche approchée (trigrammes) | `VocabularyTrigram` | trigrammes recalculés en Java depuis `Vocabulary` | ☐ |
+| Version du contenu | `PRAGMA user_version`, `dbVersions.ts` | même `user_version` | ✔ |
+| Correctifs de texte par Internet | `PatchManager.ts`, `patchSchema.ts`, `docs/patches/` | même format, Android 4.1+ (TLS 1.2 activé à la main sur 4.1–4.4) | ☐ |
+| Stockage des préférences et données | AsyncStorage | SharedPreferences + SQLite utilisateur | ☐ |
+
+## Écrans (`src/navigation/RootNavigator.tsx`)
+
+| Écran | Source React Native | Lot | État |
+|---|---|---|---|
+| Accueil : Bible et cantiques, barre du bas, menu | `MainScreen.tsx`, `CustomBottomNav`, `TopBar`, `HamburgerMenuPopover` | 6 | ☐ |
+| Lecteur Bible | `BibleReaderView`, `BibleSelectionModal`, `ScrollViewWithThumb`, `MagnifyingGlass` | 6 | ☐ |
+| Lecteur cantiques | `HymnReaderView`, `HymnSelectionModal`, `HymnActionPopover` | 6 | ☐ |
+| Recherche globale | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch` | 7 | ☐ |
+| Liste de versets | `VerseListScreen.tsx` | 7 | ☐ |
+| Favoris | `FavoritesScreen.tsx`, `useFavorites`, `useHymnFavorites` | 8 | ☐ |
+| Historique | `HistoryScreen.tsx`, `useBibleHistory`, `useHymnHistory` | 8 | ☐ |
+| Notes et marques | `NotesScreen.tsx`, `NotesContext`, `NoteBubble`, `ChapterEditorModal`, `useChapterMarks` | 8 | ☐ |
+| Sélection de versets, surlignage, menu d'actions | `SelectionTopBar`, `HighlightBubble`, `VerseActionPopover`, `selectionMenu.ts`, `SelectionMenuModule.kt` | 8 | ☐ |
+| Mode culte | `CultIntroScreen.tsx`, `CultModeScreen.tsx`, `CultModeContext`, `CultProgressBar` | 9 | ☐ |
+| Dictionnaire | `DictionaryScreen.tsx`, `DictionaryEntryScreen.tsx`, `useDictionary` | 10 | ☐ |
+| Références croisées | `SheetModal` (MainScreen) | 10 | ☐ |
+| Teny ho anao | `TenyHoAnaoScreen.tsx`, `useTenyHoAnao` | 11 | ☐ |
+| Situations de vie | `lifeSituations`, `useSituationVerse`, `EarthSteps` | 11 | ☐ |
+| Divers, Fanekem-pinoana | `MiscScreen.tsx`, `FanekemDetailsScreen.tsx`, `VavolombelonaContent` | 11 | ☐ |
+| Rappel de lecture | `ReadingReminderScreen.tsx`, `reminders/*`, `PickerThemeModule.kt` | 12 | ☐ |
+| Widget verset du jour | `WidgetLookScreen.tsx`, `WidgetGuideScreen.tsx`, `DailyVerseWidget*.kt`, `WidgetHeartReceiver.kt` | 13 | ☐ |
+| Personnalisation (couleurs, thème clair/sombre, mode économe) | `PersonalizationScreen.tsx`, `ThemeContext`, `LookPicker`, `ToggleThemeButton`, `personalizationPalette.ts` | 14 | ☐ |
+| Partage en image | `ShareCard`, `ShareCardModal` | 14 | ☐ |
+| Signalement d'erreur | `ReportIssueModal`, `issueReportQueue.ts` (+ SMS/e-mail sous 4.1) | 14 | ☐ |
+| Tutoriels et accueil | `OnboardingGateScreen.tsx`, `TutorialContext`, `TutorialOverlay`, `TutorialIcons` | 14 | ☐ |
+| À propos, aide, confidentialité | `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx` | 14 | ☐ |
+| Écran allumé, nom de Jésus en couleur | `KeepAwakeModule.kt`, `JesusNameContext` | 14 | ☐ |
+| Mise à jour depuis le site | `appUpdate.ts` (saveur direct) | 15 | ☐ |
+| Annuler | `UndoBar` | 8 | ☐ |
+
+## Aspect visuel
+
+| Élément | Source React Native | Ancien | État |
+|---|---|---|---|
+| Palette et couleurs personnalisables | `src/theme/personalizationPalette.ts` | ressources générées, sur le modèle de `scripts/generateAndroidThemeColors.js` | ☐ |
+| Typographie | `src/constants/Typography.ts`, `src/theme/responsive.ts` | mêmes tailles et graisses, polices embarquées s'il y en a | ☐ |
+| Icônes et illustrations | `assets/illustrations/*.svg`, `AppIcons/`, `MenuIcons` | SVG → PNG par densité à la construction | ☐ |
+| Formes (coins, ombres, pastilles) | `StyleSheet` | `shape` drawables, 9-patch | ☐ |
+| Animations (pastille glissante, menus) | `useSlidingPill`, Reanimated | animations simples, même écran final | ☐ |
+
+## Points à surveiller
+
+- **Taille :** la base Bible fait 30 Mo une fois installée (dont 15 Mo de références croisées). Les téléphones Android 1.6–2.2 ont parfois moins de 200 Mo libres. Il faudra vérifier l'espace avant la copie et afficher un message clair si ça ne passe pas.
+- **Fichiers dans l'APK :** sous Android 2.3, un fichier compressé dans l'APK ne peut pas dépasser 1 Mo. Les bases sont donc stockées **non compressées** (`noCompress "db"`), ou découpées en morceaux.
+- **FTS3 :** il manque peut-être sur certains SQLite d'Android 1.6–2.1. L'appli le teste au lancement et se rabat sur `LIKE`, avec les mêmes résultats mais plus lentement.
+- **Données de l'utilisateur :** la version Ancien a son propre identifiant. Elle ne reprend pas les notes ni les favoris d'une copie React Native du même téléphone. C'est rarement un problème, car un téléphone sous Android 7 n'a pas besoin de la version Ancien.
