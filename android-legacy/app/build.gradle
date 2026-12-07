@@ -1,0 +1,60 @@
+plugins {
+    id "com.android.application"
+}
+
+// Same marketing version as the RN app (package.json) and the same
+// versionCode as android/app/build.gradle, so one release = one number.
+def repoRoot = file("../..")
+def appVersion = new groovy.json.JsonSlurper().parseText(new File(repoRoot, "package.json").text).version
+def rnGradle = new File(repoRoot, "android/app/build.gradle").text
+def appVersionCode = (rnGradle =~ /(?m)^\s*versionCode\s+(\d+)\s*$/)[0][1] as int
+
+// Databases from `yarn build:legacy-db` (dist/legacy-db, git-ignored).
+def legacyDb = new File(repoRoot, "dist/legacy-db")
+
+android {
+    namespace "com.ebaiboly.ancien"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.ebaiboly.ancien"
+        // Android 1.6 (Donut): the first version with multiple screen sizes.
+        minSdkVersion 4
+        targetSdkVersion 36
+        versionCode appVersionCode
+        versionName appVersion
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    sourceSets {
+        main {
+            assets.srcDirs = [legacyDb]
+        }
+    }
+
+    // Android before 2.3 can't read a compressed asset over 1 MB; the DBs
+    // are copied out on first launch, so store them as they are.
+    androidResources {
+        noCompress "db"
+    }
+
+    lint {
+        // Old-API use is deliberate here; checked by running on old emulators.
+        abortOnError false
+    }
+}
+
+tasks.register("checkLegacyDb") {
+    doLast {
+        ["BibleMG65.db", "Hymns.db"].each {
+            if (!new File(legacyDb, it).exists()) {
+                throw new GradleException("Missing dist/legacy-db/${it}: run yarn build:database && yarn build:legacy-db")
+            }
+        }
+    }
+}
+preBuild.dependsOn "checkLegacyDb"

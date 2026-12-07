@@ -1,0 +1,57 @@
+name: Android Ancien build
+
+# Builds e-Baiboly "Ancien" (native Java, Android 1.6 -> 6.0) on every change
+# to it, so each lot is compiled and its APK can be tried on an old phone.
+on:
+  push:
+    paths:
+      - 'android-legacy/**'
+      - 'scripts/buildLegacyDatabases.js'
+      - '.github/workflows/android-legacy.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: android-legacy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'yarn'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+
+      # From the committed dev databases; no full yarn build:database needed.
+      - name: Build the Ancien databases
+        run: yarn build:legacy-db
+
+      - name: Build the APK
+        working-directory: android-legacy
+        run: ./gradlew --no-daemon assembleDebug
+
+      - name: Check minSdk and size
+        run: |
+          APK=android-legacy/app/build/outputs/apk/debug/app-debug.apk
+          AAPT=$(ls "$ANDROID_HOME"/build-tools/*/aapt | tail -1)
+          "$AAPT" dump badging "$APK" | grep -E "^package|sdkVersion|targetSdkVersion"
+          du -h "$APK"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: e-Baiboly-Ancien-debug
+          path: android-legacy/app/build/outputs/apk/debug/app-debug.apk
