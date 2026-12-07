@@ -40,6 +40,8 @@ final class Menu {
         void openFavorites();
 
         void openHistory();
+
+        void openNotes();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -183,12 +185,13 @@ final class Menu {
                 ll.topMargin = Ui.dp(a, 4);
                 tile.addView(label, ll);
                 final int index = r * 2 + i;
-                if (index == 0 || index == 1) {
+                if (index <= 2) {
                     tile.setOnClickListener(new View.OnClickListener() {
                         public void onClick(View view) {
                             popup.dismiss();
                             if (index == 0) host.openFavorites();
-                            else host.openHistory();
+                            else if (index == 1) host.openHistory();
+                            else host.openNotes();
                         }
                     });
                 } else {

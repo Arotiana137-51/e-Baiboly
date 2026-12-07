@@ -17,7 +17,18 @@ import android.view.View;
 final class MenuIcons {
     static final String HEART = "heart", HISTORY = "history", NOTES = "notes", PALETTE = "palette",
             HANDS = "hands", BOOK = "book", DICTIONARY = "dictionary", BUBBLE = "bubble", BELL = "bell",
-            SIGNPOST = "signpost", ARROWS = "arrows", NOTE = "note", SHARE = "share";
+            SIGNPOST = "signpost", ARROWS = "arrows", NOTE = "note", SHARE = "share", TRASH = "trash";
+
+    /** An icon centered in a square touch box (boxDp), dimmed while pressed. */
+    static View button(Context c, String kind, int color, int boxDp) {
+        android.widget.FrameLayout f = new android.widget.FrameLayout(c);
+        f.addView(new Icon(c, kind, color), new android.widget.FrameLayout.LayoutParams(
+                android.view.ViewGroup.LayoutParams.WRAP_CONTENT, android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+                android.view.Gravity.CENTER));
+        f.setLayoutParams(new android.widget.LinearLayout.LayoutParams(Ui.dp(c, boxDp), Ui.dp(c, boxDp)));
+        Ui.dimWhenPressed(f);
+        return f;
+    }
 
     static final class Icon extends View {
         private final String kind;
@@ -131,6 +142,25 @@ final class MenuIcons {
                 c.restore();
                 rect(c, 12, 3, 2, 16, 0, false);
                 turned(c, 12, 5, 8, 3, 35, 1);
+            } else if (TRASH.equals(kind)) {
+                // TrashIcon.tsx: handle and body are open boxes (stroke 2), lid and ribs are filled.
+                Path h = new Path();
+                h.moveTo(10 * u, 6 * u);
+                h.lineTo(10 * u, 3 * u);
+                h.lineTo(14 * u, 3 * u);
+                h.lineTo(14 * u, 6 * u);
+                c.drawPath(h, line);
+                rect(c, 3, 5, 18, 2, 0, false);
+                Path b = new Path();
+                b.moveTo(6 * u, 8 * u);
+                b.lineTo(6 * u, 20 * u);
+                b.quadTo(6 * u, 21 * u, 7 * u, 21 * u);
+                b.lineTo(17 * u, 21 * u);
+                b.quadTo(18 * u, 21 * u, 18 * u, 20 * u);
+                b.lineTo(18 * u, 8 * u);
+                c.drawPath(b, line);
+                rect(c, 9, 10, 2, 8, 0, false);
+                rect(c, 13, 10, 2, 8, 0, false);
             } else if (SHARE.equals(kind)) {
                 // ShareIcon.tsx: 22 dp, centered in the 24 dp column.
                 float k = 22f / 24f, o = u;

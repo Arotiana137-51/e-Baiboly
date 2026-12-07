@@ -33,7 +33,7 @@ import java.util.List;
  * bottom. Sizes come from docs/legacy-ui-spec.md (sections 1 to 4).
  */
 public class MainActivity extends Activity implements Menu.Host {
-    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5;
+    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5, NOTES = 6;
     private static final long DOUBLE_TAP_MS = 280;
     private Palette p;
     private float fontScale;
@@ -52,6 +52,12 @@ public class MainActivity extends Activity implements Menu.Host {
     private String lastLogged;
     private long lastTap;
     private Object lastTapTarget;
+    /** Notes of the chapter or hymn shown, the open bubble (or null) and its row. */
+    private List<Notes.Note> notes = new ArrayList<Notes.Note>();
+    private NoteBubble bubble;
+    private int bubbleRow, lastVerse;
+    private boolean scrollToBubble;
+    private UndoBar undo;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -101,6 +107,12 @@ public class MainActivity extends Activity implements Menu.Host {
 
     public void openHistory() {
         startActivityForResult(new Intent(this, HistoryActivity.class).putExtra("hymnMode", hymnMode), HISTORY);
+    }
+
+    public void openNotes() {
+        dropBubble();
+        show();
+        startActivityForResult(new Intent(this, NotesActivity.class), NOTES);
     }
 
     /** What the Ancien app doesn't have yet (docs/legacy-parity.md). */
@@ -157,7 +169,8 @@ public class MainActivity extends Activity implements Menu.Host {
         // the text for the floating pill: 28 + round(89 x 0.5) + 7.
         list.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), Ui.dp(this, 28 + 45 + 7));
         list.setClipToPadding(false);
-        list.setClipChildren(false); // favorite frames reach into the margins
+        list.setClipChildren(false); // favorite frames and note bars reach into the margins
+        list.setItemsCanFocus(true); // the note bubble's text field
         column.addView(list, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         root.addView(column);
 
@@ -167,6 +180,7 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         });
         root.addView(nav.view, nav.params());
+        undo = new UndoBar(root);
         Ui.blueLightVeil(root, p);
         return root;
     }
@@ -239,6 +253,12 @@ public class MainActivity extends Activity implements Menu.Host {
 
     private void show() {
         nav.paint(hymnMode);
+        // Leaving the chapter or hymn closes its note (MainScreen.tsx).
+        if (bubble != null && !bubble.at(!hymnMode, prefs.getInt("book", 1), prefs.getInt("chapter", 1),
+                prefs.getString("hymn", "ffpm_1"))) {
+            dropBubble();
+        }
+        bubbleRow = -1;
         try {
             if (hymnMode) showHymn(prefs.getString("hymn", "ffpm_1"));
             else showChapter(prefs.getInt("book", 1), prefs.getInt("chapter", 1));
@@ -248,6 +268,8 @@ public class MainActivity extends Activity implements Menu.Host {
         } catch (IOException e) {
             showMessage("Tsy nety nosokafana ny e-Baiboly: " + e.getMessage());
         }
+        if (scrollToBubble && bubbleRow >= 0) list.setSelection(bubbleRow);
+        scrollToBubble = false;
     }
 
     private void showMessage(String message) {
@@ -306,6 +328,25 @@ public class MainActivity extends Activity implements Menu.Host {
         int sectionColor = Palette.alpha(p.textSecondary, 0.62f);
 
         boolean jesoa = jesoa();
+        lastVerse = 0;
+        Cursor last = db.rawQuery("SELECT MAX(verse_number) FROM Verses WHERE book_id = ? AND chapter = ?",
+                new String[]{String.valueOf(book), String.valueOf(chapter)});
+        try {
+            if (last.moveToFirst()) lastVerse = last.getInt(0);
+        } finally {
+            last.close();
+        }
+        // noteMarksForVerses: the note over each verse (the latest-starting one wins), where notes start and end.
+        notes = Notes.ofChapter(this, book, chapter);
+        List<Notes.Note> byStart = new ArrayList<Notes.Note>(notes);
+        Notes.sort(byStart);
+        Notes.Note[] cover = new Notes.Note[lastVerse + 2];
+        for (Notes.Note n : byStart) {
+            for (int v = Math.max(1, n.verseStart); v <= Math.min(lastVerse, n.verseEnd); v++) cover[v] = n;
+        }
+        int[] budget = Notes.budget(Ui.screenDp(this, true));
+        int previewSize = Math.round(18 * 0.88f * fontScale);
+        int previewColor = Palette.alpha(p.accent, 0.7f);
         Cursor c = db.rawQuery("SELECT verse_number, text, title, id FROM Verses"
                         + " WHERE book_id = ? AND chapter = ? ORDER BY verse_number",
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
@@ -314,6 +355,10 @@ public class MainActivity extends Activity implements Menu.Host {
                 int number = c.getInt(0);
                 if (range && (number < verseFrom || number > verseTo)) continue;
                 if (verseTo > 0 && number == verseFrom) target = rows.size();
+                if (bubble != null && bubble.draft.verseStart == number) {
+                    bubbleRow = rows.size();
+                    rows.add(holder(bubble.view));
+                }
                 SpannableStringBuilder s = new SpannableStringBuilder();
                 String section = c.isNull(2) ? null : Ui.jesusName(c.getString(2), jesoa);
                 String text = Ui.jesusName(c.getString(1), jesoa);
@@ -322,9 +367,18 @@ public class MainActivity extends Activity implements Menu.Host {
                             new ForegroundColorSpan(sectionColor), new AbsoluteSizeSpan(sp(titleSize)));
                 }
                 int frameFrom = s.length();
-                append(s, String.valueOf(c.getInt(0)), new StyleSpan(Typeface.BOLD),
-                        new ForegroundColorSpan(p.verseNumber), new AbsoluteSizeSpan(sp(numberSize)),
-                        new Ui.Raise(raise));
+                Notes.Note starts = Notes.startingAt(notes, Notes.bible(book, chapter, number));
+                if (starts != null) {
+                    // A note starts here: the number in white on the accent, a tap opens the note.
+                    append(s, " " + number + " ", new StyleSpan(Typeface.BOLD), new ForegroundColorSpan(0xFFFFFFFF),
+                            new android.text.style.BackgroundColorSpan(p.accent),
+                            new AbsoluteSizeSpan(sp(numberSize)), new Ui.Raise(raise));
+                } else {
+                    append(s, String.valueOf(number), new StyleSpan(Typeface.BOLD),
+                            new ForegroundColorSpan(p.verseNumber), new AbsoluteSizeSpan(sp(numberSize)),
+                            new Ui.Raise(raise));
+                }
+                int numberTo = s.length();
                 s.append(' ');
                 int textStart = s.length();
                 if (verseTo > 0 && !range && number == verseFrom) {
@@ -333,9 +387,27 @@ public class MainActivity extends Activity implements Menu.Host {
                 } else {
                     s.append(text);
                 }
+                int textEnd = s.length();
+                List<Object[]> previews = new ArrayList<Object[]>();
+                for (Notes.Note n : byStart) {
+                    if (Math.min(lastVerse, n.verseEnd) != number || n.text.trim().length() == 0) continue;
+                    // "✎ the first words", italic, accent at 70 %, under the note's last verse.
+                    int from = s.length() + 1;
+                    append(s, "\n\u270E " + Notes.snippet(n.text, budget), new StyleSpan(Typeface.ITALIC),
+                            new ForegroundColorSpan(previewColor), new AbsoluteSizeSpan(sp(previewSize)));
+                    previews.add(new Object[]{Integer.valueOf(from), Integer.valueOf(s.length()), n});
+                }
 
                 VerseView t = new VerseView(number, c.getInt(3), c.getString(1), c.isNull(2) ? null : c.getString(2),
                         frameFrom, textStart);
+                t.textEnd = textEnd;
+                t.startNote = starts;
+                t.numberTo = numberTo;
+                t.previews = previews;
+                Notes.Note over = number <= lastVerse ? cover[number] : null;
+                t.bar = over != null;
+                t.barStart = over != null && (number <= 1 || cover[number - 1] != over);
+                t.barEnd = over != null && cover[number + 1] != over;
                 t.setText(s, TextView.BufferType.SPANNABLE);
                 t.setTextSize(TypedValue.COMPLEX_UNIT_SP, size);
                 t.setTextColor(p.readerText);
@@ -432,6 +504,7 @@ public class MainActivity extends Activity implements Menu.Host {
     private void showHymn(String hymnId) throws IOException {
         SQLiteDatabase db = Db.hymns(this);
         List<View> rows = new ArrayList<View>();
+        notes = Notes.ofHymn(this, hymnId);
         Cursor h = db.rawQuery("SELECT number, category, title, note, authors FROM Hymns WHERE id = ?",
                 new String[]{hymnId});
         try {
@@ -456,6 +529,17 @@ public class MainActivity extends Activity implements Menu.Host {
         } finally {
             h.close();
         }
+        // The whole hymn's note: its bubble, then its preview, under the header.
+        if (bubble != null && bubble.draft.stanza == null) {
+            bubbleRow = rows.size();
+            rows.add(holder(bubble.view));
+        }
+        Notes.Note wholeNote = Notes.startingAt(notes, Notes.hymn(hymnId, null));
+        if (wholeNote != null) {
+            View pv = notePreview(wholeNote);
+            pv.setPadding(Ui.dp(this, 2), 0, 0, Ui.dp(this, 14));
+            rows.add(pv);
+        }
 
         // HymnReaderView.tsx: stanzas in order, the chorus after each one.
         String chorus = null;
@@ -476,9 +560,20 @@ public class MainActivity extends Activity implements Menu.Host {
             c.close();
         }
         for (int i = 0; i < stanzas.size(); i++) {
-            rows.add(stanzaBlock(numbers.get(i).intValue(), stanzas.get(i)[0], stanzas.get(i)[1], chorus));
+            int number = numbers.get(i).intValue();
+            if (bubble != null && bubble.draft.stanza != null && bubble.draft.stanza.intValue() == number) {
+                bubbleRow = rows.size();
+                rows.add(holder(bubble.view));
+            }
+            if (i == 0 && bubble != null && bubble.draft.stanza != null && bubble.draft.stanza.intValue() == 0) {
+                bubbleRow = rows.size(); // the chorus bubble goes inside this block, above the chorus
+            }
+            rows.add(stanzaBlock(number, stanzas.get(i)[0], stanzas.get(i)[1], chorus, i == 0));
         }
-        if (stanzas.isEmpty() && chorus != null) rows.add(stanzaBlock(0, null, null, chorus));
+        if (stanzas.isEmpty() && chorus != null) {
+            if (bubble != null && bubble.draft.stanza != null) bubbleRow = rows.size();
+            rows.add(stanzaBlock(0, null, null, chorus, true));
+        }
         list.setAdapter(new Rows(rows));
         list.setSelection(0);
     }
@@ -510,18 +605,31 @@ public class MainActivity extends Activity implements Menu.Host {
      * padding 10) and, under it, the chorus card when the hymn has one.
      * number 0 = a hymn that is only a chorus.
      */
-    private View stanzaBlock(int number, String heading, String text, String chorus) {
+    private View stanzaBlock(int number, String heading, String text, String chorus, boolean first) {
         LinearLayout block = new LinearLayout(this);
         block.setOrientation(LinearLayout.VERTICAL);
         block.setPadding(0, 0, 0, Ui.dp(this, 20));
         int pad = Ui.dp(this, 10);
 
         if (text != null) {
-            LinearLayout card = new LinearLayout(this);
+            final Notes.Note note = Notes.startingAt(notes, Notes.hymn(hymnId, Integer.valueOf(number)));
+            NoteCard card = new NoteCard(note != null);
             card.setBackgroundDrawable(Ui.rounded(this, p.dark ? 0x04FFFFFF : 0x03000000, 12, 0));
             card.setPadding(pad, pad, pad, pad);
             TextView n = Ui.text(this, String.valueOf(number), 18 * fontScale, p.verseNumber, true);
-            card.addView(n, new LinearLayout.LayoutParams(Ui.dp(this, 24), ViewGroup.LayoutParams.WRAP_CONTENT));
+            if (note != null) {
+                // A note on this stanza: the number in a pill (min width 26, radius 13); a tap opens the note.
+                n = Ui.centered(this, String.valueOf(number), 18 * fontScale, 0xFFFFFFFF, true);
+                n.setBackgroundDrawable(Ui.rounded(this, p.accent, 13, 0));
+                n.setMinWidth(Ui.dp(this, 26));
+                n.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), 0);
+                n.setOnClickListener(opener(note));
+                LinearLayout numberColumn = new LinearLayout(this);
+                numberColumn.addView(n, wrap());
+                card.addView(numberColumn, wrap());
+            } else {
+                card.addView(n, new LinearLayout.LayoutParams(Ui.dp(this, 24), ViewGroup.LayoutParams.WRAP_CONTENT));
+            }
 
             LinearLayout col = new LinearLayout(this);
             col.setOrientation(LinearLayout.VERTICAL);
@@ -534,23 +642,43 @@ public class MainActivity extends Activity implements Menu.Host {
                 col.addView(hd, lp);
             }
             col.addView(lines(text, false));
+            if (note != null) col.addView(notePreview(note));
             card.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
             stanzaTaps(card, number, text);
             block.addView(card);
         }
 
         if (chorus != null) {
-            LinearLayout card = new LinearLayout(this);
+            if (first && bubble != null && bubble.draft.stanza != null && bubble.draft.stanza.intValue() == 0) {
+                LinearLayout.LayoutParams bp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                        ViewGroup.LayoutParams.WRAP_CONTENT);
+                if (text != null) bp.topMargin = Ui.dp(this, 10);
+                block.addView(holder(bubble.view), bp);
+            }
+            final Notes.Note note = Notes.startingAt(notes, Notes.hymn(hymnId, Integer.valueOf(0)));
+            NoteCard card = new NoteCard(note != null);
             card.setOrientation(LinearLayout.VERTICAL);
             card.setBackgroundDrawable(Ui.rounded(this, p.dark ? 0x05FFFFFF : 0x04000000, 12, 0));
             card.setPadding(pad, pad, pad, pad);
             TextView label = Ui.text(this, Hymnals.CHORUS, 13 * fontScale, p.verseNumber, true);
+            if (note != null) {
+                // The chorus pill: radius 10, padding 8 / 1.
+                label.setTextColor(0xFFFFFFFF);
+                label.setBackgroundDrawable(Ui.rounded(this, p.accent, 10, 0));
+                label.setPadding(Ui.dp(this, 8), Ui.dp(this, 1), Ui.dp(this, 8), Ui.dp(this, 1));
+                label.setOnClickListener(opener(note));
+            }
             LinearLayout.LayoutParams lp = wrap();
             lp.bottomMargin = Ui.dp(this, 6);
             card.addView(label, lp);
             View body = lines(chorus, true);
             body.setPadding(Ui.dp(this, 8), 0, 0, 0);
             card.addView(body);
+            if (note != null && first) {
+                View pv = notePreview(note);
+                pv.setPadding(Ui.dp(this, 8), pv.getPaddingTop(), 0, pv.getPaddingBottom());
+                card.addView(pv);
+            }
             stanzaTaps(card, 0, chorus);
             LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -558,6 +686,68 @@ public class MainActivity extends Activity implements Menu.Host {
             block.addView(card, cp);
         }
         return block;
+    }
+
+    private View.OnClickListener opener(final Notes.Note note) {
+        return new View.OnClickListener() {
+            public void onClick(View v) {
+                openStored(note);
+            }
+        };
+    }
+
+    /** HymnReaderView: the note glyph (14) and the first words, 15 x s italic accent at 70 %; a tap opens it. */
+    private View notePreview(Notes.Note note) {
+        LinearLayout row = new LinearLayout(this);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.setPadding(0, Ui.dp(this, 4 + 6), 0, Ui.dp(this, 4));
+        row.addView(new NoteGlyph(), new LinearLayout.LayoutParams(Ui.dp(this, 14), Ui.dp(this, 14)));
+        TextView t = Ui.text(this, Notes.snippet(note.text, Notes.budget(Ui.screenDp(this, true))), 15 * fontScale,
+                Palette.alpha(p.accent, 0.7f), false);
+        t.setTypeface(Typeface.DEFAULT, Typeface.ITALIC);
+        t.setPadding(Ui.dp(this, 6), 0, 0, 0);
+        row.addView(t, wrap());
+        row.setOnClickListener(opener(note));
+        return row;
+    }
+
+    /** NoteGlyph: a rounded accent square with two white lines. */
+    private final class NoteGlyph extends View {
+        private final android.graphics.Paint paint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+
+        NoteGlyph() {
+            super(MainActivity.this);
+        }
+
+        @Override
+        protected void onDraw(android.graphics.Canvas c) {
+            float u = getWidth() / 14f;
+            paint.setColor(Palette.alpha(p.accent, 0.7f));
+            c.drawRoundRect(new android.graphics.RectF(0, 0, 14 * u, 14 * u), 3 * u, 3 * u, paint);
+            paint.setColor(0xFFFFFFFF);
+            c.drawRect(3 * u, 4.5f * u, 11 * u, 5.8f * u, paint);
+            c.drawRect(3 * u, 8.2f * u, 9 * u, 9.5f * u, paint);
+        }
+    }
+
+    /** A stanza or chorus card with the note bar at left 3, top and bottom 10, 3 wide. */
+    private final class NoteCard extends LinearLayout {
+        private final boolean bar;
+        private final android.graphics.Paint paint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+
+        NoteCard(boolean bar) {
+            super(MainActivity.this);
+            this.bar = bar;
+            paint.setColor(Palette.alpha(p.accent, 0.55f));
+        }
+
+        @Override
+        protected void dispatchDraw(android.graphics.Canvas c) {
+            super.dispatchDraw(c);
+            if (!bar) return;
+            float u = getResources().getDisplayMetrics().density;
+            c.drawRoundRect(new android.graphics.RectF(3 * u, 10 * u, 6 * u, getHeight() - 10 * u), 1.5f * u, 1.5f * u, paint);
+        }
     }
 
     /** Hymn lines: 18 x s, line height round(18 x s x 1.7), left aligned. */
@@ -637,6 +827,21 @@ public class MainActivity extends Activity implements Menu.Host {
     @Override
     protected void onActivityResult(int request, int result, Intent data) {
         if (result != RESULT_OK || data == null) return;
+        if (request == NOTES) {
+            // NotesScreen: navigate('Home', {openNoteId}) and the reader opens the note.
+            Notes.Note n = Notes.byId(this, data.getStringExtra("note"));
+            if (n == null) return;
+            if (n.bible) {
+                prefs.edit().putInt("book", n.bookId).putInt("chapter", n.chapter).putBoolean("hymnMode", false).commit();
+                verseFrom = verseTo = 0;
+            } else {
+                prefs.edit().putString("hymn", n.hymnId).putBoolean("hymnMode", true).commit();
+            }
+            hymnMode = !n.bible;
+            show();
+            openStored(n);
+            return;
+        }
         if (request == PICK_BIBLE) {
             if (data.getBooleanExtra("hymnMode", false)) {
                 setMode(true);
@@ -680,6 +885,12 @@ public class MainActivity extends Activity implements Menu.Host {
         final int number, id, frameFrom, textStart;
         final String text, section;
         boolean favorite;
+        /** Notes: one starting here (its number ends at numberTo), the margin bar, the previews {from, to, note}. */
+        Notes.Note startNote;
+        int numberTo, textEnd;
+        boolean bar, barStart, barEnd;
+        List<Object[]> previews = new ArrayList<Object[]>();
+        private float touchX, touchY;
         private final android.graphics.Paint frame = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG),
                 badge = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
         private android.text.style.BackgroundColorSpan selection;
@@ -698,16 +909,40 @@ public class MainActivity extends Activity implements Menu.Host {
             badge.setColor(p.readerBackground);
             setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
-                    if (doubleTap(VerseView.this)) openVerseSheet(VerseView.this);
+                    Notes.Note tapped = noteAt(touchX, touchY);
+                    if (tapped != null) openStored(tapped);
+                    else if (doubleTap(VerseView.this)) openVerseSheet(VerseView.this);
                 }
             });
+        }
+
+        @Override
+        public boolean onTouchEvent(android.view.MotionEvent e) {
+            if (e.getAction() == android.view.MotionEvent.ACTION_DOWN) {
+                touchX = e.getX();
+                touchY = e.getY();
+            }
+            return super.onTouchEvent(e);
+        }
+
+        /** The note whose highlighted number or preview is under (x, y), if any. */
+        private Notes.Note noteAt(float x, float y) {
+            android.text.Layout l = getLayout();
+            if (l == null || (startNote == null && previews.isEmpty())) return null;
+            int line = l.getLineForVertical(Math.round(y) - getTotalPaddingTop());
+            int at = l.getOffsetForHorizontal(line, x - getTotalPaddingLeft());
+            if (startNote != null && at >= frameFrom && at <= numberTo) return startNote;
+            for (Object[] pv : previews) {
+                if (at >= ((Integer) pv[0]).intValue() - 1 && at <= ((Integer) pv[1]).intValue()) return (Notes.Note) pv[2];
+            }
+            return null;
         }
 
         void select(boolean on) {
             android.text.Spannable sp = (android.text.Spannable) getText();
             if (on && selection == null) {
                 selection = new android.text.style.BackgroundColorSpan(SELECTED);
-                sp.setSpan(selection, textStart, sp.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                sp.setSpan(selection, textStart, textEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
             } else if (!on && selection != null) {
                 sp.removeSpan(selection);
                 selection = null;
@@ -718,10 +953,19 @@ public class MainActivity extends Activity implements Menu.Host {
         protected void onDraw(android.graphics.Canvas c) {
             super.onDraw(c);
             android.text.Layout l = getLayout();
-            if (!favorite || l == null) return;
+            if (l == null) return;
             float u = getResources().getDisplayMetrics().density, half = frame.getStrokeWidth() / 2;
+            if (bar) {
+                // The note's margin bar: x 6 in the reader's 16 dp margin, 3 wide, inset 4 where the note starts and ends.
+                float top = barStart ? getPaddingTop() + l.getLineTop(l.getLineForOffset(frameFrom)) + 4 * u : 0;
+                float bottom = barEnd ? getPaddingTop() + l.getLineBottom(l.getLineCount() - 1) - 4 * u : getHeight();
+                badge.setColor(Palette.alpha(p.accent, 0.55f));
+                c.drawRoundRect(new android.graphics.RectF(-10 * u, top, -7 * u, bottom), 1.5f * u, 1.5f * u, badge);
+                badge.setColor(p.readerBackground);
+            }
+            if (!favorite) return;
             float top = getPaddingTop() + l.getLineTop(l.getLineForOffset(frameFrom)) - 2 * u;
-            float bottom = getPaddingTop() + l.getLineBottom(l.getLineCount() - 1) + 2 * u;
+            float bottom = getPaddingTop() + l.getLineBottom(l.getLineForOffset(Math.max(0, textEnd - 1))) + 2 * u;
             float left = -6 * u, right = getWidth() + 4 * u;
             c.drawRoundRect(new android.graphics.RectF(left + half, top + half, right - half, bottom - half),
                     10 * u, 10 * u, frame);
@@ -742,7 +986,13 @@ public class MainActivity extends Activity implements Menu.Host {
                 comingSoon();
             }
         };
-        items.add(new ActionSheet.Item(MenuIcons.NOTES, "Hanoratra naoty", soon));
+        final Notes.Note here = Notes.bible(book, chapter, v.number), existing = Notes.startingAt(notes, here);
+        items.add(new ActionSheet.Item(MenuIcons.NOTES, existing != null ? "Jereo ny naoty" : "Hanoratra naoty",
+                new Runnable() {
+                    public void run() {
+                        openNote(existing, here);
+                    }
+                }));
         items.add(new ActionSheet.Item(MenuIcons.ARROWS, "Jereo ny concordance", soon));
         items.add(new ActionSheet.Item(MenuIcons.HEART, "Ampidiro ao amin'ny ankafizina", new Runnable() {
             public void run() {
@@ -768,7 +1018,7 @@ public class MainActivity extends Activity implements Menu.Host {
         });
     }
 
-    private void openHymnSheet(final View card, int stanza) {
+    private void openHymnSheet(final View card, final int stanza) {
         final android.graphics.drawable.Drawable normal = card.getBackground();
         card.setBackgroundDrawable(Ui.rounded(this, SELECTED, 12, 0));
         card.setPadding(Ui.dp(this, 10), Ui.dp(this, 10), Ui.dp(this, 10), Ui.dp(this, 10));
@@ -781,8 +1031,20 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         };
         List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
-        items.add(new ActionSheet.Item(MenuIcons.NOTES, "Hanoratra naoty", soon));
-        items.add(new ActionSheet.Item(MenuIcons.NOTE, "Naoty momba ny hira", soon));
+        final Notes.Note part = Notes.hymn(hymnId, Integer.valueOf(stanza)), whole = Notes.hymn(hymnId, null);
+        final Notes.Note partNote = Notes.startingAt(notes, part), wholeNote = Notes.startingAt(notes, whole);
+        items.add(new ActionSheet.Item(MenuIcons.NOTES, partNote != null ? "Jereo ny naoty" : "Hanoratra naoty",
+                new Runnable() {
+                    public void run() {
+                        openNote(partNote, part);
+                    }
+                }));
+        items.add(new ActionSheet.Item(MenuIcons.NOTE, wholeNote != null ? "Jereo ny naoty momba ny hira"
+                : "Naoty momba ny hira", new Runnable() {
+            public void run() {
+                openNote(wholeNote, whole);
+            }
+        }));
         items.add(new ActionSheet.Item(MenuIcons.HEART, "Ampidiro ao amin'ny ankafizina", new Runnable() {
             public void run() {
                 Store.addHymnFavorite(MainActivity.this, hymnId, hymnNumber, hymnCategory, hymnTitle, hymnNote);
@@ -796,6 +1058,78 @@ public class MainActivity extends Activity implements Menu.Host {
                         Ui.dp(MainActivity.this, 10), Ui.dp(MainActivity.this, 10));
             }
         });
+    }
+
+    // ---- Notes (NoteBubble.tsx, UndoBar.tsx) ----
+
+    private final NoteBubble.Host bubbleHost = new NoteBubble.Host() {
+        public void closeBubble(boolean save) {
+            if (bubble == null) return;
+            NoteBubble b = bubble;
+            bubble = null;
+            b.hideKeyboard();
+            if (save) {
+                Notes.Note gone = b.commit();
+                if (gone != null) deleted(gone);
+            }
+            refreshKeepingPlace();
+        }
+
+        public void deleted(final Notes.Note note) {
+            undo.show("Voafafa ny naoty", 16 + 72, new Runnable() {
+                public void run() {
+                    Notes.save(MainActivity.this, note);
+                    refreshKeepingPlace();
+                }
+            });
+        }
+    };
+
+    /** Closes the bubble, saving it, without redrawing (the caller redraws). */
+    private void dropBubble() {
+        if (bubble == null) return;
+        NoteBubble b = bubble;
+        bubble = null;
+        b.hideKeyboard();
+        Notes.Note gone = b.commit();
+        if (gone != null) bubbleHost.deleted(gone);
+    }
+
+    private void refreshKeepingPlace() {
+        int top = list.getFirstVisiblePosition();
+        View first = list.getChildAt(0);
+        int offset = first == null ? 0 : first.getTop() - list.getPaddingTop();
+        show();
+        list.setSelectionFromTop(top, offset);
+    }
+
+    private void openStored(Notes.Note note) {
+        openNote(note, note);
+    }
+
+    /** Opens the bubble on a saved note, or on a new one anchored as `at`, and scrolls it to the top. */
+    private void openNote(Notes.Note stored, Notes.Note at) {
+        dropBubble();
+        String label = null, part = null;
+        if (!at.bible) {
+            String cat = hymnCategory == null || hymnCategory.length() == 0 ? ""
+                    : hymnCategory.toUpperCase(java.util.Locale.ENGLISH) + " ";
+            label = cat + hymnNumber + " \u00B7 ";
+            part = at.stanza == null ? (hymnTitle == null ? "" : hymnTitle.trim())
+                    : at.stanza.intValue() == 0 ? Hymnals.CHORUS : String.valueOf(at.stanza);
+        }
+        bubble = new NoteBubble(this, p, bubbleHost, stored, stored != null ? null : at.copy(), bookName,
+                label, part, Math.max(at.verseEnd, lastVerse), jesoa());
+        scrollToBubble = true;
+        show();
+    }
+
+    /** A row for the bubble: a new frame each time, the bubble moving out of the last one. */
+    private static View holder(View bubble) {
+        if (bubble.getParent() != null) ((ViewGroup) bubble.getParent()).removeView(bubble);
+        FrameLayout f = new FrameLayout(bubble.getContext());
+        f.addView(bubble);
+        return f;
     }
 
     /** The reader's rows: the heading, then verses or stanza blocks, built once per chapter. */
