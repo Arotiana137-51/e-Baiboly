@@ -17,7 +17,7 @@ import android.view.View;
 final class MenuIcons {
     static final String HEART = "heart", HISTORY = "history", NOTES = "notes", PALETTE = "palette",
             HANDS = "hands", BOOK = "book", DICTIONARY = "dictionary", BUBBLE = "bubble", BELL = "bell",
-            SIGNPOST = "signpost";
+            SIGNPOST = "signpost", ARROWS = "arrows", NOTE = "note", SHARE = "share";
 
     static final class Icon extends View {
         private final String kind;
@@ -118,6 +118,30 @@ final class MenuIcons {
                 rect(c, 11, 2, 2, 21, 0, false);
                 rect(c, 13, 3, 10, 7, 2, true);
                 rect(c, 1, 11, 10, 7, 2, true);
+            } else if (ARROWS.equals(kind)) {
+                // Two arrows passing each other: round-ended strokes, as strokeBetween(..., ROUND).
+                line.setStrokeCap(Paint.Cap.ROUND);
+                float[][] s = {{4, 8, 19, 8}, {15, 4, 19, 8}, {19, 8, 15, 12}, {20, 16, 5, 16}, {9, 12, 5, 16}, {5, 16, 9, 20}};
+                for (float[] l : s) c.drawLine(l[0] * u, l[1] * u, l[2] * u, l[3] * u, line);
+                line.setStrokeCap(Paint.Cap.BUTT);
+            } else if (NOTE.equals(kind)) {
+                c.save();
+                c.rotate(-20, 9 * u, 18.5f * u);
+                c.drawOval(new RectF(4 * u, 15 * u, 14 * u, 22 * u), fill);
+                c.restore();
+                rect(c, 12, 3, 2, 16, 0, false);
+                turned(c, 12, 5, 8, 3, 35, 1);
+            } else if (SHARE.equals(kind)) {
+                // ShareIcon.tsx: 22 dp, centered in the 24 dp column.
+                float k = 22f / 24f, o = u;
+                c.save();
+                c.translate(o, o);
+                c.scale(k, k);
+                float[][] dots = {{18, 5}, {6, 12}, {18, 19}};
+                for (float[] d : dots) c.drawCircle(d[0] * u, d[1] * u, 3 * u, line);
+                c.drawLine(8.59f * u, 13.51f * u, 15.42f * u, 17.49f * u, line);
+                c.drawLine(8.59f * u, 10.49f * u, 15.41f * u, 6.51f * u, line);
+                c.restore();
             } else if (DICTIONARY.equals(kind)) {
                 rect(c, 4, 2, 17, 20, 2, true);
                 rect(c, 4, 2, 4, 20, 0, false);

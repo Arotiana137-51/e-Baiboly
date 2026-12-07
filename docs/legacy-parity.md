@@ -39,10 +39,10 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | Lecteur cantiques | `HymnReaderView`, `HymnSelectionModal`, `HymnActionPopover` | 6 |◐ |
 | Recherche globale : moteur `Search.java` (mêmes résultats que l'appli RN sur 84 recherches, même surlignage sur 79 textes, vérifié en CI) ; écran `GlobalSearchActivity` (Tsotra / Isan-tsokajiny, Teny manontolo, accordéon, grandes tuiles), ouvert par la loupe ; recherche hors du fil d'affichage | `GlobalSearchScreen.tsx`, `useGlobalSearch`, `useBibleSearch`, `useHymnSearch`, `searchHighlight.ts` | 7 | ◐ (à valider sur captures) |
 | Liste de versets (`VerseListActivity`) | `VerseListScreen.tsx` | 7 | ◐ (à valider sur captures) |
-| Favoris | `FavoritesScreen.tsx`, `useFavorites`, `useHymnFavorites` | 8 | ☐ |
-| Historique | `HistoryScreen.tsx`, `useBibleHistory`, `useHymnHistory` | 8 | ☐ |
+| Favoris (`FavoritesActivity`, `Store.java` : mêmes clés et mêmes champs JSON que l'appli RN ; cadre et cœur sur les versets favoris) | `FavoritesScreen.tsx`, `useFavorites`, `useHymnFavorites` | 8a | ◐ (à valider sur captures ; cœurs du widget : lot 12) |
+| Historique (`HistoryActivity`, filtre Rehetra / Baiboly / Fihirana en `SegmentedToggle`) | `HistoryScreen.tsx`, `useBibleHistory`, `useHymnHistory` | 8a | ◐ (date : format `7 Des 2026 14:03` à comparer avec l'appli RN) |
 | Notes et marques | `NotesScreen.tsx`, `NotesContext`, `NoteBubble`, `ChapterEditorModal`, `useChapterMarks` | 8 | ☐ |
-| Sélection de versets, surlignage, menu d'actions | `SelectionTopBar`, `HighlightBubble`, `VerseActionPopover`, `selectionMenu.ts`, `SelectionMenuModule.kt` | 8 | ☐ |
+| Sélection de versets, surlignage, menu d'actions | `SelectionTopBar`, `HighlightBubble`, `VerseActionPopover`, `selectionMenu.ts`, `SelectionMenuModule.kt` | 8 | ◐ (8a : double-tap sur un verset ou une strophe, feuille d'actions `ActionSheet.java` avec glisser pour fermer, « Ampidiro ao amin'ny ankafizina » ; 8b : naoty, appui long et éditeur de surlignage, remontée du verset au-dessus de la feuille ; concordance : lot 10 ; partage et « Misy diso? » : lots suivants) |
 | Mode culte | `CultIntroScreen.tsx`, `CultModeScreen.tsx`, `CultModeContext`, `CultProgressBar` | 9 | ☐ |
 | Dictionnaire | `DictionaryScreen.tsx`, `DictionaryEntryScreen.tsx`, `useDictionary` | 10 | ☐ |
 | Références croisées | `SheetModal` (MainScreen) | 10 | ☐ |

@@ -36,6 +36,10 @@ final class Menu {
         boolean jesoa();
 
         void toggleJesusName();
+
+        void openFavorites();
+
+        void openHistory();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -178,7 +182,18 @@ final class Menu {
                 LinearLayout.LayoutParams ll = wrap();
                 ll.topMargin = Ui.dp(a, 4);
                 tile.addView(label, ll);
-                comingSoon(a, popup, tile);
+                final int index = r * 2 + i;
+                if (index == 0 || index == 1) {
+                    tile.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            if (index == 0) host.openFavorites();
+                            else host.openHistory();
+                        }
+                    });
+                } else {
+                    comingSoon(a, popup, tile);
+                }
                 row.addView(tile, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 48.5f));
                 if (i == 0) row.addView(new View(a), new LinearLayout.LayoutParams(0, 1, 3f));
             }

@@ -119,6 +119,7 @@ final class Ui {
         t.setPadding(dp(a, 16), 0, dp(a, 8), 0);
         bar.addView(t, new android.widget.LinearLayout.LayoutParams(0,
                 android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        bar.setTag(t); // the title, for screens that change it
         if (right != null) {
             android.widget.LinearLayout.LayoutParams lp = new android.widget.LinearLayout.LayoutParams(
                     android.view.ViewGroup.LayoutParams.WRAP_CONTENT, android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -164,6 +165,35 @@ final class Ui {
         box.addView(v, new android.widget.FrameLayout.LayoutParams(
                 android.view.ViewGroup.LayoutParams.FILL_PARENT, android.view.ViewGroup.LayoutParams.WRAP_CONTENT));
         return box;
+    }
+
+    /** RN pressed: {opacity: 0.6}, on every Android (View.setAlpha only exists from 3.0). */
+    static void dimWhenPressed(final android.view.View v) {
+        v.setOnTouchListener(new android.view.View.OnTouchListener() {
+            public boolean onTouch(android.view.View view, android.view.MotionEvent e) {
+                int action = e.getAction();
+                if (action == android.view.MotionEvent.ACTION_DOWN) {
+                    android.view.animation.AlphaAnimation dim = new android.view.animation.AlphaAnimation(0.6f, 0.6f);
+                    dim.setDuration(0);
+                    dim.setFillAfter(true);
+                    view.startAnimation(dim);
+                } else if (action == android.view.MotionEvent.ACTION_UP || action == android.view.MotionEvent.ACTION_CANCEL) {
+                    view.clearAnimation();
+                }
+                return false;
+            }
+        });
+    }
+
+    /** A yes / no question, as Alert.alert with a cancel and a destructive button. */
+    static void confirm(Context c, String title, String message, String yes, final Runnable onYes) {
+        new android.app.AlertDialog.Builder(c).setTitle(title).setMessage(message)
+                .setNegativeButton("Ajanony", null)
+                .setPositiveButton(yes, new android.content.DialogInterface.OnClickListener() {
+                    public void onClick(android.content.DialogInterface d, int which) {
+                        onYes.run();
+                    }
+                }).show();
     }
 
     private Ui() {}

@@ -33,7 +33,8 @@ import java.util.List;
  * bottom. Sizes come from docs/legacy-ui-spec.md (sections 1 to 4).
  */
 public class MainActivity extends Activity implements Menu.Host {
-    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3;
+    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5;
+    private static final long DOUBLE_TAP_MS = 280;
     private Palette p;
     private float fontScale;
     private SharedPreferences prefs;
@@ -44,6 +45,13 @@ public class MainActivity extends Activity implements Menu.Host {
     /** Verses chosen in the selection: from..to (to == 0: none); a range shows only those verses. */
     private int verseFrom, verseTo;
     private String hymnCategory = "ffpm";
+    /** What is shown, for the action sheets and favorites. */
+    private int book, chapter, hymnNumber;
+    private String bookName, hymnId, hymnTitle, hymnNote;
+    /** The history id of what was shown last: a chapter or hymn is logged when it changes, not at launch. */
+    private String lastLogged;
+    private long lastTap;
+    private Object lastTapTarget;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -87,6 +95,34 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
+    public void openFavorites() {
+        startActivityForResult(new Intent(this, FavoritesActivity.class).putExtra("hymnMode", hymnMode), FAVORITES);
+    }
+
+    public void openHistory() {
+        startActivityForResult(new Intent(this, HistoryActivity.class).putExtra("hymnMode", hymnMode), HISTORY);
+    }
+
+    /** What the Ancien app doesn't have yet (docs/legacy-parity.md). */
+    private void comingSoon() {
+        android.widget.Toast.makeText(this, "Ho avy tsy ho ela amin'ity version ity.",
+                android.widget.Toast.LENGTH_SHORT).show();
+    }
+
+    /** Two taps on the same verse or stanza within 280 ms. */
+    private boolean doubleTap(Object target) {
+        long now = android.os.SystemClock.uptimeMillis();
+        boolean twice = target.equals(lastTapTarget) && now - lastTap < DOUBLE_TAP_MS;
+        lastTapTarget = twice ? null : target;
+        lastTap = now;
+        return twice;
+    }
+
+    private void logRead(String id, Runnable log) {
+        if (lastLogged != null && !id.equals(lastLogged)) log.run();
+        lastLogged = id;
+    }
+
     public void toggleDark() {
         prefs.edit().putBoolean("dark", !p.dark).commit();
         rebuild();
@@ -121,6 +157,7 @@ public class MainActivity extends Activity implements Menu.Host {
         // the text for the floating pill: 28 + round(89 x 0.5) + 7.
         list.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), Ui.dp(this, 28 + 45 + 7));
         list.setClipToPadding(false);
+        list.setClipChildren(false); // favorite frames reach into the margins
         column.addView(list, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         root.addView(column);
 
@@ -236,6 +273,16 @@ public class MainActivity extends Activity implements Menu.Host {
             b.close();
         }
         title.setText(BookNames.shortName(book, name) + " " + chapter);
+        this.book = book;
+        this.chapter = chapter;
+        bookName = name;
+        final String logName = name;
+        final int logBook = book, logChapter = chapter;
+        logRead("b:" + book + ":" + chapter, new Runnable() {
+            public void run() {
+                Store.logBible(MainActivity.this, logBook, logName, logChapter);
+            }
+        });
 
         List<View> rows = new ArrayList<View>();
         // Chapter heading: 18 bold centered, fixed size (does not follow A+/A-).
@@ -259,7 +306,7 @@ public class MainActivity extends Activity implements Menu.Host {
         int sectionColor = Palette.alpha(p.textSecondary, 0.62f);
 
         boolean jesoa = jesoa();
-        Cursor c = db.rawQuery("SELECT verse_number, text, title FROM Verses"
+        Cursor c = db.rawQuery("SELECT verse_number, text, title, id FROM Verses"
                         + " WHERE book_id = ? AND chapter = ? ORDER BY verse_number",
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
         try {
@@ -274,10 +321,12 @@ public class MainActivity extends Activity implements Menu.Host {
                     append(s, section + "\n", new StyleSpan(Typeface.ITALIC),
                             new ForegroundColorSpan(sectionColor), new AbsoluteSizeSpan(sp(titleSize)));
                 }
+                int frameFrom = s.length();
                 append(s, String.valueOf(c.getInt(0)), new StyleSpan(Typeface.BOLD),
                         new ForegroundColorSpan(p.verseNumber), new AbsoluteSizeSpan(sp(numberSize)),
                         new Ui.Raise(raise));
                 s.append(' ');
+                int textStart = s.length();
                 if (verseTo > 0 && !range && number == verseFrom) {
                     // 3.6: the chosen verse, selection blue behind its words.
                     append(s, text, new android.text.style.BackgroundColorSpan(0x290A84FF));
@@ -285,7 +334,12 @@ public class MainActivity extends Activity implements Menu.Host {
                     s.append(text);
                 }
 
-                TextView t = Ui.text(this, s, size, p.readerText, false);
+                VerseView t = new VerseView(number, c.getInt(3), c.getString(1), c.isNull(2) ? null : c.getString(2),
+                        frameFrom, textStart);
+                t.setText(s, TextView.BufferType.SPANNABLE);
+                t.setTextSize(TypedValue.COMPLEX_UNIT_SP, size);
+                t.setTextColor(p.readerText);
+                t.favorite = Store.isBibleFavorite(this, book, chapter, number);
                 Ui.lineHeight(t, lineHeight);
                 if (Build.VERSION.SDK_INT >= 26) t.setJustificationMode(android.text.Layout.JUSTIFICATION_MODE_INTER_WORD);
                 t.setPadding(0, 0, 0, Ui.dp(this, 7));
@@ -383,6 +437,17 @@ public class MainActivity extends Activity implements Menu.Host {
         try {
             if (h.moveToFirst()) {
                 hymnCategory = h.isNull(1) ? "ffpm" : h.getString(1);
+                this.hymnId = hymnId;
+                hymnNumber = h.getInt(0);
+                hymnTitle = h.isNull(2) ? "" : h.getString(2);
+                hymnNote = h.isNull(3) ? null : h.getString(3);
+                final String logId = hymnId, logCategory = h.isNull(1) ? null : h.getString(1);
+                final int logNumber = hymnNumber;
+                logRead("h:" + hymnId, new Runnable() {
+                    public void run() {
+                        Store.logHymn(MainActivity.this, logId, logCategory, logNumber);
+                    }
+                });
                 title.setText(Hymnals.topTitle(h.getString(1), h.getInt(0)));
                 View header = hymnHeader(h.isNull(2) ? null : h.getString(2),
                         h.isNull(3) ? null : h.getString(3), h.isNull(4) ? null : h.getString(4));
@@ -470,6 +535,7 @@ public class MainActivity extends Activity implements Menu.Host {
             }
             col.addView(lines(text, false));
             card.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            stanzaTaps(card, number, text);
             block.addView(card);
         }
 
@@ -485,6 +551,7 @@ public class MainActivity extends Activity implements Menu.Host {
             View body = lines(chorus, true);
             body.setPadding(Ui.dp(this, 8), 0, 0, 0);
             card.addView(body);
+            stanzaTaps(card, 0, chorus);
             LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
             if (text != null) cp.topMargin = Ui.dp(this, 10);
@@ -583,7 +650,7 @@ public class MainActivity extends Activity implements Menu.Host {
         } else if (request == PICK_HYMN) {
             prefs.edit().putString("hymn", data.getStringExtra("hymn")).commit();
             show();
-        } else if (request == SEARCH) {
+        } else if (request == SEARCH || request == FAVORITES || request == HISTORY) {
             // A hymn, or a verse from the verse list (navigate('Home', ...) in the RN app).
             String hymn = data.getStringExtra("hymn");
             if (hymn != null) {
@@ -598,6 +665,137 @@ public class MainActivity extends Activity implements Menu.Host {
             }
             show();
         }
+    }
+
+    // ---- Verse and stanza actions (spec 3.8.1, VerseActionPopover / HymnActionPopover) ----
+
+    private static final int SELECTED = 0x290A84FF; // rgba(10,132,255,0.16)
+
+    /**
+     * A verse of the Bible reader: double tap opens its action sheet; a
+     * favorite is framed from its number to its last word, a heart on the
+     * frame's bottom-right corner (3.6).
+     */
+    private final class VerseView extends TextView {
+        final int number, id, frameFrom, textStart;
+        final String text, section;
+        boolean favorite;
+        private final android.graphics.Paint frame = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG),
+                badge = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+        private android.text.style.BackgroundColorSpan selection;
+
+        VerseView(int number, int id, String text, String section, int frameFrom, int textStart) {
+            super(MainActivity.this);
+            this.number = number;
+            this.id = id;
+            this.text = text;
+            this.section = section;
+            this.frameFrom = frameFrom;
+            this.textStart = textStart;
+            frame.setStyle(android.graphics.Paint.Style.STROKE);
+            frame.setStrokeWidth(Ui.dp(MainActivity.this, 1.5f));
+            frame.setColor(Palette.alpha(p.accent, 0.55f));
+            badge.setColor(p.readerBackground);
+            setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    if (doubleTap(VerseView.this)) openVerseSheet(VerseView.this);
+                }
+            });
+        }
+
+        void select(boolean on) {
+            android.text.Spannable sp = (android.text.Spannable) getText();
+            if (on && selection == null) {
+                selection = new android.text.style.BackgroundColorSpan(SELECTED);
+                sp.setSpan(selection, textStart, sp.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            } else if (!on && selection != null) {
+                sp.removeSpan(selection);
+                selection = null;
+            }
+        }
+
+        @Override
+        protected void onDraw(android.graphics.Canvas c) {
+            super.onDraw(c);
+            android.text.Layout l = getLayout();
+            if (!favorite || l == null) return;
+            float u = getResources().getDisplayMetrics().density, half = frame.getStrokeWidth() / 2;
+            float top = getPaddingTop() + l.getLineTop(l.getLineForOffset(frameFrom)) - 2 * u;
+            float bottom = getPaddingTop() + l.getLineBottom(l.getLineCount() - 1) + 2 * u;
+            float left = -6 * u, right = getWidth() + 4 * u;
+            c.drawRoundRect(new android.graphics.RectF(left + half, top + half, right - half, bottom - half),
+                    10 * u, 10 * u, frame);
+            c.drawCircle(right, bottom, 9 * u, badge);
+            android.graphics.drawable.Drawable heart = getResources().getDrawable(R.drawable.menu_heart).mutate();
+            heart.setColorFilter(p.accent, android.graphics.PorterDuff.Mode.SRC_IN);
+            int r = Math.round(5.5f * u);
+            heart.setBounds(Math.round(right) - r, Math.round(bottom) - r, Math.round(right) + r, Math.round(bottom) + r);
+            heart.draw(c);
+        }
+    }
+
+    private void openVerseSheet(final VerseView v) {
+        v.select(true);
+        List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
+        Runnable soon = new Runnable() {
+            public void run() {
+                comingSoon();
+            }
+        };
+        items.add(new ActionSheet.Item(MenuIcons.NOTES, "Hanoratra naoty", soon));
+        items.add(new ActionSheet.Item(MenuIcons.ARROWS, "Jereo ny concordance", soon));
+        items.add(new ActionSheet.Item(MenuIcons.HEART, "Ampidiro ao amin'ny ankafizina", new Runnable() {
+            public void run() {
+                Store.addBibleFavorite(MainActivity.this, v.id, book, chapter, v.number, v.text, v.section, bookName);
+                v.favorite = true;
+                v.invalidate();
+            }
+        }));
+        items.add(new ActionSheet.Item(MenuIcons.SHARE, "Zarao", soon));
+        ActionSheet.show(this, bookName + " " + chapter + ":" + v.number, items, "Misy diso?", soon, new Runnable() {
+            public void run() {
+                v.select(false);
+            }
+        });
+    }
+
+    /** A stanza card (number) or the chorus card (0): double tap opens the hymn's action sheet. */
+    private void stanzaTaps(final View card, final int stanza, String text) {
+        card.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                if (doubleTap(card)) openHymnSheet(card, stanza);
+            }
+        });
+    }
+
+    private void openHymnSheet(final View card, int stanza) {
+        final android.graphics.drawable.Drawable normal = card.getBackground();
+        card.setBackgroundDrawable(Ui.rounded(this, SELECTED, 12, 0));
+        card.setPadding(Ui.dp(this, 10), Ui.dp(this, 10), Ui.dp(this, 10), Ui.dp(this, 10));
+        String cat = hymnCategory == null || hymnCategory.length() == 0 ? ""
+                : hymnCategory.toUpperCase(java.util.Locale.ENGLISH) + " ";
+        String reference = cat + "Fihirana " + hymnNumber + " \u00B7 " + (stanza == 0 ? Hymnals.CHORUS : String.valueOf(stanza));
+        Runnable soon = new Runnable() {
+            public void run() {
+                comingSoon();
+            }
+        };
+        List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
+        items.add(new ActionSheet.Item(MenuIcons.NOTES, "Hanoratra naoty", soon));
+        items.add(new ActionSheet.Item(MenuIcons.NOTE, "Naoty momba ny hira", soon));
+        items.add(new ActionSheet.Item(MenuIcons.HEART, "Ampidiro ao amin'ny ankafizina", new Runnable() {
+            public void run() {
+                Store.addHymnFavorite(MainActivity.this, hymnId, hymnNumber, hymnCategory, hymnTitle, hymnNote);
+            }
+        }));
+        items.add(new ActionSheet.Item(MenuIcons.SHARE, "Zarao", soon));
+        ActionSheet.show(this, reference, items, "Misy diso?", soon, new Runnable() {
+            public void run() {
+                card.setBackgroundDrawable(normal);
+                card.setPadding(Ui.dp(MainActivity.this, 10), Ui.dp(MainActivity.this, 10),
+                        Ui.dp(MainActivity.this, 10), Ui.dp(MainActivity.this, 10));
+            }
+        });
     }
 
     /** The reader's rows: the heading, then verses or stanza blocks, built once per chapter. */
