@@ -31,8 +31,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
-
+      # ubuntu-latest ships the Android SDK (ANDROID_HOME); Gradle fetches
+      # the platform and build tools it needs.
       - name: Install dependencies
         run: yarn install --frozen-lockfile
 
