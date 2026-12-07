@@ -58,6 +58,12 @@ public class MainActivity extends Activity implements Menu.Host {
     private int bubbleRow, lastVerse;
     private boolean scrollToBubble;
     private UndoBar undo;
+    /** Highlights of the chapter or hymn shown (Marks), under marksKey; their offsets count in marksText. */
+    private List<Marks.Mark> marks = new ArrayList<Marks.Mark>();
+    private String marksKey, marksText = "";
+    private Highlighter highlighter;
+    private int hymnGroups, chorusBase = -1;
+    private final java.util.Map<Integer, Integer> stanzaBase = new java.util.HashMap<Integer, Integer>();
 
     @Override
     protected void onCreate(Bundle state) {
@@ -181,6 +187,33 @@ public class MainActivity extends Activity implements Menu.Host {
         });
         root.addView(nav.view, nav.params());
         undo = new UndoBar(root);
+        highlighter = new Highlighter(this, p, new Highlighter.Host() {
+            public List<Marks.Mark> marks() {
+                return marks;
+            }
+
+            public void marksChanged(List<Marks.Mark> next) {
+                marks = next;
+                Marks.save(MainActivity.this, marksKey, next);
+                refreshKeepingPlace();
+            }
+
+            public String words(int start, int end) {
+                return marksText.substring(Math.max(0, start), Math.min(marksText.length(), end));
+            }
+
+            public ViewGroup reader() {
+                return list;
+            }
+        });
+        // A scroll ends the selection, as the phone's own does.
+        list.setOnScrollListener(new android.widget.AbsListView.OnScrollListener() {
+            public void onScrollStateChanged(android.widget.AbsListView v, int state) {
+                if (state != SCROLL_STATE_IDLE && highlighter.active()) highlighter.clear();
+            }
+
+            public void onScroll(android.widget.AbsListView v, int first, int count, int total) {}
+        });
         Ui.blueLightVeil(root, p);
         return root;
     }
@@ -259,6 +292,7 @@ public class MainActivity extends Activity implements Menu.Host {
             dropBubble();
         }
         bubbleRow = -1;
+        if (highlighter != null) highlighter.clear();
         try {
             if (hymnMode) showHymn(prefs.getString("hymn", "ffpm_1"));
             else showChapter(prefs.getInt("book", 1), prefs.getInt("chapter", 1));
@@ -347,12 +381,34 @@ public class MainActivity extends Activity implements Menu.Host {
         int[] budget = Notes.budget(Ui.screenDp(this, true));
         int previewSize = Math.round(18 * 0.88f * fontScale);
         int previewColor = Palette.alpha(p.accent, 0.7f);
+        // buildChapterDisplay: each verse as the reader shows it, their words joined by "\n" for the marks.
+        List<Object[]> verses = new ArrayList<Object[]>();
         Cursor c = db.rawQuery("SELECT verse_number, text, title, id FROM Verses"
                         + " WHERE book_id = ? AND chapter = ? ORDER BY verse_number",
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
+        StringBuilder all = new StringBuilder();
         try {
             while (c.moveToNext()) {
-                int number = c.getInt(0);
+                String rawTitle = c.isNull(2) ? null : c.getString(2);
+                VerseText.Display d = VerseText.verse(book, Ui.jesusName(c.getString(1), jesoa),
+                        rawTitle == null ? null : Ui.jesusName(rawTitle, jesoa));
+                if (all.length() > 0) all.append('\n');
+                verses.add(new Object[]{Integer.valueOf(c.getInt(0)), c.getString(1), rawTitle,
+                        Integer.valueOf(c.getInt(3)), d, Integer.valueOf(all.length())});
+                all.append(d.text);
+            }
+        } finally {
+            c.close();
+        }
+        marksText = all.toString();
+        marksKey = Marks.chapterKey(book, chapter);
+        marks = Marks.load(this, marksKey);
+        int watermark = p.dark ? 0xFF7A7A80 : 0xFF7C6B56;
+        {
+            for (Object[] row : verses) {
+                int number = ((Integer) row[0]).intValue();
+                VerseText.Display d = (VerseText.Display) row[4];
+                int base = ((Integer) row[5]).intValue();
                 if (range && (number < verseFrom || number > verseTo)) continue;
                 if (verseTo > 0 && number == verseFrom) target = rows.size();
                 if (bubble != null && bubble.draft.verseStart == number) {
@@ -360,8 +416,7 @@ public class MainActivity extends Activity implements Menu.Host {
                     rows.add(holder(bubble.view));
                 }
                 SpannableStringBuilder s = new SpannableStringBuilder();
-                String section = c.isNull(2) ? null : Ui.jesusName(c.getString(2), jesoa);
-                String text = Ui.jesusName(c.getString(1), jesoa);
+                String section = d.title;
                 if (section != null && section.length() > 0) {
                     append(s, section + "\n", new StyleSpan(Typeface.ITALIC),
                             new ForegroundColorSpan(sectionColor), new AbsoluteSizeSpan(sp(titleSize)));
@@ -381,13 +436,18 @@ public class MainActivity extends Activity implements Menu.Host {
                 int numberTo = s.length();
                 s.append(' ');
                 int textStart = s.length();
+                words(s, d.lines, d.italicLines, watermark);
+                int textEnd = s.length();
                 if (verseTo > 0 && !range && number == verseFrom) {
                     // 3.6: the chosen verse, selection blue behind its words.
-                    append(s, text, new android.text.style.BackgroundColorSpan(0x290A84FF));
-                } else {
-                    s.append(text);
+                    s.setSpan(new android.text.style.BackgroundColorSpan(0x290A84FF), textStart, textEnd,
+                            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
                 }
-                int textEnd = s.length();
+                applyMarks(s, textStart, base, d.text.length());
+                // The footnotes [*...], each on its own line, italic in the watermark colour.
+                for (String note : d.footnotes) {
+                    append(s, "\n" + note, new StyleSpan(Typeface.ITALIC), new ForegroundColorSpan(watermark));
+                }
                 List<Object[]> previews = new ArrayList<Object[]>();
                 for (Notes.Note n : byStart) {
                     if (Math.min(lastVerse, n.verseEnd) != number || n.text.trim().length() == 0) continue;
@@ -398,9 +458,10 @@ public class MainActivity extends Activity implements Menu.Host {
                     previews.add(new Object[]{Integer.valueOf(from), Integer.valueOf(s.length()), n});
                 }
 
-                VerseView t = new VerseView(number, c.getInt(3), c.getString(1), c.isNull(2) ? null : c.getString(2),
+                VerseView t = new VerseView(number, ((Integer) row[3]).intValue(), (String) row[1], (String) row[2],
                         frameFrom, textStart);
                 t.textEnd = textEnd;
+                t.base = base;
                 t.startNote = starts;
                 t.numberTo = numberTo;
                 t.previews = previews;
@@ -417,8 +478,6 @@ public class MainActivity extends Activity implements Menu.Host {
                 t.setPadding(0, 0, 0, Ui.dp(this, 7));
                 rows.add(t);
             }
-        } finally {
-            c.close();
         }
         list.setAdapter(new Rows(rows));
         list.setSelection(range ? 0 : target);
@@ -545,13 +604,27 @@ public class MainActivity extends Activity implements Menu.Host {
         String chorus = null;
         List<Integer> numbers = new ArrayList<Integer>();
         List<String[]> stanzas = new ArrayList<String[]>();
+        // buildHymnDisplay: every row's trimmed text, joined by "\n", for the marks' offsets.
+        StringBuilder all = new StringBuilder();
+        stanzaBase.clear();
+        chorusBase = -1;
+        hymnGroups = 0;
         Cursor c = db.rawQuery("SELECT verse_number, heading, text, is_chorus FROM HymnVerses"
                 + " WHERE hymn_id = ? ORDER BY verse_number", new String[]{hymnId});
         try {
             while (c.moveToNext()) {
+                if (c.getPosition() > 0) all.append('\n');
+                int base = all.length();
+                all.append(VerseText.trim(c.getString(2)));
                 if (c.getInt(3) != 0) {
-                    if (chorus == null) chorus = c.getString(2);
+                    if (chorus == null) {
+                        chorus = c.getString(2);
+                        chorusBase = base;
+                    }
                 } else {
+                    if (!stanzaBase.containsKey(Integer.valueOf(c.getInt(0)))) {
+                        stanzaBase.put(Integer.valueOf(c.getInt(0)), Integer.valueOf(base));
+                    }
                     numbers.add(Integer.valueOf(c.getInt(0)));
                     stanzas.add(new String[]{c.isNull(1) ? null : c.getString(1), c.getString(2)});
                 }
@@ -559,6 +632,9 @@ public class MainActivity extends Activity implements Menu.Host {
         } finally {
             c.close();
         }
+        marksText = all.toString();
+        marksKey = Marks.hymnKey(hymnId);
+        marks = Marks.load(this, marksKey);
         for (int i = 0; i < stanzas.size(); i++) {
             int number = numbers.get(i).intValue();
             if (bubble != null && bubble.draft.stanza != null && bubble.draft.stanza.intValue() == number) {
@@ -641,7 +717,8 @@ public class MainActivity extends Activity implements Menu.Host {
                 lp.bottomMargin = Ui.dp(this, 4);
                 col.addView(hd, lp);
             }
-            col.addView(lines(text, false));
+            Integer base = stanzaBase.get(Integer.valueOf(number));
+            col.addView(lines(text, false, base == null ? -1 : base.intValue()));
             if (note != null) col.addView(notePreview(note));
             card.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
             stanzaTaps(card, number, text);
@@ -671,7 +748,7 @@ public class MainActivity extends Activity implements Menu.Host {
             LinearLayout.LayoutParams lp = wrap();
             lp.bottomMargin = Ui.dp(this, 6);
             card.addView(label, lp);
-            View body = lines(chorus, true);
+            View body = lines(chorus, true, chorusBase);
             body.setPadding(Ui.dp(this, 8), 0, 0, 0);
             card.addView(body);
             if (note != null && first) {
@@ -751,10 +828,36 @@ public class MainActivity extends Activity implements Menu.Host {
     }
 
     /** Hymn lines: 18 x s, line height round(18 x s x 1.7), left aligned. */
-    private TextView lines(String text, boolean italic) {
-        TextView t = Ui.text(this, text, 18 * fontScale, p.readerText, false);
+    private TextView lines(String text, boolean italic, int base) {
+        final ReaderText t = new ReaderText(this);
+        String words = VerseText.trim(text);
+        SpannableStringBuilder s = new SpannableStringBuilder(words);
+        if (base >= 0) applyMarks(s, 0, base, words.length());
+        t.setText(s, TextView.BufferType.SPANNABLE);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18 * fontScale);
+        t.setTextColor(p.readerText);
         if (italic) t.setTypeface(Typeface.DEFAULT, Typeface.ITALIC);
         Ui.lineHeight(t, Math.round(18 * fontScale * 1.7f));
+        // Each stanza and each copy of the chorus is selected on its own.
+        t.base = base;
+        t.textStart = 0;
+        t.textEnd = words.length();
+        t.group = ++hymnGroups;
+        final float[] touch = new float[2];
+        t.setOnTouchListener(new View.OnTouchListener() {
+            public boolean onTouch(View v, android.view.MotionEvent e) {
+                if (e.getAction() == android.view.MotionEvent.ACTION_DOWN) {
+                    touch[0] = e.getX();
+                    touch[1] = e.getY();
+                }
+                return false;
+            }
+        });
+        t.setOnLongClickListener(new View.OnLongClickListener() {
+            public boolean onLongClick(View v) {
+                return highlighter.begin(t, touch[0], touch[1]);
+            }
+        });
         return t;
     }
 
@@ -774,6 +877,57 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
+    /** A verse's lines: block italics in the watermark colour, inline italics between their markers. */
+    private static void words(SpannableStringBuilder s, List<String> lines, List<Integer> italicLines, int watermark) {
+        for (int li = 0; li < lines.size(); li++) {
+            if (li > 0) s.append('\n');
+            int lineStart = s.length(), italicFrom = -1;
+            String raw = lines.get(li);
+            for (int i = 0; i < raw.length(); i++) {
+                char ch = raw.charAt(i);
+                if (ch == VerseText.ITALIC_START) {
+                    italicFrom = s.length();
+                } else if (ch == VerseText.ITALIC_END) {
+                    if (italicFrom >= 0 && s.length() > italicFrom) {
+                        s.setSpan(new StyleSpan(Typeface.ITALIC), italicFrom, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                    }
+                    italicFrom = -1;
+                } else {
+                    s.append(ch);
+                }
+            }
+            if (italicFrom >= 0 && s.length() > italicFrom) {
+                s.setSpan(new StyleSpan(Typeface.ITALIC), italicFrom, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            }
+            if (italicLines.contains(Integer.valueOf(li)) && s.length() > lineStart) {
+                s.setSpan(new StyleSpan(Typeface.ITALIC), lineStart, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                s.setSpan(new ForegroundColorSpan(watermark), lineStart, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            }
+        }
+    }
+
+    /** The marks over a text whose words start at textStart in s and at base in the marks offsets. */
+    private void applyMarks(SpannableStringBuilder s, int textStart, int base, int length) {
+        for (Marks.Mark m : marks) {
+            int a = Math.max(m.start, base), b = Math.min(m.end, base + length);
+            if (b <= a) continue;
+            Object span;
+            if (Marks.HIGHLIGHT.equals(m.style)) {
+                if (m.color == null) continue;
+                span = new android.text.style.BackgroundColorSpan(Marks.dim(m.color, p.dark));
+            } else if (Marks.BOLD.equals(m.style)) {
+                span = new StyleSpan(Typeface.BOLD);
+            } else if (Marks.ITALIC.equals(m.style)) {
+                span = new StyleSpan(Typeface.ITALIC);
+            } else if (Marks.UNDERLINE.equals(m.style)) {
+                span = new android.text.style.UnderlineSpan();
+            } else {
+                continue;
+            }
+            s.setSpan(span, textStart + a - base, textStart + b - base, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        }
+    }
+
     // 2.3: a horizontal swipe on the reader changes mode: right = Fihirana, left = Baiboly.
     private float downX, downY;
     private long downAt;
@@ -781,6 +935,8 @@ public class MainActivity extends Activity implements Menu.Host {
 
     @Override
     public boolean dispatchTouchEvent(android.view.MotionEvent e) {
+        // While words are being selected, the finger stretches the selection.
+        if (highlighter != null && highlighter.onTouch(e)) return super.dispatchTouchEvent(e);
         float dpx = getResources().getDisplayMetrics().density;
         switch (e.getAction()) {
             case android.view.MotionEvent.ACTION_DOWN:
@@ -881,13 +1037,13 @@ public class MainActivity extends Activity implements Menu.Host {
      * favorite is framed from its number to its last word, a heart on the
      * frame's bottom-right corner (3.6).
      */
-    private final class VerseView extends TextView {
-        final int number, id, frameFrom, textStart;
+    private final class VerseView extends ReaderText {
+        final int number, id, frameFrom;
         final String text, section;
         boolean favorite;
         /** Notes: one starting here (its number ends at numberTo), the margin bar, the previews {from, to, note}. */
         Notes.Note startNote;
-        int numberTo, textEnd;
+        int numberTo;
         boolean bar, barStart, barEnd;
         List<Object[]> previews = new ArrayList<Object[]>();
         private float touchX, touchY;
@@ -903,6 +1059,12 @@ public class MainActivity extends Activity implements Menu.Host {
             this.section = section;
             this.frameFrom = frameFrom;
             this.textStart = textStart;
+            setOnLongClickListener(new View.OnLongClickListener() {
+                public boolean onLongClick(View v) {
+                    // A long press selects the word under the finger (the highlight bubble follows).
+                    return highlighter.begin(VerseView.this, touchX, touchY);
+                }
+            });
             frame.setStyle(android.graphics.Paint.Style.STROKE);
             frame.setStrokeWidth(Ui.dp(MainActivity.this, 1.5f));
             frame.setColor(Palette.alpha(p.accent, 0.55f));
@@ -1011,11 +1173,22 @@ public class MainActivity extends Activity implements Menu.Host {
 
     /** A stanza card (number) or the chorus card (0): double tap opens the hymn's action sheet. */
     private void stanzaTaps(final View card, final int stanza, String text) {
-        card.setOnClickListener(new View.OnClickListener() {
+        View.OnClickListener tap = new View.OnClickListener() {
             public void onClick(View v) {
                 if (doubleTap(card)) openHymnSheet(card, stanza);
             }
-        });
+        };
+        card.setOnClickListener(tap);
+        forwardTaps((ViewGroup) card, tap);
+    }
+
+    /** The card's texts take long presses (selection); their taps still count as the card's. */
+    private static void forwardTaps(ViewGroup g, View.OnClickListener tap) {
+        for (int i = 0; i < g.getChildCount(); i++) {
+            View v = g.getChildAt(i);
+            if (v instanceof ReaderText) v.setOnClickListener(tap);
+            else if (v instanceof ViewGroup) forwardTaps((ViewGroup) v, tap);
+        }
     }
 
     private void openHymnSheet(final View card, final int stanza) {

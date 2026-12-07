@@ -103,7 +103,7 @@ for (let s = 0; s < 300; s++) {
     const c = Math.floor(rand() * 240), d = Math.floor(rand() * 240);
     const probe = {start: Math.min(c, d), end: Math.max(c, d) + 1};
     const st = M.rangeStyles(marks, probe);
-    expected.push(show(marks) + '#' + [probe.start, probe.end, st.color ?? '', +st.bold, +st.italic, +st.underline].join(','));
+    expected.push(show(marks) + '@' + [probe.start, probe.end, st.color ?? '', +st.bold, +st.italic, +st.underline].join(','));
     edits++;
   }
   lines.push(['marks', ops.join('|'), expected.join('|')].join('\t'));

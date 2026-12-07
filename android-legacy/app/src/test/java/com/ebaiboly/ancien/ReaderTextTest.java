@@ -110,9 +110,9 @@ public class ReaderTextTest {
                 int start = Integer.parseInt(op[1]), end = Integer.parseInt(op[2]);
                 marks = "erase".equals(op[0]) ? Marks.erase(marks, start, end)
                         : Marks.apply(marks, start, end, op[0], op[3].length() == 0 ? null : op[3]);
-                String[] probe = expected[k].split("#", -1)[1].split(",", -1);
+                String[] probe = expected[k].split("@", -1)[1].split(",", -1);
                 Marks.Current cur = Marks.current(marks, Integer.parseInt(probe[0]), Integer.parseInt(probe[1]));
-                String actual = show(marks) + "#" + probe[0] + "," + probe[1] + "," + (cur.color == null ? "" : cur.color)
+                String actual = show(marks) + "@" + probe[0] + "," + probe[1] + "," + (cur.color == null ? "" : cur.color)
                         + "," + (cur.bold ? 1 : 0) + "," + (cur.italic ? 1 : 0) + "," + (cur.underline ? 1 : 0);
                 checked++;
                 if (!expected[k].equals(actual)) {
