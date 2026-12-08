@@ -63,4 +63,24 @@ class ReaderText extends TextView {
         return new float[]{getTotalPaddingLeft() + l.getPrimaryHorizontal(at),
                 getTotalPaddingTop() + l.getLineTop(line), getTotalPaddingTop() + l.getLineBottom(line)};
     }
+
+    /** Where the character before a marks offset ends, on that character's line: the end of a selection. */
+    float[] placeEnd(int chapterOffset) {
+        Layout l = getLayout();
+        if (l == null || textEnd <= textStart) return null;
+        int at = Math.max(textStart + 1, Math.min(textEnd, chapterOffset - base + textStart));
+        int line = l.getLineForOffset(at - 1);
+        // At a line break the offset belongs to the next line: measure the last character instead.
+        float x = l.getLineForOffset(at) == line ? l.getPrimaryHorizontal(at)
+                : l.getPrimaryHorizontal(at - 1) + getPaint().measureText(getText(), at - 1, at);
+        return new float[]{getTotalPaddingLeft() + x,
+                getTotalPaddingTop() + l.getLineTop(line), getTotalPaddingTop() + l.getLineBottom(line)};
+    }
+
+    /** Whether a marks offset falls in this text's words; atEnd: as the end of a range. */
+    boolean holds(int chapterOffset, boolean atEnd) {
+        int len = textEnd - textStart;
+        return atEnd ? chapterOffset > base && chapterOffset <= base + len
+                : chapterOffset >= base && chapterOffset < base + len;
+    }
 }

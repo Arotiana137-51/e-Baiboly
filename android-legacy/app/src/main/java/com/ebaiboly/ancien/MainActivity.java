@@ -1021,6 +1021,16 @@ public class MainActivity extends Activity implements Menu.Host {
     private long downAt;
     private boolean swiping, swipeOff;
 
+    /** Back ends a selection first, as the phone's own does. */
+    @Override
+    public boolean onKeyDown(int keyCode, android.view.KeyEvent event) {
+        if (keyCode == android.view.KeyEvent.KEYCODE_BACK && highlighter != null && highlighter.active()) {
+            highlighter.clear();
+            return true;
+        }
+        return super.onKeyDown(keyCode, event);
+    }
+
     @Override
     public boolean dispatchTouchEvent(android.view.MotionEvent e) {
         // While words are being selected, the finger stretches the selection.

@@ -28,6 +28,12 @@ import java.util.List;
  * moving before lifting it stretches the selection, across verses in the
  * Bible. Then the bubble: the phone's action (copy), a colour, B / I / U,
  * or Fafao; each lands at once and ends the selection.
+ *
+ * On Android the RN app uses the phone's own selection, whose two handles
+ * (accent colour, under the first and last words) move each end of it; the
+ * bubble leaves them room (useSelectionBubble HANDLE_ROOM). Android 1.6 has
+ * no such selection, so the handles are drawn here, each in its own small
+ * window as the phone does. A touch anywhere else ends the selection.
  */
 final class Highlighter {
     interface Host {
@@ -56,6 +62,10 @@ final class Highlighter {
     private int anchorStart, anchorEnd, start, end;
     private boolean dragging;
     private PopupWindow popup;
+    /** The selection's handles, while it waits for the bubble. */
+    private PopupWindow startHandle, endHandle;
+    /** The handle's drawn drop: radius 11 (22 dp), like the phone's. */
+    private static final int HANDLE_RADIUS = 11;
 
     Highlighter(Activity a, Palette p, Host host) {
         this.a = a;
@@ -99,7 +109,12 @@ final class Highlighter {
 
     /** Every touch of the activity while a selection is being made: true when it was the selection's. */
     boolean onTouch(MotionEvent e) {
-        if (!dragging) return false;
+        if (!dragging) {
+            // The bubble and the handles are windows of their own: a touch that reaches the
+            // activity is somewhere else, and ends the selection as the phone's own does.
+            if (anchor != null && e.getAction() == MotionEvent.ACTION_DOWN) clear();
+            return false;
+        }
         int action = e.getAction();
         if (action == MotionEvent.ACTION_MOVE) {
             ReaderText t = textAt(e.getRawX(), e.getRawY());
@@ -118,8 +133,12 @@ final class Highlighter {
         }
         if (action == MotionEvent.ACTION_UP || action == MotionEvent.ACTION_CANCEL) {
             dragging = false;
-            if (action == MotionEvent.ACTION_UP) showBubble();
-            else clear();
+            if (action == MotionEvent.ACTION_UP) {
+                showBubble();
+                placeHandles();
+            } else {
+                clear();
+            }
             return true;
         }
         return false;
@@ -169,12 +188,126 @@ final class Highlighter {
     void clear() {
         anchor = null;
         dragging = false;
+        hideBubble();
+        startHandle = dismiss(startHandle);
+        endHandle = dismiss(endHandle);
+        paint();
+    }
+
+    /** Takes the bubble away without ending the selection (a handle is moving). */
+    private void hideBubble() {
         if (popup != null) {
             PopupWindow shown = popup;
             popup = null;
             shown.dismiss();
         }
+    }
+
+    private static PopupWindow dismiss(PopupWindow w) {
+        if (w != null) w.dismiss();
+        return null;
+    }
+
+    // ---- The handles ----
+
+    /** Puts each handle's point under its end of the selection, or hides it when that end isn't laid out. */
+    private void placeHandles() {
+        if (anchor == null) return;
+        ReaderText first = null, last = null;
+        List<ReaderText> texts = new java.util.ArrayList<ReaderText>();
+        collect(host.reader(), texts);
+        for (ReaderText t : texts) {
+            if (t.group != anchor.group) continue;
+            if (first == null && t.holds(start, false)) first = t;
+            if (t.holds(end, true)) last = t;
+        }
+        startHandle = place(startHandle, first, first == null ? null : first.place(start), true);
+        endHandle = place(endHandle, last, last == null ? null : last.placeEnd(end), false);
+    }
+
+    private PopupWindow place(PopupWindow w, ReaderText t, float[] at, boolean left) {
+        if (t == null || at == null) return dismiss(w);
+        float u = a.getResources().getDisplayMetrics().density;
+        int r = Math.round(HANDLE_RADIUS * u);
+        int[] loc = new int[2], root = new int[2];
+        t.getLocationOnScreen(loc);
+        View rootView = a.getWindow().getDecorView();
+        rootView.getLocationOnScreen(root);
+        // The point sits at the window's top, 3 r from the left (start) or r (end).
+        int x = Math.round(loc[0] + at[0]) - (left ? 3 * r : r) - root[0];
+        int y = Math.round(loc[1] + at[2]) - root[1];
+        if (w != null) {
+            w.update(x, y, -1, -1);
+            return w;
+        }
+        w = new PopupWindow(new Handle(a, left), 4 * r, 3 * r);
+        w.setBackgroundDrawable(new ColorDrawable(0));
+        w.showAtLocation(rootView, Gravity.NO_GRAVITY, x, y);
+        return w;
+    }
+
+    /** A handle dragged to a point of the screen: its end of the selection goes to the word there. */
+    private void moveEnd(boolean left, float rawX, float rawY) {
+        ReaderText t = anchor == null ? null : textAt(rawX, rawY);
+        if (t == null) return;
+        int[] at = new int[2];
+        t.getLocationOnScreen(at);
+        int off = t.offsetAt(rawX - at[0], rawY - at[1]);
+        if (off < 0) return;
+        int[] w = word(t, off);
+        if (left) start = Math.min(w[0], end - 1);
+        else end = Math.max(w[1], start + 1);
         paint();
+        placeHandles();
+    }
+
+    /** The phone's selection handle: a drop in the accent colour, pointed at the selection. */
+    private final class Handle extends View {
+        private final boolean left;
+        private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        private float grabX, grabY;
+
+        Handle(Context c, boolean left) {
+            super(c);
+            this.left = left;
+            paint.setColor(p.accent);
+        }
+
+        @Override
+        protected void onDraw(Canvas c) {
+            float r = HANDLE_RADIUS * getResources().getDisplayMetrics().density;
+            float cx = 2 * r;
+            c.drawCircle(cx, r, r, paint);
+            // The square quarter toward the text makes the point.
+            if (left) c.drawRect(cx, 0, cx + r, r, paint);
+            else c.drawRect(cx - r, 0, cx, r, paint);
+        }
+
+        @Override
+        public boolean onTouchEvent(MotionEvent e) {
+            float r = HANDLE_RADIUS * getResources().getDisplayMetrics().density;
+            // The point aims just inside the line above it.
+            float tipX = left ? 3 * r : r, lift = 8 * getResources().getDisplayMetrics().density;
+            switch (e.getAction()) {
+                case MotionEvent.ACTION_DOWN:
+                    grabX = e.getX() - tipX;
+                    grabY = e.getY();
+                    hideBubble();
+                    return true;
+                case MotionEvent.ACTION_MOVE:
+                    moveEnd(left, e.getRawX() - grabX, e.getRawY() - grabY - lift);
+                    return true;
+                case MotionEvent.ACTION_UP:
+                case MotionEvent.ACTION_CANCEL:
+                    if (anchor != null) {
+                        showBubble();
+                        placeHandles();
+                    }
+                    return true;
+                default:
+                    return true;
+            }
+        }
     }
 
     // ---- The bubble ----
@@ -220,7 +353,7 @@ final class Highlighter {
 
         popup = new PopupWindow(bubble(arrowX, below), w, h + Math.round(TIP * u));
         popup.setBackgroundDrawable(new ColorDrawable(0));
-        popup.setOutsideTouchable(true);
+        // Not "outside touchable": a touch on a handle must not end the selection (see onTouch).
         popup.setOnDismissListener(new PopupWindow.OnDismissListener() {
             public void onDismiss() {
                 if (popup != null) {
