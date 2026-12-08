@@ -15,7 +15,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {mkdirSync, mkdtempSync, readFileSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {dirname, join} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath, pathToFileURL} from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const utils = readFileSync(join(root, 'src/utils/bibleTextUtils.tsx'), 'utf8');
@@ -28,7 +28,7 @@ writeFileSync(
   join(dir, 'chapterMarks.ts'),
   readFileSync(join(root, 'src/utils/chapterMarks.ts'), 'utf8').replace("from './bibleTextUtils'", "from './bibleTextUtils.ts'"),
 );
-const M = await import(join(dir, 'chapterMarks.ts'));
+const M = await import(pathToFileURL(join(dir, 'chapterMarks.ts')).href);
 
 // Tabs, line breaks and backslashes escaped, so a field stays on its line.
 const esc = s => String(s ?? '').replace(/\\/g, '\\\\').replace(/\t/g, '\\t').replace(/\n/g, '\\n').replace(/\r/g, '\\r');

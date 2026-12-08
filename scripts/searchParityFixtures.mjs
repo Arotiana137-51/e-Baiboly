@@ -13,11 +13,11 @@
 import {DatabaseSync} from 'node:sqlite';
 import {writeFileSync, mkdirSync} from 'node:fs';
 import {dirname, join} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath, pathToFileURL} from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const N = await import(join(root, 'src/utils/searchNormalize.ts'));
-const S = await import(join(root, 'src/utils/searchSynonyms.ts'));
+const N = await import(pathToFileURL(join(root, 'src/utils/searchNormalize.ts')).href);
+const S = await import(pathToFileURL(join(root, 'src/utils/searchSynonyms.ts')).href);
 
 const runner = path => {
   const db = new DatabaseSync(path, {readOnly: true});
@@ -176,7 +176,7 @@ for (const [book, q] of BOOK_QUERIES) {
 // ---- searchHighlight.ts: the words lit up in a result ----
 // On the best verse of the first books found for each query, plus a few
 // hand-picked lines (accents, punctuation, the name of Jesus).
-const H = await import(join(root, 'src/utils/searchHighlight.ts'));
+const H = await import(pathToFileURL(join(root, 'src/utils/searchHighlight.ts')).href);
 const verseText = (book, chapter, verse) =>
   bibleDb.executeQuerySilent('SELECT text FROM Verses WHERE book_id = ? AND chapter = ? AND verse_number = ?', [book, chapter, verse]);
 const highlights = [];
