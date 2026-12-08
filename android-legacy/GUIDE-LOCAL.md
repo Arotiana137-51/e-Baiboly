@@ -112,6 +112,9 @@ node --experimental-strip-types scripts/readerTextFixtures.mjs
 ```
 
   Régénère-les quand le code RN correspondant change, puis relance les tests.
+- Sous Windows (Git Bash) : les scripts de fixtures marchent depuis le lot 8d.
+  Pour `adb shell` avec un chemin `/sdcard/...`, préfixe la commande avec
+  `MSYS_NO_PATHCONV=1`, sinon Git Bash réécrit le chemin.
 - La CI GitHub (workflow « Android Ancien build ») fait la même chose à
   chaque push sur la branche. Elle fait aussi des captures d'écran sur API
   19, 23 et 34 (l'émulateur API 19 ne démarre jamais en CI : c'est un
@@ -202,18 +205,26 @@ sur API 23 et 34) :
 | 8a | Favoris, historique, feuille d'actions | 58d2e18 |
 | 8b | Notes : bulle, marques dans le lecteur, écran Naoty, annulation | 1fc5203 |
 | 8c | Texte du lecteur identique au RN, surlignage (appui long, couleurs, B / I / U, Fafao) | a385d3b |
+| 8d | Poignées de sélection, toucher la barre de marge d'une note, verset ou strophe qui remonte au-dessus de la feuille d'actions ; corrigés en route : feuille d'actions vide, clavier de la bulle de note, scripts de fixtures sous Windows | ddfe656 |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
   « téléphone lent », captures côte à côte à valider par le mainteneur.
-- Lot 8 : poignées pour ajuster une sélection ; le verset qui remonte
-  au-dessus de la feuille d'actions ; toucher la barre de marge d'une note ;
-  vérifier sur un vrai téléphone le clavier dans la bulle de note.
+- Lot 8 : terminé au 8d. « Zarao » et « Misy diso? » des feuilles d'actions
+  passent au lot 14 (ils ouvrent la carte de partage et le signalement). À
+  refaire sur un vrai téléphone : le clavier dans la bulle de note (corrigé
+  et essayé sur émulateur).
+- Bogue à corriger, vu sur émulateur Android 14 mais pas sur Android 6 : dans
+  le lecteur Bible, le texte dépasse à droite et des fins de ligne sont
+  coupées. Piste à vérifier : la justification (Android 8 et plus).
 - À valider par le mainteneur : le mot « Adika » (copier) dans la bulle, le
   format de date de l'historique (`7 Des 2026 14:03`), les abréviations de
   mois, le message « Ho avy tsy ho ela amin'ity version ity. ».
-- Les captures CI ne montrent que l'accueil : les autres écrans n'ont pas
-  encore été vus en image.
+- Les captures CI ne montrent que l'accueil. Le 8 décembre 2026, la session
+  locale a vu sur émulateur (API 23 et 34) le lecteur Bible et cantiques, la
+  sélection et ses poignées, la feuille d'actions et la bulle de note
+  (captures non versionnées). Les captures côte à côte avec l'appli RN restent
+  à faire.
 - QR codes sur la page de téléchargement.
 
 Lots suivants : **9** mode culte ; **10** dictionnaire et références
@@ -259,13 +270,13 @@ téléphone), compiler, tester, commit, push.
 
 | Lot | À porter | Fichiers RN |
 |---|---|---|
-| 8 (restes) | poignées de sélection ; verset qui remonte au-dessus de la feuille d'actions ; toucher la barre de marge d'une note ; partage et « Misy diso? » dans la feuille (actuellement « bientôt ») | `useSelectionBubble.ts`, `BibleReaderView.tsx`, `VerseActionPopover`, `HymnActionPopover` |
+| 8 (restes) | fait au lot 8d ; « Zarao » et « Misy diso? » passent au lot 14 | `useSelectionBubble.ts`, `BibleReaderView.tsx`, `useSheetRoom.ts` |
 | 9 | Mode culte (lectures enchaînées, barre de progression) | `CultIntroScreen.tsx`, `CultModeScreen.tsx`, `CultModeContext`, `CultProgressBar`, `docs/cult-mode-linked-list.md` |
 | 10 | Dictionnaire, références croisées (« Jereo ny concordance »), références cliquables dans le texte | `DictionaryScreen.tsx`, `DictionaryEntryScreen.tsx`, `useDictionary`, `SheetModal` de `MainScreen`, `bibleRefs.ts` |
 | 11 | Teny ho anao, situations de vie, Divers / Fanekem-pinoana | `TenyHoAnaoScreen.tsx`, `useTenyHoAnao`, `lifeSituations`, `useSituationVerse`, `EarthSteps`, `MiscScreen.tsx`, `FanekemDetailsScreen.tsx`, `VavolombelonaContent` |
 | 12 | Rappel de lecture (AlarmManager, notification) | `ReadingReminderScreen.tsx`, `src/services/reminders/*`, `PickerThemeModule.kt` |
 | 13 | Widget verset du jour (AppWidget, présent depuis Android 1.5) | `WidgetLookScreen.tsx`, `WidgetGuideScreen.tsx`, `DailyVerseWidget*.kt`, `WidgetHeartReceiver.kt` |
-| 14 | Personnalisation des couleurs, partage en image (Canvas), signalement d'erreur (SMS / e-mail sous 4.1), tutoriels, à propos / aide / confidentialité, écran allumé, nom de Jésus en couleur | `PersonalizationScreen.tsx`, `ThemeContext`, `personalizationPalette.ts`, `ShareCard`, `ShareCardModal`, `ReportIssueModal`, `issueReportQueue.ts`, `OnboardingGateScreen.tsx`, `TutorialContext`, `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx`, `KeepAwakeModule.kt`, `JesusNameContext` |
+| 14 | Personnalisation des couleurs, partage en image (Canvas, et « Zarao » des feuilles d'actions), signalement d'erreur (SMS / e-mail sous 4.1, et « Misy diso? » des feuilles d'actions), tutoriels, à propos / aide / confidentialité, écran allumé, nom de Jésus en couleur | `PersonalizationScreen.tsx`, `ThemeContext`, `personalizationPalette.ts`, `ShareCard`, `ShareCardModal`, `ReportIssueModal`, `issueReportQueue.ts`, `OnboardingGateScreen.tsx`, `TutorialContext`, `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx`, `KeepAwakeModule.kt`, `JesusNameContext` |
 | 15 | Mise à jour depuis le site ; correctifs de texte par Internet sur 4.1+ (TLS 1.2 activé à la main sur 4.1–4.4), même format que `docs/patches/` | `appUpdate.ts`, `PatchManager.ts`, `patchSchema.ts` |
 | 16 | Aspect visuel final (section « Aspect visuel » de la liste), restes du lot 6, captures côte à côte RN / Ancien validées par le mainteneur, taille de l'APK et de la base (section « Points à surveiller ») | `docs/legacy-ui-spec.md` |
 | 17 | Publication Ancien : signature release, `e-Baiboly-Ancien-<version>.apk` sur la page de téléchargement (`scripts/buildDownloadPage.js`, la page propose déjà « bientôt disponible » sous Android 7), test sur de vrais vieux téléphones avec le mainteneur | `docs/download/`, `android-site-release.yml` |
