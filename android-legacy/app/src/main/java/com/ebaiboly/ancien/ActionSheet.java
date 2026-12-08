@@ -91,7 +91,7 @@ final class ActionSheet {
         rl.leftMargin = Ui.dp(a, 10);
         ref.addView(refText, rl);
         sheet.addView(ref, margins(a, 4, 0, 4, 0));
-        sheet.addView(hairline(a, p), margins(a, 4, 0, 4, 0));
+        sheet.addView(hairline(a, p), lineMargins(a, 4, 0, 4, 0));
 
         LinearLayout rows = new LinearLayout(a);
         rows.setOrientation(LinearLayout.VERTICAL);
@@ -125,7 +125,7 @@ final class ActionSheet {
 
         if (report != null) {
             View line = hairline(a, p);
-            sheet.addView(line, margins(a, 0, 4, 0, 2));
+            sheet.addView(line, lineMargins(a, 0, 4, 0, 2));
             TextView r = Ui.centered(a, reportLabel, 15, p.textSecondary, false);
             r.setMinHeight(Ui.dp(a, 44));
             Ui.dimWhenPressed(r);
@@ -179,6 +179,13 @@ final class ActionSheet {
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT);
         lp.setMargins(Ui.dp(c, l), Ui.dp(c, t), Ui.dp(c, r), Ui.dp(c, b));
+        return lp;
+    }
+
+    /** A hairline's params with margins: 1 px high. Left at wrap_content, a plain View takes all the height it is offered. */
+    private static LinearLayout.LayoutParams lineMargins(Context c, int l, int t, int r, int b) {
+        LinearLayout.LayoutParams lp = margins(c, l, t, r, b);
+        lp.height = 1;
         return lp;
     }
 
