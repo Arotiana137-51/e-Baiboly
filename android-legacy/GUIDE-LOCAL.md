@@ -10,6 +10,10 @@ le dépôt Git, avec l'appli React Native, la version Ancien
 
 ## 0. Tout-en-un : Claude clone et continue tout seul
 
+Le prompt le plus complet, avec tout le contexte du chantier, est dans
+`android-legacy/PROMPT-CLAUDE-LOCAL.md`. Le message court ci-dessous suffit
+aussi, puisqu'il fait lire ce guide.
+
 1. Crée un dossier vide **`e-Baiboly`** et ouvre-le dans VS Code
    (Fichier → Ouvrir le dossier).
 2. Ouvre le panneau **Claude Code** et colle ce message :
