@@ -34,7 +34,7 @@ import java.util.List;
  * bottom. Sizes come from docs/legacy-ui-spec.md (sections 1 to 4).
  */
 public class MainActivity extends Activity implements Menu.Host {
-    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5, NOTES = 6;
+    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5, NOTES = 6, CULT = 7;
     private static final long DOUBLE_TAP_MS = 280;
     private Palette p;
     private float fontScale;
@@ -123,6 +123,13 @@ public class MainActivity extends Activity implements Menu.Host {
         dropBubble();
         show();
         startActivityForResult(new Intent(this, NotesActivity.class), NOTES);
+    }
+
+    /** HamburgerMenuPopover 'cultMode': the Fotoam-pivavahana playlist (CultModeActivity). */
+    public void openCultMode() {
+        dropBubble();
+        show();
+        startActivityForResult(new Intent(this, CultModeActivity.class), CULT);
     }
 
     /** What the Ancien app doesn't have yet (docs/legacy-parity.md). */

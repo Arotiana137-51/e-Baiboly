@@ -32,6 +32,7 @@
         <activity android:name=".VerseListActivity" android:exported="false" />
         <activity android:name=".FavoritesActivity" android:exported="false" />
         <activity android:name=".HistoryActivity" android:exported="false" />
+        <activity android:name=".CultModeActivity" android:exported="false" />
         <activity android:name=".NotesActivity" android:exported="false"
             android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".HymnSelectActivity" android:exported="false"

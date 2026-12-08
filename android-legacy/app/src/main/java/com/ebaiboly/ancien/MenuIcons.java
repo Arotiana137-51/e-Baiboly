@@ -17,7 +17,8 @@ import android.view.View;
 final class MenuIcons {
     static final String HEART = "heart", HISTORY = "history", NOTES = "notes", PALETTE = "palette",
             HANDS = "hands", BOOK = "book", DICTIONARY = "dictionary", BUBBLE = "bubble", BELL = "bell",
-            SIGNPOST = "signpost", ARROWS = "arrows", NOTE = "note", SHARE = "share", TRASH = "trash";
+            SIGNPOST = "signpost", ARROWS = "arrows", NOTE = "note", SHARE = "share", TRASH = "trash",
+            BIBLE = "bible";
 
     /** An icon centered in a square touch box (boxDp), dimmed while pressed. */
     static View button(Context c, String kind, int color, int boxDp) {
@@ -100,6 +101,13 @@ final class MenuIcons {
                 tip.close();
                 c.drawPath(tip, fill);
                 c.restore();
+            } else if (BIBLE.equals(kind)) {
+                // A closed book with a filled spine (rounded on the left only) and a cross on the cover.
+                rect(c, 4, 2, 17, 20, 2, true);
+                rect(c, 4, 2, 4, 20, 2, false);
+                rect(c, 6, 2, 2, 20, 0, false);
+                rect(c, 13, 6, 2, 10, 0, false);
+                rect(c, 10.5f, 8.5f, 7, 2, 0, false);
             } else if (BOOK.equals(kind)) {
                 page(c, 1, true);
                 page(c, 12, false);

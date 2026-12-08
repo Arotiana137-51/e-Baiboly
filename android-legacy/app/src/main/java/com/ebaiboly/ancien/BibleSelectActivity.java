@@ -82,15 +82,18 @@ public class BibleSelectActivity extends Activity {
         column.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         root.addView(column);
 
-        BottomNav nav = new BottomNav(this, p, new BottomNav.Listener() {
-            public void onMode(boolean hymns) {
-                if (!hymns) return;
-                setResult(RESULT_OK, new Intent().putExtra("hymnMode", true));
-                finish();
-            }
-        });
-        nav.paint(false);
-        root.addView(nav.view, nav.params());
+        // pickOnly: picking for worship mode (CultModeScreen's modal), no Baiboly / Fihirana bar.
+        if (!getIntent().getBooleanExtra("pickOnly", false)) {
+            BottomNav nav = new BottomNav(this, p, new BottomNav.Listener() {
+                public void onMode(boolean hymns) {
+                    if (!hymns) return;
+                    setResult(RESULT_OK, new Intent().putExtra("hymnMode", true));
+                    finish();
+                }
+            });
+            nav.paint(false);
+            root.addView(nav.view, nav.params());
+        }
         Ui.blueLightVeil(root, p);
         setContentView(root);
         go(BOOK);

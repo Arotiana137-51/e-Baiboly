@@ -42,6 +42,8 @@ final class Menu {
         void openHistory();
 
         void openNotes();
+
+        void openCultMode();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -228,7 +230,17 @@ final class Menu {
                 LinearLayout.LayoutParams ll = wrap();
                 ll.leftMargin = Ui.dp(a, 14);
                 row.addView(label, ll);
-                comingSoon(a, popup, row);
+                if (MenuIcons.HANDS.equals(groups[g][i][0])) {
+                    // HamburgerMenuPopover 'cultMode': the Fotoam-pivavahana screen.
+                    row.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            host.openCultMode();
+                        }
+                    });
+                } else {
+                    comingSoon(a, popup, row);
+                }
                 card.addView(row);
             }
         }
