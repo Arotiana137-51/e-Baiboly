@@ -8,6 +8,37 @@ Tout ce qui concerne e-Baiboly tient dans **un seul dossier `e-Baiboly`** :
 le dépôt Git, avec l'appli React Native, la version Ancien
 (`android-legacy/`), la documentation (`docs/`) et les scripts (`scripts/`).
 
+## 0. Tout-en-un : Claude clone et continue tout seul
+
+1. Crée un dossier vide **`e-Baiboly`** et ouvre-le dans VS Code
+   (Fichier → Ouvrir le dossier).
+2. Ouvre le panneau **Claude Code** et colle ce message :
+
+> Dans ce dossier vide, clone le projet avec
+> `git clone -b claude/android-legacy-support-9i50t3 https://github.com/arotiana137-51/e-baiboly.git .`
+> puis lis `android-legacy/GUIDE-LOCAL.md`, `android-legacy/CLAUDE.md`,
+> `CLAUDE.md` et `docs/legacy-parity.md`. Vérifie les outils de la section 2
+> du guide et dis-moi ce qui manque. Ensuite `yarn install --frozen-lockfile`,
+> `yarn build:legacy-db`, puis dans `android-legacy` :
+> `./gradlew assembleDebug testDebugUnitTest`. Si tout passe, continue le
+> chantier en suivant la feuille de route de la section 8 du guide, lot par
+> lot, sur la branche `claude/android-legacy-support-9i50t3` uniquement, sans
+> jamais toucher `main`. À la fin de chaque lot : compile, teste, mets à jour
+> `docs/legacy-parity.md` et la section 6 du guide, commit, push, puis fais-moi
+> un résumé en français. Enchaîne le lot suivant seulement si je réponds
+> « continue ».
+
+   Si tu veux qu'il enchaîne tous les lots sans s'arrêter, remplace la
+   dernière phrase par : « Enchaîne les lots jusqu'à la fin, sans attendre ma
+   réponse entre deux lots ; arrête-toi seulement sur une question que toi
+   seul ne peux pas trancher. »
+3. Laisse Claude exécuter les commandes. Il demandera la permission ; tu
+   peux répondre « Oui, toujours » pour `git`, `yarn`, `./gradlew`, `node`,
+   `adb`.
+
+Les sections suivantes expliquent ce que Claude fera, pour que tu puisses le
+suivre ou le faire toi-même.
+
 ---
 
 ## 1. Récupérer le travail dans un dossier `e-Baiboly`
@@ -188,12 +219,62 @@ du jour ; **14** personnalisation, partage en image, signalement, tutoriels,
 à propos ; **15** mise à jour depuis le site et correctifs de texte par
 Internet (Android 4.1+).
 
-## 7. Démarrer Claude Code dans VS Code
+## 7. Android 7 et plus : la même appli RN, en APK sur le site
+
+Les téléphones Android 7.0+ reçoivent **l'appli React Native elle-même**
+(même code que Play), en APK sur le site officiel. C'est fait (lots 1 à 4),
+il reste à le publier :
+
+1. Signature : `android/keystore.properties` (clé d'envoi Play, jamais
+   commitée) avec `storeFile`, `storePassword`, `keyAlias`, `keyPassword`.
+2. `yarn build:direct` → `dist/site/` : un APK par processeur (`armv7`,
+   `arm64`, `x86`, `x86_64`) + `universel`, et `SHA256SUMS.txt`.
+3. `yarn build:download-page` → `docs/download/` (page + `latest.json`, que
+   la copie du site lit pour proposer les mises à jour).
+4. Publication automatique : workflow manuel « Android site release »
+   (`.github/workflows/android-site-release.yml`). Il faut d'abord ajouter
+   dans GitHub (Settings → Secrets → Actions) : `ANDROID_KEYSTORE_BASE64`
+   (`base64 -w0 upload.keystore`), `ANDROID_KEYSTORE_PASSWORD`,
+   `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`.
+   **Ce workflow est prévu pour tourner sur `main` : c'est au mainteneur de
+   décider quand fusionner et le lancer. Claude ne le fait pas sans ton
+   accord explicite.**
+5. Ne jamais envoyer un APK `direct` sur Play (Gradle refuse de toute façon
+   d'en faire un AAB).
+
+Restes pour cette partie : QR codes sur la page de téléchargement ; premier
+lancement réel du workflow.
+
+## 8. Feuille de route jusqu'à la fin
+
+Pour chaque lot : lire les fichiers RN cités (dans `src/`), les reproduire
+en Java dans `android-legacy/`, ajouter un test de parité si une logique doit
+donner exactement les mêmes résultats, mettre la ligne de
+`docs/legacy-parity.md` à ◐ puis ✔ une fois vérifiée (captures et vrai
+téléphone), compiler, tester, commit, push.
+
+| Lot | À porter | Fichiers RN |
+|---|---|---|
+| 8 (restes) | poignées de sélection ; verset qui remonte au-dessus de la feuille d'actions ; toucher la barre de marge d'une note ; partage et « Misy diso? » dans la feuille (actuellement « bientôt ») | `useSelectionBubble.ts`, `BibleReaderView.tsx`, `VerseActionPopover`, `HymnActionPopover` |
+| 9 | Mode culte (lectures enchaînées, barre de progression) | `CultIntroScreen.tsx`, `CultModeScreen.tsx`, `CultModeContext`, `CultProgressBar`, `docs/cult-mode-linked-list.md` |
+| 10 | Dictionnaire, références croisées (« Jereo ny concordance »), références cliquables dans le texte | `DictionaryScreen.tsx`, `DictionaryEntryScreen.tsx`, `useDictionary`, `SheetModal` de `MainScreen`, `bibleRefs.ts` |
+| 11 | Teny ho anao, situations de vie, Divers / Fanekem-pinoana | `TenyHoAnaoScreen.tsx`, `useTenyHoAnao`, `lifeSituations`, `useSituationVerse`, `EarthSteps`, `MiscScreen.tsx`, `FanekemDetailsScreen.tsx`, `VavolombelonaContent` |
+| 12 | Rappel de lecture (AlarmManager, notification) | `ReadingReminderScreen.tsx`, `src/services/reminders/*`, `PickerThemeModule.kt` |
+| 13 | Widget verset du jour (AppWidget, présent depuis Android 1.5) | `WidgetLookScreen.tsx`, `WidgetGuideScreen.tsx`, `DailyVerseWidget*.kt`, `WidgetHeartReceiver.kt` |
+| 14 | Personnalisation des couleurs, partage en image (Canvas), signalement d'erreur (SMS / e-mail sous 4.1), tutoriels, à propos / aide / confidentialité, écran allumé, nom de Jésus en couleur | `PersonalizationScreen.tsx`, `ThemeContext`, `personalizationPalette.ts`, `ShareCard`, `ShareCardModal`, `ReportIssueModal`, `issueReportQueue.ts`, `OnboardingGateScreen.tsx`, `TutorialContext`, `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx`, `KeepAwakeModule.kt`, `JesusNameContext` |
+| 15 | Mise à jour depuis le site ; correctifs de texte par Internet sur 4.1+ (TLS 1.2 activé à la main sur 4.1–4.4), même format que `docs/patches/` | `appUpdate.ts`, `PatchManager.ts`, `patchSchema.ts` |
+| 16 | Aspect visuel final (section « Aspect visuel » de la liste), restes du lot 6, captures côte à côte RN / Ancien validées par le mainteneur, taille de l'APK et de la base (section « Points à surveiller ») | `docs/legacy-ui-spec.md` |
+| 17 | Publication Ancien : signature release, `e-Baiboly-Ancien-<version>.apk` sur la page de téléchargement (`scripts/buildDownloadPage.js`, la page propose déjà « bientôt disponible » sous Android 7), test sur de vrais vieux téléphones avec le mainteneur | `docs/download/`, `android-site-release.yml` |
+
+La version Ancien n'est publiée qu'au lot 17, quand **toutes** les lignes de
+`docs/legacy-parity.md` sont à ✔.
+
+## 9. Démarrer Claude Code dans VS Code (si le dossier est déjà cloné)
 
 1. Ouvre le dossier `e-Baiboly` dans VS Code, puis le panneau Claude Code.
 2. Claude lit automatiquement `CLAUDE.md` (racine) et
    `android-legacy/CLAUDE.md` (règles de la version Ancien).
-3. Premier message conseillé :
+3. Premier message conseillé (ou celui de la section 0) :
 
 > Lis android-legacy/GUIDE-LOCAL.md et docs/legacy-parity.md. On continue
 > la version Ancien sur la branche claude/android-legacy-support-9i50t3,

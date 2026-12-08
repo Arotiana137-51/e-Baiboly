@@ -9,8 +9,12 @@ Visual spec: `docs/legacy-ui-spec.md`.
 - Work only on branch `claude/android-legacy-support-9i50t3`. Never commit,
   merge or push to `main`, never run workflows on `main`, no pull request
   unless asked. Don't touch the `ios-build` / `ios-testflight` workflows.
-- One small lot at a time: finish, build, test, commit, push, then stop and
-  wait for the maintainer. Split a big lot (9a, 9b, ...).
+- One small lot at a time: finish, build, test, update
+  `docs/legacy-parity.md` and section 6 of the guide, commit, push, summarize
+  in French. Then stop and wait, unless the maintainer told you to chain the
+  lots. Split a big lot (9a, 9b, ...). Roadmap: section 8 of the guide.
+- The site release workflow runs on `main`: never merge or launch it without
+  the maintainer's explicit go-ahead.
 - Same features and same look as the RN app, nothing left out. Read the RN
   screen in `src/` first and cite it in the Java class comment. Released
   only when every row of `docs/legacy-parity.md` is ✔.
