@@ -1440,17 +1440,27 @@ public class MainActivity extends Activity implements Menu.Host {
         if (Math.abs(delta) >= 1) scrollListBy(delta);
     }
 
-    /** An animated scroll where the phone has one (Android 2.2+), else a jump. */
-    private void scrollListBy(int delta) {
+    /**
+     * A 250 ms scroll that slows at the end (ScrollView.scrollTo animated), in steps of our own on every
+     * Android: the list's smoothScrollBy stops when the window loses focus, which the sheet opening does.
+     */
+    private void scrollListBy(final int delta) {
         if (delta == 0) return;
-        if (Build.VERSION.SDK_INT >= 8) {
-            list.smoothScrollBy(delta, 250);
-        } else {
-            View first = list.getChildAt(0);
-            if (first != null) {
-                list.setSelectionFromTop(list.getFirstVisiblePosition(), first.getTop() - list.getPaddingTop() - delta);
+        final long start = android.os.SystemClock.uptimeMillis();
+        list.post(new Runnable() {
+            private int done;
+
+            public void run() {
+                float t = Math.min(1f, (android.os.SystemClock.uptimeMillis() - start) / 250f);
+                int target = Math.round(delta * (1 - (1 - t) * (1 - t)));
+                View first = list.getChildAt(0);
+                if (first == null) return;
+                list.setSelectionFromTop(list.getFirstVisiblePosition(),
+                        first.getTop() - list.getPaddingTop() - (target - done));
+                done = target;
+                if (t < 1f) list.postDelayed(this, 16);
             }
-        }
+        });
     }
 
     // ---- Notes (NoteBubble.tsx, UndoBar.tsx) ----
