@@ -8,6 +8,7 @@ on:
       - 'android-legacy/**'
       - 'scripts/buildLegacyDatabases.js'
       - 'scripts/searchParityFixtures.mjs'
+      - 'scripts/readerTextFixtures.mjs'
       - '.github/workflows/android-legacy.yml'
   workflow_dispatch:
 

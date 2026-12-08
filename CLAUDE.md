@@ -104,3 +104,5 @@ full parity.
   v<version>, and commits docs/download/. Needs the ANDROID_KEYSTORE_*
   secrets (listed in .github/workflows/android-site-release.yml).
 - Never upload a direct build to Play; Gradle refuses to bundle it.
+- The Ancien app lives in `android-legacy/` (own `CLAUDE.md`; status and
+  how to continue locally: `android-legacy/GUIDE-LOCAL.md`).
