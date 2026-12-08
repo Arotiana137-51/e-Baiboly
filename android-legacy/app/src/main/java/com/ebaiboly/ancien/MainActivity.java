@@ -518,7 +518,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 t.setTextColor(p.readerText);
                 t.favorite = Store.isBibleFavorite(this, book, chapter, number);
                 Ui.lineHeight(t, lineHeight);
-                if (Build.VERSION.SDK_INT >= 26) t.setJustificationMode(android.text.Layout.JUSTIFICATION_MODE_INTER_WORD);
+                Ui.justify(t);
                 t.setPadding(0, 0, 0, Ui.dp(this, 7));
                 rows.add(t);
             }

@@ -43,6 +43,18 @@ final class Ui {
         t.setLineSpacing(dp(t.getContext(), lineHeightDp) - natural, 1f);
     }
 
+    /**
+     * BibleReaderView.tsx textAlign justify (Android). From Android 8 only (the API).
+     * With the simple line breaker: the high-quality one, when justifying, fits a
+     * word more by counting on spaces shrunk by up to a third, which the drawing
+     * doesn't do; the line then runs past the view and its last letters are cut.
+     */
+    static void justify(TextView t) {
+        if (android.os.Build.VERSION.SDK_INT < 26) return;
+        t.setBreakStrategy(android.text.Layout.BREAK_STRATEGY_SIMPLE);
+        t.setJustificationMode(android.text.Layout.JUSTIFICATION_MODE_INTER_WORD);
+    }
+
     /** responsive.ts scale(n) (width) and verticalScale(n) (height) on Android. */
     static int scale(Context c, float n, boolean vertical) {
         float v = n * (vertical ? screenDp(c, false) / 812f : screenDp(c, true) / 375f);

@@ -174,7 +174,7 @@ public class VerseListActivity extends Activity {
 
         TextView text = Ui.text(this, verseText(Ui.jesusName(v.text, jesoa)), 16, p.textPrimary, false);
         Ui.lineHeight(text, 24);
-        if (Build.VERSION.SDK_INT >= 26) text.setJustificationMode(android.text.Layout.JUSTIFICATION_MODE_INTER_WORD);
+        Ui.justify(text);
         text.setPadding(Ui.dp(this, 8), 0, 0, Ui.dp(this, 4));
         card.addView(text);
         card.setOnClickListener(new View.OnClickListener() {
