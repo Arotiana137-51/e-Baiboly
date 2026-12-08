@@ -207,6 +207,8 @@ sur API 23 et 34) :
 | 8c | Texte du lecteur identique au RN, surlignage (appui long, couleurs, B / I / U, Fafao) | a385d3b |
 | 8d | Poignées de sélection, toucher la barre de marge d'une note, verset ou strophe qui remonte au-dessus de la feuille d'actions ; corrigés en route : feuille d'actions vide, clavier de la bulle de note, scripts de fixtures sous Windows | ddfe656 |
 | Correctif | Texte justifié coupé à droite sur Android 8+ (`Ui.justify`, découpage simple) | e33c741 |
+| 9a | Mode culte : `CultMode` (règles + stockage RN, `CultModeTest`), écran de la liste `CultModeActivity` (menu « Fotoam-pivavahana »), `SwipeRow` partagé, icône Bible | d74309b |
+| 9b (WIP) | Lecture dans le lecteur : entrée courante → lecteur (plage même d'un verset), barre de progression, ⏮ ■ ⏭ (`CultPlayer`), `ColorMath` (accentShade testé contre RN). Compile, tests OK, **pas encore vu à l'écran** | fd59fbf |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
