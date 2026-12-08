@@ -214,6 +214,41 @@ public class MainActivity extends Activity implements Menu.Host {
 
             public void onScroll(android.widget.AbsListView v, int first, int count, int total) {}
         });
+        // BibleReaderView.tsx noteGutter: the 16 dp margin beside a note's bar opens the note.
+        // The list keeps the touch, so a drag from the margin still scrolls.
+        list.setOnTouchListener(new View.OnTouchListener() {
+            private Notes.Note down;
+            private float downX, downY;
+
+            public boolean onTouch(View v, android.view.MotionEvent e) {
+                switch (e.getAction()) {
+                    case android.view.MotionEvent.ACTION_DOWN:
+                        downX = e.getX();
+                        downY = e.getY();
+                        down = downX < list.getPaddingLeft() ? barNoteAt(downY) : null;
+                        break;
+                    case android.view.MotionEvent.ACTION_MOVE:
+                        int slop = android.view.ViewConfiguration.get(MainActivity.this).getScaledTouchSlop();
+                        if (Math.abs(e.getX() - downX) > slop || Math.abs(e.getY() - downY) > slop) down = null;
+                        break;
+                    case android.view.MotionEvent.ACTION_UP:
+                        if (down != null) {
+                            final Notes.Note note = down;
+                            list.post(new Runnable() {
+                                public void run() {
+                                    openStored(note);
+                                }
+                            });
+                        }
+                        down = null;
+                        break;
+                    case android.view.MotionEvent.ACTION_CANCEL:
+                        down = null;
+                        break;
+                }
+                return false;
+            }
+        });
         Ui.blueLightVeil(root, p);
         return root;
     }
@@ -467,6 +502,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 t.previews = previews;
                 Notes.Note over = number <= lastVerse ? cover[number] : null;
                 t.bar = over != null;
+                t.barNote = over;
                 t.barStart = over != null && (number <= 1 || cover[number - 1] != over);
                 t.barEnd = over != null && cover[number + 1] != over;
                 t.setText(s, TextView.BufferType.SPANNABLE);
@@ -689,7 +725,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
         if (text != null) {
             final Notes.Note note = Notes.startingAt(notes, Notes.hymn(hymnId, Integer.valueOf(number)));
-            NoteCard card = new NoteCard(note != null);
+            NoteCard card = new NoteCard(note);
             card.setBackgroundDrawable(Ui.rounded(this, p.dark ? 0x04FFFFFF : 0x03000000, 12, 0));
             card.setPadding(pad, pad, pad, pad);
             TextView n = Ui.text(this, String.valueOf(number), 18 * fontScale, p.verseNumber, true);
@@ -733,7 +769,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 block.addView(holder(bubble.view), bp);
             }
             final Notes.Note note = Notes.startingAt(notes, Notes.hymn(hymnId, Integer.valueOf(0)));
-            NoteCard card = new NoteCard(note != null);
+            NoteCard card = new NoteCard(note);
             card.setOrientation(LinearLayout.VERTICAL);
             card.setBackgroundDrawable(Ui.rounded(this, p.dark ? 0x05FFFFFF : 0x04000000, 12, 0));
             card.setPadding(pad, pad, pad, pad);
@@ -807,15 +843,59 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
-    /** A stanza or chorus card with the note bar at left 3, top and bottom 10, 3 wide. */
+    /**
+     * A stanza or chorus card with the note bar at left 3, top and bottom 10, 3 wide.
+     * HymnReaderView.tsx noteGutter: a tap on the card's left 10 dp opens the note.
+     */
     private final class NoteCard extends LinearLayout {
+        private final Notes.Note note;
         private final boolean bar;
         private final android.graphics.Paint paint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+        private boolean gutter;
+        private float downX, downY;
 
-        NoteCard(boolean bar) {
+        NoteCard(Notes.Note note) {
             super(MainActivity.this);
-            this.bar = bar;
+            this.note = note;
+            this.bar = note != null;
             paint.setColor(Palette.alpha(p.accent, 0.55f));
+        }
+
+        @Override
+        public boolean onTouchEvent(android.view.MotionEvent e) {
+            switch (e.getAction()) {
+                case android.view.MotionEvent.ACTION_DOWN:
+                    downX = e.getX();
+                    downY = e.getY();
+                    gutter = bar && downX < Ui.dp(MainActivity.this, 10);
+                    if (gutter) return true;
+                    break;
+                case android.view.MotionEvent.ACTION_MOVE:
+                    if (gutter) {
+                        int slop = android.view.ViewConfiguration.get(MainActivity.this).getScaledTouchSlop();
+                        if (Math.abs(e.getX() - downX) > slop || Math.abs(e.getY() - downY) > slop) gutter = false;
+                        return true;
+                    }
+                    break;
+                case android.view.MotionEvent.ACTION_UP:
+                    if (gutter) {
+                        gutter = false;
+                        post(new Runnable() {
+                            public void run() {
+                                openStored(note);
+                            }
+                        });
+                        return true;
+                    }
+                    break;
+                case android.view.MotionEvent.ACTION_CANCEL:
+                    if (gutter) {
+                        gutter = false;
+                        return true;
+                    }
+                    break;
+            }
+            return super.onTouchEvent(e);
         }
 
         @Override
@@ -1042,7 +1122,7 @@ public class MainActivity extends Activity implements Menu.Host {
         final String text, section;
         boolean favorite;
         /** Notes: one starting here (its number ends at numberTo), the margin bar, the previews {from, to, note}. */
-        Notes.Note startNote;
+        Notes.Note startNote, barNote;
         int numberTo;
         boolean bar, barStart, barEnd;
         List<Object[]> previews = new ArrayList<Object[]>();
@@ -1111,18 +1191,27 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         }
 
+        /** The note's margin bar in this verse: {top, bottom}, or null. Inset 4 where the note starts and ends. */
+        float[] barSpan() {
+            android.text.Layout l = getLayout();
+            if (!bar || l == null) return null;
+            float u = getResources().getDisplayMetrics().density;
+            float top = barStart ? getPaddingTop() + l.getLineTop(l.getLineForOffset(frameFrom)) + 4 * u : 0;
+            float bottom = barEnd ? getPaddingTop() + l.getLineBottom(l.getLineCount() - 1) - 4 * u : getHeight();
+            return new float[]{top, bottom};
+        }
+
         @Override
         protected void onDraw(android.graphics.Canvas c) {
             super.onDraw(c);
             android.text.Layout l = getLayout();
             if (l == null) return;
             float u = getResources().getDisplayMetrics().density, half = frame.getStrokeWidth() / 2;
-            if (bar) {
-                // The note's margin bar: x 6 in the reader's 16 dp margin, 3 wide, inset 4 where the note starts and ends.
-                float top = barStart ? getPaddingTop() + l.getLineTop(l.getLineForOffset(frameFrom)) + 4 * u : 0;
-                float bottom = barEnd ? getPaddingTop() + l.getLineBottom(l.getLineCount() - 1) - 4 * u : getHeight();
+            float[] span = barSpan();
+            if (span != null) {
+                // The note's margin bar: x 6 in the reader's 16 dp margin, 3 wide.
                 badge.setColor(Palette.alpha(p.accent, 0.55f));
-                c.drawRoundRect(new android.graphics.RectF(-10 * u, top, -7 * u, bottom), 1.5f * u, 1.5f * u, badge);
+                c.drawRoundRect(new android.graphics.RectF(-10 * u, span[0], -7 * u, span[1]), 1.5f * u, 1.5f * u, badge);
                 badge.setColor(p.readerBackground);
             }
             if (!favorite) return;
@@ -1278,6 +1367,21 @@ public class MainActivity extends Activity implements Menu.Host {
 
     private void openStored(Notes.Note note) {
         openNote(note, note);
+    }
+
+    /** The note whose margin bar runs at height y of the list (at least 8 dp high, as in RN), if any. */
+    private Notes.Note barNoteAt(float y) {
+        float min = Ui.dp(this, 8);
+        for (int i = 0; i < list.getChildCount(); i++) {
+            View c = list.getChildAt(i);
+            if (!(c instanceof VerseView)) continue;
+            VerseView v = (VerseView) c;
+            float[] span = v.barSpan();
+            if (v.barNote == null || span == null) continue;
+            float top = c.getTop() + span[0], bottom = Math.max(c.getTop() + span[1], top + min);
+            if (y >= top && y <= bottom) return v.barNote;
+        }
+        return null;
     }
 
     /** Opens the bubble on a saved note, or on a new one anchored as `at`, and scrolls it to the top. */
