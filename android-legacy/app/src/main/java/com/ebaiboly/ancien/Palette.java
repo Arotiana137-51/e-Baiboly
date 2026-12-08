@@ -87,36 +87,27 @@ final class Palette {
         return (Math.round(a * 255) << 24) | (color & 0x00FFFFFF);
     }
 
-    // ---- colorUtils.ts ----
+    // ---- colorUtils.ts (ColorMath) ----
 
     static double luminance(int c) {
-        double[] ch = {Color.red(c) / 255.0, Color.green(c) / 255.0, Color.blue(c) / 255.0};
-        for (int i = 0; i < 3; i++) {
-            ch[i] = ch[i] <= 0.03928 ? ch[i] / 12.92 : Math.pow((ch[i] + 0.055) / 1.055, 2.4);
-        }
-        return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+        return ColorMath.luminance(c);
     }
 
     static double contrast(int a, int b) {
-        double x = luminance(a), y = luminance(b);
-        return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+        return ColorMath.contrast(a, b);
     }
 
     /** lightenHex / darkenHex: toward white or black by t (0..1). */
     static int mix(int color, boolean toWhite, float t) {
-        int r = Color.red(color), g = Color.green(color), b = Color.blue(color);
-        if (toWhite) return Color.rgb(Math.round(r + (255 - r) * t), Math.round(g + (255 - g) * t), Math.round(b + (255 - b) * t));
-        return Color.rgb(Math.round(r * (1 - t)), Math.round(g * (1 - t)), Math.round(b * (1 - t)));
+        return ColorMath.mix(color, toWhite, t);
     }
 
-    /** readableAccent: the accent darkened (light ground) or lightened (dark ground) by 5 % steps to 4.5:1. */
     static int readableAccent(int accent, int ground) {
-        boolean lighten = luminance(ground) <= 0.4;
-        int color = accent;
-        for (int step = 1; contrast(color, ground) < 4.5 && step <= 20; step++) {
-            color = mix(accent, lighten, step / 20f);
-        }
-        return color;
+        return ColorMath.readableAccent(accent, ground);
+    }
+
+    static int accentShade(int accent, int ground) {
+        return ColorMath.accentShade(accent, ground);
     }
 
     /** Reader text scale, readerFontScale.ts: 0.8 to 1.6 in steps of 0.1. */

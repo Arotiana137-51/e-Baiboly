@@ -45,6 +45,12 @@ public class MainActivity extends Activity implements Menu.Host {
     private boolean hymnMode;
     /** Verses chosen in the selection: from..to (to == 0: none); a range shows only those verses. */
     private int verseFrom, verseTo;
+    /** from == to as a range of one verse (worship mode's selectedVerseRange), not one verse marked in the chapter. */
+    private boolean oneVerseRange;
+    /** Worship mode (CultModeContext) and its controls in the reader. */
+    private CultMode cult;
+    private CultPlayer.Progress cultProgress;
+    private CultPlayer.Bar cultBar;
     private String hymnCategory = "ffpm";
     /** What is shown, for the action sheets and favorites. */
     private int book, chapter, hymnNumber;
@@ -74,8 +80,70 @@ public class MainActivity extends Activity implements Menu.Host {
         super.onCreate(state);
         prefs = getSharedPreferences(Palette.PREFS, MODE_PRIVATE);
         hymnMode = prefs.getBoolean("hymnMode", false);
+        // A session left running opens on its entry, as the RN propagator does once hydrated.
+        cult = CultMode.load(this);
+        applyCultEntry();
         rebuild();
     }
+
+    private void setVerses(int from, int to, boolean asRange) {
+        verseFrom = from;
+        verseTo = to;
+        oneVerseRange = asRange && to > 0 && from == to;
+    }
+
+    // ---- Worship mode in the reader (MainScreen.tsx cult propagator, CultProgressBar, player bar) ----
+
+    /**
+     * The entry on screen drives the reader: the Bible at its chapter, a range
+     * unless it is the whole chapter, or the hymn. False when no session runs.
+     */
+    private boolean applyCultEntry() {
+        CultMode.Entry e = cult.current();
+        if (e == null) return false;
+        SharedPreferences.Editor ed = prefs.edit();
+        if (e.bible()) {
+            hymnMode = false;
+            ed.putBoolean("hymnMode", false).putInt("book", e.bookId).putInt("chapter", e.chapter);
+            if (e.isWholeChapter()) setVerses(0, 0, false);
+            else setVerses(e.verseStart, e.verseEnd, true);
+        } else {
+            hymnMode = true;
+            ed.putBoolean("hymnMode", true).putString("hymn", e.hymnId);
+        }
+        ed.commit();
+        return true;
+    }
+
+    private void showCultEntry() {
+        if (applyCultEntry()) show();
+        refreshCult();
+    }
+
+    private void refreshCult() {
+        if (cultBar == null) return;
+        cultProgress.set(cult.index(), cult.active() ? cult.entries.size() : 0);
+        cultBar.setVisibility(cult.active() ? View.VISIBLE : View.GONE);
+        cultBar.set(cult.isFirst(), cult.isLast());
+    }
+
+    private final CultPlayer.Listener cultControls = new CultPlayer.Listener() {
+        public void prev() {
+            cult.prev();
+            showCultEntry();
+        }
+
+        /** ■ ends the session; the reader stays where it is. */
+        public void stop() {
+            cult.toggle(Boolean.FALSE);
+            refreshCult();
+        }
+
+        public void next() {
+            cult.next();
+            showCultEntry();
+        }
+    };
 
     private void rebuild() {
         p = Palette.of(this);
@@ -190,7 +258,12 @@ public class MainActivity extends Activity implements Menu.Host {
         list.setClipToPadding(false);
         list.setClipChildren(false); // favorite frames and note bars reach into the margins
         list.setItemsCanFocus(true); // the note bubble's text field
-        column.addView(list, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
+        // The reader, with worship mode's progress bar laid over its top edge.
+        FrameLayout reader = new FrameLayout(this);
+        reader.addView(list);
+        cultProgress = new CultPlayer.Progress(this, p);
+        reader.addView(cultProgress, CultPlayer.Progress.params(this));
+        column.addView(reader, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         root.addView(column);
 
         nav = new BottomNav(this, p, new BottomNav.Listener() {
@@ -199,6 +272,9 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         });
         root.addView(nav.view, nav.params());
+        cultBar = new CultPlayer.Bar(this, p, cultControls);
+        root.addView(cultBar, CultPlayer.Bar.params(this));
+        refreshCult();
         undo = new UndoBar(root);
         highlighter = new Highlighter(this, p, new Highlighter.Host() {
             public List<Marks.Mark> marks() {
@@ -393,7 +469,7 @@ public class MainActivity extends Activity implements Menu.Host {
         List<View> rows = new ArrayList<View>();
         // Chapter heading: 18 bold centered, fixed size (does not follow A+/A-).
         SpannableStringBuilder head = new SpannableStringBuilder(BookNames.chapterHeading(book, name, chapter));
-        boolean range = verseTo > 0 && verseTo != verseFrom;
+        boolean range = verseTo > 0 && (verseTo != verseFrom || oneVerseRange);
         if (verseTo > 0) {
             append(head, range ? " :" + verseFrom + "\u2013" + verseTo : " :" + verseFrom,
                     new ForegroundColorSpan(p.accent));
@@ -544,7 +620,7 @@ public class MainActivity extends Activity implements Menu.Host {
         all.setPadding(Ui.dp(this, 8), Ui.dp(this, 6), Ui.dp(this, 8), Ui.dp(this, 6));
         all.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                verseFrom = verseTo = 0;
+                setVerses(0, 0, false);
                 show();
             }
         });
@@ -604,7 +680,7 @@ public class MainActivity extends Activity implements Menu.Host {
     }
 
     private void openChapter(int book, int chapter) {
-        verseFrom = verseTo = 0;
+        setVerses(0, 0, false);
         prefs.edit().putInt("book", book).putInt("chapter", chapter).commit();
         show();
     }
@@ -1087,6 +1163,17 @@ public class MainActivity extends Activity implements Menu.Host {
 
     @Override
     protected void onActivityResult(int request, int result, Intent data) {
+        if (request == CULT) {
+            // Back from the playlist: its edits may have moved the session (the propagator
+            // follows currentEntry), and ▶ or a row tap asks to show the entry (cultShow).
+            CultMode.Entry before = cult.current();
+            cult = CultMode.load(this);
+            CultMode.Entry after = cult.current();
+            boolean moved = after != null && (before == null || !after.id.equals(before.id));
+            if (moved || (data != null && data.getBooleanExtra("cultShow", false))) showCultEntry();
+            else refreshCult();
+            return;
+        }
         if (result != RESULT_OK || data == null) return;
         if (request == NOTES) {
             // NotesScreen: navigate('Home', {openNoteId}) and the reader opens the note.
@@ -1094,7 +1181,7 @@ public class MainActivity extends Activity implements Menu.Host {
             if (n == null) return;
             if (n.bible) {
                 prefs.edit().putInt("book", n.bookId).putInt("chapter", n.chapter).putBoolean("hymnMode", false).commit();
-                verseFrom = verseTo = 0;
+                setVerses(0, 0, false);
             } else {
                 prefs.edit().putString("hymn", n.hymnId).putBoolean("hymnMode", true).commit();
             }
@@ -1110,8 +1197,7 @@ public class MainActivity extends Activity implements Menu.Host {
             }
             prefs.edit().putInt("book", data.getIntExtra("book", 1))
                     .putInt("chapter", data.getIntExtra("chapter", 1)).commit();
-            verseFrom = data.getIntExtra("verseFrom", 0);
-            verseTo = data.getIntExtra("verseTo", 0);
+            setVerses(data.getIntExtra("verseFrom", 0), data.getIntExtra("verseTo", 0), false);
             show();
         } else if (request == PICK_HYMN) {
             prefs.edit().putString("hymn", data.getStringExtra("hymn")).commit();
@@ -1126,8 +1212,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 prefs.edit().putInt("book", data.getIntExtra("book", 1))
                         .putInt("chapter", data.getIntExtra("chapter", 1)).putBoolean("hymnMode", false).commit();
                 hymnMode = false;
-                verseFrom = data.getIntExtra("verseFrom", 0);
-                verseTo = data.getIntExtra("verseTo", 0);
+                setVerses(data.getIntExtra("verseFrom", 0), data.getIntExtra("verseTo", 0), false);
             }
             show();
         }
