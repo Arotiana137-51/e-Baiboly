@@ -206,6 +206,7 @@ sur API 23 et 34) :
 | 8b | Notes : bulle, marques dans le lecteur, écran Naoty, annulation | 1fc5203 |
 | 8c | Texte du lecteur identique au RN, surlignage (appui long, couleurs, B / I / U, Fafao) | a385d3b |
 | 8d | Poignées de sélection, toucher la barre de marge d'une note, verset ou strophe qui remonte au-dessus de la feuille d'actions ; corrigés en route : feuille d'actions vide, clavier de la bulle de note, scripts de fixtures sous Windows | ddfe656 |
+| Correctif | Texte justifié coupé à droite sur Android 8+ (`Ui.justify`, découpage simple) | e33c741 |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
@@ -214,9 +215,8 @@ Restes connus (aussi listés dans `docs/legacy-parity.md`) :
   passent au lot 14 (ils ouvrent la carte de partage et le signalement). À
   refaire sur un vrai téléphone : le clavier dans la bulle de note (corrigé
   et essayé sur émulateur).
-- Bogue à corriger, vu sur émulateur Android 14 mais pas sur Android 6 : dans
-  le lecteur Bible, le texte dépasse à droite et des fins de ligne sont
-  coupées. Piste à vérifier : la justification (Android 8 et plus).
+- Texte coupé à droite sur Android 8+ : corrigé (e33c741), voir
+  `docs/legacy-parity.md`, « Reste du lot 6 ».
 - À valider par le mainteneur : le mot « Adika » (copier) dans la bulle, le
   format de date de l'historique (`7 Des 2026 14:03`), les abréviations de
   mois, le message « Ho avy tsy ho ela amin'ity version ity. ».

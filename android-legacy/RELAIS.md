@@ -33,19 +33,19 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 8 décembre 2026.
-- **Dernier commit de travail :** ddfe656 (lot 8d fini). Le commit suivant
-  met à jour les docs et ce fichier.
+- **Dernier commit de travail :** e33c741 (correctif du texte justifié coupé
+  à droite sur Android 8+). Le commit suivant met à jour les docs et ce
+  fichier.
 - **Fini :** lots 1 à 8d. Le 8d : poignées de sélection, barre de marge des
   notes, remontée au-dessus de la feuille d'actions ; corrigés en route :
   feuille d'actions vide, clavier de la bulle de note, scripts de fixtures
   sous Windows (détail : `GUIDE-LOCAL.md`, section 6). Essayé sur émulateur
-  API 23 et 34.
+  API 23 et 34. Puis le texte justifié coupé à droite sur Android 8+,
+  corrigé (e33c741).
 - **En cours :** rien.
 - **Prochain pas :** lot 9 (mode culte), en 9a (logique `CultModeContext`,
   liste chaînée, écran d'intro) puis 9b (`CultModeScreen`, barre de
-  progression). Ou d'abord le bogue du texte coupé à droite sur Android 8+
-  (`docs/legacy-parity.md`, « Reste du lot 6 »), au choix du mainteneur.
+  progression).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
-  de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. » ;
-  texte coupé à droite d'abord, ou lot 9 ?
+  de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
 - **Main donnée à :** au mainteneur, qui choisit la suite.

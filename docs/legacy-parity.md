@@ -72,7 +72,7 @@ Valeurs : `docs/legacy-ui-spec.md` (tirée du code de `main`, commit 304ffd4).
 - Fait au lot 7b : recherche dans le texte du sélecteur Bible (6.3).
 - À faire : glissement animé des curseurs Jesosy / Jesoa et soleil / lune (180 ms) ; mode « téléphone lent » sans animation ; captures côte à côte.
 - Écarts voulus : pas de texte justifié avant Android 8 (l'API n'existe pas).
-- Bogue vu le 8 déc. 2026 sur émulateur Android 14, pas sur Android 6 : dans le lecteur Bible, le texte dépasse à droite et des fins de ligne sont coupées. Piste à vérifier : la justification (Android 8 et plus seulement).
+- Corrigé le 8 déc. 2026 (e33c741) : sur Android 8 et plus, des fins de ligne justifiées étaient coupées à droite. En justifiant, le découpage « haute qualité » d'Android casait un mot de plus en comptant sur des espaces rétrécies d'un tiers, que le dessin ne rétrécit pas. Le lecteur et la liste de versets passent par `Ui.justify` (découpage simple : la justification ne fait plus qu'étirer). Écart possible : les coupures de ligne peuvent différer un peu de l'appli RN, qui garde le découpage « haute qualité » (et dont le texte déborde sans doute de quelques pixels dans sa marge de 16 : non vérifié).
 - Gestes des lecteurs (double-tap = feuille d'actions, appui long = surlignage) : arrivent avec le lot 8, avec les écrans qu'ils ouvrent.
 
 ## Aspect visuel
