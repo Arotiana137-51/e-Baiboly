@@ -20,6 +20,9 @@ Visual spec: `docs/legacy-ui-spec.md`.
   only when every row of `docs/legacy-parity.md` is ✔.
 - No network below Android 4.1.
 - Talk to the maintainer in French.
+- Two Claude sessions (local VS Code and cloud) take turns on this branch.
+  Follow `android-legacy/RELAIS.md`: pull before starting, push after every
+  step that compiles, and update its « État du relais » before handing over.
 
 ## Code
 - Pure Java, framework APIs only: no AndroidX, no native code. Guard newer
