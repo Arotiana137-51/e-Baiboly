@@ -7,6 +7,7 @@ import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.ViewTreeObserver;
 import android.view.animation.AlphaAnimation;
 import android.view.animation.Animation;
 import android.view.animation.DecelerateInterpolator;
@@ -40,9 +41,21 @@ final class ActionSheet {
 
     private static final int FADE_MS = 200;
 
+    /** ActionSheet.tsx onSheetLayout: what the open card hides at the bottom of the screen. */
+    interface Covered {
+        /** height: the card and the gap under it; top: the card's top on the screen. */
+        void covered(int height, int top);
+    }
+
     /** onClose runs once, however the sheet closes. */
+    static void show(Activity a, String reference, List<Item> items, String reportLabel,
+                     Runnable report, Runnable onClose) {
+        show(a, reference, items, reportLabel, report, onClose, null);
+    }
+
+    /** As above; covered (or null) is told once, when the card is first laid out. */
     static void show(final Activity a, String reference, List<Item> items, String reportLabel,
-                     final Runnable report, final Runnable onClose) {
+                     final Runnable report, final Runnable onClose, final Covered covered) {
         final Palette p = Palette.of(a);
         final int accent = Palette.readableAccent(p.accent, p.backgroundSecondary);
         final PopupWindow popup = new PopupWindow(a);
@@ -128,9 +141,23 @@ final class ActionSheet {
 
         FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM);
-        int inset = Ui.dp(a, 12);
+        final int inset = Ui.dp(a, 12);
         lp.setMargins(inset, 0, inset, inset);
         veil.addView(sheet, lp);
+        if (covered != null) {
+            // The gap under the card hides the reader too (ActionSheet.tsx bottomGap).
+            sheet.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() {
+                private boolean told;
+
+                public void onGlobalLayout() {
+                    if (told || sheet.getHeight() == 0) return;
+                    told = true;
+                    int[] at = new int[2];
+                    sheet.getLocationOnScreen(at);
+                    covered.covered(sheet.getHeight() + inset, at[1]);
+                }
+            });
+        }
 
         popup.setContentView(veil);
         popup.setWidth(ViewGroup.LayoutParams.FILL_PARENT);

@@ -17,6 +17,7 @@ import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.ViewTreeObserver;
 import android.widget.BaseAdapter;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
@@ -57,6 +58,9 @@ public class MainActivity extends Activity implements Menu.Host {
     private NoteBubble bubble;
     private int bubbleRow, lastVerse;
     private boolean scrollToBubble;
+    /** The action sheet is open; the room under the text it asked for (useSheetRoom). */
+    private boolean sheetOpen;
+    private int sheetRoom;
     private UndoBar undo;
     /** Highlights of the chapter or hymn shown (Marks), under marksKey; their offsets count in marksText. */
     private List<Marks.Mark> marks = new ArrayList<Marks.Mark>();
@@ -173,7 +177,9 @@ public class MainActivity extends Activity implements Menu.Host {
         list.setSelector(new android.graphics.drawable.ColorDrawable(0));
         // BibleReaderView / HymnReaderView: padding 16 / 14, and room under
         // the text for the floating pill: 28 + round(89 x 0.5) + 7.
-        list.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), Ui.dp(this, 28 + 45 + 7));
+        sheetRoom = 0;
+        sheetOpen = false;
+        list.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), baseBottom());
         list.setClipToPadding(false);
         list.setClipChildren(false); // favorite frames and note bars reach into the margins
         list.setItemsCanFocus(true); // the note bubble's text field
@@ -210,6 +216,8 @@ public class MainActivity extends Activity implements Menu.Host {
         list.setOnScrollListener(new android.widget.AbsListView.OnScrollListener() {
             public void onScrollStateChanged(android.widget.AbsListView v, int state) {
                 if (state != SCROLL_STATE_IDLE && highlighter.active()) highlighter.clear();
+                // useSheetRoom: each scroll end gives back the sheet's room that is out of view.
+                if (state == SCROLL_STATE_IDLE && !sheetOpen && sheetRoom > 0) setRoom(roomInView());
             }
 
             public void onScroll(android.widget.AbsListView v, int first, int count, int total) {}
@@ -1256,6 +1264,15 @@ public class MainActivity extends Activity implements Menu.Host {
         ActionSheet.show(this, bookName + " " + chapter + ":" + v.number, items, "Misy diso?", soon, new Runnable() {
             public void run() {
                 v.select(false);
+                sheetClosed();
+            }
+        }, new ActionSheet.Covered() {
+            public void covered(int height, final int top) {
+                sheetOpened(height, new Runnable() {
+                    public void run() {
+                        revealVerse(v, top);
+                    }
+                });
             }
         });
     }
@@ -1318,8 +1335,112 @@ public class MainActivity extends Activity implements Menu.Host {
                 card.setBackgroundDrawable(normal);
                 card.setPadding(Ui.dp(MainActivity.this, 10), Ui.dp(MainActivity.this, 10),
                         Ui.dp(MainActivity.this, 10), Ui.dp(MainActivity.this, 10));
+                sheetClosed();
+            }
+        }, new ActionSheet.Covered() {
+            public void covered(int height, final int top) {
+                sheetOpened(height, new Runnable() {
+                    public void run() {
+                        revealStanza(card, top);
+                    }
+                });
             }
         });
+    }
+
+    // ---- Room under the text for the action sheet (useSheetRoom.ts) and the reveal (BibleReaderView, HymnReaderView) ----
+
+    /** BibleReaderView / HymnReaderView REVEAL_MARGIN. */
+    private static final int REVEAL_MARGIN = 12;
+
+    /** The list's own room under the text, for the floating pill: 28 + round(89 x 0.5) + 7. */
+    private int baseBottom() {
+        return Ui.dp(this, 28 + 45 + 7);
+    }
+
+    private void setRoom(int room) {
+        if (room == sheetRoom) return;
+        sheetRoom = room;
+        list.setPadding(list.getPaddingLeft(), list.getPaddingTop(), list.getPaddingRight(), baseBottom() + room);
+    }
+
+    /** How much of the room shows: none unless the last row is in view. */
+    private int roomInView() {
+        if (sheetRoom == 0 || list.getCount() == 0 || list.getLastVisiblePosition() < list.getCount() - 1) return 0;
+        View last = list.getChildAt(list.getChildCount() - 1);
+        if (last == null) return 0;
+        return Math.min(sheetRoom, Math.max(0, list.getHeight() - (last.getBottom() + baseBottom())));
+    }
+
+    /** The sheet is open: room as high as it, then, once laid out, the reveal. */
+    private void sheetOpened(int height, final Runnable reveal) {
+        sheetOpen = true;
+        final ViewTreeObserver.OnGlobalLayoutListener[] once = new ViewTreeObserver.OnGlobalLayoutListener[1];
+        once[0] = new ViewTreeObserver.OnGlobalLayoutListener() {
+            private boolean done;
+
+            public void onGlobalLayout() {
+                if (done) return;
+                done = true;
+                list.post(new Runnable() {
+                    public void run() {
+                        ViewTreeObserver o = list.getViewTreeObserver();
+                        if (o.isAlive()) o.removeGlobalOnLayoutListener(once[0]);
+                        if (sheetOpen) reveal.run();
+                    }
+                });
+            }
+        };
+        list.getViewTreeObserver().addOnGlobalLayoutListener(once[0]);
+        setRoom(height);
+        list.requestLayout();
+    }
+
+    /** Closing keeps the part of the room in view, so the text doesn't jump. */
+    private void sheetClosed() {
+        sheetOpen = false;
+        setRoom(roomInView());
+    }
+
+    /** BibleReaderView: just far enough, the verse right above the sheet, or at the top when it was above the view or is too long. */
+    private void revealVerse(VerseView v, int sheetTop) {
+        android.text.Layout l = v.getLayout();
+        if (v.getParent() != list || l == null) return;
+        int[] at = new int[2], in = new int[2];
+        list.getLocationOnScreen(in);
+        v.getLocationOnScreen(at);
+        float y = at[1] - in[1] + v.getPaddingTop();
+        float top = y + l.getLineTop(l.getLineForOffset(v.frameFrom)), bottom = y + l.getLineBottom(l.getLineCount() - 1);
+        float visible = sheetTop - in[1], m = Ui.dp(this, REVEAL_MARGIN);
+        if (top >= 0 && bottom <= visible) return;
+        scrollListBy(Math.round(top < 0 ? top - m : Math.min(top - m, bottom + m - visible)));
+    }
+
+    /** HymnReaderView: the stanza right above the sheet, or at the top when it was above the view or is too long. */
+    private void revealStanza(View card, int sheetTop) {
+        if (card.getWindowToken() == null) return;
+        int[] at = new int[2], in = new int[2];
+        list.getLocationOnScreen(in);
+        card.getLocationOnScreen(at);
+        int top = at[1] - in[1], bottom = top + card.getHeight(), m = Ui.dp(this, REVEAL_MARGIN);
+        int visibleBottom = Math.min(list.getHeight(), sheetTop - in[1]);
+        int delta = 0;
+        if (top < m) delta = top - m;
+        else if (bottom > visibleBottom - m) delta = Math.min(bottom + m - visibleBottom, top - m);
+        if (Math.abs(delta) >= 1) scrollListBy(delta);
+    }
+
+    /** An animated scroll where the phone has one (Android 2.2+), else a jump. */
+    private void scrollListBy(int delta) {
+        if (delta == 0) return;
+        if (Build.VERSION.SDK_INT >= 8) {
+            list.smoothScrollBy(delta, 250);
+        } else {
+            View first = list.getChildAt(0);
+            if (first != null) {
+                list.setSelectionFromTop(list.getFirstVisiblePosition(), first.getTop() - list.getPaddingTop() - delta);
+            }
+        }
     }
 
     // ---- Notes (NoteBubble.tsx, UndoBar.tsx) ----
