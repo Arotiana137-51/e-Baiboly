@@ -1064,7 +1064,7 @@ public class TenyHoAnaoActivity extends Activity {
             text.addView(h);
         }
         row.addView(text, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        Toggle s = new Toggle(this, on);
+        Toggle s = new Toggle(this, on, on ? accentText : edge, card);
         LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(Ui.dp(this, 52), Ui.dp(this, 32));
         sl.leftMargin = Ui.dp(this, 12);
         row.addView(s, sl);
@@ -1074,30 +1074,6 @@ public class TenyHoAnaoActivity extends Activity {
             }
         });
         return row;
-    }
-
-    /** The phone's switch, drawn (it only came with Android 4.0): track edge / accent, thumb in the card colour. */
-    private final class Toggle extends View {
-        private final boolean on;
-        private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
-
-        Toggle(Context c, boolean on) {
-            super(c);
-            this.on = on;
-        }
-
-        @Override
-        protected void onDraw(Canvas c) {
-            float h = getHeight(), w = getWidth(), u = getResources().getDisplayMetrics().density;
-            paint.setColor(on ? accentText : edge);
-            c.drawRoundRect(new RectF(0, h / 2 - 9 * u, w, h / 2 + 9 * u), 9 * u, 9 * u, paint);
-            // The native thumb's elevation, so a card-coloured thumb still shows on the card.
-            float r = 11 * u, x = on ? w - r - u : r + u;
-            paint.setColor(0x40000000);
-            c.drawCircle(x, h / 2 + u, r + 0.5f * u, paint);
-            paint.setColor(card);
-            c.drawCircle(x, h / 2, r, paint);
-        }
     }
 
     /** Pill: the step's action filled, the others outlined ("quiet" for the one that changes nothing). */

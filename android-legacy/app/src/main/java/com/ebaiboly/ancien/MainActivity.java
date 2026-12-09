@@ -84,6 +84,9 @@ public class MainActivity extends Activity implements Menu.Host {
         cult = CultMode.load(this);
         applyCultEntry();
         rebuild();
+        // A tapped verse notification, when the app was not running.
+        if (state == null) readFrom(getIntent());
+        Reminders.ensure(this);
     }
 
     private void setVerses(int from, int to, boolean asRange) {
@@ -221,12 +224,18 @@ public class MainActivity extends Activity implements Menu.Host {
     @Override
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
-        if (!intent.hasExtra("readBook")) return;
+        readFrom(intent);
+    }
+
+    /** readRange false: one verse, as a verse notification's navigate('Home', {selectedVerse}). */
+    private void readFrom(Intent intent) {
+        if (intent == null || !intent.hasExtra("readBook")) return;
         dropBubble();
         hymnMode = false;
         prefs.edit().putBoolean("hymnMode", false).putInt("book", intent.getIntExtra("readBook", 1))
                 .putInt("chapter", intent.getIntExtra("readChapter", 1)).commit();
-        setVerses(intent.getIntExtra("readFrom", 0), intent.getIntExtra("readTo", 0), true);
+        setVerses(intent.getIntExtra("readFrom", 0), intent.getIntExtra("readTo", 0),
+                intent.getBooleanExtra("readRange", true));
         show();
     }
 

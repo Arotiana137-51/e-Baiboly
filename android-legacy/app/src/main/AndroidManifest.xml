@@ -4,6 +4,12 @@
 
     <!-- installLocation=auto: phones of 2010 have little internal storage,
          let them move the app (and its 30 MB Bible) to the SD card. -->
+    <!-- Ora famakiana tiana: alarms set again after a reboot, the prominent
+         verse vibrates, and Android 13 asks before showing notifications. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <supports-screens
         android:smallScreens="true"
         android:normalScreens="true"
@@ -38,6 +44,12 @@
         <activity android:name=".DictionaryEntryActivity" android:exported="false" />
         <activity android:name=".MiscActivity" android:exported="false" />
         <activity android:name=".TenyHoAnaoActivity" android:exported="false" />
+        <receiver android:name=".Reminders$Fire" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
         <activity android:name=".NotesActivity" android:exported="false"
             android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".HymnSelectActivity" android:exported="false"
