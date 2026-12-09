@@ -44,6 +44,7 @@
         <activity android:name=".DictionaryEntryActivity" android:exported="false" />
         <activity android:name=".MiscActivity" android:exported="false" />
         <activity android:name=".TenyHoAnaoActivity" android:exported="false" />
+        <activity android:name=".ReadingReminderActivity" android:exported="false" />
         <receiver android:name=".Reminders$Fire" android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />

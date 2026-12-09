@@ -281,7 +281,7 @@ final class Reminders {
             LifeSituations.Verse ref = (LifeSituations.Verse) v[1];
             title = text[0];
             body = text[1];
-            open.putExtra("readBook", ref.b).putExtra("readChapter", ref.c).putExtra("readFrom", ref.v)
+            open.putExtra("readBook", ref.b).putExtra("readChapter", ref.c).putExtra("readFrom", ref.v).putExtra("readTo", ref.v)
                     .putExtra("readRange", false).setData(Uri.fromParts("verse", s.id, null));
         }
         PendingIntent tap = PendingIntent.getActivity(c, 0, open, flags());

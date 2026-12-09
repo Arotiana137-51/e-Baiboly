@@ -33,19 +33,22 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 9 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 11b-2 » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 12b » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
   de Teny ho anao (`LifeSituations.java`, `LifeSituationsTest`) ; 11b-2, l'écran
-  Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`). Écrans essayés
+  Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`) ; 12, le rappel de lecture
+  (`Reminders`, `ReadingReminderActivity`). Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
 - **En cours :** rien.
-- **Prochain pas exact :** lot 12, le rappel de lecture (« Ora famakiana
-  tiana » : `ReadingReminderScreen.tsx`, `src/services/reminders/readingReminder.ts`).
-  Il doit lire `TenyStore` (`inReminders`, `todaysRef`) pour le rappel
-  « Sakafom-panahy ». Pas de réseau sous Android 4.1.
+- **Prochain pas exact :** lot 13, le widget verset du jour
+  (`DailyVerseWidget*.kt`, `WidgetHeartReceiver.kt`, `WidgetLookScreen.tsx`,
+  `WidgetGuideScreen.tsx`, `services/widget/dailyVerseWidget.ts`). AppWidget
+  existe depuis Android 1.5 ; il doit lire `TenyStore.todaysRef` (déjà écrit)
+  et rendre actifs l'étape « mettre le widget » et les liens « Lokon'ny
+  widget » / « Inona ilay widget? » de `TenyHoAnaoActivity` (`comingSoon`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
 - **Main donnée à :** session locale (en cours).

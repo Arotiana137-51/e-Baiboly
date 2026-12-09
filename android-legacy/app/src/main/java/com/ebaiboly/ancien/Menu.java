@@ -50,6 +50,8 @@ final class Menu {
         void openMisc();
 
         void openTenyHoAnao();
+
+        void openReadingReminder();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -266,6 +268,14 @@ final class Menu {
                         public void onClick(View view) {
                             popup.dismiss();
                             host.openTenyHoAnao();
+                        }
+                    });
+                } else if (MenuIcons.BELL.equals(groups[g][i][0])) {
+                    // 'reminder': Ora famakiana tiana.
+                    row.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            host.openReadingReminder();
                         }
                     });
                 } else {
