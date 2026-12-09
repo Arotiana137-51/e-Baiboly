@@ -46,6 +46,8 @@ final class Menu {
         void openCultMode();
 
         void openDictionary();
+
+        void openMisc();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -238,6 +240,14 @@ final class Menu {
                         public void onClick(View view) {
                             popup.dismiss();
                             host.openCultMode();
+                        }
+                    });
+                } else if (MenuIcons.BOOK.equals(groups[g][i][0])) {
+                    // 'misc': Fanekem-pinoana, the creeds.
+                    row.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            host.openMisc();
                         }
                     });
                 } else if (MenuIcons.DICTIONARY.equals(groups[g][i][0])) {

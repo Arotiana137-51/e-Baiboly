@@ -36,6 +36,7 @@
         <activity android:name=".DictionaryActivity" android:exported="false"
             android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".DictionaryEntryActivity" android:exported="false" />
+        <activity android:name=".MiscActivity" android:exported="false" />
         <activity android:name=".NotesActivity" android:exported="false"
             android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".HymnSelectActivity" android:exported="false"

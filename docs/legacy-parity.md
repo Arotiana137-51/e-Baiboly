@@ -50,7 +50,7 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | Références croisées (« Jereo ny concordance » de la feuille d'actions : `SheetDialog`, port de `SheetModal` ; même requête, 200 au plus, les plus votées d'abord ; un toucher ouvre le chapitre) | `SheetModal`, `openCrossReferences` (MainScreen), `useBibleData.getCrossReferences` | 10a | ◐ (essayé sur émulateur API 34 : Jean 3:16 → Romains 5) |
 | Teny ho anao | `TenyHoAnaoScreen.tsx`, `useTenyHoAnao` | 11 | ☐ |
 | Situations de vie | `lifeSituations`, `useSituationVerse`, `EarthSteps` | 11 | ☐ |
-| Divers, Fanekem-pinoana | `MiscScreen.tsx`, `FanekemDetailsScreen.tsx`, `VavolombelonaContent` | 11 | ☐ |
+| Divers, Fanekem-pinoana (`MiscActivity` : les 5 cartes, le texte de chaque fanekem-pinoana avec « Amena » à part, et celui des vavolombelona en Mpitarika / Fiangonana) | `MiscScreen.tsx`, `FanekemDetailsScreen.tsx`, `VavolombelonaContent` | 11a | ◐ (essayé sur émulateur API 34 : liste, n° 1 et n° 4) |
 | Rappel de lecture | `ReadingReminderScreen.tsx`, `reminders/*`, `PickerThemeModule.kt` | 12 | ☐ |
 | Widget verset du jour | `WidgetLookScreen.tsx`, `WidgetGuideScreen.tsx`, `DailyVerseWidget*.kt`, `WidgetHeartReceiver.kt` | 13 | ☐ |
 | Personnalisation (couleurs, thème clair/sombre, mode économe) | `PersonalizationScreen.tsx`, `ThemeContext`, `LookPicker`, `ToggleThemeButton`, `personalizationPalette.ts` | 14 | ☐ |
