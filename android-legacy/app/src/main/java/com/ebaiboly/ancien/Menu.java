@@ -44,6 +44,8 @@ final class Menu {
         void openNotes();
 
         void openCultMode();
+
+        void openDictionary();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -236,6 +238,14 @@ final class Menu {
                         public void onClick(View view) {
                             popup.dismiss();
                             host.openCultMode();
+                        }
+                    });
+                } else if (MenuIcons.DICTIONARY.equals(groups[g][i][0])) {
+                    // 'dictionary': Diksionera amin'ny Baiboly.
+                    row.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            host.openDictionary();
                         }
                     });
                 } else {

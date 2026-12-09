@@ -96,5 +96,19 @@ final class ColorMath {
         return null;
     }
 
+    /**
+     * accentFill: a filled button's {fill, text}. White text when it reads on the
+     * accent (4.5:1), else the warm ink #2E2924, else the accent darkened by 5 %
+     * steps until white reads.
+     */
+    static int[] accentFill(int accent) {
+        int white = 0xFFFFFFFF, ink = 0xFF2E2924;
+        if (contrast(accent, white) >= 4.5) return new int[]{accent, white};
+        if (contrast(accent, ink) >= 4.5) return new int[]{accent, ink};
+        int fill = accent;
+        for (int step = 1; contrast(fill, white) < 4.5 && step <= 20; step++) fill = mix(accent, false, step / 20f);
+        return new int[]{fill, white};
+    }
+
     private ColorMath() {}
 }

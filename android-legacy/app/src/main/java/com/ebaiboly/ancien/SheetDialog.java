@@ -32,7 +32,13 @@ final class SheetDialog {
     }
 
     /** footer: the outline button's label (SheetButton), or null for none. onClose may be null. */
-    static SheetDialog show(final Activity a, String title, View content, String footer, final Runnable onClose) {
+    static SheetDialog show(Activity a, String title, View content, String footer, Runnable onClose) {
+        return show(a, title, content, footer, null, null, onClose);
+    }
+
+    /** As above, with a filled button after the outline one (action, then the sheet closes). */
+    static SheetDialog show(final Activity a, String title, View content, String footer, String actionLabel,
+                            final Runnable action, final Runnable onClose) {
         final Palette p = Palette.of(a);
         final PopupWindow popup = new PopupWindow(a);
         FrameLayout veil = new FrameLayout(a);
@@ -87,6 +93,16 @@ final class SheetDialog {
                     popup.dismiss();
                 }
             }), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            if (actionLabel != null) {
+                LinearLayout.LayoutParams al = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+                al.leftMargin = Ui.dp(a, 12);
+                foot.addView(filled(a, p, actionLabel, new Runnable() {
+                    public void run() {
+                        popup.dismiss();
+                        action.run();
+                    }
+                }), al);
+            }
             card.addView(foot);
         }
 
@@ -133,6 +149,22 @@ final class SheetDialog {
         bg.addState(new int[]{android.R.attr.state_pressed}, outline(c, Palette.alpha(accent, 0.08f), accent));
         bg.addState(new int[]{}, outline(c, 0, accent));
         b.setBackgroundDrawable(bg);
+        b.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                run.run();
+            }
+        });
+        return b;
+    }
+
+    /** SheetButton, filled: accentFill's colours, a little see-through while pressed. */
+    static View filled(Context c, Palette p, String label, final Runnable run) {
+        int[] f = ColorMath.accentFill(p.accent);
+        TextView b = Ui.centered(c, label, 16, f[1], true);
+        b.setMinHeight(Ui.dp(c, 48));
+        b.setPadding(Ui.dp(c, 16), 0, Ui.dp(c, 16), 0);
+        b.setBackgroundDrawable(Ui.rounded(c, f[0], 24, 0));
+        Ui.dimWhenPressed(b);
         b.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 run.run();

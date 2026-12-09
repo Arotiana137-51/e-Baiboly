@@ -172,6 +172,12 @@ final class VerseText {
         return s.replace(String.valueOf(ITALIC_START), "").replace(String.valueOf(ITALIC_END), "");
     }
 
+    /** extractBracketFootnotes(text).textWithoutFootnotes: the [*...] notes taken out, spaces tidied. */
+    static String withoutFootnotes(String text) {
+        if (text == null || text.length() == 0) return "";
+        return normalizeTextPreservingMarkers(trim(rep(SPACES2, rep(FOOTNOTE, text, ""), " ")));
+    }
+
     /** text and title already through the Jesosy / Jesoa choice (transformText). */
     static Display verse(int bookId, String text, String title) {
         Display d = new Display();

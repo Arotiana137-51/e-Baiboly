@@ -193,6 +193,29 @@ public class MainActivity extends Activity implements Menu.Host {
         startActivityForResult(new Intent(this, NotesActivity.class), NOTES);
     }
 
+    /** HamburgerMenuPopover 'dictionary': Diksionera amin'ny Baiboly. */
+    public void openDictionary() {
+        dropBubble();
+        show();
+        startActivity(new Intent(this, DictionaryActivity.class));
+    }
+
+    /**
+     * Back from a dictionary entry's "Vakio" (navigate('Home', {selectedVerse,
+     * selectedVerseEnd})): the Bible at that range, even of one verse.
+     */
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        if (!intent.hasExtra("readBook")) return;
+        dropBubble();
+        hymnMode = false;
+        prefs.edit().putBoolean("hymnMode", false).putInt("book", intent.getIntExtra("readBook", 1))
+                .putInt("chapter", intent.getIntExtra("readChapter", 1)).commit();
+        setVerses(intent.getIntExtra("readFrom", 0), intent.getIntExtra("readTo", 0), true);
+        show();
+    }
+
     /** HamburgerMenuPopover 'cultMode': the Fotoam-pivavahana playlist (CultModeActivity). */
     public void openCultMode() {
         dropBubble();
