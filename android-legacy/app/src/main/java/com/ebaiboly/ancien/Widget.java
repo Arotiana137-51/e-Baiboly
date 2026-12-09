@@ -205,6 +205,8 @@ public class Widget extends AppWidgetProvider {
         // Pills for light or dark ink. setBackgroundResource reaches RemoteViews from Android 2.2;
         // before, the light pill of the layout stays.
         if (Build.VERSION.SDK_INT >= 8) {
+            // The layout's gradient is the picker's preview; under the card it shows at stretched corners.
+            views.setInt(R.id.widget_root, "setBackgroundResource", 0);
             boolean light = ColorMath.luminance(text) > 0.5;
             views.setInt(R.id.widget_date, "setBackgroundResource", light ? R.drawable.widget_badge
                     : R.drawable.widget_badge_dark);

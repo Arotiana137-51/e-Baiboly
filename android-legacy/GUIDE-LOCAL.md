@@ -218,7 +218,8 @@ sur API 23 et 34) :
 | 11a | Fanekem-pinoana (`MiscActivity`), ouvert par la ligne du menu | 3242c77 |
 | 11b-1 | Teny ho anao, la logique : `LifeSituations.java`, `assets/life-situations.txt` et `LifeSituationsTest` (générés par `scripts/tenyHoAnaoFixtures.mjs`) ; calendrier des versets du jour (`DailyVerses.java`, `DailyVersesTest`) | fdecee5 |
 | 11b-2 | Écran Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`), ligne « Widget » du menu, images des sentiments ; `Flow` prend la largeur de son contenu quand il n'a pas toute la ligne. Essayé sur émulateur API 34 | 4c98de9 |
-| 12 | Rappel de lecture : `Reminders` (rappels sous la clé RN, alarmes inexactes remises après chaque envoi, au lancement, au redémarrage ; notification du verset du jour qui ouvre le lecteur ; `RemindersTest`), écran `ReadingReminderActivity`, `Toggle` partagé. Essayé sur émulateur API 34 | (ce commit) |
+| 12 | Rappel de lecture : `Reminders` (rappels sous la clé RN, alarmes inexactes remises après chaque envoi, au lancement, au redémarrage ; notification du verset du jour qui ouvre le lecteur ; `RemindersTest`), écran `ReadingReminderActivity`, `Toggle` partagé. Essayé sur émulateur API 34 | 66f96be |
+| 13a | Widget verset du jour (`Widget`, `Widget.Heart`, `Db.ready`) : posé, cœur et appui essayés sur émulateur API 34 | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
