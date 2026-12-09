@@ -33,16 +33,17 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 9 décembre 2026.
-- **Dernier commit de travail :** 45ca944 (lot 10a).
-- **Fini :** lots 1 à 9 (9b vérifié sur émulateur API 34 le 9 déc., titre
-  « :16 » corrigé), puis 10a : références croisées (« Jereo ny concordance »)
-  dans `SheetDialog.java`, port réutilisable de `SheetModal`. Détail :
+- **Dernier commit de travail :** 5a5fe77 (lot 10b).
+- **Fini :** lots 1 à 9, 10a (références croisées, `SheetDialog`), 10b
+  (dictionnaire : `Dictionary.java` et `BibleRefs.java` identiques au RN,
+  vérifiés par `DictionaryParityTest` ; écrans `DictionaryActivity` et
+  `DictionaryEntryActivity`, essayés sur émulateur API 34). Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
 - **En cours :** rien.
-- **Prochain pas exact :** lot 10b, le dictionnaire (`DictionaryScreen.tsx`,
-  `DictionaryEntryScreen.tsx`, `useDictionary.ts`, `MagnifyingGlass.tsx`),
-  ouvert par la ligne « Diksionera » du menu ; puis 10c, les références
-  cliquables dans le texte (`bibleRefs.ts`).
+- **Prochain pas exact :** lot 10c, les références entre parenthèses
+  cliquables dans le texte du lecteur (`bibleTextUtils.tsx` autour de
+  `parseInlineBibleRefs`, ligne ~302 ; `BibleRefs.parseInline` est déjà porté
+  et vérifié sur les 754 versets qui ont une parenthèse).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
 - **Main donnée à :** session locale (en cours).
