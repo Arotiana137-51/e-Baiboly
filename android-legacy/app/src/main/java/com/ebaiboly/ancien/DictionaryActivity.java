@@ -147,6 +147,14 @@ public class DictionaryActivity extends Activity {
         input.setPadding(0, Ui.dp(this, 10), 0, Ui.dp(this, 10));
         input.setImeOptions(EditorInfo.IME_ACTION_SEARCH);
         input.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        clear = Ui.centered(this, "×", 22, p.textSecondary, false);
+        clear.setContentDescription("Fafao");
+        clear.setVisibility(View.GONE);
+        clear.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                input.setText("");
+            }
+        });
         input.addTextChangedListener(new TextWatcher() {
             public void beforeTextChanged(CharSequence s, int a, int b, int c) {
             }
@@ -156,21 +164,13 @@ public class DictionaryActivity extends Activity {
 
             public void afterTextChanged(Editable s) {
                 query = s.toString();
-                clear.setVisibility(query.length() > 0 ? View.VISIBLE : View.GONE);
+                if (clear != null) clear.setVisibility(query.length() > 0 ? View.VISIBLE : View.GONE);
                 refresh();
             }
         });
         LinearLayout.LayoutParams il = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
         il.leftMargin = Ui.dp(this, 10);
         bar.addView(input, il);
-        clear = Ui.centered(this, "×", 22, p.textSecondary, false);
-        clear.setContentDescription("Fafao");
-        clear.setVisibility(View.GONE);
-        clear.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                input.setText("");
-            }
-        });
         bar.addView(clear, new LinearLayout.LayoutParams(Ui.dp(this, 44), Ui.dp(this, 44)));
         return Ui.inset(bar, SIDE, 12, SIDE, 8);
     }
@@ -226,6 +226,8 @@ public class DictionaryActivity extends Activity {
 
     /** The letter of the first row shown stays at the top once its own header has scrolled away. */
     private void pin(int first) {
+        // setOnScrollListener calls onScroll at once, before the pinned header exists.
+        if (pinned == null) return;
         if (searching() || first <= 0 || first >= items.size()) {
             pinned.setVisibility(View.GONE);
             return;
