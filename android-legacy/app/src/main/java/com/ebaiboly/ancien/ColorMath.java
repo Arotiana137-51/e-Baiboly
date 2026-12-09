@@ -96,6 +96,12 @@ final class ColorMath {
         return null;
     }
 
+    /** mixHex: a toward b by t (0..1). */
+    static int mixHex(int a, int b, float t) {
+        return rgb(Math.round(red(a) + (red(b) - red(a)) * t), Math.round(green(a) + (green(b) - green(a)) * t),
+                Math.round(blue(a) + (blue(b) - blue(a)) * t));
+    }
+
     /**
      * accentFill: a filled button's {fill, text}. White text when it reads on the
      * accent (4.5:1), else the warm ink #2E2924, else the accent darkened by 5 %

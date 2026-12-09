@@ -48,6 +48,8 @@ final class Menu {
         void openDictionary();
 
         void openMisc();
+
+        void openTenyHoAnao();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -256,6 +258,14 @@ final class Menu {
                         public void onClick(View view) {
                             popup.dismiss();
                             host.openDictionary();
+                        }
+                    });
+                } else if (MenuIcons.BUBBLE.equals(groups[g][i][0])) {
+                    // 'widget': Teny ho anao.
+                    row.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            host.openTenyHoAnao();
                         }
                     });
                 } else {

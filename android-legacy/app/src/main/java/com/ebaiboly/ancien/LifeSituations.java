@@ -65,6 +65,12 @@ final class LifeSituations {
 
     final List<Situation> all = new ArrayList<Situation>();
     private final Map<String, Situation> byId = new HashMap<String, Situation>();
+    /** SITUATION_THEMES: {theme, title} in order; SITUATION_THEME: a situation's theme. */
+    final List<String[]> themes = new ArrayList<String[]>();
+    final Map<String, String> themeOf = new HashMap<String, String>();
+    /** FEELINGS: {id, label} and the situations each brings to the top. */
+    final List<String[]> feelings = new ArrayList<String[]>();
+    final Map<String, List<String>> feelingSituations = new HashMap<String, List<String>>();
 
     /** The plans from life-situations.txt: S id kind days checkEvery safety label, then V id b c v to correction. */
     static LifeSituations parse(String text) {
@@ -83,6 +89,15 @@ final class LifeSituations {
                 s.label = f[6];
                 l.all.add(s);
                 l.byId.put(s.id, s);
+            } else if (f[0].equals("T")) {
+                l.themes.add(new String[]{f[1], f[2]});
+            } else if (f[0].equals("M")) {
+                l.themeOf.put(f[1], f[2]);
+            } else if (f[0].equals("F")) {
+                l.feelings.add(new String[]{f[1], f[2]});
+                List<String> ids = new ArrayList<String>();
+                for (String id : f[3].split(",")) if (id.length() > 0) ids.add(id);
+                l.feelingSituations.put(f[1], ids);
             } else if (f[0].equals("V")) {
                 Situation s = l.byId.get(f[1]);
                 if (s != null) {

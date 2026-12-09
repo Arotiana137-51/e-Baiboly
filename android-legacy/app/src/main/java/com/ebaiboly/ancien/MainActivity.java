@@ -200,6 +200,13 @@ public class MainActivity extends Activity implements Menu.Host {
         startActivity(new Intent(this, MiscActivity.class));
     }
 
+    /** HamburgerMenuPopover 'widget': Teny ho anao. */
+    public void openTenyHoAnao() {
+        dropBubble();
+        show();
+        startActivity(new Intent(this, TenyHoAnaoActivity.class));
+    }
+
     /** HamburgerMenuPopover 'dictionary': Diksionera amin'ny Baiboly. */
     public void openDictionary() {
         dropBubble();
