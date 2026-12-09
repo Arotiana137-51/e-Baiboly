@@ -32,7 +32,8 @@ android {
 
     sourceSets {
         main {
-            assets.srcDirs = [legacyDb]
+            // The databases (yarn build:legacy-db) and the app's own small files (life-situations.txt).
+            assets.srcDirs = [legacyDb, 'src/main/assets']
         }
     }
 

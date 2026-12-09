@@ -112,6 +112,9 @@ node --experimental-strip-types scripts/readerTextFixtures.mjs
 ```
 
   Régénère-les quand le code RN correspondant change, puis relance les tests.
+  Les autres scripts du même genre : `scripts/dictionaryFixtures.mjs` et
+  `scripts/tenyHoAnaoFixtures.mjs` (ce dernier écrit aussi les plans dans
+  `android-legacy/app/src/main/assets/life-situations.txt`).
 - Sous Windows (Git Bash) : les scripts de fixtures marchent depuis le lot 8d.
   Pour `adb shell` avec un chemin `/sdcard/...`, préfixe la commande avec
   `MSYS_NO_PATHCONV=1`, sinon Git Bash réécrit le chemin.
@@ -212,7 +215,8 @@ sur API 23 et 34) :
 | 10a | Références croisées (« Jereo ny concordance ») dans `SheetDialog`, port réutilisable de `SheetModal` | 45ca944 |
 | 10b | Dictionnaire : logique identique au RN (`Dictionary.java`, `BibleRefs.java`, `DictionaryParityTest`, `scripts/dictionaryFixtures.mjs`), écran de liste et écran d'entrée | 5a5fe77 |
 | 10c | Références « (Isaia 7:14) » cliquables dans le texte du lecteur (`BibleRefs.parseInline`, `VerseView.refAt`) | bdf5629 |
-| 11a | Fanekem-pinoana (`MiscActivity`), ouvert par la ligne du menu | (ce commit) |
+| 11a | Fanekem-pinoana (`MiscActivity`), ouvert par la ligne du menu | 3242c77 |
+| 11b-1 | Teny ho anao, la logique : `LifeSituations.java`, `assets/life-situations.txt` et `LifeSituationsTest` (générés par `scripts/tenyHoAnaoFixtures.mjs`) | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

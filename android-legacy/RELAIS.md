@@ -33,17 +33,20 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 9 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 11a » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 11b-1 » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
-  texte du lecteur ; puis 11a, Fanekem-pinoana (`MiscActivity`). Tout essayé
+  texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
+  de Teny ho anao (`LifeSituations.java`, `LifeSituationsTest`). Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
 - **En cours :** rien.
-- **Prochain pas exact :** lot 11b : Teny ho anao (`TenyHoAnaoScreen.tsx`,
-  1031 lignes, `useTenyHoAnao`), situations de vie (`constants/lifeSituations.ts`,
-  `utils/lifeSituations.ts`, `situationStore.ts`, `useSituationVerse`,
-  `EarthSteps`), ouvert par la ligne « Widget » du menu. À découper encore.
+- **Prochain pas exact :** lot 11b-2, l'écran Teny ho anao
+  (`TenyHoAnaoScreen.tsx`, 1031 lignes : étapes intro / sentiment / choix /
+  ordre / emplacement, images par sentiment, `EarthSteps`), ouvert par la ligne
+  « Widget » du menu ; état sauvé sous la clé RN `settings.tenyHoAnao`
+  (`situationStore.ts`). L'envoi au widget et aux rappels attend les lots 12
+  et 13.
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
 - **Main donnée à :** session locale (en cours).
