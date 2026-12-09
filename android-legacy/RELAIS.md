@@ -33,17 +33,16 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 9 décembre 2026.
-- **Dernier commit de travail :** 5a5fe77 (lot 10b).
-- **Fini :** lots 1 à 9, 10a (références croisées, `SheetDialog`), 10b
-  (dictionnaire : `Dictionary.java` et `BibleRefs.java` identiques au RN,
-  vérifiés par `DictionaryParityTest` ; écrans `DictionaryActivity` et
-  `DictionaryEntryActivity`, essayés sur émulateur API 34). Détail :
+- **Dernier commit de travail :** le commit « lot 10c » (voir `git log`).
+- **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
+  identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
+  texte du lecteur. Tout essayé sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
 - **En cours :** rien.
-- **Prochain pas exact :** lot 10c, les références entre parenthèses
-  cliquables dans le texte du lecteur (`bibleTextUtils.tsx` autour de
-  `parseInlineBibleRefs`, ligne ~302 ; `BibleRefs.parseInline` est déjà porté
-  et vérifié sur les 754 versets qui ont une parenthèse).
+- **Prochain pas exact :** lot 11 : Teny ho anao (`TenyHoAnaoScreen.tsx`,
+  `useTenyHoAnao`), situations de vie (`lifeSituations`, `useSituationVerse`,
+  `EarthSteps`), Divers / Fanekem-pinoana (`MiscScreen.tsx`,
+  `FanekemDetailsScreen.tsx`, `VavolombelonaContent`). À découper (11a, 11b…).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
 - **Main donnée à :** session locale (en cours).

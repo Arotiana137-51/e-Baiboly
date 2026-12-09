@@ -210,7 +210,8 @@ sur API 23 et 34) :
 | 9a | Mode culte : `CultMode` (règles + stockage RN, `CultModeTest`), écran de la liste `CultModeActivity` (menu « Fotoam-pivavahana »), `SwipeRow` partagé, icône Bible | d74309b |
 | 9b | Lecture dans le lecteur : entrée courante → lecteur (plage même d'un verset, titre « :16 »), barre de progression, ⏮ ■ ⏭ (`CultPlayer`), `ColorMath` (accentShade testé contre RN). Essayé sur émulateur API 34 | f7e7e2b |
 | 10a | Références croisées (« Jereo ny concordance ») dans `SheetDialog`, port réutilisable de `SheetModal` | 45ca944 |
-| 10b | Dictionnaire : logique identique au RN (`Dictionary.java`, `BibleRefs.java`, `DictionaryParityTest`, `scripts/dictionaryFixtures.mjs`), écran de liste et écran d'entrée | (ce commit) |
+| 10b | Dictionnaire : logique identique au RN (`Dictionary.java`, `BibleRefs.java`, `DictionaryParityTest`, `scripts/dictionaryFixtures.mjs`), écran de liste et écran d'entrée | 5a5fe77 |
+| 10c | Références « (Isaia 7:14) » cliquables dans le texte du lecteur (`BibleRefs.parseInline`, `VerseView.refAt`) | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

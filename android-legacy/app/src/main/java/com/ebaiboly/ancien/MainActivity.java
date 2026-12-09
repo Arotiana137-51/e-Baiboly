@@ -588,6 +588,26 @@ public class MainActivity extends Activity implements Menu.Host {
                 int textStart = s.length();
                 words(s, d.lines, d.italicLines, watermark);
                 int textEnd = s.length();
+                // renderPlainWithRefs: "(Isaia 7:14)" in the verse's words, line by line, italic in accentBlue.
+                List<BibleRefs.Segment> refs = new ArrayList<BibleRefs.Segment>();
+                String shown = s.subSequence(textStart, textEnd).toString();
+                int lineAt = 0;
+                for (String line : shown.split("\n", -1)) {
+                    if (line.indexOf('(') >= 0) {
+                        for (BibleRefs.Segment r : BibleRefs.parseInline(line)) {
+                            if (r.kind != 'r') continue;
+                            BibleRefs.Segment at = new BibleRefs.Segment('r', textStart + lineAt + r.start, textStart + lineAt + r.end);
+                            at.bookId = r.bookId;
+                            at.chapter = r.chapter;
+                            at.verseStart = r.verseStart;
+                            at.verseEnd = r.verseEnd;
+                            refs.add(at);
+                            s.setSpan(new StyleSpan(Typeface.ITALIC), at.start, at.end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                            s.setSpan(new ForegroundColorSpan(p.accent), at.start, at.end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                        }
+                    }
+                    lineAt += line.length() + 1;
+                }
                 if (verseTo > 0 && !range && number == verseFrom) {
                     // 3.6: the chosen verse, selection blue behind its words.
                     s.setSpan(new android.text.style.BackgroundColorSpan(0x290A84FF), textStart, textEnd,
@@ -615,6 +635,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 t.startNote = starts;
                 t.numberTo = numberTo;
                 t.previews = previews;
+                t.refs = refs;
                 Notes.Note over = number <= lastVerse ? cover[number] : null;
                 t.bar = over != null;
                 t.barNote = over;
@@ -1260,6 +1281,8 @@ public class MainActivity extends Activity implements Menu.Host {
         int numberTo;
         boolean bar, barStart, barEnd;
         List<Object[]> previews = new ArrayList<Object[]>();
+        /** The parenthesized refs in the words (bibleRefs), as offsets in the text. */
+        List<BibleRefs.Segment> refs = new ArrayList<BibleRefs.Segment>();
         private float touchX, touchY;
         private final android.graphics.Paint frame = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG),
                 badge = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
@@ -1285,6 +1308,13 @@ public class MainActivity extends Activity implements Menu.Host {
             badge.setColor(p.readerBackground);
             setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
+                    BibleRefs.Segment ref = refAt(touchX, touchY);
+                    if (ref != null) {
+                        // A reference tap is never the first half of a double-tap.
+                        lastTapTarget = null;
+                        openInlineRef(ref);
+                        return;
+                    }
                     Notes.Note tapped = noteAt(touchX, touchY);
                     if (tapped != null) openStored(tapped);
                     else if (doubleTap(VerseView.this)) openVerseSheet(VerseView.this);
@@ -1299,6 +1329,16 @@ public class MainActivity extends Activity implements Menu.Host {
                 touchY = e.getY();
             }
             return super.onTouchEvent(e);
+        }
+
+        /** The ref under (x, y), if any. */
+        private BibleRefs.Segment refAt(float x, float y) {
+            android.text.Layout l = getLayout();
+            if (l == null || refs.isEmpty()) return null;
+            int line = l.getLineForVertical(Math.round(y) - getTotalPaddingTop());
+            int at = l.getOffsetForHorizontal(line, x - getTotalPaddingLeft());
+            for (BibleRefs.Segment r : refs) if (at >= r.start && at < r.end) return r;
+            return null;
         }
 
         /** The note whose highlighted number or preview is under (x, y), if any. */
@@ -1732,6 +1772,15 @@ public class MainActivity extends Activity implements Menu.Host {
 
     private void openStored(Notes.Note note) {
         openNote(note, note);
+    }
+
+    /** handleInlineBibleRefPress: the Bible at the cited verses, as a range even of one verse. */
+    private void openInlineRef(BibleRefs.Segment r) {
+        dropBubble();
+        hymnMode = false;
+        prefs.edit().putBoolean("hymnMode", false).putInt("book", r.bookId).putInt("chapter", r.chapter).commit();
+        setVerses(r.verseStart, r.verseEnd, true);
+        show();
     }
 
     /** The note whose margin bar runs at height y of the list (at least 8 dp high, as in RN), if any. */
