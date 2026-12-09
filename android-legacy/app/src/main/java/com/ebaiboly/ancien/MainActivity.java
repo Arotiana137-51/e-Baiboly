@@ -471,7 +471,8 @@ public class MainActivity extends Activity implements Menu.Host {
         SpannableStringBuilder head = new SpannableStringBuilder(BookNames.chapterHeading(book, name, chapter));
         boolean range = verseTo > 0 && (verseTo != verseFrom || oneVerseRange);
         if (verseTo > 0) {
-            append(head, range ? " :" + verseFrom + "\u2013" + verseTo : " :" + verseFrom,
+            // rangeSuffix: ":16" for one verse, ":16\u201320" for several.
+            append(head, verseTo != verseFrom ? " :" + verseFrom + "\u2013" + verseTo : " :" + verseFrom,
                     new ForegroundColorSpan(p.accent));
         }
         TextView heading = Ui.centered(this, head, 18, p.textPrimary, true);
