@@ -32,31 +32,17 @@ fichier est le témoin qu'on se passe.
 
 ## État du relais
 
-- **Dernière main :** session locale (VS Code), 8 décembre 2026.
-- **Dernier commit de travail :** fd59fbf (WIP lot 9b). Le commit suivant
-  met à jour les docs et ce fichier.
-- **Fini :** lots 1 à 8d. Le 8d : poignées de sélection, barre de marge des
-  notes, remontée au-dessus de la feuille d'actions ; corrigés en route :
-  feuille d'actions vide, clavier de la bulle de note, scripts de fixtures
-  sous Windows (détail : `GUIDE-LOCAL.md`, section 6). Essayé sur émulateur
-  API 23 et 34. Puis le texte justifié coupé à droite sur Android 8+,
-  corrigé (e33c741). Lot 9a (d74309b) : `CultMode`, `CultModeActivity`,
-  essayé sur émulateur API 34 (ajout, glisser, « Esory », ▶ / ⏸, état sauvé
-  au format RN).
-- **En cours :** lot 9b, poussé en WIP (fd59fbf) : `CultPlayer.java`,
-  `ColorMath.java`, et dans `MainActivity` `applyCultEntry`,
-  `showCultEntry`, `refreshCult`, `cultControls`, `setVerses` (plage d'un
-  verset, `oneVerseRange`) et le retour de `CultModeActivity`
-  (`request == CULT`). Compile, tests JUnit OK. **Pas encore vu à l'écran.**
-- **Prochain pas exact :** vérifier 9b sur émulateur ou en CI (captures) :
-  au lancement avec une séance active, le lecteur s'ouvre sur l'entrée
-  courante ; barre de segments sous la barre du haut ; ⏮ ■ ⏭ à 88 dp du bas,
-  ⏮ grisé sur la première entrée et ⏭ sur la dernière ; ■ arrête sans
-  bouger le lecteur ; une plage d'un verset montre « :16 » et le bandeau
-  « Asehoy ny toko manontolo ». Corriger si besoin, retirer « WIP », mettre
-  `docs/legacy-parity.md` à jour, puis lot 10 (dictionnaire, références
-  croisées).
+- **Dernière main :** session locale (VS Code), 9 décembre 2026.
+- **Dernier commit de travail :** 45ca944 (lot 10a).
+- **Fini :** lots 1 à 9 (9b vérifié sur émulateur API 34 le 9 déc., titre
+  « :16 » corrigé), puis 10a : références croisées (« Jereo ny concordance »)
+  dans `SheetDialog.java`, port réutilisable de `SheetModal`. Détail :
+  `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
+- **En cours :** rien.
+- **Prochain pas exact :** lot 10b, le dictionnaire (`DictionaryScreen.tsx`,
+  `DictionaryEntryScreen.tsx`, `useDictionary.ts`, `MagnifyingGlass.tsx`),
+  ouvert par la ligne « Diksionera » du menu ; puis 10c, les références
+  cliquables dans le texte (`bibleRefs.ts`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
-- **Main donnée à :** session cloud (fin des tokens de la session locale le
-  8 décembre 2026).
+- **Main donnée à :** session locale (en cours).
