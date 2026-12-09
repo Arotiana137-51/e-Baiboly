@@ -849,3 +849,59 @@ V	birthday	4	6	24	26	0
 V	birthday	25	3	22	23	0
 V	birthday	24	29	11	-	0
 V	birthday	19	103	2	-	0
+T	heart	Ny ao am-po
+T	family	Fianakaviana sy fifandraisana
+T	health	Fahasalamana, fahanterana ary fisaonana
+T	life	Fiainana andavanandro
+T	hardship	Loza, herisetra ary tsy rariny
+T	faith	Finoana
+T	joy	Fifaliana sy fisaorana
+M	fear	heart
+M	guidance	life
+M	thanks	joy
+M	grief	health
+M	discouraged	heart
+M	conflict	family
+M	doubt	faith
+M	guilt	faith
+M	newfaith	faith
+M	temptation	faith
+M	work	life
+M	illness	health
+M	lonely	heart
+M	family	family
+M	children	family
+M	betrayed	family
+M	waiting	life
+M	insecurity	hardship
+M	studies	life
+M	ageing	health
+M	disaster	hardship
+M	faraway	faith
+M	anger	heart
+M	shame	heart
+M	injustice	hardship
+M	divorce	family
+M	babyloss	health
+M	journey	life
+M	newtask	life
+M	prison	hardship
+M	disability	health
+M	heartbreak	family
+M	caregiver	health
+M	insomnia	heart
+M	pregnancy	health
+M	addictedrelative	family
+M	rejoice	joy
+M	answered	joy
+M	healed	joy
+M	success	joy
+M	newborn	joy
+M	wedding	joy
+M	birthday	joy
+F	afraid	Matahotra	fear,insecurity,insomnia,disaster,pregnancy,newtask,studies
+F	sad	Malahelo	grief,babyloss,lonely,divorce,heartbreak,betrayed,illness
+F	discouraged	Kivy	discouraged,waiting,work,caregiver,disability,ageing,faraway
+F	angry	Tezitra	anger,injustice,conflict,betrayed,family
+F	ashamed	Menatra	shame,guilt,temptation,prison,addictedrelative
+F	thankful	Faly	rejoice,thanks,answered,healed,success,newborn,wedding,birthday,newfaith
