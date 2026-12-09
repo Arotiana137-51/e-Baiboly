@@ -36,6 +36,20 @@ final class Db {
         return bible;
     }
 
+    /**
+     * The Bible is copied and current. A widget or an alarm checks this first:
+     * the 30 MB copy belongs to the app's own start, not to a broadcast.
+     */
+    static synchronized boolean ready(Context c) {
+        if (bible != null) return true;
+        File file = c.getDatabasePath(BIBLE);
+        try {
+            return file.exists() && versionOf(file) == bundledVersion(c, BIBLE);
+        } catch (IOException e) {
+            return false;
+        }
+    }
+
     static synchronized SQLiteDatabase hymns(Context c) throws IOException {
         if (hymns == null) hymns = open(c, HYMNS);
         return hymns;

@@ -210,6 +210,7 @@ final class Reminders {
 
     /** The day's verse: a "Teny ho anao" plan's when one is live and shown in reminders, else the calendar's. */
     private static Object[] verseToday(Context c) throws java.io.IOException {
+        if (!Db.ready(c)) return null; // no verse that day, as the RN app skips one it can't read
         LifeSituations plans = TenyStore.plans(c);
         TenyStore.State state = TenyStore.load(c, plans);
         int today = TenyStore.today();

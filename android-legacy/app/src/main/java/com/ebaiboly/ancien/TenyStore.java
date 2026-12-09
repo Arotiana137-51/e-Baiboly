@@ -113,6 +113,7 @@ final class TenyStore {
             if (s.since != null) o.put("since", s.since);
             o.put("onWidget", s.onWidget).put("inReminders", s.inReminders);
             c.getSharedPreferences(Palette.PREFS, Context.MODE_PRIVATE).edit().putString(KEY, o.toString()).commit();
+            Widget.refresh(c);
         } catch (JSONException e) {
             // not saved, as the RN app warns and goes on
         }

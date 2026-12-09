@@ -34,6 +34,7 @@ final class Store {
 
     private static void save(Context c, String key, JSONArray a) {
         prefs(c).edit().putString(key, a.toString()).commit();
+        if (BIBLE_FAVORITES.equals(key)) Widget.refresh(c); // its heart
     }
 
     /** The list without the items for which drop says so (JSONArray.remove only exists from Android 4.4). */

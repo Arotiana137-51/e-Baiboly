@@ -89,6 +89,13 @@ public class MainActivity extends Activity implements Menu.Host {
         Reminders.ensure(this);
     }
 
+    @Override
+    protected void onPause() {
+        super.onPause();
+        // The colour, the name of Jesus and the plans the widget shows may have just changed.
+        Widget.refresh(this);
+    }
+
     private void setVerses(int from, int to, boolean asRange) {
         verseFrom = from;
         verseTo = to;
