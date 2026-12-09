@@ -1340,6 +1340,110 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
+    // ---- Cross references (MainScreen.tsx openCrossReferences, its SheetModal) ----
+
+    /** useBibleData getCrossReferences: OpenBible.info's, most voted first, at most 200. */
+    private void openCrossReferences(int verse) {
+        final int b = book, ch = chapter, vn = verse;
+        final SheetDialog sheet = SheetDialog.show(this, bookName + " " + ch + ":" + vn,
+                modalState(true, "Mitady..."), "Hidio", null);
+        new Background().later(new Background.Task() {
+            public void loading() {
+            }
+
+            public Object work() throws Exception {
+                List<Object[]> refs = new ArrayList<Object[]>();
+                android.database.Cursor c = Db.bible(MainActivity.this).rawQuery(
+                        "SELECT cr.to_chapter, cr.to_verse_start, cr.to_verse_end, b_to.id, b_to.name"
+                                + " FROM CrossReferences cr JOIN Books b_to ON b_to.id = cr.to_book"
+                                + " WHERE cr.from_book = ? AND cr.from_chapter = ? AND cr.from_verse = ?"
+                                + " ORDER BY cr.votes DESC LIMIT 200",
+                        new String[]{String.valueOf(b), String.valueOf(ch), String.valueOf(vn)});
+                try {
+                    while (c.moveToNext()) {
+                        refs.add(new Object[]{Integer.valueOf(c.getInt(3)), c.getString(4),
+                                Integer.valueOf(c.getInt(0)), Integer.valueOf(c.getInt(1)), Integer.valueOf(c.getInt(2))});
+                    }
+                } finally {
+                    c.close();
+                }
+                return refs;
+            }
+
+            @SuppressWarnings("unchecked")
+            public void show(Object result) {
+                if (!sheet.showing()) return;
+                List<Object[]> refs = result == null ? new ArrayList<Object[]>() : (List<Object[]>) result;
+                sheet.setContent(refs.isEmpty() ? modalState(false, "Tsy misy cross-reference.")
+                        : crossRefList(sheet, refs));
+            }
+        }, 0);
+    }
+
+    /** modalState: a spinner (while loading) and a 15 pt hint, centered, padding 28 / 20, 10 apart. */
+    private View modalState(boolean loading, String hint) {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setGravity(Gravity.CENTER_HORIZONTAL);
+        box.setPadding(Ui.dp(this, 20), Ui.dp(this, 28), Ui.dp(this, 20), Ui.dp(this, 28));
+        if (loading) {
+            android.widget.ProgressBar spin = new android.widget.ProgressBar(this);
+            if (Build.VERSION.SDK_INT >= 21) {
+                spin.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(p.navBackground));
+            }
+            LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            sl.bottomMargin = Ui.dp(this, 10);
+            box.addView(spin, sl);
+        }
+        box.addView(Ui.centered(this, hint, 15, p.textSecondary, false));
+        return box;
+    }
+
+    /** Rows of 52 min, padding 20, "Book ch:range" in the reader's colour and a ›; a tap opens that chapter. */
+    private View crossRefList(final SheetDialog sheet, List<Object[]> refs) {
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.setVerticalFadingEdgeEnabled(false);
+        LinearLayout rows = new LinearLayout(this);
+        rows.setOrientation(LinearLayout.VERTICAL);
+        rows.setPadding(0, Ui.dp(this, 4), 0, Ui.dp(this, 4));
+        for (int i = 0; i < refs.size(); i++) {
+            Object[] r = refs.get(i);
+            final int toBook = ((Integer) r[0]).intValue(), toChapter = ((Integer) r[2]).intValue();
+            int start = ((Integer) r[3]).intValue(), end = ((Integer) r[4]).intValue();
+            String range = start == end ? String.valueOf(start) : start + "-" + end;
+            if (i > 0) {
+                View rule = new View(this);
+                rule.setBackgroundColor(p.divider);
+                rows.addView(rule, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 1));
+            }
+            LinearLayout row = new LinearLayout(this);
+            row.setGravity(Gravity.CENTER_VERTICAL);
+            row.setMinimumHeight(Ui.dp(this, 52));
+            row.setPadding(Ui.dp(this, 20), 0, Ui.dp(this, 20), 0);
+            row.setBackgroundDrawable(Ui.pressable(this, 0, Palette.alpha(p.navBackground, 0.08f), 0));
+            TextView text = Ui.text(this, r[1] + " " + toChapter + ":" + range, 16, p.readerText, false);
+            text.setPadding(0, 0, Ui.dp(this, 12), 0);
+            row.addView(text, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            TextView chevron = Ui.text(this, "›", 24, p.textSecondary, false);
+            Ui.lineHeight(chevron, 26);
+            row.addView(chevron);
+            row.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    // handleCrossRefPress: the Bible at that book and chapter.
+                    sheet.dismiss();
+                    hymnMode = false;
+                    prefs.edit().putBoolean("hymnMode", false).putInt("book", toBook).putInt("chapter", toChapter).commit();
+                    setVerses(0, 0, false);
+                    show();
+                }
+            });
+            rows.addView(row);
+        }
+        scroll.addView(rows);
+        return scroll;
+    }
+
     private void openVerseSheet(final VerseView v) {
         v.select(true);
         List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
@@ -1355,7 +1459,11 @@ public class MainActivity extends Activity implements Menu.Host {
                         openNote(existing, here);
                     }
                 }));
-        items.add(new ActionSheet.Item(MenuIcons.ARROWS, "Jereo ny concordance", soon));
+        items.add(new ActionSheet.Item(MenuIcons.ARROWS, "Jereo ny concordance", new Runnable() {
+            public void run() {
+                openCrossReferences(v.number);
+            }
+        }));
         items.add(new ActionSheet.Item(MenuIcons.HEART, "Ampidiro ao amin'ny ankafizina", new Runnable() {
             public void run() {
                 Store.addBibleFavorite(MainActivity.this, v.id, book, chapter, v.number, v.text, v.section, bookName);
