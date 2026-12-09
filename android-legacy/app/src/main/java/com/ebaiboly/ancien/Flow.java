@@ -19,7 +19,7 @@ final class Flow extends ViewGroup {
     @Override
     protected void onMeasure(int w, int h) {
         int width = MeasureSpec.getSize(w) - getPaddingLeft() - getPaddingRight();
-        int x = 0, y = 0, line = 0;
+        int x = 0, y = 0, line = 0, used = 0;
         for (int i = 0; i < getChildCount(); i++) {
             View c = getChildAt(i);
             if (c.getVisibility() == GONE) continue;
@@ -30,10 +30,14 @@ final class Flow extends ViewGroup {
                 y += line + gap;
                 line = 0;
             }
+            used = Math.max(used, x + c.getMeasuredWidth());
             x += c.getMeasuredWidth() + gap;
             line = Math.max(line, c.getMeasuredHeight());
         }
-        setMeasuredDimension(MeasureSpec.getSize(w), y + line + getPaddingTop() + getPaddingBottom());
+        // Wrap content hugs the widest line, like a View with alignSelf flex-start.
+        int size = MeasureSpec.getMode(w) == MeasureSpec.EXACTLY ? MeasureSpec.getSize(w)
+                : Math.min(MeasureSpec.getSize(w), used + getPaddingLeft() + getPaddingRight());
+        setMeasuredDimension(size, y + line + getPaddingTop() + getPaddingBottom());
     }
 
     @Override

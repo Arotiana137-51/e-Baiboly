@@ -215,15 +215,42 @@ public class TenyHoAnaoActivity extends Activity {
 
     // ---- Screens ----
 
+    /** The page shown last and its scroll, kept while it is only redrawn (a tick, a sample). */
+    private String shownPage;
+    private ScrollView scroller;
+
     private void render() {
         if (!loaded) return;
+        final int y = scroller != null ? scroller.getScrollY() : 0;
         body.removeAllViews();
+        scroller = null;
         List<LifeSituations.Active> shown = live(state);
-        if (draft != null && step.equals("feeling")) feelingStep(shown);
-        else if (draft != null && step.equals("choose")) chooseStep();
-        else if (draft != null && step.equals("order")) orderStep();
-        else if (!shown.isEmpty()) summary(shown);
-        else intro();
+        String page;
+        if (draft != null && step.equals("feeling")) {
+            page = step;
+            feelingStep(shown);
+        } else if (draft != null && step.equals("choose")) {
+            page = step;
+            chooseStep();
+        } else if (draft != null && step.equals("order")) {
+            page = step;
+            orderStep();
+        } else if (!shown.isEmpty()) {
+            page = "summary";
+            summary(shown);
+        } else {
+            page = "intro";
+            intro();
+        }
+        if (page.equals(shownPage) && scroller != null) {
+            final ScrollView sv = scroller;
+            sv.post(new Runnable() {
+                public void run() {
+                    sv.scrollTo(0, y);
+                }
+            });
+        }
+        shownPage = page;
     }
 
     private boolean firstSetup() {
@@ -250,6 +277,7 @@ public class TenyHoAnaoActivity extends Activity {
         content.setOrientation(LinearLayout.VERTICAL);
         content.setPadding(Ui.dp(this, 24), Ui.dp(this, 8), Ui.dp(this, 24), Ui.dp(this, tight ? 12 : 32));
         sv.addView(content);
+        scroller = sv;
         return sv;
     }
 
@@ -1063,8 +1091,11 @@ public class TenyHoAnaoActivity extends Activity {
             float h = getHeight(), w = getWidth(), u = getResources().getDisplayMetrics().density;
             paint.setColor(on ? accentText : edge);
             c.drawRoundRect(new RectF(0, h / 2 - 9 * u, w, h / 2 + 9 * u), 9 * u, 9 * u, paint);
+            // The native thumb's elevation, so a card-coloured thumb still shows on the card.
+            float r = 11 * u, x = on ? w - r - u : r + u;
+            paint.setColor(0x40000000);
+            c.drawCircle(x, h / 2 + u, r + 0.5f * u, paint);
             paint.setColor(card);
-            float r = 12 * u, x = on ? w - r : r;
             c.drawCircle(x, h / 2, r, paint);
         }
     }

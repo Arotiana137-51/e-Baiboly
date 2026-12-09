@@ -194,7 +194,7 @@ Autres fichiers utiles :
   `docs/download/`, workflow manuel `android-site-release.yml` (voir la
   section « Distribution outside Google Play » du `CLAUDE.md` racine).
 
-## 6. Où en est le chantier (8 décembre 2026)
+## 6. Où en est le chantier (9 décembre 2026)
 
 Fait et poussé (CI : compilation et tests OK, pas de plantage au démarrage
 sur API 23 et 34) :
@@ -216,7 +216,8 @@ sur API 23 et 34) :
 | 10b | Dictionnaire : logique identique au RN (`Dictionary.java`, `BibleRefs.java`, `DictionaryParityTest`, `scripts/dictionaryFixtures.mjs`), écran de liste et écran d'entrée | 5a5fe77 |
 | 10c | Références « (Isaia 7:14) » cliquables dans le texte du lecteur (`BibleRefs.parseInline`, `VerseView.refAt`) | bdf5629 |
 | 11a | Fanekem-pinoana (`MiscActivity`), ouvert par la ligne du menu | 3242c77 |
-| 11b-1 | Teny ho anao, la logique : `LifeSituations.java`, `assets/life-situations.txt` et `LifeSituationsTest` (générés par `scripts/tenyHoAnaoFixtures.mjs`) | (ce commit) |
+| 11b-1 | Teny ho anao, la logique : `LifeSituations.java`, `assets/life-situations.txt` et `LifeSituationsTest` (générés par `scripts/tenyHoAnaoFixtures.mjs`) ; calendrier des versets du jour (`DailyVerses.java`, `DailyVersesTest`) | fdecee5 |
+| 11b-2 | Écran Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`), ligne « Widget » du menu, images des sentiments ; `Flow` prend la largeur de son contenu quand il n'a pas toute la ligne. Essayé sur émulateur API 34 | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
