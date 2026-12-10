@@ -103,6 +103,15 @@ public class MainActivity extends Activity implements Menu.Host {
         Tour.enter(this, "screen");
         drillCult();
         Reports.flush(this);
+        if (!siteAsked) {
+            siteAsked = true;
+            Patches.check(this);
+            Updates.check(this, new Updates.Ready() {
+                public boolean ready() {
+                    return inFront && Tour.active() == null && Tutorials.onboardingDone(MainActivity.this);
+                }
+            });
+        }
         // useKeepAwake: like a book left open, unless turned off in Mombamomba.
         if (AboutActivity.keepScreenOn(prefs)) {
             getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
@@ -223,7 +232,7 @@ public class MainActivity extends Activity implements Menu.Host {
     // ---- The first launch (App.tsx): the privacy text, the colours, the welcome, then the tutorial ----
 
     private static boolean welcomed, toured;
-    private boolean asked;
+    private boolean asked, siteAsked;
 
     /** True while one of the first screens is to come; after an update, all but the privacy text come back once. */
     private boolean firstScreens() {

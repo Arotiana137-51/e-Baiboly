@@ -27,7 +27,7 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | Recherche plein texte (FTS5) | `VersesFts`, `HymnsFts`, `HymnVersesFts` | tables `*Plain` (même normalisation) + FTS3 si présent, sinon `LIKE` | ☐ |
 | Recherche approchée (trigrammes) | `VocabularyTrigram` | trigrammes recalculés en Java depuis `Vocabulary` | ☐ |
 | Version du contenu | `PRAGMA user_version`, `dbVersions.ts` | même `user_version` | ✔ |
-| Correctifs de texte par Internet | `PatchManager.ts`, `patchSchema.ts`, `docs/patches/` | même format, Android 4.1+ (TLS 1.2 activé à la main sur 4.1–4.4) | ☐ |
+| Correctifs de texte par Internet | `PatchManager.ts`, `patchSchema.ts`, `docs/patches/` | `Patches` : mêmes fichiers et mêmes contrôles (`PatchesTest` sur tous les correctifs publiés), Android 4.1+ ; la base n'est recopiée que si elle est plus ancienne que celle de l'appli ; racines Let's Encrypt fournies dans l'appli (inconnues d'Android avant 7.1.1) | ◐ (essayé sur émulateur API 23 : faux correctif appliqué et gardé, fichier invalide refusé, vrai site joint ; Android 4.1 à 5 pas essayés) |
 | Stockage des préférences et données | AsyncStorage | SharedPreferences + SQLite utilisateur | ☐ |
 
 ## Écrans (`src/navigation/RootNavigator.tsx`)
@@ -59,7 +59,7 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | Tutoriels et accueil (`Tour` : le vrai bouton éclairé et utilisable, la carte, les gestes, l'avance quand le geste est fait ; les 4 tutoriels et leurs textes tirés de `registry.ts` par `scripts/legacyTexts.mjs` ; liste du culte mise de côté pendant le sien ; `OnboardingActivity` : verset quotidien, « efa mahay? », invitation au culte ; première utilisation : confidentialité, couleurs, accueil, tutoriel) | `OnboardingGateScreen.tsx`, `CultIntroScreen.tsx`, `TutorialContext`, `TutorialOverlay`, `TutorialIcons`, `App.tsx` | 14d | ◐ (les 4 déroulés en entier sur émulateur API 23 ; le doigt dessiné d'avant Android 4.4 pas vu à l'écran) |
 | À propos, confidentialité, aide (`AboutActivity`, `PrivacyPolicyActivity`, `HelpActivity` « Toro-lalana » ; texte tiré du code RN par `scripts/legacyTexts.mjs`) | `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx` | 14a, 14d | ◐ (essayé sur émulateur API 23 ; questions au mainteneur : le lien « naoty » ouvre la fiche Play de l'appli RN, et le texte parle d'envois HTTPS) |
 | Écran allumé pendant la lecture (`MainActivity.onResume`, interrupteur dans À propos, clé `@keep_screen_on`). Nom de Jésus : le RN change seulement Jesosy / Jesoa, sans couleur ; fait au lot 6 | `useKeepAwake.ts`, `KeepAwakeModule.kt`, `JesusNameContext` | 14a | ◐ |
-| Mise à jour depuis le site | `appUpdate.ts` (saveur direct) | 15 | ☐ |
+| Mise à jour depuis le site (`Updates` : clé `ancien.versionCode` de `docs/download/latest.json`, reproposée après 3 jours, « Havaozina » ouvre la page de téléchargement) | `appUpdate.ts` (saveur direct), `UpdatePromptModal` | 15 | ◐ (essayé sur émulateur API 23 avec un faux site ; `scripts/buildDownloadPage.js` doit écrire la clé `ancien` au lot 17) |
 | Annuler | `UndoBar` | 8 | ☐ |
 
 ## Reste du lot 6

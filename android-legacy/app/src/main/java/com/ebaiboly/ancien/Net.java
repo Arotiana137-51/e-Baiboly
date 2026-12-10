@@ -10,16 +10,28 @@ import java.net.HttpURLConnection;
 import java.net.InetAddress;
 import java.net.Socket;
 import java.net.URL;
+import java.security.GeneralSecurityException;
+import java.security.KeyStore;
+import java.security.cert.Certificate;
+import java.security.cert.CertificateException;
+import java.security.cert.CertificateFactory;
+import java.security.cert.X509Certificate;
 
 import javax.net.ssl.HttpsURLConnection;
 import javax.net.ssl.SSLContext;
 import javax.net.ssl.SSLSocket;
 import javax.net.ssl.SSLSocketFactory;
+import javax.net.ssl.TrustManager;
+import javax.net.ssl.TrustManagerFactory;
+import javax.net.ssl.X509TrustManager;
 
 /**
  * The app's few requests (reports, updates, text fixes). None before Android
  * 4.1, which has no TLS 1.2; up to 4.4 it is there but off, so it is turned on
- * here. Never on the main thread.
+ * here. The site's certificate comes from Let's Encrypt, whose roots Android
+ * only knows since 7.1.1: the app brings them (res/raw/isrg_roots.pem) and a
+ * server must still prove itself to the phone's roots or to these. Never on
+ * the main thread.
  */
 final class Net {
     private static final int TIMEOUT_MS = 15000;
@@ -43,8 +55,8 @@ final class Net {
     static Answer request(String url, String json) throws IOException {
         if (!available()) throw new IOException("no network before Android 4.1");
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
-        if (c instanceof HttpsURLConnection && Build.VERSION.SDK_INT < 20) {
-            ((HttpsURLConnection) c).setSSLSocketFactory(new Tls12());
+        if (c instanceof HttpsURLConnection && Build.VERSION.SDK_INT < 25) {
+            ((HttpsURLConnection) c).setSSLSocketFactory(sockets());
         }
         try {
             c.setConnectTimeout(TIMEOUT_MS);
@@ -79,16 +91,68 @@ final class Net {
         }
     }
 
-    /** The phone's own sockets, with TLS 1.2 allowed (Android 4.1 to 4.4 leave it off). */
+    private static SSLSocketFactory sockets;
+
+    private static synchronized SSLSocketFactory sockets() throws IOException {
+        if (sockets == null) sockets = new Tls12();
+        return sockets;
+    }
+
+    /** The trust of a store of roots; null for the phone's own. */
+    private static X509TrustManager trust(KeyStore roots) throws GeneralSecurityException {
+        TrustManagerFactory f = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
+        f.init(roots);
+        for (TrustManager t : f.getTrustManagers()) if (t instanceof X509TrustManager) return (X509TrustManager) t;
+        throw new GeneralSecurityException("no X509 trust manager");
+    }
+
+    /** The phone's roots, then Let's Encrypt's. */
+    private static final class Roots implements X509TrustManager {
+        private final X509TrustManager phone, brought;
+
+        Roots() throws GeneralSecurityException, IOException {
+            phone = trust(null);
+            KeyStore store = KeyStore.getInstance(KeyStore.getDefaultType());
+            store.load(null, null);
+            InputStream in = App.self.getResources().openRawResource(R.raw.isrg_roots);
+            try {
+                int n = 0;
+                for (Certificate c : CertificateFactory.getInstance("X.509").generateCertificates(in)) {
+                    store.setCertificateEntry("isrg" + n++, c);
+                }
+            } finally {
+                in.close();
+            }
+            brought = trust(store);
+        }
+
+        public void checkClientTrusted(X509Certificate[] chain, String type) throws CertificateException {
+            phone.checkClientTrusted(chain, type);
+        }
+
+        public void checkServerTrusted(X509Certificate[] chain, String type) throws CertificateException {
+            try {
+                phone.checkServerTrusted(chain, type);
+            } catch (CertificateException e) {
+                brought.checkServerTrusted(chain, type);
+            }
+        }
+
+        public X509Certificate[] getAcceptedIssuers() {
+            return phone.getAcceptedIssuers();
+        }
+    }
+
+    /** Sockets with TLS 1.2 allowed (Android 4.1 to 4.4 leave it off) and the roots above. */
     private static final class Tls12 extends SSLSocketFactory {
         private final SSLSocketFactory own;
 
         Tls12() throws IOException {
             try {
                 SSLContext context = SSLContext.getInstance("TLSv1.2");
-                context.init(null, null, null);
+                context.init(null, new TrustManager[]{new Roots()}, null);
                 own = context.getSocketFactory();
-            } catch (java.security.GeneralSecurityException e) {
+            } catch (GeneralSecurityException e) {
                 throw new IOException(e.toString());
             }
         }

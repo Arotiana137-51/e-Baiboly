@@ -33,7 +33,7 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 10 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 14d » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 15 » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
@@ -42,15 +42,18 @@ fichier est le témoin qu'on se passe.
   (`Reminders`, `ReadingReminderActivity`) ; 13, le widget (`Widget`,
   `WidgetLook`, son guide) ; 14a, couleurs, À propos, confidentialité ;
   14b, partage en image ; 14c, signalement ; 14d,
-  tutoriels, aide, première utilisation. Écrans essayés
+  tutoriels, aide, première utilisation ; 15, mise à jour et correctifs de texte. Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
-- **En cours :** rien. Le lot 14 est fini.
-- **Prochain pas exact :** lot 15 : proposer la mise à jour (`appUpdate.ts`, saveur
-  « direct », `docs/download/latest.json`) et les correctifs de texte
-  (`PatchManager.ts`, `patchSchema.ts`, `docs/patches/`), Android 4.1+ seulement,
-  avec `Net`. Puis 16 (aspect final, captures côte à côte) et 17 (publication,
-  avec l'accord du mainteneur).
+- **En cours :** rien. Le lot 15 est fini : toutes les fonctions du RN sont là.
+- **Prochain pas exact :** lot 16, l'aspect final : captures côte à côte RN /
+  Ancien, barre d'état du lecteur (noire en Java, de la couleur de l'appli dans
+  le RN ?), restes du lot 6, sélecteur d'heure coloré, taille de l'APK. Puis 17
+  (publication), avec l'accord du mainteneur.
+- **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
+  depuis la 7.1.1. `Net` apporte ces racines. Mais le navigateur d'un vieux
+  téléphone refusera sans doute la page de téléchargement, et l'appli RN sur
+  Android 7.0 ne doit plus recevoir de correctifs : à vérifier avant le lot 17.
 - **Pour essayer sans l'accueil :** mettre dans `shared_prefs/ancien.xml`
   `privacy_policy_accepted_v1` et `@onboarding_done` à `true` (comme la CI).
 - **Essais d'envoi :** ne jamais envoyer de faux rapport au vrai serveur.

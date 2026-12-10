@@ -72,6 +72,8 @@ tasks.withType(Test).configureEach {
 }
 
 dependencies {
+    // The real JSON classes: the ones in android.jar only throw in unit tests.
+    testImplementation 'org.json:json:20240303'
     testImplementation "junit:junit:4.13.2"
     testImplementation "org.xerial:sqlite-jdbc:3.46.1.3"
 }

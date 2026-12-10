@@ -44,7 +44,7 @@ final class Db {
         if (bible != null) return true;
         File file = c.getDatabasePath(BIBLE);
         try {
-            return file.exists() && versionOf(file) == bundledVersion(c, BIBLE);
+            return file.exists() && version(file) >= bundledVersion(c, BIBLE);
         } catch (IOException e) {
             return false;
         }
@@ -58,13 +58,15 @@ final class Db {
     private static SQLiteDatabase open(Context c, String name) throws IOException {
         File file = c.getDatabasePath(name);
         int bundled = bundledVersion(c, name);
-        if (!file.exists() || versionOf(file) != bundled) copy(c, name, file);
+        // Newer than the app's: text fixes came from the site (Patches); they stay.
+        if (!file.exists() || version(file) < bundled) copy(c, name, file);
         // NO_LOCALIZED_COLLATORS: a read-only file can't take android_metadata.
         return SQLiteDatabase.openDatabase(file.getPath(), null,
                 SQLiteDatabase.OPEN_READONLY | SQLiteDatabase.NO_LOCALIZED_COLLATORS);
     }
 
-    private static int versionOf(File file) {
+    /** PRAGMA user_version: the date of its texts; -1 when it can't be read. */
+    static int version(File file) {
         SQLiteDatabase db = null;
         try {
             db = SQLiteDatabase.openDatabase(file.getPath(), null,

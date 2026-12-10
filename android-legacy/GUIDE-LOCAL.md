@@ -224,7 +224,8 @@ sur API 23 et 34) :
 | 14a | Loko manokana, À propos, confidentialité, écran allumé ; écran de première utilisation `OnboardingActivity` écrit mais pas encore branché | 94bae86 |
 | 14b | Partage en image : `ShareActivity`, `ShareCard`, `SharedPicture`, `ShareCardTest` | e813fee |
 | 14c | Signalement : `ReportActivity`, `Reports`, `Net`, `App` (plantages), `ReportsTest` ; première permission INTERNET | 33ccf4d |
-| 14d | Tutoriels (`Tour`), aide, première utilisation ; corrigés en route : « Tahirizo » ferme la note, « retour » ferme la note avant l'appli, pas de clavier automatique dans le choix du livre | (ce commit) |
+| 14d | Tutoriels (`Tour`), aide, première utilisation ; corrigés en route : « Tahirizo » ferme la note, « retour » ferme la note avant l'appli, pas de clavier automatique dans le choix du livre | e040cac |
+| 15 | Mise à jour (`Updates`) et correctifs de texte (`Patches`, `PatchesTest`) ; `Net` apporte les racines Let's Encrypt, mauvais certificats toujours refusés (essayé) | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
