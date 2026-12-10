@@ -59,6 +59,21 @@ const validateReport = (r: any): r is IssueReport => {
   return true;
 };
 
+// The text fixes and the newest version, for the "Ancien" app on Android 4.1 to
+// 4.4: those phones share no cipher with github.io, but they do with Cloudflare.
+// GET /site/<file>, these files only, read from the public site.
+const SITE_URL = 'https://arotiana137-51.github.io/e-Baiboly/';
+const SITE_FILE = /^\/site\/(patches\/(?:bible|hymns)\/(?:index|\d{8})\.json|download\/latest\.json)$/;
+
+const siteFile = async (file: string): Promise<Response> => {
+  const res = await fetch(SITE_URL + file, { cf: { cacheTtl: 300, cacheEverything: true } } as RequestInit);
+  if (res.status === 404) return json({ ok: false, error: 'not_found' }, { status: 404 });
+  if (!res.ok) return json({ ok: false, error: 'site_unavailable' }, { status: 502 });
+  return new Response(res.body, {
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' },
+  });
+};
+
 export class RateLimiter {
   private state: DurableObjectState;
 
@@ -105,6 +120,11 @@ export default {
 
     if (request.method === 'OPTIONS') {
       return withCors(new Response(null, { status: 204 }));
+    }
+
+    const file = request.method === 'GET' ? SITE_FILE.exec(url.pathname)?.[1] : undefined;
+    if (file) {
+      return siteFile(file);
     }
 
     if (url.pathname !== '/report') {

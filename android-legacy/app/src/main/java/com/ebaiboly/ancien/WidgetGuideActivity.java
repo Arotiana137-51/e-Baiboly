@@ -17,9 +17,8 @@ import android.widget.TextView;
  * page at a time, first what a widget is and does (with the one-tap add where
  * the launcher can do it), then each step with its screenshot.
  *
- * NOTE: the RN app's own screenshots, from a Galaxy on One UI 8. Phones of
- * Android 1.6 to 6 add a widget another way; their pictures and wording are
- * the maintainer's to choose (RELAIS.md).
+ * The RN app's own screenshots, from a Galaxy on One UI 8, for every phone:
+ * the maintainer's choice, though Android 1.6 to 6 look a little different.
  */
 public class WidgetGuideActivity extends Activity {
     private static final float SCREEN = 720f / 1600;

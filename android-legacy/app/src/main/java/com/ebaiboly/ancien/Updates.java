@@ -22,8 +22,7 @@ import java.io.IOException;
  * version waits three days. From Android 4.1, like every request.
  */
 final class Updates {
-    private static final String PAGE = "https://arotiana137-51.github.io/e-Baiboly/download/",
-            ANSWERED = "appUpdate.answered";
+    private static final String PAGE = Net.SITE + "/download/", ANSWERED = "appUpdate.answered";
     static final long ASK_AGAIN_MS = 3L * 24 * 60 * 60 * 1000;
     private static final Background WORKER = new Background();
 
@@ -40,7 +39,7 @@ final class Updates {
             }
 
             public Object work() throws IOException, JSONException, PackageManager.NameNotFoundException {
-                Net.Answer r = Net.request(PAGE + "latest.json", null);
+                Net.Answer r = Net.request(Net.site("download/latest.json"), null);
                 JSONObject ancien = r.status == 200 ? new JSONObject(r.body).optJSONObject("ancien") : null;
                 Object code = ancien == null ? null : ancien.opt("versionCode");
                 int installed = a.getPackageManager().getPackageInfo(a.getPackageName(), 0).versionCode;

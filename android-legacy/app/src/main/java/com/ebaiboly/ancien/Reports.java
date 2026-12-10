@@ -27,8 +27,7 @@ import java.util.regex.Pattern;
  * person sends it by SMS or e-mail (ReportActivity).
  */
 final class Reports {
-    private static final String KEY = "issueReportsQueueV1",
-            ENDPOINT = "https://smartbaiboly-issue-report.arotianarandria.workers.dev/report";
+    private static final String KEY = "issueReportsQueueV1", ENDPOINT = Net.SERVER + "/report";
     static final int SENT = 0, REFUSED = 1, LATER = 2;
     // The server's ceiling for a crash is 8000 characters.
     private static final int MAX_CRASH = 7500;

@@ -33,29 +33,22 @@ import javax.net.ssl.X509TrustManager;
  * server must still prove itself to the phone's roots or to these. Never on
  * the main thread.
  *
- * NOTE: Android 4.1 to 4.4 share no cipher with github.io (CI log on 4.4), so
- * text fixes and updates fail there until they are served from a host that
- * takes older ones. The report server does.
+ * Android 4.1 to 4.4 share no cipher with github.io: they read the site's
+ * files through the report server, which takes older ones
+ * (cloudflare/issue-report-worker, GET /site/...).
  */
 final class Net {
     private static final int TIMEOUT_MS = 15000;
+    static final String SERVER = "https://smartbaiboly-issue-report.arotianarandria.workers.dev";
+    static final String SITE = "https://arotiana137-51.github.io/e-Baiboly";
+
+    /** A file of the site ("patches/bible/index.json"), where this phone can read it. */
+    static String site(String file) {
+        return (Build.VERSION.SDK_INT < 21 ? SERVER + "/site/" : SITE + "/") + file;
+    }
 
     static boolean available() {
         return Build.VERSION.SDK_INT >= 16;
-    }
-
-    /** For the log: whether this phone has a cipher github.io accepts (GCM or SHA-256 ones only, December 2026). */
-    static String ciphers() {
-        try {
-            String[] all = ((SSLSocketFactory) SSLSocketFactory.getDefault()).getSupportedCipherSuites();
-            int known = 0;
-            for (String c : all) {
-                if (c.startsWith("TLS_ECDHE_RSA_") && (c.endsWith("_GCM_SHA256") || c.endsWith("_CBC_SHA256"))) known++;
-            }
-            return known + " of " + all.length + " ciphers suit the site";
-        } catch (RuntimeException e) {
-            return "ciphers unknown";
-        }
     }
 
     static final class Answer {

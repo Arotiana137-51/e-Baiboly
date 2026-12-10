@@ -1,8 +1,12 @@
 Faneken'ny e-Baiboly hiaro ny tsiambaratelonao
 
-Nohavaozina farany: 2026-09-01
+Nohavaozina farany: 2026-12-10
 
 Rindrankajy famakiana ny Baiboly sy ny fihirana ity. Zaraina maimaimpoana ary tsy misy zavatra amidy ao anatin'ny rindrankajy.
+
+## Ho an'ny finday Android taloha
+- Natao ho an'ny finday Android 1.6 hatramin'ny 6.0 ity version ity.
+- Tsy tohanan'i Google intsony ireo Android ireo, fa izahay kosa mbola mikarakara sy manavao ny e-Baiboly ho azy ireo.
 
 ## Fizakan-tena
 - Ny e-Baiboly dia karakaraina sy zaraina an-tenany, tsy miankina amin'olon-kafa.
@@ -15,11 +19,13 @@ Rindrankajy famakiana ny Baiboly sy ny fihirana ity. Zaraina maimaimpoana ary ts
 - Tsy mila kaonty ianao,  tsy mitahiry na maka "informations"  momba anao izahay , hajainay ny "vie privée anao" 
 - Ny ankafizinao, ny tantaram-pamakianao, ary ny fandrindrana dia tehirizina ao amin'ny finday ihany. Tsy misy makany amin'ny serveur ny e-Baiboly
 - Rehefa mampiasa ny teboka "Manao fitaterana izay diso" ihany ianao, vao mety halefan'ny rindrankajy any amin'ny "developeur" ny hevitrao. Isaorana mialoha noho izany ianao.
+- Raha mijanona tampoka (crash) ny rindrankajy, dia mety halefany ho azy any amin'ny "developeur" ny antony teknika: ny version-ny e-Baiboly sy ny Android, ary ny toerana nisy ny olana ao amin'ny programa. Tsy misy anarana na laharana finday ao.
 - Tsy ampiasaina anaovana "entrainement na IA" ny données anao.
 
 ## Ny fitaovana fanaovana fitaterana sy Cloudflare
 Arakaraky ny safidinao ihany ny fampiasana ny teboka "Manao fitaterana izay diso". Rehefa mandefa fitaterana ianao, dia alefan'ny rindrankajy amin'ny alalan'ny HTTPS ho any amin'ny "endpoint" an'ny "developeur", izay mitoetra ao amin'ny Cloudflare Workers.
 - Ny fitaterana dia natao ho an'ny fanitsiana lahatsoratra. Tsy mila kaonty ianao ary tsy mangataka ny anaranao, ny mailakao, ny laharana finday, na inona na inona famantarana manokana mivantana rehefa mandefa fitaterana ianao.
+- Android 4.0 sy ny taloha kokoa: tsy mifandray amin'ny Internet ny rindrankajy. Ny SMS na ny mailakao no mandefa ny fitaterana, ka ho hitan'ny "developeur" ny laharanao na ny mailakao.
 
 ## Fomba fampiasana ny données
 - Ny ankafizinao, ny tantara, ary ny fandrindrana dia ampiasaina hanomezana traikefa famakiana sy fitetezana manokana ao anatin'ny rindrankajy.
@@ -27,7 +33,7 @@ Arakaraky ny safidinao ihany ny fampiasana ny teboka "Manao fitaterana izay diso
 
 ## Fiarovana ny données
 - Ny données rehetra dia tehirizina ao amin'ny finday ary voaaro raha misy izany"(encrypted)".
-- Ny données alefa ho an'ny fitanterana izay diso dia mandeha amin'ny alalan'ny HTTPS.
+- Manomboka amin'ny Android 4.1, ny données alefa ho an'ny fitaterana izay diso dia mandeha amin'ny alalan'ny HTTPS.
 - Tsy misy données manokana na saro-pady amidy amin'ny olona ivelan'ny e-Baiboly.
 
 ## Fitehirizana sy famafana ny données
@@ -40,6 +46,7 @@ Arakaraky ny safidinao ihany ny fampiasana ny teboka "Manao fitaterana izay diso
 
 ## Fahazoan-dalana
 - Ny fifandraisana Internet dia mety ampiasaina ho an'ny endri-drindrankajy (ohatra: ny fitaterana).
+- Manomboka amin'ny Android 4.1, ny rindrankajy dia manontany ny tranonkalan'ny e-Baiboly (GitHub, na Cloudflare ho an'ny Android 4.1 hatramin'ny 4.4) raha misy fanitsiana lahatsoratra na version vaovao. Tsy asiana données momba anao izany.
 - Ny rindrankajy dia mety mangataka fahazoan-dalana hampiseho fampahatsiarovana "notifications" ("Oh:Ora famakiana tiana") — angataina izany raha alefanao io endri-drindrankajy tsy an-tery io.Tsy misy données alefa na angonina.
 
 ## Tolotra avy amin'ny olona ivelan'ny e-Baiboly
@@ -55,9 +62,13 @@ Raha manana fanontaniana ianao, mailaka: arotianarandria@proton.me
 =====
 Privacy Policy (e-Baiboly)
 
-Last updated: 2026-09-01
+Last updated: 2026-12-10
 
 This app is a Bible and hymnal reader. It does not include in-app purchases or payments.
+
+## For older Android phones
+- This version is made for phones running Android 1.6 to 6.0.
+- Google no longer supports these Android versions, but we still maintain and update e-Baiboly for them.
 
 ## Independence
 - e-Baiboly is developed and distributed independently, not dependent on any outside third party.
@@ -70,10 +81,12 @@ This app is a Bible and hymnal reader. It does not include in-app purchases or p
 - No account is required. We respect your privacy
 - Your favorites, history, and settings are stored locally on your device.
 - If you use the “Report issue” feature, the app may send the reported text/reference and your comment to the developer endpoint configured in the app.
+- If the app crashes, it may send the technical cause to the developer by itself: the e-Baiboly and Android versions, and where in the program it happened. No name or phone number is included.
 
 ## Issue Reporting and Cloudflare
 The "Report issue" feature is optional. When you submit a report, the app sends your report over HTTPS to a developer endpoint hosted on Cloudflare Workers.
 - Issue reports are intended for anonymous typographical/content corrections. No account is required and the app does not ask for your name, email address, phone number, or any other direct personal identifier when you submit a report.
+- Android 4.0 and older: the app does not connect to the Internet. Your own SMS or e-mail carries the report, so the developer sees your phone number or e-mail address.
 
 ## How data is used
 - Favorites, history, and settings are used to provide personalized reading and navigation within the app.
@@ -81,7 +94,7 @@ The "Report issue" feature is optional. When you submit a report, the app sends 
 
 ## Data security
 - All data is stored locally on your device and encrypted where supported.
-- Data transmitted for reporting is sent over HTTPS.
+- From Android 4.1, data transmitted for reporting is sent over HTTPS.
 - No personal or sensitive data is sold to third parties.
 
 ## Data retention and deletion
@@ -94,6 +107,7 @@ The "Report issue" feature is optional. When you submit a report, the app sends 
 
 ## Permissions
 - Internet access may be used for optional features (for example, reporting).
+- From Android 4.1, the app asks the e-Baiboly site (GitHub, or Cloudflare on Android 4.1 to 4.4) whether there are text corrections or a new version. No data about you is added to these requests.
 - The app may request notification permission to show a reminder ("Ora famakiana tiana" / preferred reading-time reminder). This is only requested if you turn that optional feature on. The reminder is delivered entirely on your device — nothing is collected or transmitted for it.
 
 ## Third-party services

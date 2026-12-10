@@ -106,7 +106,8 @@ jobs:
             adb push ready.xml /data/local/tmp/ready.xml
             adb shell am force-stop com.ebaiboly.ancien
             adb shell run-as com.ebaiboly.ancien mkdir shared_prefs || true
-            adb shell run-as com.ebaiboly.ancien dd if=/data/local/tmp/ready.xml of=shared_prefs/ancien.xml
+            if [ ${{ matrix.api }} -ge 19 ]; then adb shell run-as com.ebaiboly.ancien dd if=/data/local/tmp/ready.xml of=shared_prefs/ancien.xml; fi
+            if [ ${{ matrix.api }} -lt 19 ]; then adb root; sleep 5; adb wait-for-device; adb shell "mkdir /data/data/com.ebaiboly.ancien/shared_prefs; dd if=/data/local/tmp/ready.xml of=/data/data/com.ebaiboly.ancien/shared_prefs/ancien.xml; chmod 777 /data/data/com.ebaiboly.ancien/shared_prefs; chmod 666 /data/data/com.ebaiboly.ancien/shared_prefs/ancien.xml"; fi
             adb shell am start -W -n com.ebaiboly.ancien/.MainActivity
             sleep 20
             adb shell screencap -p /data/local/tmp/home.png

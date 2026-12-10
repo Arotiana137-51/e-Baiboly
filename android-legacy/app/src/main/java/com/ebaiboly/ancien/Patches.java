@@ -25,8 +25,7 @@ import java.util.List;
  * fails stops the chain until the next launch. Nothing here ever shows.
  */
 final class Patches {
-    private static final String BASE = "https://arotiana137-51.github.io/e-Baiboly/patches",
-            LAST_CHECK = "@patch_manager_last_check";
+    private static final String LAST_CHECK = "@patch_manager_last_check";
     private static final long THROTTLE_MS = 5 * 60 * 1000;
 
     /** At launch, once the databases are there. */
@@ -51,8 +50,7 @@ final class Patches {
                     sync(c, "hymns", Db.HYMNS);
                     prefs.edit().putString(LAST_CHECK, String.valueOf(System.currentTimeMillis())).commit();
                 } catch (IOException e) {
-                    // Later. The log tells a phone offline from one the site refuses (old ciphers).
-                    android.util.Log.w("ancien", "text fixes: " + e + "; " + Net.ciphers());
+                    android.util.Log.w("ancien", "text fixes, later: " + e);
                 }
             }
         };
@@ -62,12 +60,12 @@ final class Patches {
 
     /** syncTarget. An IOException: no answer from the site. */
     private static void sync(Context c, String target, String name) throws IOException {
-        JSONObject index = json(BASE + "/" + target + "/index.json");
+        JSONObject index = json(Net.site("patches/" + target + "/index.json"));
         if (index == null) return;
         File file = c.getDatabasePath(name);
         List<Integer> pending = pending(index, Db.version(file));
         for (Integer version : pending) {
-            JSONObject patch = json(BASE + "/" + target + "/" + version + ".json");
+            JSONObject patch = json(Net.site("patches/" + target + "/" + version + ".json"));
             if (patch == null || !valid(patch, target, version.intValue())) return;
             // Its own connection: the readers' one sees the change once it is whole.
             SQLiteDatabase db = null;
@@ -88,6 +86,7 @@ final class Patches {
     /** The answer as JSON; null for an error page or anything else. */
     private static JSONObject json(String url) throws IOException {
         Net.Answer a = Net.request(url, null);
+        android.util.Log.i("ancien", a.status + " " + url);
         if (a.status != 200 || !a.type.contains("application/json") && !a.type.contains("text/plain")) return null;
         try {
             return new JSONObject(a.body);

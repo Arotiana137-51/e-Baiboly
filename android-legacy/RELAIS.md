@@ -47,14 +47,21 @@ fichier est le témoin qu'on se passe.
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
 - **En cours :** rien. Toutes les fonctions du RN sont là ; du lot 16 il ne reste
   que la validation du mainteneur.
-- **Prochain pas exact :** attendre le mainteneur : captures côte à côte RN /
-  Ancien, essai sur un vrai vieux téléphone, réponses ci-dessous. Puis lot 17
-  (signature, page de téléchargement, clé `ancien` de `latest.json`), jamais sans
+- **Réponses du mainteneur (10 décembre 2026) :** les fichiers du site passent aussi
+  par le Worker Cloudflare des signalements pour Android 4.1 à 4.4 ; « Hanome naoty »
+  reste ; mêmes images du guide du widget pour tous ; texte de confidentialité propre
+  à cette version (`ANCIEN` dans `scripts/legacyTexts.mjs`, malgache à relire). Il n'a
+  pas de très vieux téléphone.
+- **Prochain pas exact :** faire déployer le Worker par le mainteneur (point suivant),
+  puis lire dans le journal CI d'Android 4.1 et 4.4 que les correctifs arrivent. Lot 17
+  (signature, page de téléchargement, clé `ancien` de `latest.json`) : jamais sans
   son accord.
-- **Bloquant pour Android 4.1 à 4.4 :** github.io n'accepte aucun chiffrement de ces
-  versions (journal CI sur 4.4), donc ni correctifs de texte ni mise à jour. Piste :
-  les servir aussi par le Worker Cloudflare des signalements, dont le serveur
-  accepte un chiffrement qu'ils ont (pas essayé depuis un vrai 4.x).
+- **Worker à déployer :** `cloudflare/issue-report-worker`, route `GET /site/...` et
+  codes HTTP corrigés (le serveur en ligne répond 200 même à un refus). Il sert aussi
+  l'appli publiée : ne pas déployer sans accord. `yarn install`, `yarn wrangler login`,
+  `yarn wrangler deploy --keep-vars` (sans `--keep-vars`, une variable réglée dans le
+  tableau de bord serait effacée). Tant que ce n'est pas dans `main`, un déploiement
+  fait depuis `main` retirerait la route.
 - **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
   depuis la 7.1.1. `Net` apporte ces racines. Le navigateur d'un vieux téléphone
   refusera sans doute la page de téléchargement, et l'appli RN sur Android 7.0 ne
@@ -71,10 +78,5 @@ fichier est le témoin qu'on se passe.
   widget, `setBackgroundResource` dans les RemoteViews dès Android 2.2 est une
   supposition (`Widget.build`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
-  de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. » ; le
-  guide du widget du RN montre un Galaxy sous One UI 8, or on ajoute un widget
-  autrement sur Android 1.6 à 6 : quelles images et quels textes malgaches ? ;
-  « Hanome naoty » ouvre la fiche Play de l'appli RN, qu'un vieux téléphone ne
-  peut pas installer : le garder ? ; faut-il un texte de confidentialité propre
-  à la version Ancien (signalement par SMS ou e-mail) ?
+  de l'historique.
 - **Main donnée à :** la prochaine session, après les réponses du mainteneur.
