@@ -323,8 +323,7 @@ public class ReadingReminderActivity extends Activity {
         time.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 String[] hm = draftTime.split(":");
-                // NOTE: the phone's own picker colours; the RN app tints it with the chosen colour (lot 14).
-                new TimePickerDialog(ReadingReminderActivity.this, new TimePickerDialog.OnTimeSetListener() {
+                new TimePickerDialog(pickerTheme(), new TimePickerDialog.OnTimeSetListener() {
                     public void onTimeSet(TimePicker view, int h, int m) {
                         draftTime = (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m;
                         fillEditor();
@@ -358,6 +357,19 @@ public class ReadingReminderActivity extends Activity {
                 save();
             }
         }));
+    }
+
+    /** PickerThemeModule: the phone's time picker in the app's colour, from Android 5. */
+    private android.content.Context pickerTheme() {
+        if (Build.VERSION.SDK_INT < 21) return this;
+        android.view.ContextThemeWrapper c = new android.view.ContextThemeWrapper(this, p.dark
+                ? android.R.style.Theme_Material : android.R.style.Theme_Material_Light);
+        String chosen = getSharedPreferences(Palette.PREFS, MODE_PRIVATE).getString("primary_color", null);
+        String id = Palette.options(this).get(0)[0];
+        for (String[] o : Palette.options(this)) if (o[1].equalsIgnoreCase(chosen)) id = o[0];
+        int style = getResources().getIdentifier("PickerAccent_" + id, "style", getPackageName());
+        if (style != 0) c.getTheme().applyStyle(style, true);
+        return c;
     }
 
     private void save() {

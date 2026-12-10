@@ -40,6 +40,20 @@ final class Net {
         return Build.VERSION.SDK_INT >= 16;
     }
 
+    /** For the log: whether this phone has a cipher github.io accepts (GCM or SHA-256 ones only, December 2026). */
+    static String ciphers() {
+        try {
+            String[] all = ((SSLSocketFactory) SSLSocketFactory.getDefault()).getSupportedCipherSuites();
+            int known = 0;
+            for (String c : all) {
+                if (c.startsWith("TLS_ECDHE_RSA_") && (c.endsWith("_GCM_SHA256") || c.endsWith("_CBC_SHA256"))) known++;
+            }
+            return known + " of " + all.length + " ciphers suit the site";
+        } catch (RuntimeException e) {
+            return "ciphers unknown";
+        }
+    }
+
     static final class Answer {
         final int status;
         final String type, body;

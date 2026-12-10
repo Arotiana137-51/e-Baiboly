@@ -52,7 +52,7 @@ final class Patches {
                     prefs.edit().putString(LAST_CHECK, String.valueOf(System.currentTimeMillis())).commit();
                 } catch (IOException e) {
                     // Later. The log tells a phone offline from one the site refuses (old ciphers).
-                    android.util.Log.w("ancien", "text fixes: " + e);
+                    android.util.Log.w("ancien", "text fixes: " + e + "; " + Net.ciphers());
                 }
             }
         };

@@ -6,6 +6,9 @@
 // - android-legacy/app/src/main/assets/palette.txt: the colour options in
 //   their order ("P id hex name") and in the look picker's hue order
 //   (byHue, "H hex");
+// - android-legacy/app/src/main/res/values-v21/picker_accents.xml: a style per
+//   colour, for the time picker (as scripts/generateAndroidThemeColors.js does
+//   for the RN app: Android themes only take compiled colours);
 // - android-legacy/app/src/test/resources/widget-look-parity.txt: for each
 //   colour and preset look, lookForColor, widgetInk for each ink and
 //   nightLook, which WidgetLookTest checks against the Java port.
@@ -37,6 +40,20 @@ const palette = [
   ...[...options].sort((a, b) => C.byHue(a.hex, b.hex)).map(o => `H ${o.hex}`),
 ];
 writeFileSync(join(root, 'android-legacy/app/src/main/assets/palette.txt'), palette.join('\n') + '\n');
+
+writeFileSync(
+  join(root, 'android-legacy/app/src/main/res/values-v21/picker_accents.xml'),
+  [
+    '<?xml version="1.0" encoding="utf-8"?>',
+    '<!-- Written by scripts/widgetLookFixtures.mjs: do not edit by hand. -->',
+    '<resources>',
+    ...options.map(
+      o => `    <style name="PickerAccent_${o.id}"><item name="android:colorAccent">${o.hex}</item></style>`,
+    ),
+    '</resources>',
+    '',
+  ].join('\n'),
+);
 
 const show = l => `${l.background} ${l.text} ${l.accent}`;
 const lines = [];
