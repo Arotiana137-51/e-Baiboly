@@ -92,6 +92,8 @@ jobs:
           arch: ${{ matrix.api >= 30 && 'x86_64' || 'x86' }}
           target: ${{ matrix.api >= 30 && 'google_apis' || 'default' }}
           disable-animations: true
+          # The emulator's own renderer draws nothing on Android 4.1.
+          emulator-options: -no-window -gpu ${{ matrix.api < 19 && 'off' || 'swiftshader_indirect' }} -no-snapshot -noaudio -no-boot-anim
           # screencap to a file, not exec-out: Android 4.4 and older don't have it. dd: their shell has no cp.
           script: |
             adb install -r app-debug.apk
@@ -112,6 +114,8 @@ jobs:
             adb shell run-as com.ebaiboly.ancien cat shared_prefs/ancien.xml > shots/prefs-api${{ matrix.api }}.xml || true
             adb logcat -d -s AndroidRuntime:E > shots/crash-api${{ matrix.api }}.txt || true
             cat shots/crash-api${{ matrix.api }}.txt
+            adb logcat -d -s ancien:V > shots/log-api${{ matrix.api }}.txt || true
+            cat shots/log-api${{ matrix.api }}.txt
 
       - uses: actions/upload-artifact@v4
         if: always()

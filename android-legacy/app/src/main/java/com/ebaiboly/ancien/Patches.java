@@ -51,7 +51,8 @@ final class Patches {
                     sync(c, "hymns", Db.HYMNS);
                     prefs.edit().putString(LAST_CHECK, String.valueOf(System.currentTimeMillis())).commit();
                 } catch (IOException e) {
-                    // later
+                    // Later. The log tells a phone offline from one the site refuses (old ciphers).
+                    android.util.Log.w("ancien", "text fixes: " + e);
                 }
             }
         };
