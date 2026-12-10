@@ -71,7 +71,8 @@ final class Icons {
         /** 300 ms: the outer bars meet in the middle and turn 45 degrees, the middle one fades. */
         void setOpen(boolean value) {
             opening = value;
-            started = android.os.SystemClock.uptimeMillis();
+            // Already over on a slow phone.
+            started = android.os.SystemClock.uptimeMillis() - (Palette.slowPhone(getContext()) ? 300 : 0);
             invalidate();
         }
 

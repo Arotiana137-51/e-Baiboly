@@ -1338,6 +1338,11 @@ public class MainActivity extends Activity implements Menu.Host {
             highlighter.clear();
             return true;
         }
+        // Back closes the open note, saving it, before it leaves the app.
+        if (keyCode == android.view.KeyEvent.KEYCODE_BACK && bubble != null) {
+            bubbleHost.closeBubble(true);
+            return true;
+        }
         return super.onKeyDown(keyCode, event);
     }
 

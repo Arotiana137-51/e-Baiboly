@@ -149,6 +149,7 @@ final class Menu {
 
     /** 5.1: opacity 0 to 1 in 140 ms, scale 0.96 to 1 with a light spring. */
     private static void appear(View v) {
+        if (Palette.slowPhone(v.getContext())) return;
         android.view.animation.AnimationSet set = new android.view.animation.AnimationSet(false);
         android.view.animation.AlphaAnimation fade = new android.view.animation.AlphaAnimation(0, 1);
         fade.setDuration(140);

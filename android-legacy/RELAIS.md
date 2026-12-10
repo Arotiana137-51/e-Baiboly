@@ -33,7 +33,7 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 10 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 14c » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 14d » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
@@ -41,17 +41,18 @@ fichier est le témoin qu'on se passe.
   Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`) ; 12, le rappel de lecture
   (`Reminders`, `ReadingReminderActivity`) ; 13, le widget (`Widget`,
   `WidgetLook`, son guide) ; 14a, couleurs, À propos, confidentialité ;
-  14b, partage en image ; 14c, signalement. Écrans essayés
+  14b, partage en image ; 14c, signalement ; 14d,
+  tutoriels, aide, première utilisation. Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
-- **En cours :** lot 14. `OnboardingActivity` (première utilisation) est écrit,
-  mais rien ne l'ouvre encore : l'enchaînement confidentialité → couleurs →
-  accueil → lecteur se branche dans `MainActivity.onCreate` avec les tutoriels
-  (`PrivacyPolicyActivity.accepted`, `Tutorials.onboardingDone`).
-- **Prochain pas exact :** 14d, tutoriels (`tutorials/registry.ts`,
-  `TutorialContext.tsx`, `TutorialOverlay.tsx`, `TutorialIcons.tsx`), aide
-  (`HelpScreen.tsx`, « Toro-lalana » du menu, dernier `comingSoon` de `Menu`),
-  `CultIntroScreen.tsx`, puis l'enchaînement de première utilisation.
+- **En cours :** rien. Le lot 14 est fini.
+- **Prochain pas exact :** lot 15 : proposer la mise à jour (`appUpdate.ts`, saveur
+  « direct », `docs/download/latest.json`) et les correctifs de texte
+  (`PatchManager.ts`, `patchSchema.ts`, `docs/patches/`), Android 4.1+ seulement,
+  avec `Net`. Puis 16 (aspect final, captures côte à côte) et 17 (publication,
+  avec l'accord du mainteneur).
+- **Pour essayer sans l'accueil :** mettre dans `shared_prefs/ancien.xml`
+  `privacy_policy_accepted_v1` et `@onboarding_done` à `true` (comme la CI).
 - **Essais d'envoi :** ne jamais envoyer de faux rapport au vrai serveur.
   Changer `Reports.ENDPOINT` le temps d'un essai local (http://10.0.2.2:port).
 - **Pas vérifié :** aucun essai sur un vrai vieux téléphone, ni sous Android 6.

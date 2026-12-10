@@ -223,7 +223,8 @@ sur API 23 et 34) :
 | 13b | « Lokon'ny widget » et « Inona ilay widget? », `WidgetLook` (parité : `WidgetLookTest`), thème sable partagé `Earth`, étape « mettre le widget ». Widget, rappel à l'heure et après redémarrage essayés sur émulateur API 23 | eebb3d3 |
 | 14a | Loko manokana, À propos, confidentialité, écran allumé ; écran de première utilisation `OnboardingActivity` écrit mais pas encore branché | 94bae86 |
 | 14b | Partage en image : `ShareActivity`, `ShareCard`, `SharedPicture`, `ShareCardTest` | e813fee |
-| 14c | Signalement : `ReportActivity`, `Reports`, `Net`, `App` (plantages), `ReportsTest` ; première permission INTERNET | (ce commit) |
+| 14c | Signalement : `ReportActivity`, `Reports`, `Net`, `App` (plantages), `ReportsTest` ; première permission INTERNET | 33ccf4d |
+| 14d | Tutoriels (`Tour`), aide, première utilisation ; corrigés en route : « Tahirizo » ferme la note, « retour » ferme la note avant l'appli, pas de clavier automatique dans le choix du livre | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

@@ -199,6 +199,8 @@ final class Tour {
         private static final int POLL_MS = 150, SETTLE_MS = 600;
         private final List<String> ids = new ArrayList<String>();
         private final List<RectF> holes = new ArrayList<RectF>();
+        /** The bubble the lit control is in, when it floats over this one (the highlight colours). */
+        private RectF bubble;
         private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
         private final String placement, gesture;
         private final boolean peek, still;
@@ -246,7 +248,11 @@ final class Tour {
             card.setClickable(true);
             int pad = Ui.dp(c, compact ? 14 : 18);
             card.setPadding(pad, pad, pad, pad);
-            card.setBackgroundDrawable(Ui.rounded(c, tinted ? Palette.alpha(accent, 0.55f) : p.backgroundSecondary, 14, 0));
+            // Over a light reader the card needs its edge: the RN shadow from Android 5, a line before.
+            boolean shadow = !tinted && android.os.Build.VERSION.SDK_INT >= 21;
+            card.setBackgroundDrawable(Ui.rounded(c, tinted ? Palette.alpha(accent, 0.55f) : p.backgroundSecondary, 14,
+                    tinted || shadow ? 0 : p.divider));
+            if (shadow) card.setElevation(8 * u);
             TextView n = Ui.text(c, index + 1 + " / " + count, 12, tinted ? 0xD9FFFFFF : p.textSecondary, true);
             n.setPadding(0, 0, 0, Ui.dp(c, 6));
             card.addView(n);
@@ -303,10 +309,17 @@ final class Tour {
             int[] me = new int[2], at = new int[2];
             getLocationOnScreen(me);
             float pad = 8 * u;
+            bubble = null;
             for (String id : ids) {
                 WeakReference<View> r = TARGETS.get(id);
                 View v = r == null ? null : r.get();
                 if (v == null || !v.isShown() || v.getWidth() == 0 || v.getHeight() == 0) continue;
+                View window = v.getRootView();
+                if (window != getRootView()) {
+                    window.getLocationOnScreen(at);
+                    bubble = new RectF(at[0] - me[0], at[1] - me[1], at[0] - me[0] + window.getWidth(),
+                            at[1] - me[1] + window.getHeight());
+                }
                 v.getLocationOnScreen(at);
                 float x = at[0] - me[0], y = at[1] - me[1];
                 now.add(new RectF(Math.max(0, x - pad), Math.max(0, y - pad), x + v.getWidth() + pad,
@@ -328,7 +341,7 @@ final class Tour {
             return b;
         }
 
-        /** Under the light when it ends in the top 60 %, else over it; always whole on the screen. */
+        /** Under the light when it ends in the top 60 % or has more room there, else over it; always whole. */
         @Override
         protected void onLayout(boolean changed, int l, int t, int r, int b) {
             int w = card.getMeasuredWidth(), ch = card.getMeasuredHeight(), H = b - t, W = r - l;
@@ -344,10 +357,18 @@ final class Tour {
                 left = W - w - Math.round(16 * u);
             } else if (box == null) {
                 top = H * 0.5f - 90 * u;
-            } else if ("bottom".equals(placement) || !"top".equals(placement) && box.bottom < H * 0.6f) {
-                top = box.bottom + gap;
+            } else if (bubble != null) {
+                // Over it, so the words chosen under it show too; under them when there is no room.
+                top = bubble.top - gap - ch >= gap ? bubble.top - gap - ch : bubble.bottom + 72 * u;
             } else {
-                top = box.top - gap - ch;
+                boolean auto = !"bottom".equals(placement) && !"top".equals(placement);
+                boolean below = auto ? box.bottom < H * 0.6f : "bottom".equals(placement);
+                if (auto && !below && box.top < ch + 2 * gap && box.top < H - box.bottom) {
+                    // No room over it and more under it: there, right against the edges.
+                    below = true;
+                    gap = 4 * u;
+                }
+                top = below ? box.bottom + gap : box.top - gap - ch;
             }
             int y = Math.round(Math.max(gap, Math.min(top, H - ch - gap)));
             card.layout(left, y, left + w, y + ch);

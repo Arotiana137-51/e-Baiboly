@@ -292,17 +292,9 @@ final class NoteBubble {
         paint();
     }
 
-    /** "Tahirizo": save, then show the note; an empty note is deleted. */
+    /** "Tahirizo": saved and closed; an empty note is deleted. */
     private void save() {
-        Notes.Note gone = commit();
-        hideKeyboard();
-        if (gone != null || stored == null) {
-            host.closeBubble(false);
-            if (gone != null) host.deleted(gone);
-            return;
-        }
-        editing = false;
-        paint();
+        host.closeBubble(true);
     }
 
     /**

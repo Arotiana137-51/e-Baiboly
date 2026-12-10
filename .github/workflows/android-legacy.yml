@@ -97,6 +97,14 @@ jobs:
             adb shell am start -W -n com.ebaiboly.ancien/.MainActivity
             sleep 25
             mkdir -p shots
+            adb exec-out screencap -p > shots/first-launch-api${{ matrix.api }}.png
+            echo '<map><string name="privacy_policy_accepted_v1">true</string><string name="@onboarding_done">true</string></map>' > ready.xml
+            adb push ready.xml /data/local/tmp/ready.xml
+            adb shell am force-stop com.ebaiboly.ancien
+            adb shell run-as com.ebaiboly.ancien mkdir -p shared_prefs
+            adb shell run-as com.ebaiboly.ancien cp /data/local/tmp/ready.xml shared_prefs/ancien.xml
+            adb shell am start -W -n com.ebaiboly.ancien/.MainActivity
+            sleep 12
             adb exec-out screencap -p > shots/home-bible-api${{ matrix.api }}.png
             adb logcat -d -s AndroidRuntime:E > shots/crash-api${{ matrix.api }}.txt || true
             cat shots/crash-api${{ matrix.api }}.txt
