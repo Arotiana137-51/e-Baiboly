@@ -62,6 +62,8 @@ fichier est le témoin qu'on se passe.
   `yarn wrangler deploy --keep-vars` (sans `--keep-vars`, une variable réglée dans le
   tableau de bord serait effacée). Tant que ce n'est pas dans `main`, un déploiement
   fait depuis `main` retirerait la route.
+- **Vérifié en CI (48571205252) :** les émulateurs Android 4.1 et 4.4 joignent le Worker en
+  HTTPS. Il répond encore « not_found » : la route n'est pas déployée.
 - **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
   depuis la 7.1.1. `Net` apporte ces racines. Le navigateur d'un vieux téléphone
   refusera sans doute la page de téléchargement, et l'appli RN sur Android 7.0 ne
