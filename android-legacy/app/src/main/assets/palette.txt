@@ -1,0 +1,104 @@
+P defaultTeal #007991 Default
+P liturgicalRed #C8102E Liturgical Red
+P brightRed #BB0A21 Bright Red
+P darkRed #8B0000 Dark Red
+P blood #6F1D1B Blood
+P wine #542344 Wine
+P deepWine #461220 Deep Wine
+P magenta #D90368 Magenta
+P darkPink #C71585 Dark Pink
+P rose #B6244F Rose
+P liturgicalRose #B76D7C Liturgical Rose
+P plum #3A015C Plum
+P liturgicalViolet #4B0082 Liturgical Violet
+P darkPlum #331832 Dark Plum
+P terracotta #BE5A38 Terracotta
+P brown #5B3000 Brown
+P espresso #33261D Espresso
+P liturgicalGold #D4AF37 Liturgical Gold
+P mustard #D5A021 Mustard
+P olive #3E442B Olive
+P liturgicalGreen #006747 Liturgical Green
+P emerald #1E352F Emerald
+P pine #04471C Pine
+P forest #0D2818 Forest
+P deepNavy #04395E Deep Navy
+P deepIndigo #052F5F Deep Indigo
+P midnight #1A1B41 Midnight
+P ebony #545E56 Ebony
+P liturgicalBlack #000000 Liturgical Black
+P sage_green #7A9A82 Vert Sauge
+P mofon_tany #8FBC8F Mofon-tany Maitso
+P tany_mafana #C86432 Tany Mafana
+P fasika #C4A484 Fasika
+P rahona #607D8B Rahona
+P divay #9E2A2B Divay
+P iosBlue #0A84FF iOS Blue
+P royalBlue #2563EB Royal Blue
+P sky #0EA5E9 Sky
+P cyan #06B6D4 Cyan
+P teal #14B8A6 Teal
+P indigo #6366F1 Indigo
+P violet #8B5CF6 Violet
+P purple #A855F7 Purple
+P fuchsia #D946EF Fuchsia
+P pink #EC4899 Pink
+P coral #F43F5E Coral
+P orange #F97316 Orange
+P amber #F59E0B Amber
+P lime #84CC16 Lime
+P green #22C55E Green
+P emeraldBright #10B981 Emerald
+P slate #64748B Slate
+H #F43F5E
+H #B76D7C
+H #C8102E
+H #9E2A2B
+H #BB0A21
+H #8B0000
+H #6F1D1B
+H #C4A484
+H #F97316
+H #F59E0B
+H #C86432
+H #BE5A38
+H #D5A021
+H #5B3000
+H #33261D
+H #D4AF37
+H #3E442B
+H #84CC16
+H #8FBC8F
+H #7A9A82
+H #22C55E
+H #10B981
+H #006747
+H #1E352F
+H #04471C
+H #0D2818
+H #06B6D4
+H #14B8A6
+H #007991
+H #2563EB
+H #0A84FF
+H #0EA5E9
+H #64748B
+H #607D8B
+H #052F5F
+H #04395E
+H #6366F1
+H #1A1B41
+H #8B5CF6
+H #A855F7
+H #4B0082
+H #3A015C
+H #D946EF
+H #331832
+H #EC4899
+H #C71585
+H #D90368
+H #B6244F
+H #542344
+H #461220
+H #545E56
+H #000000

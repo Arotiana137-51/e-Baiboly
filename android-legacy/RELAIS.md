@@ -32,8 +32,9 @@ fichier est le témoin qu'on se passe.
 
 ## État du relais
 
-- **Dernière main :** session locale (VS Code), 9 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 13a » (voir `git log`).
+- **Dernière main :** session locale (VS Code), 10 décembre 2026.
+- **Dernier commit de travail :** le commit « lot 13b, WIP » (voir `git log`).
+  Il compile et les tests passent.
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
@@ -42,13 +43,33 @@ fichier est le témoin qu'on se passe.
   (`Reminders`, `ReadingReminderActivity`) ; 13a, le widget (`Widget`). Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
-- **En cours :** rien.
-- **Prochain pas exact :** lot 13b : « Lokon'ny widget » (`WidgetLookScreen.tsx`,
-  clés `settings.widget.look`, `.followDark`, `.text` de `dailyVerseWidget.ts`),
-  « Inona ilay widget? » (`WidgetGuideScreen.tsx`), le raccourci ⚙ du widget
-  (caché pour l'instant dans `Widget.build`) et l'étape « mettre le widget » de
-  `TenyHoAnaoActivity` (`requestPinAppWidget`, Android 8+). `Widget.look()`
-  ne lit encore que la couleur de l'appli.
+- **En cours :** lot 13b, la base seulement, aucun écran écrit :
+  - `Earth.java` : thème sable, en-tête, `pill`, `footer`, `framed`, recopiés de
+    `TenyHoAnaoActivity`. Personne ne l'utilise encore : `TenyHoAnaoActivity` a
+    toujours ses propres copies, à remplacer par `Earth`.
+  - `scripts/widgetLookFixtures.mjs` (lancé) écrit `assets/palette.txt` (lignes
+    `P id hex nom` dans l'ordre RN, `H hex` par teinte, utile aussi au lot 14) et
+    `app/src/test/resources/widget-look-parity.txt` (`C` = `lookForColor`, `I` =
+    `widgetInk`, `N` = `nightLook`). Le Java et son test restent à écrire.
+- **Prochain pas exact :**
+  1. `WidgetLook.java` : `lookForColor`, `widgetInk`, `nightLook` avec
+     `ColorMath`, les `PRESET_LOOKS`, le stockage `settings.widget.look`,
+     `.followDark`, `.text` ; `WidgetLookTest` contre le fichier ci-dessus
+     (comparer des couleurs, pas du texte : le RN mélange les majuscules).
+  2. `Widget.look()` ne lit que la couleur de l'appli : lui faire lire le look,
+     la police, la taille, l'encre et la photo (`widgetBackground.jpg`, voile).
+  3. Écran « Lokon'ny widget » (`WidgetLookScreen.tsx`, `LookGrid` de
+     `LookPicker.tsx`), puis le raccourci ⚙ du widget, caché dans `Widget.build`.
+  4. « Inona ilay widget? » (`WidgetGuideScreen.tsx`, `widgetGuide.android.ts`),
+     l'étape « mettre le widget » (`requestPinAppWidget`, Android 8+), et les
+     `comingSoon()` de `TenyHoAnaoActivity`.
+- **Pas vérifié :** les lots 11b-2, 12 et 13a n'ont été essayés que sur l'API 34,
+  ni sur l'API 23 ni sur un vrai vieux téléphone. Le rappel a été déclenché à la
+  main (root), pas par l'alarme à son heure, ni après un redémarrage. Pour le
+  widget, `setBackgroundResource` dans les RemoteViews dès Android 2.2 est une
+  supposition (`Widget.build`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
-  de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. ».
-- **Main donnée à :** session locale (en cours).
+  de l'historique ; message « Ho avy tsy ho ela amin'ity version ity. » ; le
+  guide du widget du RN montre un Galaxy sous One UI 8, or on ajoute un widget
+  autrement sur Android 1.6 à 6 : quelles images et quels textes malgaches ?
+- **Main donnée à :** la prochaine session, locale ou cloud.
