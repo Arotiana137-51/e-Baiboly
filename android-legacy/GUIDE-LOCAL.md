@@ -222,7 +222,8 @@ sur API 23 et 34) :
 | 13a | Widget verset du jour (`Widget`, `Widget.Heart`, `Db.ready`) : posé, cœur et appui essayés sur émulateur API 34 | ad2f251 |
 | 13b | « Lokon'ny widget » et « Inona ilay widget? », `WidgetLook` (parité : `WidgetLookTest`), thème sable partagé `Earth`, étape « mettre le widget ». Widget, rappel à l'heure et après redémarrage essayés sur émulateur API 23 | eebb3d3 |
 | 14a | Loko manokana, À propos, confidentialité, écran allumé ; écran de première utilisation `OnboardingActivity` écrit mais pas encore branché | 94bae86 |
-| 14b | Partage en image : `ShareActivity`, `ShareCard`, `SharedPicture`, `ShareCardTest` | (ce commit) |
+| 14b | Partage en image : `ShareActivity`, `ShareCard`, `SharedPicture`, `ShareCardTest` | e813fee |
+| 14c | Signalement : `ReportActivity`, `Reports`, `Net`, `App` (plantages), `ReportsTest` ; première permission INTERNET | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

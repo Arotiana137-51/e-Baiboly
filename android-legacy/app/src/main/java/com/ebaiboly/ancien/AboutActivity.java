@@ -24,8 +24,8 @@ import java.util.Calendar;
  * Store ask for a review by itself: there is no such call outside Play.
  */
 public class AboutActivity extends Activity {
-    private static final String DEVELOPER = "Arotiana Randrianasolo", EMAIL = "arotianarandria@proton.me",
-            PHONE = "+261342569879", PHONE_SHOWN = "+261 34 25 698 79",
+    static final String EMAIL = "arotianarandria@proton.me", PHONE = "+261342569879";
+    private static final String DEVELOPER = "Arotiana Randrianasolo", PHONE_SHOWN = "+261 34 25 698 79",
             LINKEDIN = "https://www.linkedin.com/in/arotiana/", WEBSITE = "https://arotiana137-51.github.io/e-Baiboly/",
             STORE_ID = "com.ebaiboly.app", KEEP_SCREEN_ON = "@keep_screen_on";
     private Palette p;

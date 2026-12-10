@@ -93,6 +93,7 @@ public class MainActivity extends Activity implements Menu.Host {
     @Override
     protected void onResume() {
         super.onResume();
+        Reports.flush(this);
         // useKeepAwake: like a book left open, unless turned off in Mombamomba.
         if (AboutActivity.keepScreenOn(prefs)) {
             getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
@@ -284,12 +285,6 @@ public class MainActivity extends Activity implements Menu.Host {
         dropBubble();
         show();
         startActivityForResult(new Intent(this, CultModeActivity.class), CULT);
-    }
-
-    /** What the Ancien app doesn't have yet (docs/legacy-parity.md). */
-    private void comingSoon() {
-        android.widget.Toast.makeText(this, "Ho avy tsy ho ela amin'ity version ity.",
-                android.widget.Toast.LENGTH_SHORT).show();
     }
 
     /** Two taps on the same verse or stanza within 280 ms. */
@@ -1579,11 +1574,6 @@ public class MainActivity extends Activity implements Menu.Host {
     private void openVerseSheet(final VerseView v) {
         v.select(true);
         List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
-        Runnable soon = new Runnable() {
-            public void run() {
-                comingSoon();
-            }
-        };
         final Notes.Note here = Notes.bible(book, chapter, v.number), existing = Notes.startingAt(notes, here);
         items.add(new ActionSheet.Item(MenuIcons.NOTES, existing != null ? "Jereo ny naoty" : "Hanoratra naoty",
                 new Runnable() {
@@ -1609,7 +1599,11 @@ public class MainActivity extends Activity implements Menu.Host {
                         .putExtra("bookName", bookName).putExtra("chapter", chapter).putExtra("verse", v.number));
             }
         }));
-        ActionSheet.show(this, bookName + " " + chapter + ":" + v.number, items, "Misy diso?", soon, new Runnable() {
+        ActionSheet.show(this, bookName + " " + chapter + ":" + v.number, items, "Misy diso?", new Runnable() {
+            public void run() {
+                report("bible", bookName + " " + chapter + ":" + v.number, v.text);
+            }
+        }, new Runnable() {
             public void run() {
                 v.select(false);
                 sheetClosed();
@@ -1626,10 +1620,10 @@ public class MainActivity extends Activity implements Menu.Host {
     }
 
     /** A stanza card (number) or the chorus card (0): double tap opens the hymn's action sheet. */
-    private void stanzaTaps(final View card, final int stanza, String text) {
+    private void stanzaTaps(final View card, final int stanza, final String text) {
         View.OnClickListener tap = new View.OnClickListener() {
             public void onClick(View v) {
-                if (doubleTap(card)) openHymnSheet(card, stanza);
+                if (doubleTap(card)) openHymnSheet(card, stanza, text);
             }
         };
         card.setOnClickListener(tap);
@@ -1645,18 +1639,19 @@ public class MainActivity extends Activity implements Menu.Host {
         }
     }
 
-    private void openHymnSheet(final View card, final int stanza) {
+    /** "Misy diso?": the report sheet over the reader. */
+    private void report(String type, String reference, String text) {
+        startActivity(new Intent(this, ReportActivity.class).putExtra("type", type).putExtra("reference", reference)
+                .putExtra("text", text));
+    }
+
+    private void openHymnSheet(final View card, final int stanza, final String text) {
         final android.graphics.drawable.Drawable normal = card.getBackground();
         card.setBackgroundDrawable(Ui.rounded(this, SELECTED, 12, 0));
         card.setPadding(Ui.dp(this, 10), Ui.dp(this, 10), Ui.dp(this, 10), Ui.dp(this, 10));
-        String cat = hymnCategory == null || hymnCategory.length() == 0 ? ""
+        final String cat = hymnCategory == null || hymnCategory.length() == 0 ? ""
                 : hymnCategory.toUpperCase(java.util.Locale.ENGLISH) + " ";
         String reference = cat + "Fihirana " + hymnNumber + " \u00B7 " + (stanza == 0 ? Hymnals.CHORUS : String.valueOf(stanza));
-        Runnable soon = new Runnable() {
-            public void run() {
-                comingSoon();
-            }
-        };
         List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
         final Notes.Note part = Notes.hymn(hymnId, Integer.valueOf(stanza)), whole = Notes.hymn(hymnId, null);
         final Notes.Note partNote = Notes.startingAt(notes, part), wholeNote = Notes.startingAt(notes, whole);
@@ -1683,7 +1678,13 @@ public class MainActivity extends Activity implements Menu.Host {
                         .putExtra("stanza", stanza));
             }
         }));
-        ActionSheet.show(this, reference, items, "Misy diso?", soon, new Runnable() {
+        ActionSheet.show(this, reference, items, "Misy diso?", new Runnable() {
+            public void run() {
+                // openHymnReportModal's reference.
+                report("hymn", "Fihirana " + hymnNumber + (cat.length() == 0 ? "" : " (" + cat.trim() + ")") + " - "
+                        + (stanza == 0 ? Hymnals.CHORUS : "Couplet " + stanza), text);
+            }
+        }, new Runnable() {
             public void run() {
                 card.setBackgroundDrawable(normal);
                 card.setPadding(Ui.dp(MainActivity.this, 10), Ui.dp(MainActivity.this, 10),
