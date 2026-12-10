@@ -32,7 +32,8 @@ const withCors = (res: Response) => {
   headers.set('access-control-allow-origin', '*');
   headers.set('access-control-allow-methods', 'POST, OPTIONS');
   headers.set('access-control-allow-headers', 'content-type');
-  return new Response(res.body, { ...res, headers });
+  // The status by name: spreading a Response copies nothing, and every refusal went out as 200.
+  return new Response(res.body, { status: res.status, headers });
 };
 
 const badRequest = (message: string) => withCors(json({ ok: false, error: message }, { status: 400 }));
