@@ -1603,7 +1603,12 @@ public class MainActivity extends Activity implements Menu.Host {
                 v.invalidate();
             }
         }));
-        items.add(new ActionSheet.Item(MenuIcons.SHARE, "Zarao", soon));
+        items.add(new ActionSheet.Item(MenuIcons.SHARE, "Zarao", new Runnable() {
+            public void run() {
+                startActivity(new Intent(MainActivity.this, ShareActivity.class).putExtra("book", book)
+                        .putExtra("bookName", bookName).putExtra("chapter", chapter).putExtra("verse", v.number));
+            }
+        }));
         ActionSheet.show(this, bookName + " " + chapter + ":" + v.number, items, "Misy diso?", soon, new Runnable() {
             public void run() {
                 v.select(false);
@@ -1672,7 +1677,12 @@ public class MainActivity extends Activity implements Menu.Host {
                 Store.addHymnFavorite(MainActivity.this, hymnId, hymnNumber, hymnCategory, hymnTitle, hymnNote);
             }
         }));
-        items.add(new ActionSheet.Item(MenuIcons.SHARE, "Zarao", soon));
+        items.add(new ActionSheet.Item(MenuIcons.SHARE, "Zarao", new Runnable() {
+            public void run() {
+                startActivity(new Intent(MainActivity.this, ShareActivity.class).putExtra("hymn", hymnId)
+                        .putExtra("stanza", stanza));
+            }
+        }));
         ActionSheet.show(this, reference, items, "Misy diso?", soon, new Runnable() {
             public void run() {
                 card.setBackgroundDrawable(normal);

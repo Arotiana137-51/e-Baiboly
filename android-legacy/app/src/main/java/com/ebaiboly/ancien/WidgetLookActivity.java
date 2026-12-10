@@ -471,7 +471,8 @@ public class WidgetLookActivity extends Activity {
             }
 
             public Object work() {
-                return WidgetLook.importPhoto(WidgetLookActivity.this, uri) ? readPhoto() : null;
+                return WidgetLook.importPhoto(WidgetLookActivity.this, uri,
+                        WidgetLook.photoFile(WidgetLookActivity.this)) ? readPhoto() : null;
             }
 
             public void show(Object picked) {

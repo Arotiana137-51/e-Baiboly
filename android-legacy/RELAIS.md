@@ -33,24 +33,25 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 10 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 14a » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 14b » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
   de Teny ho anao (`LifeSituations.java`, `LifeSituationsTest`) ; 11b-2, l'écran
   Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`) ; 12, le rappel de lecture
   (`Reminders`, `ReadingReminderActivity`) ; 13, le widget (`Widget`,
-  `WidgetLook`, son guide) ; 14a, couleurs, À propos, confidentialité. Écrans essayés
+  `WidgetLook`, son guide) ; 14a, couleurs, À propos, confidentialité ;
+  14b, partage en image. Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
 - **En cours :** lot 14. `OnboardingActivity` (première utilisation) est écrit,
   mais rien ne l'ouvre encore : l'enchaînement confidentialité → couleurs →
   accueil → lecteur se branche dans `MainActivity.onCreate` avec les tutoriels
   (`PrivacyPolicyActivity.accepted`, `Tutorials.onboardingDone`).
-- **Prochain pas exact :** 14b, partage en image (« Zarao » des feuilles
-  d'actions) : `ShareCard.tsx`, `ShareCardModal.tsx`, `LookStrip` et `LookPager`
-  de `LookPicker.tsx`, `buildBibleShareItems` / `buildHymnShareItems`. Puis 14c
-  signalement (« Misy diso? »), 14d tutoriels, aide et première utilisation.
+- **Prochain pas exact :** 14c, signalement (« Misy diso? » des deux feuilles
+  d'actions, `comingSoon` dans `MainActivity`) : `ReportIssueModal.tsx`,
+  `issueReportQueue.ts`, SMS ou e-mail sous Android 4.1. Puis 14d, tutoriels, aide
+  (« Toro-lalana » du menu) et première utilisation.
 - **Pas vérifié :** aucun essai sur un vrai vieux téléphone, ni sous Android 6.
   L'étape « mettre le widget » (Android 8+) n'a pas été vue à l'écran. Pour le
   widget, `setBackgroundResource` dans les RemoteViews dès Android 2.2 est une

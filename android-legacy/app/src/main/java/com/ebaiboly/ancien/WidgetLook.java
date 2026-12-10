@@ -29,9 +29,10 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * The widget's look: a flat colour with matching ink, or a photo under a veil
- * (the colour part of shareCard.ts, the settings of dailyVerseWidget.ts, under
- * the RN keys and JSON). WidgetLookTest checks the colours against the RN code.
+ * A look: a flat colour with matching ink, or a photo under a veil (the colour
+ * part of shareCard.ts), for the widget and the share card; and the widget's
+ * saved settings (dailyVerseWidget.ts, under the RN keys and JSON).
+ * WidgetLookTest and ShareCardTest check the colours against the RN code.
  */
 final class WidgetLook {
     private static final String LOOK = "settings.widget.look", FOLLOW_DARK = "settings.widget.followDark",
@@ -46,6 +47,8 @@ final class WidgetLook {
     final boolean photo;
     /** The colour laid over a photo, alpha included; 0 for none. */
     final int veil;
+    /** On the share card: white on a mid-tone colour, which a soft shadow helps to read. */
+    boolean softShadow;
 
     private WidgetLook(int background, int text, int accent, boolean photo, int veil) {
         this.background = background;
@@ -72,6 +75,15 @@ final class WidgetLook {
     static WidgetLook forColor(int color) {
         int ink = ColorMath.contrast(color, WHITE) >= ColorMath.contrast(color, DARK_TEXT) ? WHITE : DARK_TEXT;
         return new WidgetLook(color, ink, ink);
+    }
+
+    /** lookForColor, 'large': the share card's verse is big, so white wins down to 2.5:1. */
+    static WidgetLook forCard(int color) {
+        double white = ColorMath.contrast(color, WHITE);
+        int ink = white >= 2.5 ? WHITE : DARK_TEXT;
+        WidgetLook look = new WidgetLook(color, ink, ink);
+        look.softShadow = ink == WHITE && white < 4.5;
+        return look;
     }
 
     /** lookForImage. */
@@ -247,8 +259,8 @@ final class WidgetLook {
     }
 
     /** Copies a picked photo, upright and downscaled (pickBackgroundImage), over the previous one. Off the main thread. */
-    static boolean importPhoto(Context c, Uri uri) {
-        File raw = new File(c.getCacheDir(), "widget-photo.tmp"), done = new File(c.getFilesDir(), PHOTO + ".tmp");
+    static boolean importPhoto(Context c, Uri uri, File to) {
+        File raw = new File(c.getCacheDir(), "picked-photo.tmp"), done = new File(to.getPath() + ".tmp");
         try {
             InputStream in = c.getContentResolver().openInputStream(uri);
             if (in == null) return false;
@@ -272,7 +284,7 @@ final class WidgetLook {
                 out.close();
             }
             // The old photo goes only once the new one is whole.
-            return done.renameTo(photoFile(c));
+            return done.renameTo(to);
         } catch (IOException e) {
             return false;
         } catch (SecurityException e) {

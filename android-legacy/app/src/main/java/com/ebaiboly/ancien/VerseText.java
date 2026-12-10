@@ -21,7 +21,7 @@ final class VerseText {
     static final int PSALMS = 19, PROVERBS = 20;
 
     /** JavaScript's \s. */
-    private static final String WS = "[\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]";
+    static final String WS = "[\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]";
     private static final String L = "[A-Za-z\\u00C0-\\u00FF]";
 
     private static Pattern p(String regex) {

@@ -18,7 +18,7 @@ final class MenuIcons {
     static final String HEART = "heart", HISTORY = "history", NOTES = "notes", PALETTE = "palette",
             HANDS = "hands", BOOK = "book", DICTIONARY = "dictionary", BUBBLE = "bubble", BELL = "bell",
             SIGNPOST = "signpost", ARROWS = "arrows", NOTE = "note", SHARE = "share", TRASH = "trash",
-            BIBLE = "bible";
+            BIBLE = "bible", PHOTO = "photo";
 
     /** An icon centered in a square touch box (boxDp), dimmed while pressed. */
     static View button(Context c, String kind, int color, int boxDp) {
@@ -150,6 +150,20 @@ final class MenuIcons {
                 c.restore();
                 rect(c, 12, 3, 2, 16, 0, false);
                 turned(c, 12, 5, 8, 3, 35, 1);
+            } else if (PHOTO.equals(kind)) {
+                // A frame with the sun over two hills.
+                rect(c, 1, 3, 22, 18, 3, true);
+                c.drawCircle(17 * u, 9 * u, 2 * u, fill);
+                Path hills = new Path();
+                hills.moveTo(4 * u, 19 * u);
+                hills.lineTo(10 * u, 11 * u);
+                hills.lineTo(16 * u, 19 * u);
+                hills.close();
+                hills.moveTo(11 * u, 19 * u);
+                hills.lineTo(15 * u, 14 * u);
+                hills.lineTo(19 * u, 19 * u);
+                hills.close();
+                c.drawPath(hills, fill);
             } else if (TRASH.equals(kind)) {
                 // TrashIcon.tsx: handle and body are open boxes (stroke 2), lid and ribs are filled.
                 Path h = new Path();

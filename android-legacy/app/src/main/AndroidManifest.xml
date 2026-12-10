@@ -57,6 +57,11 @@
         <activity android:name=".AboutActivity" android:exported="false" />
         <activity android:name=".PrivacyPolicyActivity" android:exported="false" />
         <activity android:name=".OnboardingActivity" android:exported="false" />
+        <activity android:name=".ShareActivity" android:exported="false"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <!-- The last shared picture, for the app it is sent to (see the class). -->
+        <provider android:name=".SharedPicture" android:exported="true"
+            android:authorities="com.ebaiboly.ancien.share" />
         <!-- The daily verse widget; its heart apart and not exported, so no
              other app can change the favorites. -->
         <receiver android:name=".Widget" android:exported="true">
