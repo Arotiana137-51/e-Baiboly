@@ -364,6 +364,7 @@ final class Highlighter {
         });
         popup.showAtLocation(rootView, Gravity.NO_GRAVITY, left - root[0],
                 (below ? y - Math.round(TIP * u) : y) - root[1]);
+        Tour.notify(a, "highlightMenuOpened");
     }
 
     private static void collect(ViewGroup g, List<ReaderText> out) {
@@ -415,6 +416,7 @@ final class Highlighter {
 
         // The colours.
         LinearLayout colors = new LinearLayout(c);
+        Tour.target("hlColorPicker", colors);
         for (int i = 0; i < Marks.COLORS.length; i++) {
             final String color = Marks.COLORS[i];
             View swatch = new View(c);
@@ -468,6 +470,7 @@ final class Highlighter {
         erase.setBackgroundDrawable(Ui.rounded(c, p.tertiary(), BUTTON / 2f, 0));
         erase.setPadding(Ui.dp(c, 14), 0, Ui.dp(c, 14), 0);
         Ui.dimWhenPressed(erase);
+        Tour.target("hlEraseBtn", erase);
         erase.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 land(Marks.erase(host.marks(), from, to));
@@ -487,6 +490,7 @@ final class Highlighter {
     private void land(List<Marks.Mark> next) {
         clear();
         host.marksChanged(next);
+        Tour.notify(a, "editorSaved");
     }
 
     /** The point aimed at the words: a 12 dp square turned 45°, over the bubble's border. */

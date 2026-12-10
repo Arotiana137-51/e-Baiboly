@@ -35,7 +35,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".BibleSelectActivity" android:exported="false" />
+        <activity android:name=".BibleSelectActivity" android:exported="false"
+            android:windowSoftInputMode="stateHidden" />
         <activity android:name=".GlobalSearchActivity" android:exported="false"
             android:windowSoftInputMode="stateVisible|adjustResize" />
         <activity android:name=".VerseListActivity" android:exported="false" />
@@ -60,6 +61,7 @@
         <activity android:name=".AboutActivity" android:exported="false" />
         <activity android:name=".PrivacyPolicyActivity" android:exported="false" />
         <activity android:name=".OnboardingActivity" android:exported="false" />
+        <activity android:name=".HelpActivity" android:exported="false" />
         <activity android:name=".ShareActivity" android:exported="false"
             android:configChanges="orientation|keyboardHidden|screenSize" />
         <activity android:name=".ReportActivity" android:exported="false"

@@ -16,7 +16,6 @@ import android.widget.LinearLayout;
 import android.widget.PopupWindow;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 /**
  * HamburgerMenuPopover.tsx (docs/legacy-ui-spec.md section 5): over a light
@@ -56,6 +55,8 @@ final class Menu {
         void openPersonalization();
 
         void openAbout();
+
+        void openHelp();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -130,18 +131,20 @@ final class Menu {
         popup.setHeight(ViewGroup.LayoutParams.FILL_PARENT);
         popup.setFocusable(true);
         popup.setBackgroundDrawable(new ColorDrawable(0));
-        if (anchor instanceof Icons.Hamburger) {
-            final Icons.Hamburger burger = (Icons.Hamburger) anchor;
-            burger.setOpen(true);
-            popup.setOnDismissListener(new PopupWindow.OnDismissListener() {
-                public void onDismiss() {
-                    burger.setOpen(false);
-                }
-            });
-        }
+        final Icons.Hamburger burger = anchor instanceof Icons.Hamburger ? (Icons.Hamburger) anchor : null;
+        if (burger != null) burger.setOpen(true);
+        final FrameLayout root = veil;
+        popup.setOnDismissListener(new PopupWindow.OnDismissListener() {
+            public void onDismiss() {
+                if (burger != null) burger.setOpen(false);
+                Tour.leave(root);
+            }
+        });
         appear(block);
         appear(veil.getChildAt(0));
         popup.showAtLocation(anchor, Gravity.TOP | Gravity.LEFT, 0, 0);
+        Tour.enter(root, "modal");
+        Tour.notify(a, "menuOpened");
     }
 
     /** 5.1: opacity 0 to 1 in 140 ms, scale 0.96 to 1 with a light spring. */
@@ -247,6 +250,7 @@ final class Menu {
                             host.openCultMode();
                         }
                     });
+                    Tour.target("cultMenuItem", row);
                 } else if (MenuIcons.BOOK.equals(groups[g][i][0])) {
                     // 'misc': Fanekem-pinoana, the creeds.
                     row.setOnClickListener(new View.OnClickListener() {
@@ -280,7 +284,13 @@ final class Menu {
                         }
                     });
                 } else {
-                    comingSoon(a, popup, row);
+                    // 'help': Toro-lalana.
+                    row.setOnClickListener(new View.OnClickListener() {
+                        public void onClick(View view) {
+                            popup.dismiss();
+                            host.openHelp();
+                        }
+                    });
                 }
                 card.addView(row);
             }
@@ -418,15 +428,6 @@ final class Menu {
             t.close();
             c.drawPath(t, paint);
         }
-    }
-
-    private static void comingSoon(final Activity a, final PopupWindow popup, View v) {
-        v.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View view) {
-                popup.dismiss();
-                Toast.makeText(a, "Ho avy tsy ho ela amin'ity version ity.", Toast.LENGTH_SHORT).show();
-            }
-        });
     }
 
     private Menu() {}

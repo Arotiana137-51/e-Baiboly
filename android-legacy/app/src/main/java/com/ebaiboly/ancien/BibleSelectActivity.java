@@ -99,6 +99,18 @@ public class BibleSelectActivity extends Activity {
         go(BOOK);
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        Tour.enter(this, "modal");
+    }
+
+    @Override
+    protected void onPause() {
+        Tour.leave(this);
+        super.onPause();
+    }
+
     /** 6.1: three equal tabs on navBackground, the active one lightenColor(accent, 25). */
     private View buildTabs() {
         LinearLayout bar = new LinearLayout(this);
@@ -190,6 +202,7 @@ public class BibleSelectActivity extends Activity {
         else if (step == CHAPTER) showChapters();
         else showVerses();
         setTitles();
+        if (step != BOOK) Tour.notify(this, step == CHAPTER ? "chapter" : "verse");
     }
 
     private void setTitles() {

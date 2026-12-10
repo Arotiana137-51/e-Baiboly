@@ -105,6 +105,7 @@ final class ActionSheet {
             LinearLayout.LayoutParams ll = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
             ll.leftMargin = Ui.dp(a, 16);
             row.addView(label, ll);
+            if (MenuIcons.NOTES.equals(it.icon)) Tour.target("noteActionItem", row);
             Ui.dimWhenPressed(row);
             row.setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
@@ -166,10 +167,12 @@ final class ActionSheet {
         popup.setFocusable(true); // the back key closes it
         popup.setOnDismissListener(new PopupWindow.OnDismissListener() {
             public void onDismiss() {
+                Tour.leave(veil);
                 if (onClose != null) onClose.run();
             }
         });
         popup.showAtLocation(a.getWindow().getDecorView(), Gravity.NO_GRAVITY, 0, 0);
+        Tour.enter(veil, "modal");
         AlphaAnimation fade = new AlphaAnimation(0f, 1f);
         fade.setDuration(FADE_MS);
         veil.startAnimation(fade);

@@ -82,6 +82,9 @@ final class CultPlayer {
                     l.prev();
                 }
             });
+            Tour.target("cultReaderNav", prev);
+            Tour.target("cultReaderNavNext", next);
+            Tour.target("cultStopButton", stop);
             stop.setContentDescription("Ajanony");
             stop.setOnClickListener(new OnClickListener() {
                 public void onClick(View v) {

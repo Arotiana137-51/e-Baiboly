@@ -218,6 +218,37 @@ final class CultMode {
 
     // ---- Storage (SharedPreferences "ancien", the RN app's AsyncStorage keys) ----
 
+    private static final String ASIDE = "cult_before_tutorial";
+
+    /** beginTutorial: the walkthrough plays on an empty list, the real one waits aside. */
+    static void beginTutorial(Context c) {
+        SharedPreferences prefs = c.getSharedPreferences(Palette.PREFS, Context.MODE_PRIVATE);
+        if (prefs.contains(ASIDE)) return;
+        try {
+            prefs.edit().putString(ASIDE, new JSONObject().put("list", prefs.getString(PLAYLIST_KEY, ""))
+                    .put("active", prefs.getString(ACTIVE_KEY, "")).toString()).remove(PLAYLIST_KEY).remove(ACTIVE_KEY)
+                    .commit();
+        } catch (JSONException e) {
+            // strings only: can't happen
+        }
+    }
+
+    /** endTutorial: the real list back; also at the next launch if the app was closed midway. */
+    static void endTutorial(Context c) {
+        SharedPreferences prefs = c.getSharedPreferences(Palette.PREFS, Context.MODE_PRIVATE);
+        String raw = prefs.getString(ASIDE, null);
+        if (raw == null) return;
+        SharedPreferences.Editor e = prefs.edit().remove(ASIDE).remove(PLAYLIST_KEY).remove(ACTIVE_KEY);
+        try {
+            JSONObject o = new JSONObject(raw);
+            if (o.optString("list").length() > 0) e.putString(PLAYLIST_KEY, o.optString("list"));
+            if (o.optString("active").length() > 0) e.putString(ACTIVE_KEY, o.optString("active"));
+        } catch (JSONException ex) {
+            // what was put aside above: always readable
+        }
+        e.commit();
+    }
+
     static CultMode load(Context c) {
         final SharedPreferences prefs = c.getSharedPreferences(Palette.PREFS, Context.MODE_PRIVATE);
         CultMode m = new CultMode(new Saver() {

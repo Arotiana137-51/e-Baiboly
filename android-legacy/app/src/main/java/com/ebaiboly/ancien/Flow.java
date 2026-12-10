@@ -12,6 +12,8 @@ final class Flow extends ViewGroup {
     private final int gap;
     /** justifyContent center: each line in the middle. */
     boolean centered;
+    /** marginLeft auto on the last child: at the right end of its line. */
+    boolean spread;
 
     Flow(Context c, int gapDp) {
         super(c);
@@ -55,6 +57,7 @@ final class Flow extends ViewGroup {
                 line = 0;
             }
             if (x == 0) indent = centered ? Math.max(0, (width - lineWidth(i, width)) / 2) : 0;
+            if (spread && i == getChildCount() - 1) x = Math.max(x, width - c.getMeasuredWidth());
             int left = getPaddingLeft() + indent + x, top = getPaddingTop() + y;
             c.layout(left, top, left + c.getMeasuredWidth(), top + c.getMeasuredHeight());
             x += c.getMeasuredWidth() + gap;

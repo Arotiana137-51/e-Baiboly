@@ -223,9 +223,12 @@ final class NoteBubble {
             }
             lp.topMargin = Ui.dp(a, 10);
             body.addView(input, lp);
-            input.requestFocus();
-            InputMethodManager im = (InputMethodManager) a.getSystemService(Context.INPUT_METHOD_SERVICE);
-            im.showSoftInput(input, InputMethodManager.SHOW_IMPLICIT);
+            // In its tutorial the card is read first; a tap on the field then brings the keyboard.
+            if (Tour.active() == null) {
+                input.requestFocus();
+                InputMethodManager im = (InputMethodManager) a.getSystemService(Context.INPUT_METHOD_SERVICE);
+                im.showSoftInput(input, InputMethodManager.SHOW_IMPLICIT);
+            }
             button.setText("Tahirizo");
             button.setTextColor(0xFFFFFFFF);
             button.setBackgroundDrawable(Ui.rounded(a, p.navBackground, 22, 0));

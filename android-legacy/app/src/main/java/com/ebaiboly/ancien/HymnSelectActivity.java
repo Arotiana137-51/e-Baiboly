@@ -72,6 +72,18 @@ public class HymnSelectActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 5) overridePendingTransition(0, android.R.anim.fade_out);
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        Tour.enter(this, "modal");
+    }
+
+    @Override
+    protected void onPause() {
+        Tour.leave(this);
+        super.onPause();
+    }
+
     /** 7.2: chips two by two (one row from 600 dp), then the range line. */
     private View buildCategories() {
         LinearLayout bar = new LinearLayout(this);
@@ -80,6 +92,7 @@ public class HymnSelectActivity extends Activity {
         bar.setClickable(true); // taps on the bar don't close
         int pad = Ui.dp(this, 12), gap = Ui.dp(this, 8);
         bar.setPadding(pad, Ui.dp(this, 20), pad, Ui.dp(this, 6));
+        Tour.target("hymnCategoryTabs", bar);
         boolean wide = Ui.screenDp(this, true) >= 600;
         int perRow = wide ? 4 : 2;
         LinearLayout row = null;
@@ -98,6 +111,7 @@ public class HymnSelectActivity extends Activity {
             chips[i].setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
                     select(k);
+                    Tour.notify(HymnSelectActivity.this, "category");
                 }
             });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, Ui.dp(this, 44), 1);
@@ -130,6 +144,7 @@ public class HymnSelectActivity extends Activity {
         LinearLayout pad = new LinearLayout(this);
         pad.setOrientation(LinearLayout.VERTICAL);
         pad.setClickable(true); // taps on the keypad don't close
+        Tour.target("hymnKeypad", pad);
 
         LinearLayout fieldRow = new LinearLayout(this);
         fieldRow.setGravity(Gravity.CENTER_VERTICAL);

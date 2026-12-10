@@ -22,7 +22,7 @@ final class BottomNav {
     private final Palette p;
     private final TextView bible, hymns;
     private final Activity a;
-    private final View pill;
+    private final View pill, frame;
     private final int trackWidth;
     private int shown = -1;
 
@@ -60,6 +60,7 @@ final class BottomNav {
                 listener.onMode(true);
             }
         });
+        this.frame = frame;
         track.addView(bible, new LinearLayout.LayoutParams(0, h, 1));
         track.addView(hymns, new LinearLayout.LayoutParams(0, h, 1));
 
@@ -69,6 +70,13 @@ final class BottomNav {
                 ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL);
         wrap.addView(frame, lp);
         view = wrap;
+    }
+
+    /** The reader's own switch is the one the tutorials light (the Bible selector has one too). */
+    void lightForTour() {
+        Tour.target("bottomNav", frame);
+        Tour.target("bottomNavBibleTab", bible);
+        Tour.target("bottomNavHymnTab", hymns);
     }
 
     /** Slides the pill under the active label: 220 ms, ease out; no slide the first time. */

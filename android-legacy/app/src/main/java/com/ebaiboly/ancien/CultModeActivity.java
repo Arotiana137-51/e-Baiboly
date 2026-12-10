@@ -44,6 +44,8 @@ public class CultModeActivity extends Activity {
 
     private Palette p;
     private CultMode mode;
+    /** The entry added last: the tutorial lights its row. */
+    private String added;
     private TextView sessionLabel, sessionMeta;
     private FrameLayout play;
     private PlayIcon playIcon;
@@ -83,6 +85,7 @@ public class CultModeActivity extends Activity {
         list.setClipToPadding(false);
         list.setItemsCanFocus(true);
         body.addView(list);
+        Tour.target("cultList", list);
         empty = emptyState();
         body.addView(empty, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP));
@@ -159,6 +162,8 @@ public class CultModeActivity extends Activity {
         box.addView(session);
 
         LinearLayout adds = new LinearLayout(this);
+        Tour.target("cultAddButtons", adds);
+        Tour.target("cultActivateToggle", play);
         String[] labels = {"Ampio Baiboly", "Ampio Fihirana"};
         for (int i = 0; i < 2; i++) {
             final boolean bible = i == 0;
@@ -233,6 +238,29 @@ public class CultModeActivity extends Activity {
     }
 
     /** Redraws the session row and the list from the playlist (or the order being dragged). */
+    private static CultModeActivity front;
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        front = this;
+        Tour.enter(this, "cult");
+    }
+
+    @Override
+    protected void onPause() {
+        front = null;
+        Tour.leave(this);
+        super.onPause();
+    }
+
+    /** Its tutorial started or ended with this list on screen: the other list now. */
+    static void reload() {
+        if (front == null) return;
+        front.mode = CultMode.load(front);
+        front.refresh();
+    }
+
     private void refresh() {
         boolean active = mode.active();
         sessionLabel.setText(active ? "Ajanony" : "Velomy ny fotoana");
@@ -292,6 +320,7 @@ public class CultModeActivity extends Activity {
         TextView grip = Ui.text(this, "☰", 18, Palette.alpha(p.textSecondary, 0.6f), false);
         grip.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 10), 0);
         r.addView(grip);
+        if (e.id.equals(added)) Tour.target("cultFlashRow", r);
 
         // The current entry gets a solid tile, the rest a light tint; its place in the order off the corner.
         FrameLayout tile = new FrameLayout(this);
@@ -386,7 +415,10 @@ public class CultModeActivity extends Activity {
             return;
         }
         mode.toggle(Boolean.TRUE);
-        if (mode.active()) toReader();
+        if (mode.active()) {
+            Tour.notify(this, "cultActivated");
+            toReader();
+        }
     }
 
     private void toReader() {
@@ -404,6 +436,8 @@ public class CultModeActivity extends Activity {
             if (request == PICK_BIBLE && data.hasExtra("book")) id = addBible(data);
             else if (request == PICK_HYMN && data.hasExtra("hymn")) id = addHymn(data.getStringExtra("hymn"));
             if (id != null) flash(id);
+            added = id;
+            if (id != null) Tour.notify(this, request == PICK_BIBLE ? "cultBibleAdded" : "cultHymnAdded");
         } catch (IOException e) {
             // the database couldn't be opened: nothing added
         }

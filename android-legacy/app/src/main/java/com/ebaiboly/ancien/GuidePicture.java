@@ -109,7 +109,7 @@ final class GuidePicture extends View {
         c.drawCircle(x, y, r - 1.5f * u, paint);
         paint.setStyle(Paint.Style.FILL);
 
-        finger(c, x, y + (above ? -2 * u + 6 * u * pulse : 2 * u - 6 * u * pulse), above);
+        finger(c, paint, u, x, y + (above ? -2 * u + 6 * u * pulse : 2 * u - 6 * u * pulse), 38, above);
 
         if (hold) {
             float chip = y + (above ? -78 : 52) * u;
@@ -132,20 +132,25 @@ final class GuidePicture extends View {
     }
 
     /** The fingertip at (x, tip): the emoji, or a drawn hand on phones that have none (before Android 4.4). */
-    private void finger(Canvas c, float x, float tip, boolean above) {
+    static void finger(Canvas c, Paint paint, float u, float x, float tip, float size, boolean above) {
         if (Build.VERSION.SDK_INT >= 19) {
-            text(c, above ? "\uD83D\uDC47" : "\uD83D\uDC46", 38, 0xFF000000, x, tip + (above ? -23 : 23) * u);
+            paint.setColor(0xFF000000);
+            paint.setTextAlign(Paint.Align.CENTER);
+            paint.setTextSize(size * u);
+            c.drawText(above ? "\uD83D\uDC47" : "\uD83D\uDC46", x, tip + (above ? -0.6f : 0.6f) * size * u
+                    - (paint.ascent() + paint.descent()) / 2, paint);
             return;
         }
         c.save();
         c.translate(x, tip);
-        if (above) c.scale(1, -1);
+        float k = u * size / 38;
+        c.scale(k, above ? -k : k);
         // Outline first, then the same shapes a little smaller in yellow.
         for (int pass = 0; pass < 2; pass++) {
-            float in = pass * 1.5f * u;
+            float in = pass * 1.5f;
             paint.setColor(pass == 0 ? 0xFF8A5A00 : 0xFFFFCC4D);
-            c.drawRoundRect(new RectF(-5 * u + in, in, 5 * u - in, 30 * u), 5 * u, 5 * u, paint);
-            c.drawRoundRect(new RectF(-9 * u + in, 19 * u + in, 18 * u - in, 42 * u - in), 7 * u, 7 * u, paint);
+            c.drawRoundRect(new RectF(-5 + in, in, 5 - in, 30), 5, 5, paint);
+            c.drawRoundRect(new RectF(-9 + in, 19 + in, 18 - in, 42 - in), 7, 7, paint);
         }
         c.restore();
     }

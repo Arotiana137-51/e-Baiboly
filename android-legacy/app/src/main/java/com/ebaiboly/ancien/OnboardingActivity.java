@@ -1,6 +1,7 @@
 package com.ebaiboly.ancien;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.Typeface;
 import android.os.Build;
@@ -18,28 +19,47 @@ import android.widget.TextView;
  * First launch, between the colours and the reader (OnboardingGateScreen.tsx):
  * a verse every morning at 7? (asked once, with the phone's permission from
  * Android 13), then whether the person already knows the app, or wants to be
- * shown around.
+ * shown around. Also the invitation to the worship tutorial, after the first
+ * one (CultIntroScreen.tsx, "cult").
  */
 public class OnboardingActivity extends Activity {
     private static final String PROMPTED = "settings.dailyVerse.prompted";
     private static final int ASK = 1;
     private Palette p;
     private SharedPreferences prefs;
+    /** After the first tutorial: the invitation to the worship one. */
+    private boolean cult;
 
     @Override
     protected void onCreate(Bundle s) {
         super.onCreate(s);
         p = Palette.of(this);
         prefs = getSharedPreferences(Palette.PREFS, MODE_PRIVATE);
+        cult = getIntent().getBooleanExtra("cult", false);
         render();
     }
 
     @Override
     public boolean onKeyDown(int code, KeyEvent e) {
-        return code == KeyEvent.KEYCODE_BACK || super.onKeyDown(code, e);
+        return !cult && code == KeyEvent.KEYCODE_BACK || super.onKeyDown(code, e);
     }
 
     private void render() {
+        if (cult) {
+            page("Fotoam-pivavahana", "Azonao omanina mialoha ny lisitry ny hira sy ny andinin-tsoratra masina harahina"
+                            + " mandritra ny fotoam-pivavahana, ka tsy mila mitady intsony rehefa mivavaka ianareo.\n\nTe hianatra"
+                            + " ny fomba fampiasa azy ve ianao izao?", "Eny, ampianaro ahy", new Runnable() {
+                        public void run() {
+                            setResult(RESULT_OK, new Intent().putExtra("tour", Tutorials.CULT));
+                            finish();
+                        }
+                    }, "Aleo amin'ny manaraka", new Runnable() {
+                        public void run() {
+                            finish();
+                        }
+                    });
+            return;
+        }
         if (prefs.getString(PROMPTED, null) == null) {
             page("Sakafom-panahy isan'andro",
                     "« Tsy mofo ihany no hiveloman'ny olona, fa ny teny rehetra izay aloaky ny vavan'Andriamanitra."
@@ -104,6 +124,10 @@ public class OnboardingActivity extends Activity {
         // A 480 dp column on tablets.
         int side = Ui.dp(this, 24 + Math.max(0, (Ui.screenDp(this, true) - 48 - 480) / 2));
         c.setPadding(side, Ui.dp(this, 24), side, Ui.dp(this, 32));
+        if (cult) {
+            c.addView(new HelpActivity.TourIcon(this, "church", accent, p.backgroundPrimary), new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        }
         TextView t = Ui.centered(this, title, 22, p.textPrimary, true);
         t.setPadding(0, Ui.dp(this, 24), 0, 0);
         c.addView(t, fill(0));

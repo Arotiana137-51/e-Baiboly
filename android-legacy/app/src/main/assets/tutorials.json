@@ -1,0 +1,508 @@
+[
+ {
+  "id": "onboarding",
+  "title": "Fampidirana",
+  "icon": "rocket",
+  "autoStart": true,
+  "order": 0,
+  "steps": [
+   {
+    "id": "welcome",
+    "targetId": null,
+    "text": "Tongasoa! Andao hianarantsika haingana ny fomba fampiasa ny e-Baiboly."
+   },
+   {
+    "id": "modeToggle",
+    "targetId": "bottomNav",
+    "text": "Eto ianao no misafidy: Baiboly na Fihirana hovakiana.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "choseBible",
+    "branches": {
+     "choseHymnal": [
+      {
+       "id": "openHymnSelector",
+       "targetId": "topbarTitle",
+       "text": "Tahaka ny tao amin' ny Baiboly ihany, tsindrio eto isafidianana ny hira.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "open"
+      },
+      {
+       "id": "pickCategory",
+       "targetId": "hymnCategoryTabs",
+       "scope": "modal",
+       "text": "Safidio ery ambony ny boky fihirana tianao. Eo ambanin'ireo no hitanao ny laharana misy ao aminy.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "category"
+      },
+      {
+       "id": "typeNumber",
+       "targetId": "hymnKeypad",
+       "scope": "modal",
+       "placement": "top",
+       "text": "Soraty ny laharana — ohatra: 12 — dia OK.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "selected"
+      },
+      {
+       "id": "confirmHymnLanding",
+       "targetId": "hlReaderArea",
+       "text": "Indro ny hira nofidianao!",
+       "peekCard": true
+      },
+      {
+       "id": "switchBible",
+       "targetId": "bottomNavBibleTab",
+       "text": "Andao ho any amin'ny Baiboly.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "choseBible"
+      },
+      {
+       "id": "openSelector",
+       "targetId": "topbarTitle",
+       "text": "Tsindrio ny lohateny hitadiavana boky, toko, andininy anaty Baiboly na Fihirana arakaraky ny safidinao teny ambany.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "open"
+      },
+      {
+       "id": "pickBook",
+       "targetId": "selBookTab",
+       "scope": "modal",
+       "text": "Safidio ny boky hovakiana — ohatra: Jaona.",
+       "peekCard": true,
+       "advanceOn": "targetEvent",
+       "awaitProgress": "chapter"
+      },
+      {
+       "id": "pickChapter",
+       "targetId": "selChapterGrid",
+       "scope": "modal",
+       "text": "Safidio ny toko .",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "verse"
+      },
+      {
+       "id": "pickVerse",
+       "targetId": "selVerseGrid",
+       "scope": "modal",
+       "text": "Safidio ny andininy hanombohana sy hamaranana  ny famakiana teny (ao anatin'ny toko nosafidiana) ",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "selected"
+      },
+      {
+       "id": "confirmBibleLanding",
+       "targetId": "hlReaderArea",
+       "text": "Indro ny andininy nofidianao!",
+       "peekCard": true
+      },
+      {
+       "id": "nextChapter",
+       "targetId": "topbarNext",
+       "extraTargetIds": [
+        "topbarPrev"
+       ],
+       "text": "Ireo teboka ‹‹ sy ›› ireo no ifindrana toko: ‹‹ mankany amin'ny toko teo aloha, ›› mankany amin'ny toko manaraka."
+      },
+      {
+       "id": "done",
+       "targetId": null,
+       "text": "Vita! Azonao averina foana ao amin'ny Toro-lalana."
+      }
+     ]
+    }
+   },
+   {
+    "id": "openSelector",
+    "targetId": "topbarTitle",
+    "text": "Tsindrio ny lohateny hitadiavana boky, toko, andininy anaty Baiboly na Fihirana arakaraky ny safidinao teny ambany.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "open"
+   },
+   {
+    "id": "pickBook",
+    "targetId": "selBookTab",
+    "scope": "modal",
+    "text": "Safidio ny boky hovakiana — ohatra: Jaona.",
+    "peekCard": true,
+    "advanceOn": "targetEvent",
+    "awaitProgress": "chapter"
+   },
+   {
+    "id": "pickChapter",
+    "targetId": "selChapterGrid",
+    "scope": "modal",
+    "text": "Safidio ny toko .",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "verse"
+   },
+   {
+    "id": "pickVerse",
+    "targetId": "selVerseGrid",
+    "scope": "modal",
+    "text": "Safidio ny andininy hanombohana sy hamaranana  ny famakiana teny (ao anatin'ny toko nosafidiana) ",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "selected"
+   },
+   {
+    "id": "confirmBibleLanding",
+    "targetId": "hlReaderArea",
+    "text": "Indro ny andininy nofidianao!",
+    "peekCard": true
+   },
+   {
+    "id": "nextChapter",
+    "targetId": "topbarNext",
+    "extraTargetIds": [
+     "topbarPrev"
+    ],
+    "text": "Ireo teboka ‹‹ sy ›› ireo no ifindrana toko: ‹‹ mankany amin'ny toko teo aloha, ›› mankany amin'ny toko manaraka."
+   },
+   {
+    "id": "switchHymnal",
+    "targetId": "bottomNavHymnTab",
+    "text": "Andao ho any amin'ny Fihirana.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "choseHymnal"
+   },
+   {
+    "id": "openHymnSelector",
+    "targetId": "topbarTitle",
+    "text": "Tahaka ny tao amin' ny Baiboly ihany, tsindrio eto isafidianana ny hira.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "open"
+   },
+   {
+    "id": "pickCategory",
+    "targetId": "hymnCategoryTabs",
+    "scope": "modal",
+    "text": "Safidio ery ambony ny boky fihirana tianao. Eo ambanin'ireo no hitanao ny laharana misy ao aminy.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "category"
+   },
+   {
+    "id": "typeNumber",
+    "targetId": "hymnKeypad",
+    "scope": "modal",
+    "placement": "top",
+    "text": "Soraty ny laharana — ohatra: 12 — dia OK.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "selected"
+   },
+   {
+    "id": "confirmHymnLanding",
+    "targetId": "hlReaderArea",
+    "text": "Indro ny hira nofidianao!",
+    "peekCard": true
+   },
+   {
+    "id": "done",
+    "targetId": null,
+    "text": "Vita! Azonao averina foana ao amin'ny Toro-lalana."
+   }
+  ]
+ },
+ {
+  "id": "cultMode",
+  "title": "Fotoam-pivavahana",
+  "icon": "church",
+  "order": 1,
+  "launchRoute": "Home",
+  "steps": [
+   {
+    "id": "cultOpenMenu",
+    "targetId": "topbarMenu",
+    "scope": "screen",
+    "text": "Ny Fotoam-pivavahana dia hita ao anaty menio. Tsindrio ny kisary ☰ eto an-tampony.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "menuOpened"
+   },
+   {
+    "id": "cultPickMenuItem",
+    "targetId": "cultMenuItem",
+    "scope": "modal",
+    "text": "Tsindrio \"Fotoam-pivavahana\" ao anaty menio.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "cultMenuSelected"
+   },
+   {
+    "id": "cultWelcome",
+    "targetId": null,
+    "scope": "cult",
+    "text": "Ny Fotoam-pivavahana dia ahafahanao manomana mialoha lisitry ny Baiboly sy hira harahina mandritra ny fotoana."
+   },
+   {
+    "id": "cultAddFirst",
+    "targetId": "cultAddButtons",
+    "scope": "cult",
+    "placement": "bottom",
+    "text": "Ampio ao anaty lisitra ny voalohany: tsindrio \"Ampio Baiboly\" na \"Ampio Fihirana\".",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "cultBibleAdded",
+    "branches": {
+     "cultHymnAdded": [
+      {
+       "id": "cultAddSecondBible",
+       "targetId": "cultAddButtons",
+       "extraTargetIds": [
+        "cultFlashRow"
+       ],
+       "scope": "cult",
+       "placement": "top",
+       "text": "Ampio andininy Baiboly izao: tsindrio \"Ampio Baiboly\" dia safidio boky, toko ary andininy.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "cultBibleAdded"
+      },
+      {
+       "id": "cultList",
+       "targetId": "cultList",
+       "scope": "cult",
+       "placement": "bottom",
+       "text": "Ireo teny sy hira nampidirinao dia miseho eto amin'ny lisitra, araka ny filaharana hovakiana."
+      },
+      {
+       "id": "cultReorderList",
+       "targetId": "cultList",
+       "scope": "cult",
+       "placement": "top",
+       "gesture": "dragVertical",
+       "text": "Raha hanova ny filaharana: tsindrio ela ny andalana iray (na ny ☰ eo ankaviany), dia sintony miakatra na midina."
+      },
+      {
+       "id": "cultDelete",
+       "targetId": "cultFlashRow",
+       "scope": "cult",
+       "placement": "bottom",
+       "gesture": "swipeHorizontal",
+       "text": "Raha hamafa: tsindrio ny kisary daba-pako eo ankavanana, na akisaho miankavia ilay andalana dia tsindrio \"Esory\"."
+      },
+      {
+       "id": "cultActivate",
+       "targetId": "cultActivateToggle",
+       "scope": "cult",
+       "placement": "bottom",
+       "text": "Rehefa voalahatrao ireo teny sy hira, dia velomy ity teboka PLAY ity. Avy eo dia misesy ao amin'ny ecran principal ny teny sy hira nalahatrao ",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "cultActivated"
+      },
+      {
+       "id": "cultReaderNav",
+       "targetId": "cultReaderNav",
+       "extraTargetIds": [
+        "cultReaderNavNext"
+       ],
+       "scope": "screen",
+       "drive": "showCultReaderNav",
+       "placement": "top",
+       "text": "Velona ny fotoana! Tsindrio  ny teboka < (prev) na > (next) ahafahanao mifindra amin'ny teny na ny hira nalahatrao.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "cultNavStepped"
+      },
+      {
+       "id": "cultStop",
+       "targetId": "cultStopButton",
+       "scope": "screen",
+       "placement": "top",
+       "text": "Rehefa vita ny famakiana, tsindrio ny teboka ■ eo afovoan'ireo tsindry, hampitsaharana ny Fotoam-pivavahana.",
+       "advanceOn": "targetEvent",
+       "awaitProgress": "cultStopped"
+      },
+      {
+       "id": "cultDone",
+       "targetId": null,
+       "scope": "screen",
+       "text": "Vita! Raha mbola velona ny fotoana, tsindrio ao amin'ny lisitra ny andalana iray dia io avy hatrany no hiseho. Azonao averina foana ao amin'ny Toro-lalana."
+      }
+     ]
+    }
+   },
+   {
+    "id": "cultAddHymn",
+    "targetId": "cultAddButtons",
+    "extraTargetIds": [
+     "cultFlashRow"
+    ],
+    "scope": "cult",
+    "placement": "top",
+    "text": "Ampio hira izao: tsindrio \"Ampio Fihirana\" dia soraty ny laharan-kira.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "cultHymnAdded"
+   },
+   {
+    "id": "cultList",
+    "targetId": "cultList",
+    "scope": "cult",
+    "placement": "bottom",
+    "text": "Ireo teny sy hira nampidirinao dia miseho eto amin'ny lisitra, araka ny filaharana hovakiana."
+   },
+   {
+    "id": "cultReorderList",
+    "targetId": "cultList",
+    "scope": "cult",
+    "placement": "top",
+    "gesture": "dragVertical",
+    "text": "Raha hanova ny filaharana: tsindrio ela ny andalana iray (na ny ☰ eo ankaviany), dia sintony miakatra na midina."
+   },
+   {
+    "id": "cultDelete",
+    "targetId": "cultFlashRow",
+    "scope": "cult",
+    "placement": "bottom",
+    "gesture": "swipeHorizontal",
+    "text": "Raha hamafa: tsindrio ny kisary daba-pako eo ankavanana, na akisaho miankavia ilay andalana dia tsindrio \"Esory\"."
+   },
+   {
+    "id": "cultActivate",
+    "targetId": "cultActivateToggle",
+    "scope": "cult",
+    "placement": "bottom",
+    "text": "Rehefa voalahatrao ireo teny sy hira, dia velomy ity teboka PLAY ity. Avy eo dia misesy ao amin'ny ecran principal ny teny sy hira nalahatrao ",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "cultActivated"
+   },
+   {
+    "id": "cultReaderNav",
+    "targetId": "cultReaderNav",
+    "extraTargetIds": [
+     "cultReaderNavNext"
+    ],
+    "scope": "screen",
+    "drive": "showCultReaderNav",
+    "placement": "top",
+    "text": "Velona ny fotoana! Tsindrio  ny teboka < (prev) na > (next) ahafahanao mifindra amin'ny teny na ny hira nalahatrao.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "cultNavStepped"
+   },
+   {
+    "id": "cultStop",
+    "targetId": "cultStopButton",
+    "scope": "screen",
+    "placement": "top",
+    "text": "Rehefa vita ny famakiana, tsindrio ny teboka ■ eo afovoan'ireo tsindry, hampitsaharana ny Fotoam-pivavahana.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "cultStopped"
+   },
+   {
+    "id": "cultDone",
+    "targetId": null,
+    "scope": "screen",
+    "text": "Vita! Raha mbola velona ny fotoana, tsindrio ao amin'ny lisitra ny andalana iray dia io avy hatrany no hiseho. Azonao averina foana ao amin'ny Toro-lalana."
+   }
+  ]
+ },
+ {
+  "id": "highlight",
+  "title": "Manasongadina teny",
+  "icon": "highlighter",
+  "order": 2,
+  "launchRoute": "Home",
+  "steps": [
+   {
+    "id": "hlIntro",
+    "targetId": null,
+    "scope": "screen",
+    "text": "Azonao asongadinana loko ny teny, andianteny na ampahany amin'ny toko iray."
+   },
+   {
+    "id": "hlOpenMenu",
+    "targetId": "hlReaderArea",
+    "scope": "screen",
+    "drive": "showBibleReader",
+    "gesture": "longPress",
+    "text": "Tsindrio ela (long press) andininy iray eto amin'ny famakiana mba hisokafan'ny fitaovana fanasongadinana.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "highlightMenuOpened"
+   },
+   {
+    "id": "hlPickColor",
+    "targetId": "hlColorPicker",
+    "scope": "screen",
+    "text": "Rehefa voafidy ny teny, tsindrio ny loko iray eto.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "editorSaved"
+   },
+   {
+    "id": "hlDeleteIntro",
+    "targetId": null,
+    "scope": "screen",
+    "text": "Tsara! Voatahiry ny fanasongadinana. Ankehitriny hianarantsika ny fomba hamafana azy raha diso na tsy ilaina intsony."
+   },
+   {
+    "id": "hlDeleteReopen",
+    "targetId": "hlReaderArea",
+    "scope": "screen",
+    "drive": "showBibleReader",
+    "gesture": "longPress",
+    "text": "Hidiro indray ny fitaovana: tsindrio ela ilay andininy nasongadinao teo.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "highlightMenuOpened"
+   },
+   {
+    "id": "hlDeleteErase",
+    "targetId": "hlEraseBtn",
+    "scope": "screen",
+    "text": "Tsindrio \"Fafao\" hanesorana ny loko tamin'ny teny voafidy.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "editorSaved"
+   },
+   {
+    "id": "hlDone",
+    "targetId": null,
+    "scope": "screen",
+    "text": "Vita! Azonao averina foana ao amin'ny Toro-lalana."
+   }
+  ]
+ },
+ {
+  "id": "notes",
+  "title": "Naoty",
+  "icon": "note",
+  "order": 3,
+  "launchRoute": "Home",
+  "steps": [
+   {
+    "id": "noteIntro",
+    "targetId": null,
+    "scope": "screen",
+    "drive": "showBibleReader",
+    "text": "Azonao asiana naoty ny andininy na ny hira, toy ny manoratra eo amin'ny sisin'ny Baiboly taratasy."
+   },
+   {
+    "id": "noteOpenActions",
+    "targetId": "hlReaderArea",
+    "scope": "screen",
+    "drive": "showBibleReader",
+    "text": "Tsindrio indroa haingana (double tap) ny andininy iray.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "verseActionOpened"
+   },
+   {
+    "id": "notePickAction",
+    "targetId": "noteActionItem",
+    "scope": "modal",
+    "text": "Tsindrio \"Hanoratra naoty\".",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "noteOpened"
+   },
+   {
+    "id": "noteWrite",
+    "targetId": "noteBubble",
+    "scope": "screen",
+    "text": "Soraty eto ny naotinao. Raha andininy maromaro no resahiny, ampitomboy amin'ny + ny \"Hatramin'ny andininy\". Rehefa vita, tsindrio \"Tahirizo\" eo ambany.",
+    "advanceOn": "targetEvent",
+    "awaitProgress": "noteClosed"
+   },
+   {
+    "id": "noteMarker",
+    "targetId": "noteMarker",
+    "scope": "screen",
+    "peekCard": true,
+    "text": "Ny laharan'ny andininy misy loko, ny tsipika eo amin'ny sisiny ary ny andalana voalohany amin'ny naotinao no mampahafantatra fa misy naoty eo. Tsindrio ny iray amin'ireo hamaky azy."
+   },
+   {
+    "id": "noteDone",
+    "targetId": null,
+    "scope": "screen",
+    "text": "Vita! Ao amin'ny \"Naoty\" ao anaty menio no ahitanao azy rehetra. Raha hamafa ity naoty fanandramana ity, sokafy ary tsindrio ny daba-pako. Azonao averina foana ao amin'ny Toro-lalana."
+   }
+  ]
+ }
+]

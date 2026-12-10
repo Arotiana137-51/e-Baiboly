@@ -35,7 +35,7 @@ import java.util.List;
  */
 public class MainActivity extends Activity implements Menu.Host {
     static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5, NOTES = 6, CULT = 7,
-            COLOR = 8;
+            COLOR = 8, HELP = 9;
     private static final long DOUBLE_TAP_MS = 280;
     private Palette p;
     private float fontScale;
@@ -63,6 +63,8 @@ public class MainActivity extends Activity implements Menu.Host {
     /** Notes of the chapter or hymn shown, the open bubble (or null) and its row. */
     private List<Notes.Note> notes = new ArrayList<Notes.Note>();
     private NoteBubble bubble;
+    /** When the note the tutorial points at was written. */
+    private String marked;
     private int bubbleRow, lastVerse;
     private boolean scrollToBubble;
     /** The action sheet is open; the room under the text it asked for (useSheetRoom). */
@@ -81,6 +83,8 @@ public class MainActivity extends Activity implements Menu.Host {
         super.onCreate(state);
         prefs = getSharedPreferences(Palette.PREFS, MODE_PRIVATE);
         hymnMode = prefs.getBoolean("hymnMode", false);
+        Tour.setReader(tourReader);
+        if (Tour.active() == null) CultMode.endTutorial(this);
         // A session left running opens on its entry, as the RN propagator does once hydrated.
         cult = CultMode.load(this);
         applyCultEntry();
@@ -93,6 +97,11 @@ public class MainActivity extends Activity implements Menu.Host {
     @Override
     protected void onResume() {
         super.onResume();
+        if (firstScreens()) return;
+        inFront = true;
+        if (invite) inviteToCult();
+        Tour.enter(this, "screen");
+        drillCult();
         Reports.flush(this);
         // useKeepAwake: like a book left open, unless turned off in Mombamomba.
         if (AboutActivity.keepScreenOn(prefs)) {
@@ -105,6 +114,8 @@ public class MainActivity extends Activity implements Menu.Host {
     @Override
     protected void onPause() {
         super.onPause();
+        inFront = false;
+        Tour.leave(this);
         // The colour, the name of Jesus and the plans the widget shows may have just changed.
         Widget.refresh(this);
     }
@@ -148,6 +159,92 @@ public class MainActivity extends Activity implements Menu.Host {
         cultProgress.set(cult.index(), cult.active() ? cult.entries.size() : 0);
         cultBar.setVisibility(cult.active() ? View.VISIBLE : View.GONE);
         cultBar.set(cult.isFirst(), cult.isLast());
+        drillCult();
+    }
+
+    /** The tutorial's "next and back" step: to the last entry, then back to the first (navDrill). */
+    private boolean cultAtEnd;
+
+    private void drillCult() {
+        if (!Tour.step().equals("cultReaderNav") || !cult.active()) {
+            cultAtEnd = false;
+            return;
+        }
+        if (cult.isLast()) cultAtEnd = true;
+        if (cultAtEnd && cult.isFirst()) {
+            cultAtEnd = false;
+            Tour.notify(this, "cultNavStepped");
+        }
+    }
+
+    private final Tour.Reader tourReader = new Tour.Reader() {
+        public void drive(String verb) {
+            if (verb.equals("showBibleReader")) setMode(false);
+        }
+
+        public void tourStarted(String id) {
+            if (!id.equals(Tutorials.CULT)) return;
+            CultMode.beginTutorial(MainActivity.this);
+            cult = CultMode.load(MainActivity.this);
+            refreshCult();
+        }
+
+        public void tourEnded(String id) {
+            if (id.equals(Tutorials.ONBOARDING)) {
+                invite = true;
+                if (inFront) inviteToCult();
+            } else if (id.equals(Tutorials.CULT)) {
+                CultMode.endTutorial(MainActivity.this);
+                cult = CultMode.load(MainActivity.this);
+                refreshCult();
+                CultModeActivity.reload();
+            }
+        }
+    };
+
+    /** The worship tutorial is to be offered once the reader is in front (a selector may be, when the first is cut short). */
+    private boolean invite, inFront;
+
+    /** Offered, not forced: it stays in Toro-lalana. */
+    private void inviteToCult() {
+        invite = false;
+        startActivityForResult(new Intent(this, OnboardingActivity.class).putExtra("cult", true), HELP);
+    }
+
+    /** Starts a tutorial once the reader has settled. */
+    private void startTour(final String id) {
+        list.postDelayed(new Runnable() {
+            public void run() {
+                if (!isFinishing()) Tour.start(MainActivity.this, id);
+            }
+        }, 400);
+    }
+
+    // ---- The first launch (App.tsx): the privacy text, the colours, the welcome, then the tutorial ----
+
+    private static boolean welcomed, toured;
+    private boolean asked;
+
+    /** True while one of the first screens is to come; after an update, all but the privacy text come back once. */
+    private boolean firstScreens() {
+        if (!PrivacyPolicyActivity.accepted(prefs)) {
+            // Refused: the app closes, and asks again next time.
+            if (asked) finish();
+            else startActivity(new Intent(this, PrivacyPolicyActivity.class).putExtra("mandatory", true));
+            asked = true;
+            welcomed = true; // it goes on to the colours by itself
+            return true;
+        }
+        if (Tutorials.onboardingDone(this) || toured) return false;
+        if (!welcomed) {
+            welcomed = true;
+            startActivity(new Intent(this, PersonalizationActivity.class).putExtra("firstRun", true));
+            return true;
+        }
+        toured = true;
+        rebuild(); // in the colour just chosen
+        startTour(Tutorials.ONBOARDING);
+        return false;
     }
 
     private final CultPlayer.Listener cultControls = new CultPlayer.Listener() {
@@ -160,6 +257,7 @@ public class MainActivity extends Activity implements Menu.Host {
         public void stop() {
             cult.toggle(Boolean.FALSE);
             refreshCult();
+            Tour.notify(MainActivity.this, "cultStopped");
         }
 
         public void next() {
@@ -230,6 +328,13 @@ public class MainActivity extends Activity implements Menu.Host {
         startActivityForResult(new Intent(this, PersonalizationActivity.class), COLOR);
     }
 
+    /** HamburgerMenuPopover 'help': Toro-lalana; a tutorial chosen there starts here. */
+    public void openHelp() {
+        dropBubble();
+        show();
+        startActivityForResult(new Intent(this, HelpActivity.class), HELP);
+    }
+
     /** HamburgerMenuPopover 'about': Mombamomba. */
     public void openAbout() {
         dropBubble();
@@ -284,6 +389,7 @@ public class MainActivity extends Activity implements Menu.Host {
     public void openCultMode() {
         dropBubble();
         show();
+        Tour.notify(this, "cultMenuSelected");
         startActivityForResult(new Intent(this, CultModeActivity.class), CULT);
     }
 
@@ -327,6 +433,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, toolbar + 6)));
 
         list = new ListView(this);
+        Tour.target("hlReaderArea", list);
         list.setDivider(null);
         list.setCacheColorHint(p.readerBackground);
         list.setBackgroundColor(p.readerBackground);
@@ -349,10 +456,13 @@ public class MainActivity extends Activity implements Menu.Host {
 
         nav = new BottomNav(this, p, new BottomNav.Listener() {
             public void onMode(boolean hymns) {
+                // The tutorial takes a tap on the side already open as the choice too.
+                if (hymns == hymnMode) Tour.notify(MainActivity.this, hymns ? "choseHymnal" : "choseBible");
                 setMode(hymns);
             }
         });
         root.addView(nav.view, nav.params());
+        nav.lightForTour();
         cultBar = new CultPlayer.Bar(this, p, cultControls);
         root.addView(cultBar, CultPlayer.Bar.params(this));
         refreshCult();
@@ -432,12 +542,15 @@ public class MainActivity extends Activity implements Menu.Host {
         int pad = Ui.dp(this, 10);
         bar.setPadding(pad, Ui.dp(this, 6), pad, 0);
 
-        bar.addView(arrow("‹‹", -1), button());
+        View back = arrow("‹‹", -1);
+        bar.addView(back, button());
+        Tour.target("topbarPrev", back);
         title = Ui.centered(this, "", isSmall() ? 16 : 18, 0xFFFFFFFF, true);
         title.setSingleLine(true);
         title.setEllipsize(android.text.TextUtils.TruncateAt.END);
         title.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
+                Tour.notify(MainActivity.this, "open");
                 Intent pick = new Intent(MainActivity.this,
                         hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class);
                 pick.putExtra("category", hymnCategory);
@@ -447,7 +560,10 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         });
         bar.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1));
-        bar.addView(arrow("››", 1), button());
+        Tour.target("topbarTitle", title);
+        View forward = arrow("››", 1);
+        bar.addView(forward, button());
+        Tour.target("topbarNext", forward);
 
         View search = new Icons.Search(this, 0xFFFFFFFF);
         search.setOnClickListener(new View.OnClickListener() {
@@ -464,6 +580,7 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         });
         bar.addView(menu, new LinearLayout.LayoutParams(Ui.dp(this, 55), ViewGroup.LayoutParams.FILL_PARENT));
+        Tour.target("topbarMenu", menu);
         return bar;
     }
 
@@ -489,6 +606,7 @@ public class MainActivity extends Activity implements Menu.Host {
         hymnMode = hymns;
         prefs.edit().putBoolean("hymnMode", hymns).commit();
         show();
+        Tour.notify(this, hymns ? "choseHymnal" : "choseBible");
     }
 
     private void show() {
@@ -499,6 +617,7 @@ public class MainActivity extends Activity implements Menu.Host {
             dropBubble();
         }
         bubbleRow = -1;
+        marked = null;
         if (highlighter != null) highlighter.clear();
         try {
             if (hymnMode) showHymn(prefs.getString("hymn", "ffpm_1"));
@@ -691,6 +810,11 @@ public class MainActivity extends Activity implements Menu.Host {
                 t.textEnd = textEnd;
                 t.base = base;
                 t.startNote = starts;
+                // The tutorial shows the note written last.
+                if (starts != null && (marked == null || starts.updatedAt.compareTo(marked) >= 0)) {
+                    marked = starts.updatedAt;
+                    Tour.target("noteMarker", t);
+                }
                 t.numberTo = numberTo;
                 t.previews = previews;
                 t.refs = refs;
@@ -1284,6 +1408,11 @@ public class MainActivity extends Activity implements Menu.Host {
             return;
         }
         if (result != RESULT_OK || data == null) return;
+        if (request == HELP) {
+            startTour(data.getStringExtra("tour"));
+            return;
+        }
+        if (request == PICK_BIBLE || request == PICK_HYMN) Tour.notify(this, "selected");
         if (request == NOTES) {
             // NotesScreen: navigate('Home', {openNoteId}) and the reader opens the note.
             Notes.Note n = Notes.byId(this, data.getStringExtra("note"));
@@ -1573,6 +1702,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
     private void openVerseSheet(final VerseView v) {
         v.select(true);
+        Tour.notify(this, "verseActionOpened");
         List<ActionSheet.Item> items = new ArrayList<ActionSheet.Item>();
         final Notes.Note here = Notes.bible(book, chapter, v.number), existing = Notes.startingAt(notes, here);
         items.add(new ActionSheet.Item(MenuIcons.NOTES, existing != null ? "Jereo ny naoty" : "Hanoratra naoty",
@@ -1820,6 +1950,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 if (gone != null) deleted(gone);
             }
             refreshKeepingPlace();
+            Tour.notify(MainActivity.this, "noteClosed");
         }
 
         public void deleted(final Notes.Note note) {
@@ -1838,6 +1969,7 @@ public class MainActivity extends Activity implements Menu.Host {
         NoteBubble b = bubble;
         bubble = null;
         b.hideKeyboard();
+        Tour.notify(this, "noteClosed");
         Notes.Note gone = b.commit();
         if (gone != null) bubbleHost.deleted(gone);
     }
@@ -1892,7 +2024,9 @@ public class MainActivity extends Activity implements Menu.Host {
         bubble = new NoteBubble(this, p, bubbleHost, stored, stored != null ? null : at.copy(), bookName,
                 label, part, Math.max(at.verseEnd, lastVerse), jesoa());
         scrollToBubble = true;
+        Tour.target("noteBubble", bubble.view);
         show();
+        Tour.notify(this, "noteOpened");
     }
 
     /** A row for the bubble: a new frame each time, the bubble moving out of the last one. */
