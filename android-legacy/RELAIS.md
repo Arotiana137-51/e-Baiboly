@@ -63,6 +63,9 @@ fichier est le témoin qu'on se passe.
   `privacy_policy_accepted_v1` et `@onboarding_done` à `true` (comme la CI).
 - **Essais d'envoi :** ne jamais envoyer de faux rapport au vrai serveur.
   Changer `Reports.ENDPOINT` le temps d'un essai local (http://10.0.2.2:port).
+- **À relire :** 9 lignes de `docs/legacy-parity.md` sont encore à ☐ (recherche,
+  stockage, annuler, aspect visuel). Le code existe pour la plupart, mais personne
+  ne les a revues une par une.
 - **Pas vérifié :** aucun essai sur un vrai vieux téléphone, ni sous Android 6.
   L'étape « mettre le widget » (Android 8+) n'a pas été vue à l'écran. Pour le
   widget, `setBackgroundResource` dans les RemoteViews dès Android 2.2 est une

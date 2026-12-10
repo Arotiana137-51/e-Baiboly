@@ -22,5 +22,20 @@ final class Hymnals {
         return name + " " + number;
     }
 
+    /** headerAuthors in HymnReaderView.tsx: the column's JSON list as "A, B"; "" for none. */
+    static String authors(String json) {
+        StringBuilder b = new StringBuilder();
+        try {
+            org.json.JSONArray a = new org.json.JSONArray(json == null ? "[]" : json);
+            for (int i = 0; i < a.length(); i++) {
+                String name = a.getString(i).trim();
+                if (name.length() > 0) b.append(b.length() > 0 ? ", " : "").append(name);
+            }
+        } catch (org.json.JSONException e) {
+            return "";
+        }
+        return b.toString();
+    }
+
     private Hymnals() {}
 }

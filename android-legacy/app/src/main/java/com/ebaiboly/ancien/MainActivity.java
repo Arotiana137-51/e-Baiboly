@@ -1078,7 +1078,8 @@ public class MainActivity extends Activity implements Menu.Host {
     }
 
     /** Title 24 x s weight 800 (fixed line height 24), then note and authors 13 x s italic. */
-    private View hymnHeader(String hymnTitle, String note, String authors) {
+    private View hymnHeader(String hymnTitle, String note, String authorsJson) {
+        String authors = Hymnals.authors(authorsJson);
         if (empty(hymnTitle) && empty(note) && empty(authors)) return null;
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
