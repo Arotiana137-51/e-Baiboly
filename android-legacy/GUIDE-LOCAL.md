@@ -226,7 +226,8 @@ sur API 23 et 34) :
 | 14c | Signalement : `ReportActivity`, `Reports`, `Net`, `App` (plantages), `ReportsTest` ; première permission INTERNET | 33ccf4d |
 | 14d | Tutoriels (`Tour`), aide, première utilisation ; corrigés en route : « Tahirizo » ferme la note, « retour » ferme la note avant l'appli, pas de clavier automatique dans le choix du livre | e040cac |
 | 15 | Mise à jour (`Updates`) et correctifs de texte (`Patches`, `PatchesTest`) ; `Net` apporte les racines Let's Encrypt, mauvais certificats toujours refusés (essayé) | bf2bc46 |
-| 16a | APK de 13 Mo au lieu de 35 (bases compressées, décompressées en arrière-plan), barre d'état, curseurs animés, menu | (ce commit) |
+| 16a | APK de 13 Mo au lieu de 35 (bases compressées, décompressées en arrière-plan), barre d'état, curseurs animés, menu | 858e2b7 |
+| 16b | Sélecteur d'heure coloré ; CI verte sur Android 4.1, 4.4, 6 et 14 (captures vides sur 4.1 : l'émulateur n'y dessine rien) | 3290fe0 |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

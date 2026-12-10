@@ -32,6 +32,10 @@ import javax.net.ssl.X509TrustManager;
  * only knows since 7.1.1: the app brings them (res/raw/isrg_roots.pem) and a
  * server must still prove itself to the phone's roots or to these. Never on
  * the main thread.
+ *
+ * NOTE: Android 4.1 to 4.4 share no cipher with github.io (CI log on 4.4), so
+ * text fixes and updates fail there until they are served from a host that
+ * takes older ones. The report server does.
  */
 final class Net {
     private static final int TIMEOUT_MS = 15000;

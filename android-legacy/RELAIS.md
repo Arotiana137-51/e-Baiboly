@@ -33,7 +33,7 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 10 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 16a » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 16b » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
@@ -45,15 +45,20 @@ fichier est le témoin qu'on se passe.
   tutoriels, aide, première utilisation ; 15, mise à jour et correctifs de texte. Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
-- **En cours :** lot 16. Fait (16a) : taille de l'APK, barre d'état, curseurs du
-  menu. Toutes les fonctions du RN sont là depuis le lot 15.
-- **Prochain pas exact :** 16b : regarder les captures CI d'Android 4.1 et 4.4
-  (nouvelles), sélecteur d'heure coloré, captures côte à côte RN / Ancien à faire
-  valider. Puis 17 (publication), avec l'accord du mainteneur.
+- **En cours :** rien. Toutes les fonctions du RN sont là ; du lot 16 il ne reste
+  que la validation du mainteneur.
+- **Prochain pas exact :** attendre le mainteneur : captures côte à côte RN /
+  Ancien, essai sur un vrai vieux téléphone, réponses ci-dessous. Puis lot 17
+  (signature, page de téléchargement, clé `ancien` de `latest.json`), jamais sans
+  son accord.
+- **Bloquant pour Android 4.1 à 4.4 :** github.io n'accepte aucun chiffrement de ces
+  versions (journal CI sur 4.4), donc ni correctifs de texte ni mise à jour. Piste :
+  les servir aussi par le Worker Cloudflare des signalements, dont le serveur
+  accepte un chiffrement qu'ils ont (pas essayé depuis un vrai 4.x).
 - **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
-  depuis la 7.1.1. `Net` apporte ces racines. Mais le navigateur d'un vieux
-  téléphone refusera sans doute la page de téléchargement, et l'appli RN sur
-  Android 7.0 ne doit plus recevoir de correctifs : à vérifier avant le lot 17.
+  depuis la 7.1.1. `Net` apporte ces racines. Le navigateur d'un vieux téléphone
+  refusera sans doute la page de téléchargement, et l'appli RN sur Android 7.0 ne
+  doit plus recevoir de correctifs : à vérifier avant le lot 17.
 - **Pour essayer sans l'accueil :** mettre dans `shared_prefs/ancien.xml`
   `privacy_policy_accepted_v1` et `@onboarding_done` à `true` (comme la CI).
 - **Essais d'envoi :** ne jamais envoyer de faux rapport au vrai serveur.
@@ -69,4 +74,4 @@ fichier est le témoin qu'on se passe.
   « Hanome naoty » ouvre la fiche Play de l'appli RN, qu'un vieux téléphone ne
   peut pas installer : le garder ? ; faut-il un texte de confidentialité propre
   à la version Ancien (signalement par SMS ou e-mail) ?
-- **Main donnée à :** session locale (en cours).
+- **Main donnée à :** la prochaine session, après les réponses du mainteneur.
