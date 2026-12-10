@@ -122,10 +122,7 @@ public class CultModeActivity extends Activity {
         View rule = new View(this);
         rule.setBackgroundColor(0xFFE5E5E5);
         bar.addView(rule, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 1)));
-        if (Build.VERSION.SDK_INT >= 21) {
-            getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
-            getWindow().setStatusBarColor(p.navBackground);
-        }
+        Ui.statusBar(this, p.navBackground);
         return bar;
     }
 

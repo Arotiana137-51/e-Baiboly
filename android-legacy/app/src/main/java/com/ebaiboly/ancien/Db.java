@@ -1,14 +1,18 @@
 package com.ebaiboly.ancien;
 
 import android.content.Context;
+import android.content.res.AssetManager;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.StatFs;
 
+import java.io.DataInputStream;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.util.zip.Inflater;
+import java.util.zip.InflaterInputStream;
 
 /**
  * The bundled Bible and Hymns databases (yarn build:legacy-db), copied out of
@@ -41,10 +45,18 @@ final class Db {
      * the 30 MB copy belongs to the app's own start, not to a broadcast.
      */
     static synchronized boolean ready(Context c) {
-        if (bible != null) return true;
-        File file = c.getDatabasePath(BIBLE);
+        return bible != null || ready(c, BIBLE);
+    }
+
+    /** Both are: the reader opens at once. Else it unpacks them first, away from the main thread. */
+    static synchronized boolean allReady(Context c) {
+        return ready(c) && (hymns != null || ready(c, HYMNS));
+    }
+
+    private static boolean ready(Context c, String name) {
+        File file = c.getDatabasePath(name);
         try {
-            return file.exists() && version(file) >= bundledVersion(c, BIBLE);
+            return file.exists() && version(file) >= bundledVersion(c, name);
         } catch (IOException e) {
             return false;
         }
@@ -79,19 +91,15 @@ final class Db {
         }
     }
 
-    /** user_version is the big-endian int at offset 60 of the SQLite header. */
+    /** The packed database (packLegacyDb in build.gradle): its user_version, its size, then its bytes deflated. */
+    private static DataInputStream packed(Context c, String name) throws IOException {
+        return new DataInputStream(c.getAssets().open(name + "z", AssetManager.ACCESS_STREAMING));
+    }
+
     private static int bundledVersion(Context c, String name) throws IOException {
-        InputStream in = c.getAssets().open(name);
+        DataInputStream in = packed(c, name);
         try {
-            byte[] header = new byte[64];
-            int read = 0;
-            while (read < header.length) {
-                int n = in.read(header, read, header.length - read);
-                if (n < 0) break;
-                read += n;
-            }
-            return ((header[60] & 0xff) << 24) | ((header[61] & 0xff) << 16)
-                    | ((header[62] & 0xff) << 8) | (header[63] & 0xff);
+            return in.readInt();
         } finally {
             in.close();
         }
@@ -100,22 +108,27 @@ final class Db {
     private static void copy(Context c, String name, File dest) throws IOException {
         File dir = dest.getParentFile();
         if (!dir.exists() && !dir.mkdirs()) throw new IOException("Cannot create " + dir);
-        long size = c.getAssets().openFd(name).getLength();
-        StatFs fs = new StatFs(dir.getPath());
-        long free = (long) fs.getAvailableBlocks() * (long) fs.getBlockSize();
-        long old = dest.exists() ? dest.length() : 0;
-        if (free + old < size + 1024 * 1024) throw new NoSpaceException(size);
-
+        DataInputStream in = packed(c, name);
         File tmp = new File(dir, name + ".tmp");
-        InputStream in = c.getAssets().open(name);
-        OutputStream out = new FileOutputStream(tmp);
         try {
-            byte[] buf = new byte[64 * 1024];
-            int n;
-            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+            in.readInt();
+            long size = in.readInt();
+            StatFs fs = new StatFs(dir.getPath());
+            long free = (long) fs.getAvailableBlocks() * (long) fs.getBlockSize();
+            long old = dest.exists() ? dest.length() : 0;
+            if (free + old < size + 1024 * 1024) throw new NoSpaceException(size);
+            InputStream db = new InflaterInputStream(in, new Inflater(), 32 * 1024);
+            OutputStream out = new FileOutputStream(tmp);
+            try {
+                byte[] buf = new byte[64 * 1024];
+                int n;
+                while ((n = db.read(buf)) > 0) out.write(buf, 0, n);
+            } finally {
+                out.close();
+            }
+            if (tmp.length() != size) throw new IOException("Incomplete " + name);
         } finally {
             in.close();
-            out.close();
         }
         if (dest.exists() && !dest.delete()) throw new IOException("Cannot replace " + dest);
         if (!tmp.renameTo(dest)) throw new IOException("Cannot rename " + tmp);

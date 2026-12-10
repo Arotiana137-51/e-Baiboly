@@ -221,6 +221,7 @@ final class MenuIcons {
     static final class ThemeToggle extends View {
         private final boolean dark;
         private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        private long flipped;
 
         ThemeToggle(Context c, boolean dark) {
             super(c);
@@ -230,6 +231,14 @@ final class MenuIcons {
         @Override
         protected void onMeasure(int w, int h) {
             setMeasuredDimension(Ui.dp(getContext(), 112), Ui.dp(getContext(), 42));
+        }
+
+        /** The knob slides to the other side in 180 ms, then the theme changes. */
+        void flip(Runnable then) {
+            if (flipped > 0) return;
+            flipped = android.os.SystemClock.uptimeMillis();
+            invalidate();
+            postDelayed(then, Palette.slowPhone(getContext()) ? 0 : 180);
         }
 
         @Override
@@ -251,7 +260,9 @@ final class MenuIcons {
             // Fixed icons, 10 dp from each end; the inactive one at 35 %.
             sun(c, (10 + 12) * u, cy, 24, u, dark ? 0x59000000 | (icon & 0xFFFFFF) : icon, track);
             moon(c, getWidth() - (10 + 12) * u, cy, 24, u, dark ? icon : 0x59000000 | (icon & 0xFFFFFF), track);
-            float kx = (2 + 19 + (dark ? 70 : 0)) * u;
+            float t = flipped == 0 ? 0 : Math.min(1, (android.os.SystemClock.uptimeMillis() - flipped) / 180f);
+            float kx = (2 + 19 + 70 * (dark ? 1 - t : t)) * u;
+            if (t > 0 && t < 1) invalidate();
             paint.setColor(knob);
             c.drawCircle(kx, cy, 19 * u, paint);
             if (dark) moon(c, kx, cy, 20, u, icon, knob);

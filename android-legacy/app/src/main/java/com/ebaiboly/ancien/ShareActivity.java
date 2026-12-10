@@ -141,6 +141,7 @@ public class ShareActivity extends Activity {
         root.addView(column);
         Ui.blueLightVeil(root, p);
         setContentView(root);
+        Ui.statusBar(this, p.backgroundSecondary);
         fill();
     }
 

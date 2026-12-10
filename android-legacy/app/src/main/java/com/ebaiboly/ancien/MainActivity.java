@@ -83,6 +83,48 @@ public class MainActivity extends Activity implements Menu.Host {
         super.onCreate(state);
         prefs = getSharedPreferences(Palette.PREFS, MODE_PRIVATE);
         hymnMode = prefs.getBoolean("hymnMode", false);
+        final boolean fresh = state == null;
+        if (Db.allReady(this)) {
+            open(fresh);
+            return;
+        }
+        // The first launch, or a new app: the texts are unpacked first, seconds on an old phone.
+        setContentView(splash());
+        new Thread("unpack") {
+            @Override
+            public void run() {
+                try {
+                    Db.bible(MainActivity.this);
+                    Db.hymns(MainActivity.this);
+                } catch (java.io.IOException e) {
+                    // the reader says it (no room on the phone)
+                }
+                runOnUiThread(new Runnable() {
+                    public void run() {
+                        if (isFinishing()) return;
+                        open(fresh);
+                        if (inFront) readerInFront();
+                    }
+                });
+            }
+        }.start();
+    }
+
+    /** SplashScreen in App.tsx: something turning, with the app's icon over it. */
+    private View splash() {
+        LinearLayout c = new LinearLayout(this);
+        c.setOrientation(LinearLayout.VERTICAL);
+        c.setGravity(Gravity.CENTER);
+        c.setBackgroundColor(Palette.of(this).backgroundPrimary);
+        c.addView(new GuidePicture(this, R.drawable.ic_launcher, 1, 0), new LinearLayout.LayoutParams(Ui.dp(this, 96),
+                Ui.dp(this, 96)));
+        LinearLayout.LayoutParams pl = new LinearLayout.LayoutParams(Ui.dp(this, 36), Ui.dp(this, 36));
+        pl.topMargin = Ui.dp(this, 24);
+        c.addView(new android.widget.ProgressBar(this), pl);
+        return c;
+    }
+
+    private void open(boolean fresh) {
         Tour.setReader(tourReader);
         if (Tour.active() == null) CultMode.endTutorial(this);
         // A session left running opens on its entry, as the RN propagator does once hydrated.
@@ -90,7 +132,7 @@ public class MainActivity extends Activity implements Menu.Host {
         applyCultEntry();
         rebuild();
         // A tapped verse notification, when the app was not running.
-        if (state == null) readFrom(getIntent());
+        if (fresh) readFrom(getIntent());
         Reminders.ensure(this);
     }
 
@@ -99,6 +141,17 @@ public class MainActivity extends Activity implements Menu.Host {
         super.onResume();
         if (firstScreens()) return;
         inFront = true;
+        if (list != null) readerInFront();
+    }
+
+    /** The reader is open and in front. */
+    private void readerInFront() {
+        // A colour chosen on the first screens.
+        if (Palette.of(this).navBackground != p.navBackground) rebuild();
+        if (!Tutorials.onboardingDone(this) && !toured) {
+            toured = true;
+            startTour(Tutorials.ONBOARDING);
+        }
         if (invite) inviteToCult();
         Tour.enter(this, "screen");
         drillCult();
@@ -125,6 +178,7 @@ public class MainActivity extends Activity implements Menu.Host {
         super.onPause();
         inFront = false;
         Tour.leave(this);
+        if (list == null) return;
         // The colour, the name of Jesus and the plans the widget shows may have just changed.
         Widget.refresh(this);
     }
@@ -232,28 +286,23 @@ public class MainActivity extends Activity implements Menu.Host {
     // ---- The first launch (App.tsx): the privacy text, the colours, the welcome, then the tutorial ----
 
     private static boolean welcomed, toured;
-    private boolean asked, siteAsked;
+    private boolean siteAsked;
+    private View menuButton;
 
     /** True while one of the first screens is to come; after an update, all but the privacy text come back once. */
     private boolean firstScreens() {
         if (!PrivacyPolicyActivity.accepted(prefs)) {
             // Refused: the app closes, and asks again next time.
-            if (asked) finish();
+            if (PrivacyPolicyActivity.refused) finish();
             else startActivity(new Intent(this, PrivacyPolicyActivity.class).putExtra("mandatory", true));
-            asked = true;
+            PrivacyPolicyActivity.refused = false;
             welcomed = true; // it goes on to the colours by itself
             return true;
         }
-        if (Tutorials.onboardingDone(this) || toured) return false;
-        if (!welcomed) {
-            welcomed = true;
-            startActivity(new Intent(this, PersonalizationActivity.class).putExtra("firstRun", true));
-            return true;
-        }
-        toured = true;
-        rebuild(); // in the colour just chosen
-        startTour(Tutorials.ONBOARDING);
-        return false;
+        if (Tutorials.onboardingDone(this) || welcomed) return false;
+        welcomed = true;
+        startActivity(new Intent(this, PersonalizationActivity.class).putExtra("firstRun", true));
+        return true;
     }
 
     private final CultPlayer.Listener cultControls = new CultPlayer.Listener() {
@@ -279,6 +328,7 @@ public class MainActivity extends Activity implements Menu.Host {
         p = Palette.of(this);
         fontScale = Palette.fontScale(this);
         setContentView(buildLayout());
+        Ui.statusBar(this, p.navBackground);
         show();
     }
 
@@ -379,12 +429,13 @@ public class MainActivity extends Activity implements Menu.Host {
     @Override
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
+        setIntent(intent); // for open(), if the texts are still being unpacked
         readFrom(intent);
     }
 
     /** readRange false: one verse, as a verse notification's navigate('Home', {selectedVerse}). */
     private void readFrom(Intent intent) {
-        if (intent == null || !intent.hasExtra("readBook")) return;
+        if (intent == null || !intent.hasExtra("readBook") || list == null) return;
         dropBubble();
         hymnMode = false;
         prefs.edit().putBoolean("hymnMode", false).putInt("book", intent.getIntExtra("readBook", 1))
@@ -418,7 +469,15 @@ public class MainActivity extends Activity implements Menu.Host {
 
     public void toggleDark() {
         prefs.edit().putBoolean("dark", !p.dark).commit();
+        int top = list.getFirstVisiblePosition();
         rebuild();
+        list.setSelection(top);
+        // The menu stays open over the repainted reader.
+        menuButton.post(new Runnable() {
+            public void run() {
+                if (inFront) Menu.show(MainActivity.this, MainActivity.this, menuButton, false);
+            }
+        });
     }
 
     private boolean isSmall() {
@@ -583,9 +642,10 @@ public class MainActivity extends Activity implements Menu.Host {
         bar.addView(search, button());
 
         final View menu = new Icons.Hamburger(this, 0xFFFFFFFF);
+        menuButton = menu;
         menu.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                Menu.show(MainActivity.this, MainActivity.this, menu);
+                Menu.show(MainActivity.this, MainActivity.this, menu, true);
             }
         });
         bar.addView(menu, new LinearLayout.LayoutParams(Ui.dp(this, 55), ViewGroup.LayoutParams.FILL_PARENT));
@@ -1357,6 +1417,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
     @Override
     public boolean dispatchTouchEvent(android.view.MotionEvent e) {
+        if (list == null) return super.dispatchTouchEvent(e);
         // While words are being selected, the finger stretches the selection.
         if (highlighter != null && highlighter.onTouch(e)) return super.dispatchTouchEvent(e);
         float dpx = getResources().getDisplayMetrics().density;
@@ -1404,6 +1465,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
     @Override
     protected void onActivityResult(int request, int result, Intent data) {
+        if (list == null) return; // still unpacking
         if (request == COLOR) {
             int top = list.getFirstVisiblePosition();
             rebuild();

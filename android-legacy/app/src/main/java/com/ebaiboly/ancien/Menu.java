@@ -77,7 +77,7 @@ final class Menu {
     }
 
     /** anchor = the hamburger; its bar gives the pill's and the menu's tops. */
-    static void show(final Activity a, final Host host, View anchor) {
+    static void show(final Activity a, final Host host, View anchor, boolean animated) {
         final Palette p = Palette.of(a);
         final int accent = menuAccent(p, p.navBackground);
         final PopupWindow popup = new PopupWindow(a);
@@ -94,7 +94,10 @@ final class Menu {
         int[] at = new int[2];
         bar.getLocationInWindow(at);
         int barTop = at[1], barBottom = at[1] + bar.getHeight();
-        int screenH = a.getWindow().getDecorView().getHeight();
+        // Without the navigation bar, which the window may run under.
+        android.graphics.Rect visible = new android.graphics.Rect();
+        a.getWindow().getDecorView().getWindowVisibleDisplayFrame(visible);
+        int screenH = Math.min(visible.bottom, a.getWindow().getDecorView().getHeight());
 
         // 5.2: the text size pill sits in the top bar: top = bar top + 6, right 56.
         veil.addView(fontPill(a, p, host), position(barTop + Ui.dp(a, 6), Ui.dp(a, 56)));
@@ -119,7 +122,7 @@ final class Menu {
         int width = Ui.dp(a, Ui.scale(a, 260, false));
         int top = barBottom - Ui.dp(a, 12);
         int maxH = screenH - top - Ui.dp(a, 12) - Ui.dp(a, 24);
-        ScrollView scroll = new ScrollView(a);
+        final ScrollView scroll = new ScrollView(a);
         scroll.addView(card);
         card.measure(View.MeasureSpec.makeMeasureSpec(width, View.MeasureSpec.EXACTLY),
                 View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
@@ -140,8 +143,17 @@ final class Menu {
                 Tour.leave(root);
             }
         });
-        appear(block);
-        appear(veil.getChildAt(0));
+        if (animated) {
+            appear(block);
+            appear(veil.getChildAt(0));
+        } else {
+            // Opened again by the light / dark switch, which is at its end.
+            scroll.post(new Runnable() {
+                public void run() {
+                    scroll.scrollTo(0, scroll.getChildAt(0).getHeight());
+                }
+            });
+        }
         popup.showAtLocation(anchor, Gravity.TOP | Gravity.LEFT, 0, 0);
         Tour.enter(root, "modal");
         Tour.notify(a, "menuOpened");
@@ -305,7 +317,7 @@ final class Menu {
         LinearLayout.LayoutParams hl = wrap();
         hl.bottomMargin = Ui.dp(a, 8);
         lord.addView(Ui.text(a, "Anaran'ny Tompo", 12, p.textSecondary, true), hl);
-        LinearLayout names = new LinearLayout(a);
+        final FrameLayout names = new FrameLayout(a);
         GradientDrawable track = Ui.rounded(a, p.tertiary(), 999, 0);
         track.setStroke(1, p.dark ? 0x20FFFFFF : 0x20000000);
         names.setBackgroundDrawable(track);
@@ -314,15 +326,33 @@ final class Menu {
         final TextView[] seg = {Ui.centered(a, "Jesosy", 14, accent, true), Ui.centered(a, "Jesoa", 14, accent, true)};
         final int check = menuAccent(p, p.accent);
         final int labels = accent;
+        LinearLayout both = new LinearLayout(a);
+        final int half = Ui.dp(a, 74);
         for (int i = 0; i < 2; i++) {
             seg[i].setPadding(0, Ui.dp(a, 6), 0, Ui.dp(a, 6));
-            names.addView(seg[i], new LinearLayout.LayoutParams(Ui.dp(a, 74), ViewGroup.LayoutParams.WRAP_CONTENT));
+            both.addView(seg[i], new LinearLayout.LayoutParams(half, ViewGroup.LayoutParams.WRAP_CONTENT));
         }
-        paintNames(a, seg, host.jesoa(), check, labels);
+        both.measure(0, 0);
+        final View pill = new View(a);
+        pill.setBackgroundDrawable(Ui.rounded(a, check, 999, 0));
+        FrameLayout.LayoutParams pl = new FrameLayout.LayoutParams(half, both.getMeasuredHeight(), Gravity.TOP | Gravity.LEFT);
+        pl.leftMargin = host.jesoa() ? half : 0;
+        names.addView(pill, pl);
+        names.addView(both);
+        paintNames(seg, host.jesoa(), labels);
         names.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 host.toggleJesusName();
-                paintNames(a, seg, host.jesoa(), check, labels);
+                boolean jesoa = host.jesoa();
+                paintNames(seg, jesoa, labels);
+                FrameLayout.LayoutParams to = (FrameLayout.LayoutParams) pill.getLayoutParams();
+                to.leftMargin = jesoa ? half : 0;
+                pill.setLayoutParams(to);
+                if (Palette.slowPhone(a)) return;
+                android.view.animation.TranslateAnimation slide =
+                        new android.view.animation.TranslateAnimation(jesoa ? -half : half, 0, 0, 0);
+                slide.setDuration(180);
+                pill.startAnimation(slide);
             }
         });
         lord.addView(names, wrap());
@@ -333,12 +363,16 @@ final class Menu {
         LinearLayout controls = new LinearLayout(a);
         controls.setGravity(Gravity.CENTER_VERTICAL);
         controls.setPadding(Ui.dp(a, 18), ten, Ui.dp(a, 18), ten);
-        View theme = new MenuIcons.ThemeToggle(a, p.dark);
+        final MenuIcons.ThemeToggle theme = new MenuIcons.ThemeToggle(a, p.dark);
         theme.setContentDescription(p.dark ? "Mazava" : "Maizina");
         theme.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                popup.dismiss();
-                host.toggleDark();
+                theme.flip(new Runnable() {
+                    public void run() {
+                        popup.dismiss();
+                        host.toggleDark();
+                    }
+                });
             }
         });
         controls.addView(theme);
@@ -358,12 +392,8 @@ final class Menu {
         card.addView(controls);
     }
 
-    private static void paintNames(Activity a, TextView[] seg, boolean jesoa, int check, int accent) {
-        for (int i = 0; i < 2; i++) {
-            boolean on = (i == 1) == jesoa;
-            seg[i].setBackgroundDrawable(on ? Ui.rounded(a, check, 999, 0) : null);
-            seg[i].setTextColor(on ? 0xFFFFFFFF : accent);
-        }
+    private static void paintNames(TextView[] seg, boolean jesoa, int labels) {
+        for (int i = 0; i < 2; i++) seg[i].setTextColor((i == 1) == jesoa ? 0xFFFFFFFF : labels);
     }
 
     /** 5.2: A+ | 110% | A- on navBackground; taps don't close the menu. */

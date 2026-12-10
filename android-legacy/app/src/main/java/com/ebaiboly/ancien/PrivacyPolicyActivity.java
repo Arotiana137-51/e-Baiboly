@@ -30,6 +30,8 @@ import java.io.IOException;
  */
 public class PrivacyPolicyActivity extends Activity {
     private static final String ACCEPTED = "privacy_policy_accepted_v1";
+    /** "Tsy manaiky": the reader under it closes too. */
+    static boolean refused;
     private Palette p;
     private boolean mandatory, english;
     private TextView agree, close;
@@ -106,6 +108,7 @@ public class PrivacyPolicyActivity extends Activity {
         // Refusing is as easy as accepting: it leaves the app, which asks again next time.
         close = button(p.textPrimary, 0, p.divider, new Runnable() {
             public void run() {
+                refused = mandatory;
                 finish();
             }
         });

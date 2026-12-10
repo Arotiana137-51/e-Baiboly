@@ -33,7 +33,7 @@ fichier est le témoin qu'on se passe.
 ## État du relais
 
 - **Dernière main :** session locale (VS Code), 10 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 15 » (voir `git log`).
+- **Dernier commit de travail :** le commit « lot 16a » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
@@ -45,11 +45,11 @@ fichier est le témoin qu'on se passe.
   tutoriels, aide, première utilisation ; 15, mise à jour et correctifs de texte. Écrans essayés
   sur émulateur API 34. Détail :
   `GUIDE-LOCAL.md`, section 6, et `docs/legacy-parity.md`.
-- **En cours :** rien. Le lot 15 est fini : toutes les fonctions du RN sont là.
-- **Prochain pas exact :** lot 16, l'aspect final : captures côte à côte RN /
-  Ancien, barre d'état du lecteur (noire en Java, de la couleur de l'appli dans
-  le RN ?), restes du lot 6, sélecteur d'heure coloré, taille de l'APK. Puis 17
-  (publication), avec l'accord du mainteneur.
+- **En cours :** lot 16. Fait (16a) : taille de l'APK, barre d'état, curseurs du
+  menu. Toutes les fonctions du RN sont là depuis le lot 15.
+- **Prochain pas exact :** 16b : regarder les captures CI d'Android 4.1 et 4.4
+  (nouvelles), sélecteur d'heure coloré, captures côte à côte RN / Ancien à faire
+  valider. Puis 17 (publication), avec l'accord du mainteneur.
 - **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
   depuis la 7.1.1. `Net` apporte ces racines. Mais le navigateur d'un vieux
   téléphone refusera sans doute la page de téléchargement, et l'appli RN sur

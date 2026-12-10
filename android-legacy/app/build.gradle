@@ -11,6 +11,8 @@ def appVersionCode = (rnGradle =~ /(?m)^\s*versionCode\s+(\d+)\s*$/)[0][1] as in
 
 // Databases from `yarn build:legacy-db` (dist/legacy-db, git-ignored).
 def legacyDb = new File(repoRoot, "dist/legacy-db")
+// Compressed for the APK (packLegacyDb): 12 MB to download instead of 34.
+def packedDb = new File(buildDir, "legacyDbAssets")
 
 android {
     namespace "com.ebaiboly.ancien"
@@ -32,15 +34,15 @@ android {
 
     sourceSets {
         main {
-            // The databases (yarn build:legacy-db) and the app's own small files (life-situations.txt).
-            assets.srcDirs = [legacyDb, 'src/main/assets']
+            // The packed databases and the app's own small files (life-situations.txt).
+            assets.srcDirs = [packedDb, 'src/main/assets']
         }
     }
 
-    // Android before 2.3 can't read a compressed asset over 1 MB; the DBs
-    // are copied out on first launch, so store them as they are.
+    // Android before 2.3 can't read an asset the APK compresses over 1 MB: the
+    // packed databases are stored as they are, the app unpacks them (Db.java).
     androidResources {
-        noCompress "db"
+        noCompress "dbz"
     }
 
     lint {
@@ -58,7 +60,28 @@ tasks.register("checkLegacyDb") {
         }
     }
 }
-preBuild.dependsOn "checkLegacyDb"
+
+// Each database as <name>z: its user_version, its size, then its bytes deflated.
+tasks.register("packLegacyDb") {
+    dependsOn "checkLegacyDb"
+    inputs.files(["BibleMG65.db", "Hymns.db"].collect { new File(legacyDb, it) })
+    outputs.dir(packedDb)
+    doLast {
+        ["BibleMG65.db", "Hymns.db"].each { name ->
+            byte[] db = new File(legacyDb, name).bytes
+            new File(packedDb, name + "z").withOutputStream { file ->
+                def head = new DataOutputStream(file)
+                head.writeInt(java.nio.ByteBuffer.wrap(db, 60, 4).getInt())
+                head.writeInt(db.length)
+                head.flush()
+                def out = new java.util.zip.DeflaterOutputStream(file, new java.util.zip.Deflater(9))
+                out.write(db)
+                out.finish()
+            }
+        }
+    }
+}
+preBuild.dependsOn "packLegacyDb"
 
 // JVM tests only (nothing ships in the APK): Search.java against the real
 // databases over JDBC, compared with the RN results (SearchParityTest).

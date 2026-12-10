@@ -142,6 +142,7 @@ public class OnboardingActivity extends Activity {
         root.addView(sv);
         Ui.blueLightVeil(root, p);
         setContentView(root);
+        Ui.statusBar(this, p.backgroundPrimary);
     }
 
     private LinearLayout.LayoutParams fill(int bottom) {

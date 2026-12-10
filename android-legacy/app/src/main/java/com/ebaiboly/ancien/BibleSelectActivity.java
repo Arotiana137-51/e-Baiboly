@@ -96,6 +96,7 @@ public class BibleSelectActivity extends Activity {
         }
         Ui.blueLightVeil(root, p);
         setContentView(root);
+        Ui.statusBar(this, p.navBackground);
         go(BOOK);
     }
 

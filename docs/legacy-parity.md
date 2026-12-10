@@ -70,7 +70,8 @@ Valeurs : `docs/legacy-ui-spec.md` (tirée du code de `main`, commit 304ffd4).
 - Fait ensuite : menu complet (5) : voile, flèche, carte, tuiles et lignes avec leurs icônes dessinées, choix Jesosy / Jesoa appliqué au texte de la Bible, interrupteur soleil / lune, pastille A+ / % / A− dans la barre du haut ; voile chaud du mode sombre (8.1) ; glissement horizontal Baiboly / Fihirana (2.3) ; loupe et hamburger aux mesures de la spec (1.5).
 - Animations : pastille du bas qui glisse (220 ms), menu qui apparaît (140 ms, léger rebond), hamburger qui devient X (300 ms), pavé des cantiques en fondu.
 - Fait au lot 7b : recherche dans le texte du sélecteur Bible (6.3).
-- À faire : glissement animé des curseurs Jesosy / Jesoa et soleil / lune (180 ms) ; mode « téléphone lent » sans animation ; captures côte à côte.
+- Fait au lot 16a : curseurs Jesosy / Jesoa et soleil / lune qui glissent (180 ms), menu qui reste ouvert après soleil / lune, mode « téléphone lent » sans animation, barre d'état de la couleur de l'écran (`Ui.statusBar`), menu entier au-dessus de la barre de navigation.
+- À faire : captures côte à côte.
 - Écarts voulus : pas de texte justifié avant Android 8 (l'API n'existe pas).
 - Corrigé le 8 déc. 2026 (e33c741) : sur Android 8 et plus, des fins de ligne justifiées étaient coupées à droite. En justifiant, le découpage « haute qualité » d'Android casait un mot de plus en comptant sur des espaces rétrécies d'un tiers, que le dessin ne rétrécit pas. Le lecteur et la liste de versets passent par `Ui.justify` (découpage simple : la justification ne fait plus qu'étirer). Écart possible : les coupures de ligne peuvent différer un peu de l'appli RN, qui garde le découpage « haute qualité » (et dont le texte déborde sans doute de quelques pixels dans sa marge de 16 : non vérifié).
 - Gestes des lecteurs (double-tap = feuille d'actions, appui long = surlignage) : arrivent avec le lot 8, avec les écrans qu'ils ouvrent.
@@ -88,7 +89,7 @@ Valeurs : `docs/legacy-ui-spec.md` (tirée du code de `main`, commit 304ffd4).
 ## Points à surveiller
 
 - **Taille :** la base Bible fait 30 Mo une fois installée (dont 15 Mo de références croisées). Les téléphones Android 1.6–2.2 ont parfois moins de 200 Mo libres. Il faudra vérifier l'espace avant la copie et afficher un message clair si ça ne passe pas.
-- **Taille de l'APK :** les bases non compressées donnent un APK de 33 Mo (lot 6). Avec la copie au premier lancement, cela fait environ 65 Mo sur le téléphone. Piste : compresser les bases par morceaux de moins de 1 Mo et les décompresser à la copie.
-- **Fichiers dans l'APK :** sous Android 2.3, un fichier compressé dans l'APK ne peut pas dépasser 1 Mo. Les bases sont donc stockées **non compressées** (`noCompress "db"`), ou découpées en morceaux.
+- **Taille de l'APK :** 13 Mo depuis le lot 16a (35 avant) : Gradle compresse les bases (`packLegacyDb`), l'appli les décompresse au premier lancement, en arrière-plan derrière un écran d'attente. Avec la base installée, cela fait environ 47 Mo sur le téléphone.
+- **Fichiers dans l'APK :** sous Android 2.3, un fichier que l'APK compresse ne peut pas dépasser 1 Mo. Les `.dbz` sont donc stockés tels quels (`noCompress`), leur compression est la nôtre.
 - **FTS3 :** il manque peut-être sur certains SQLite d'Android 1.6–2.1. L'appli le teste au lancement et se rabat sur `LIKE`, avec les mêmes résultats mais plus lentement.
 - **Données de l'utilisateur :** la version Ancien a son propre identifiant. Elle ne reprend pas les notes ni les favoris d'une copie React Native du même téléphone. C'est rarement un problème, car un téléphone sous Android 7 n'a pas besoin de la version Ancien.

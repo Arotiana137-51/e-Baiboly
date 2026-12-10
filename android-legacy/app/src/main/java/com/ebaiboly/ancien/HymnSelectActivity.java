@@ -61,6 +61,7 @@ public class HymnSelectActivity extends Activity {
         veil.addView(column);
         Ui.blueLightVeil(veil, p);
         setContentView(veil);
+        Ui.statusBar(this, p.navBackground);
         select(book);
         // 7.1: the keypad fades in and out over the reader.
         if (Build.VERSION.SDK_INT >= 5) overridePendingTransition(android.R.anim.fade_in, 0);

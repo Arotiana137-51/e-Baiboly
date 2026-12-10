@@ -109,7 +109,8 @@ final class Ui {
     }
 
     /** The stack header of a first screen: the title, no way back. */
-    static TextView rootHeader(Context c, Palette p, String title) {
+    static TextView rootHeader(android.app.Activity c, Palette p, String title) {
+        statusBar(c, p.navBackground);
         TextView t = text(c, title, 18, 0xFFFFFFFF, true);
         t.setGravity(Gravity.CENTER_VERTICAL);
         t.setPadding(dp(c, 16), 0, dp(c, 16), 0);
@@ -149,11 +150,22 @@ final class Ui {
             lp.rightMargin = dp(a, 12);
             bar.addView(right, lp);
         }
-        if (android.os.Build.VERSION.SDK_INT >= 21) {
-            a.getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
-            a.getWindow().setStatusBarColor(p.navBackground);
-        }
+        statusBar(a, p.navBackground);
         return bar;
+    }
+
+    /** The phone's status bar in the colour under it, its icons dark on a light one (Android 6; before, it stays black). */
+    static void statusBar(android.app.Activity a, int color) {
+        int sdk = android.os.Build.VERSION.SDK_INT;
+        // White icons on the app's own colour whatever it is, as in the RN app: only the pale grounds count as light.
+        boolean light = ColorMath.luminance(color) > 0.7;
+        if (sdk < 21 || light && sdk < 23) return;
+        a.getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
+        a.getWindow().setStatusBarColor(color);
+        if (sdk >= 23) {
+            a.getWindow().getDecorView().setSystemUiVisibility(light
+                    ? android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR : 0);
+        }
     }
 
     /** A rounded fill that turns to pressedFill while touched, like the RN Pressable styles. */

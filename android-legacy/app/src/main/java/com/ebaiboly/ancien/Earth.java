@@ -3,7 +3,6 @@ package com.ebaiboly.ancien;
 import android.app.Activity;
 import android.content.Context;
 import android.graphics.drawable.GradientDrawable;
-import android.os.Build;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -59,13 +58,7 @@ final class Earth {
         });
         bar.addView(back, new LinearLayout.LayoutParams(Ui.dp(c, 56), Ui.dp(c, 56)));
         bar.addView(Ui.text(c, title, 18, ink, true));
-        if (Build.VERSION.SDK_INT >= 21) {
-            a.getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
-            a.getWindow().setStatusBarColor(ground);
-            if (Build.VERSION.SDK_INT >= 23 && !dark) {
-                a.getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
-            }
-        }
+        Ui.statusBar(a, ground);
         return bar;
     }
 
