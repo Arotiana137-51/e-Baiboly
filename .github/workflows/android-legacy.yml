@@ -73,7 +73,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [19, 23, 34]
+        api: [16, 19, 23, 34]
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -92,20 +92,24 @@ jobs:
           arch: ${{ matrix.api >= 30 && 'x86_64' || 'x86' }}
           target: ${{ matrix.api >= 30 && 'google_apis' || 'default' }}
           disable-animations: true
+          # screencap to a file, not exec-out: Android 4.4 and older don't have it. dd: their shell has no cp.
           script: |
             adb install -r app-debug.apk
             adb shell am start -W -n com.ebaiboly.ancien/.MainActivity
             sleep 25
             mkdir -p shots
-            adb exec-out screencap -p > shots/first-launch-api${{ matrix.api }}.png
+            adb shell screencap -p /data/local/tmp/first.png
+            adb pull /data/local/tmp/first.png shots/first-launch-api${{ matrix.api }}.png
             echo '<map><string name="privacy_policy_accepted_v1">true</string><string name="@onboarding_done">true</string></map>' > ready.xml
             adb push ready.xml /data/local/tmp/ready.xml
             adb shell am force-stop com.ebaiboly.ancien
-            adb shell run-as com.ebaiboly.ancien mkdir -p shared_prefs
-            adb shell run-as com.ebaiboly.ancien cp /data/local/tmp/ready.xml shared_prefs/ancien.xml
+            adb shell run-as com.ebaiboly.ancien mkdir shared_prefs || true
+            adb shell run-as com.ebaiboly.ancien dd if=/data/local/tmp/ready.xml of=shared_prefs/ancien.xml
             adb shell am start -W -n com.ebaiboly.ancien/.MainActivity
-            sleep 12
-            adb exec-out screencap -p > shots/home-bible-api${{ matrix.api }}.png
+            sleep 20
+            adb shell screencap -p /data/local/tmp/home.png
+            adb pull /data/local/tmp/home.png shots/home-bible-api${{ matrix.api }}.png
+            adb shell run-as com.ebaiboly.ancien cat shared_prefs/ancien.xml > shots/prefs-api${{ matrix.api }}.xml || true
             adb logcat -d -s AndroidRuntime:E > shots/crash-api${{ matrix.api }}.txt || true
             cat shots/crash-api${{ matrix.api }}.txt
 
