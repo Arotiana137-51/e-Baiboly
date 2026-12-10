@@ -67,6 +67,29 @@ final class Palette {
         return primary == null ? base : new Palette(base, primary.intValue());
     }
 
+    private static java.util.List<String[]> options;
+
+    /** PRIMARY_COLOR_OPTIONS, each {id, hex, name}, the default first (assets/palette.txt, scripts/widgetLookFixtures.mjs). */
+    static synchronized java.util.List<String[]> options(Context c) {
+        if (options == null) {
+            java.util.List<String[]> out = new java.util.ArrayList<String[]>();
+            try {
+                for (String line : TenyStore.asset(c, "palette.txt").split("\n")) {
+                    if (line.startsWith("P ")) out.add(line.trim().substring(2).split(" ", 3));
+                }
+            } catch (java.io.IOException e) {
+                return out;
+            }
+            options = out;
+        }
+        return options;
+    }
+
+    /** settings.lowEndMode: "Ho an'ny finday somary miadana", without animations. */
+    static boolean slowPhone(Context c) {
+        return "true".equals(c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString("settings.lowEndMode", null));
+    }
+
     static Integer parseHex(String hex) {
         if (hex == null || !hex.matches("#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})")) return null;
         if (hex.length() == 4) {

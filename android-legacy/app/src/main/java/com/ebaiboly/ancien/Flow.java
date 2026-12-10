@@ -10,6 +10,8 @@ import android.view.ViewGroup;
  */
 final class Flow extends ViewGroup {
     private final int gap;
+    /** justifyContent center: each line in the middle. */
+    boolean centered;
 
     Flow(Context c, int gapDp) {
         super(c);
@@ -43,7 +45,7 @@ final class Flow extends ViewGroup {
     @Override
     protected void onLayout(boolean changed, int l, int t, int r, int b) {
         int width = r - l - getPaddingLeft() - getPaddingRight();
-        int x = 0, y = 0, line = 0;
+        int x = 0, y = 0, line = 0, indent = 0;
         for (int i = 0; i < getChildCount(); i++) {
             View c = getChildAt(i);
             if (c.getVisibility() == GONE) continue;
@@ -52,10 +54,23 @@ final class Flow extends ViewGroup {
                 y += line + gap;
                 line = 0;
             }
-            int left = getPaddingLeft() + x, top = getPaddingTop() + y;
+            if (x == 0) indent = centered ? Math.max(0, (width - lineWidth(i, width)) / 2) : 0;
+            int left = getPaddingLeft() + indent + x, top = getPaddingTop() + y;
             c.layout(left, top, left + c.getMeasuredWidth(), top + c.getMeasuredHeight());
             x += c.getMeasuredWidth() + gap;
             line = Math.max(line, c.getMeasuredHeight());
         }
+    }
+
+    /** The width of the line that starts with child first. */
+    private int lineWidth(int first, int width) {
+        int x = 0;
+        for (int i = first; i < getChildCount(); i++) {
+            View c = getChildAt(i);
+            if (c.getVisibility() == GONE) continue;
+            if (x > 0 && x + gap + c.getMeasuredWidth() > width) break;
+            x += (x > 0 ? gap : 0) + c.getMeasuredWidth();
+        }
+        return x;
     }
 }

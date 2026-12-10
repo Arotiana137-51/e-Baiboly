@@ -34,6 +34,8 @@ final class Reminders {
     private static final String CHANNEL = "reading-reminder-v2", QUIET = "daily-verse-quiet",
             PROMINENT = "daily-verse-v2";
     static final int MAX_SLOTS = 5;
+    /** The slot the first launch offers: always the same one, so it can't be added twice. */
+    static final String DAILY_VERSE_SLOT = "daily-verse";
 
     /** ReminderSlot: time "HH:mm", frequency daily or weekly, dayOfWeek 0 (Sunday) to 6 or -1, kind null or "verse". */
     static final class Slot {

@@ -52,6 +52,10 @@ final class Menu {
         void openTenyHoAnao();
 
         void openReadingReminder();
+
+        void openPersonalization();
+
+        void openAbout();
     }
 
     /** menuAccent: base, lightened toward white in dark mode (55 / 45 / 30 % by luminance). */
@@ -195,18 +199,15 @@ final class Menu {
                 ll.topMargin = Ui.dp(a, 4);
                 tile.addView(label, ll);
                 final int index = r * 2 + i;
-                if (index <= 2) {
-                    tile.setOnClickListener(new View.OnClickListener() {
-                        public void onClick(View view) {
-                            popup.dismiss();
-                            if (index == 0) host.openFavorites();
-                            else if (index == 1) host.openHistory();
-                            else host.openNotes();
-                        }
-                    });
-                } else {
-                    comingSoon(a, popup, tile);
-                }
+                tile.setOnClickListener(new View.OnClickListener() {
+                    public void onClick(View view) {
+                        popup.dismiss();
+                        if (index == 0) host.openFavorites();
+                        else if (index == 1) host.openHistory();
+                        else if (index == 2) host.openNotes();
+                        else host.openPersonalization();
+                    }
+                });
                 row.addView(tile, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 48.5f));
                 if (i == 0) row.addView(new View(a), new LinearLayout.LayoutParams(0, 1, 3f));
             }
@@ -336,7 +337,12 @@ final class Menu {
         ring.setStroke(Ui.dp(a, 2), accent);
         about.setBackgroundDrawable(ring);
         about.setContentDescription("Mombamomba");
-        comingSoon(a, popup, about);
+        about.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View view) {
+                popup.dismiss();
+                host.openAbout();
+            }
+        });
         controls.addView(about, new LinearLayout.LayoutParams(Ui.dp(a, 36), Ui.dp(a, 36)));
         card.addView(controls);
     }

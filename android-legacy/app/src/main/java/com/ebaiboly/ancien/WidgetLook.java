@@ -124,11 +124,12 @@ final class WidgetLook {
         if (palette == null) {
             List<Swatch> out = new ArrayList<Swatch>();
             Map<String, String> names = new HashMap<String, String>();
+            for (String[] option : Palette.options(c)) names.put(option[1], option[2]);
             try {
                 for (String line : TenyStore.asset(c, "palette.txt").split("\n")) {
-                    String[] f = line.trim().split(" ", 4);
-                    if (f[0].equals("P")) names.put(f[2], f[3]);
-                    else if (f[0].equals("H")) out.add(new Swatch(names.get(f[1]), Palette.parseHex(f[1]).intValue()));
+                    if (!line.startsWith("H ")) continue;
+                    String hex = line.trim().substring(2);
+                    out.add(new Swatch(names.get(hex), Palette.parseHex(hex).intValue()));
                 }
             } catch (IOException e) {
                 return out;

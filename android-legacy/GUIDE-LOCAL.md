@@ -194,7 +194,7 @@ Autres fichiers utiles :
   `docs/download/`, workflow manuel `android-site-release.yml` (voir la
   section « Distribution outside Google Play » du `CLAUDE.md` racine).
 
-## 6. Où en est le chantier (9 décembre 2026)
+## 6. Où en est le chantier (10 décembre 2026)
 
 Fait et poussé (CI : compilation et tests OK, pas de plantage au démarrage
 sur API 23 et 34) :
@@ -220,7 +220,8 @@ sur API 23 et 34) :
 | 11b-2 | Écran Teny ho anao (`TenyHoAnaoActivity`, `TenyStore`), ligne « Widget » du menu, images des sentiments ; `Flow` prend la largeur de son contenu quand il n'a pas toute la ligne. Essayé sur émulateur API 34 | 4c98de9 |
 | 12 | Rappel de lecture : `Reminders` (rappels sous la clé RN, alarmes inexactes remises après chaque envoi, au lancement, au redémarrage ; notification du verset du jour qui ouvre le lecteur ; `RemindersTest`), écran `ReadingReminderActivity`, `Toggle` partagé. Essayé sur émulateur API 34 | 66f96be |
 | 13a | Widget verset du jour (`Widget`, `Widget.Heart`, `Db.ready`) : posé, cœur et appui essayés sur émulateur API 34 | ad2f251 |
-| 13b | **En cours.** Préparé : `Earth` (thème sable partagé, pas encore utilisé), `scripts/widgetLookFixtures.mjs`, `assets/palette.txt` et `widget-look-parity.txt` ; reste les écrans (voir `RELAIS.md`) | (ce commit) |
+| 13b | « Lokon'ny widget » et « Inona ilay widget? », `WidgetLook` (parité : `WidgetLookTest`), thème sable partagé `Earth`, étape « mettre le widget ». Widget, rappel à l'heure et après redémarrage essayés sur émulateur API 23 | eebb3d3 |
+| 14a | Loko manokana, À propos, confidentialité, écran allumé ; écran de première utilisation `OnboardingActivity` écrit mais pas encore branché | (ce commit) |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

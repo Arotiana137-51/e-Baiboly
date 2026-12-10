@@ -25,6 +25,8 @@ final class GuidePicture extends View {
     private static final int RING = 0xFFFF3B30;
     private final int res, minHeight;
     private final float aspect, u;
+    /** Of the corners, in dp. */
+    float radius = 16;
     private final Paint picture = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
     private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final AccelerateDecelerateInterpolator ease = new AccelerateDecelerateInterpolator();
@@ -87,11 +89,12 @@ final class GuidePicture extends View {
 
     @Override
     protected void onDraw(Canvas c) {
-        if (picture.getShader() != null) c.drawRoundRect(frame, 16 * u, 16 * u, picture);
+        if (picture.getShader() != null) c.drawRoundRect(frame, radius * u, radius * u, picture);
         if (tapX < 0) return;
-        // Down in 600 ms (a long press 1200), up in 400, over and over.
+        // Down in 600 ms (a long press 1200), up in 400, over and over; still on a slow phone.
         int down = hold ? 1200 : 600;
-        long t = SystemClock.uptimeMillis() % (down + 400);
+        boolean still = Palette.slowPhone(getContext());
+        long t = still ? 0 : SystemClock.uptimeMillis() % (down + 400);
         float pulse = ease.getInterpolation(t < down ? (float) t / down : 1 - (t - down) / 400f);
         boolean above = tapY > 0.7f;
         float x = frame.left + tapX * frame.width(), y = frame.top + tapY * frame.height();
@@ -114,6 +117,7 @@ final class GuidePicture extends View {
             c.drawRoundRect(new RectF(x - 50 * u, chip, x + 50 * u, chip + 22 * u), 10 * u, 10 * u, paint);
             text(c, "Tsindrio ela", 13, 0xFFFFFFFF, x, chip + 11 * u);
         }
+        if (still) return;
         // Only around the finger: an old phone redraws no more than it must.
         int near = Math.round(90 * u);
         postInvalidateDelayed(30, (int) x - near, (int) y - near, (int) x + near, (int) y + near);

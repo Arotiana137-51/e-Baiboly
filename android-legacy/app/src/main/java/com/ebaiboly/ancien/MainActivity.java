@@ -34,7 +34,8 @@ import java.util.List;
  * bottom. Sizes come from docs/legacy-ui-spec.md (sections 1 to 4).
  */
 public class MainActivity extends Activity implements Menu.Host {
-    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5, NOTES = 6, CULT = 7;
+    static final int PICK_BIBLE = 1, PICK_HYMN = 2, SEARCH = 3, FAVORITES = 4, HISTORY = 5, NOTES = 6, CULT = 7,
+            COLOR = 8;
     private static final long DOUBLE_TAP_MS = 280;
     private Palette p;
     private float fontScale;
@@ -87,6 +88,17 @@ public class MainActivity extends Activity implements Menu.Host {
         // A tapped verse notification, when the app was not running.
         if (state == null) readFrom(getIntent());
         Reminders.ensure(this);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // useKeepAwake: like a book left open, unless turned off in Mombamomba.
+        if (AboutActivity.keepScreenOn(prefs)) {
+            getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        } else {
+            getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        }
     }
 
     @Override
@@ -208,6 +220,20 @@ public class MainActivity extends Activity implements Menu.Host {
         dropBubble();
         show();
         startActivity(new Intent(this, MiscActivity.class));
+    }
+
+    /** HamburgerMenuPopover 'personalization': Loko manokana. */
+    public void openPersonalization() {
+        dropBubble();
+        show();
+        startActivityForResult(new Intent(this, PersonalizationActivity.class), COLOR);
+    }
+
+    /** HamburgerMenuPopover 'about': Mombamomba. */
+    public void openAbout() {
+        dropBubble();
+        show();
+        startActivity(new Intent(this, AboutActivity.class));
     }
 
     /** HamburgerMenuPopover 'reminder': Ora famakiana tiana. */
@@ -1245,6 +1271,12 @@ public class MainActivity extends Activity implements Menu.Host {
 
     @Override
     protected void onActivityResult(int request, int result, Intent data) {
+        if (request == COLOR) {
+            int top = list.getFirstVisiblePosition();
+            rebuild();
+            list.setSelection(top);
+            return;
+        }
         if (request == CULT) {
             // Back from the playlist: its edits may have moved the session (the propagator
             // follows currentEntry), and ▶ or a row tap asks to show the entry (cultShow).

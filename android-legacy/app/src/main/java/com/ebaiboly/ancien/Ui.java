@@ -108,6 +108,17 @@ final class Ui {
         }
     }
 
+    /** The stack header of a first screen: the title, no way back. */
+    static TextView rootHeader(Context c, Palette p, String title) {
+        TextView t = text(c, title, 18, 0xFFFFFFFF, true);
+        t.setGravity(Gravity.CENTER_VERTICAL);
+        t.setPadding(dp(c, 16), 0, dp(c, 16), 0);
+        t.setBackgroundColor(p.navBackground);
+        t.setLayoutParams(new android.widget.LinearLayout.LayoutParams(android.view.ViewGroup.LayoutParams.FILL_PARENT,
+                dp(c, 56)));
+        return t;
+    }
+
     /**
      * The RN stack header (RootNavigator headerOptions): 56 dp on navBackground,
      * back arrow, title 18 bold white, an optional view on the right. Back finishes.
