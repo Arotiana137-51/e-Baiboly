@@ -52,18 +52,16 @@ fichier est le témoin qu'on se passe.
   reste ; mêmes images du guide du widget pour tous ; texte de confidentialité propre
   à cette version (`ANCIEN` dans `scripts/legacyTexts.mjs`, malgache à relire). Il n'a
   pas de très vieux téléphone.
-- **Prochain pas exact :** faire déployer le Worker par le mainteneur (point suivant),
-  puis lire dans le journal CI d'Android 4.1 et 4.4 que les correctifs arrivent. Lot 17
-  (signature, page de téléchargement, clé `ancien` de `latest.json`) : jamais sans
-  son accord.
-- **Worker à déployer :** `cloudflare/issue-report-worker`, route `GET /site/...` et
-  codes HTTP corrigés (le serveur en ligne répond 200 même à un refus). Il sert aussi
-  l'appli publiée : ne pas déployer sans accord. `yarn install`, `yarn wrangler login`,
-  `yarn wrangler deploy --keep-vars` (sans `--keep-vars`, une variable réglée dans le
-  tableau de bord serait effacée). Tant que ce n'est pas dans `main`, un déploiement
-  fait depuis `main` retirerait la route.
-- **Vérifié en CI (48571205252) :** les émulateurs Android 4.1 et 4.4 joignent le Worker en
-  HTTPS. Il répond encore « not_found » : la route n'est pas déployée.
+- **Worker déployé par le mainteneur le 10 décembre 2026** (version 9d16bba7, code de
+  `cloudflare/issue-report-worker` sur cette branche). Vérifié : fichiers identiques à
+  ceux du site, refus en 400 / 404 / 405, émulateurs Android 4.1 et 4.4 servis (CI
+  48571205252, essai 2). Pas vérifié : un vrai signalement de bout en bout depuis.
+- **Attention :** ce code n'est pas dans `main`. Un déploiement fait depuis `main`
+  retirerait la route `/site` et remettrait le bug des codes HTTP. Version d'avant :
+  23efeee1-2ade-4a9f-8e38-86a6204c9e0d. Ne jamais déployer sans son accord.
+- **Prochain pas exact :** relecture du malgache de confidentialité par le mainteneur,
+  validation de l'aspect, puis lot 17 (signature, page de téléchargement, clé `ancien`
+  de `latest.json`), jamais sans son accord.
 - **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
   depuis la 7.1.1. `Net` apporte ces racines. Le navigateur d'un vieux téléphone
   refusera sans doute la page de téléchargement, et l'appli RN sur Android 7.0 ne
