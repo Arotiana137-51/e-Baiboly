@@ -40,6 +40,11 @@ final class Earth {
         accentTint = ColorMath.mixHex(card, color, dark ? 0.2f : 0.12f);
     }
 
+    /** The side padding of the 560 dp column these screens keep on tablets and sideways phones, in px. */
+    int side(int dp) {
+        return Ui.dp(c, dp + Math.max(0, (Ui.screenDp(c, true) - 560) / 2));
+    }
+
     /** A calm header on the sand ground, for these screens only: the back arrow and the title in ink. */
     View header(final Activity a, String title) {
         LinearLayout bar = new LinearLayout(c);
@@ -87,7 +92,7 @@ final class Earth {
         LinearLayout f = new LinearLayout(c);
         f.setOrientation(LinearLayout.VERTICAL);
         f.setBackgroundColor(ground);
-        f.setPadding(Ui.dp(c, 24), Ui.dp(c, 14), Ui.dp(c, 24), Ui.dp(c, 12));
+        f.setPadding(side(24), Ui.dp(c, 14), side(24), Ui.dp(c, 12));
         LinearLayout row = new LinearLayout(c);
         row.setGravity(Gravity.CENTER);
         for (int i = 0; i < dots[0]; i++) {

@@ -43,8 +43,16 @@
             android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".DictionaryEntryActivity" android:exported="false" />
         <activity android:name=".MiscActivity" android:exported="false" />
-        <activity android:name=".TenyHoAnaoActivity" android:exported="false" />
-        <activity android:name=".ReadingReminderActivity" android:exported="false" />
+        <!-- screenSize: since Android 3.2 a rotation changes it too, and would
+             drop what is being chosen. -->
+        <activity android:name=".TenyHoAnaoActivity" android:exported="false"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name=".ReadingReminderActivity" android:exported="false"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name=".WidgetLookActivity" android:exported="false"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+        <activity android:name=".WidgetGuideActivity" android:exported="false"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
         <!-- The daily verse widget; its heart apart and not exported, so no
              other app can change the favorites. -->
         <receiver android:name=".Widget" android:exported="true">

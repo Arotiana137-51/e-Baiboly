@@ -55,7 +55,7 @@ final class TenyStore {
         return calendar;
     }
 
-    private static String asset(Context c, String name) throws IOException {
+    static String asset(Context c, String name) throws IOException {
         InputStream in = c.getAssets().open(name);
         try {
             java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();

@@ -27,10 +27,15 @@ final class SegmentedToggle {
     private final int segment;
     private int shown = -1;
 
-    SegmentedToggle(Activity a, Palette p, String[] options, final Listener listener) {
+    SegmentedToggle(Activity a, Palette p, String[] options, Listener listener) {
+        this(a, p, options, listener, a.getResources().getDisplayMetrics().widthPixels);
+    }
+
+    /** In a column of the given width, in px. */
+    SegmentedToggle(Activity a, Palette p, String[] options, final Listener listener, int width) {
         this.a = a;
         this.p = p;
-        int trackWidth = a.getResources().getDisplayMetrics().widthPixels - Ui.dp(a, 32);
+        int trackWidth = width - Ui.dp(a, 32);
         FrameLayout frame = new FrameLayout(a);
         frame.setBackgroundDrawable(Ui.rounded(a, Palette.alpha(p.readerBackground, 0.85f), 999,
                 Palette.alpha(p.divider, p.dark ? 0.38f : 0.5f)));

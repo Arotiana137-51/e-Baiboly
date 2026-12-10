@@ -2,6 +2,7 @@ package com.ebaiboly.ancien;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.RectF;
@@ -21,7 +22,6 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -42,7 +42,7 @@ import java.util.Set;
  */
 public class TenyHoAnaoActivity extends Activity {
     // useEarthTheme: the calm sand-and-paper palette; only the accent follows the theme.
-    private int ground, card, quote, chip, ink, muted, line, edge, accent, onAccent, accentText, accentTint;
+    private Earth e;
     private static final Map<String, Integer> THEME_DOT = new HashMap<String, Integer>();
 
     static {
@@ -65,7 +65,9 @@ public class TenyHoAnaoActivity extends Activity {
     /** The stored state (ended plans kept until the next change) and the copy being edited. */
     private TenyStore.State state = TenyStore.EMPTY, draft, draftBase;
     private String step = "feeling";
-    private boolean startedEmpty, confirmClear, showAll;
+    private boolean startedEmpty, confirmClear, showAll, removeHint;
+    /** The last step of a first setup, "put the widget on the home screen?": then "summary" or "leave"; null when not asked. */
+    private String placing;
     /** null, a feeling id, or "unsure" ("Misafidy ny tsy hilaza"). */
     private String feeling, openTheme;
     /** The open sample: "default" (today's calendar verse), a situation id, or null; and its verse once read. */
@@ -78,27 +80,13 @@ public class TenyHoAnaoActivity extends Activity {
         super.onCreate(s);
         p = Palette.of(this);
         jesoa = "jesoa".equals(getSharedPreferences(Palette.PREFS, MODE_PRIVATE).getString("jesus_name", "jesosy"));
-        int color = p.accent;
-        if (p.dark) {
-            ground = 0xFF1E1A16; card = 0xFF2A241F; quote = 0xFF332C25; chip = 0xFF3A3129;
-            ink = 0xFFEDE4D8; muted = 0xFFB5A898; line = 0xFF3E352D; edge = 0xFF5A4E43;
-        } else {
-            ground = 0xFFF3ECE2; card = 0xFFFBF7F1; quote = 0xFFF1E8DC; chip = 0xFFEADFD1;
-            ink = 0xFF2E2924; muted = 0xFF6B5F53; line = 0xFFE7DCCD; edge = 0xFFD2C2AE;
-        }
-        // Checked on the chip, the surface closest to the text's own tone.
-        accentText = ColorMath.readableAccent(color, chip);
-        int[] fill = ColorMath.accentFill(p.dark ? accentText : color);
-        accent = fill[0];
-        onAccent = fill[1];
-        accentTint = ColorMath.mixHex(card, color, p.dark ? 0.2f : 0.12f);
-
+        e = new Earth(this);
         FrameLayout root = new FrameLayout(this);
-        root.setBackgroundColor(ground);
+        root.setBackgroundColor(e.ground);
         if (Build.VERSION.SDK_INT >= 14) root.setFitsSystemWindows(true);
         LinearLayout column = new LinearLayout(this);
         column.setOrientation(LinearLayout.VERTICAL);
-        column.addView(header());
+        column.addView(e.header(this, "Widget"));
         body = new FrameLayout(this);
         column.addView(body, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
         root.addView(column);
@@ -125,30 +113,6 @@ public class TenyHoAnaoActivity extends Activity {
                 render();
             }
         }, 0);
-    }
-
-    /** A calm header on the sand ground, for this screen only: the back arrow and "Widget" in ink. */
-    private View header() {
-        LinearLayout bar = new LinearLayout(this);
-        bar.setGravity(Gravity.CENTER_VERTICAL);
-        bar.setBackgroundColor(ground);
-        TextView back = Ui.centered(this, "←", 24, ink, false);
-        back.setContentDescription("Hiverina");
-        back.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                finish();
-            }
-        });
-        bar.addView(back, new LinearLayout.LayoutParams(Ui.dp(this, 56), Ui.dp(this, 56)));
-        bar.addView(Ui.text(this, "Widget", 18, ink, true));
-        if (Build.VERSION.SDK_INT >= 21) {
-            getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
-            getWindow().setStatusBarColor(ground);
-            if (Build.VERSION.SDK_INT >= 23 && !p.dark) {
-                getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
-            }
-        }
-        return bar;
     }
 
     // ---- State (useTenyHoAnao) ----
@@ -226,7 +190,10 @@ public class TenyHoAnaoActivity extends Activity {
         scroller = null;
         List<LifeSituations.Active> shown = live(state);
         String page;
-        if (draft != null && step.equals("feeling")) {
+        if (placing != null) {
+            page = "place";
+            placeStep();
+        } else if (draft != null && step.equals("feeling")) {
             page = step;
             feelingStep(shown);
         } else if (draft != null && step.equals("choose")) {
@@ -253,17 +220,77 @@ public class TenyHoAnaoActivity extends Activity {
         shownPage = page;
     }
 
-    private boolean firstSetup() {
-        return draft != null ? startedEmpty : live(state).isEmpty();
+    @Override
+    public void onConfigurationChanged(android.content.res.Configuration c) {
+        super.onConfigurationChanged(c);
+        render();
     }
 
-    /** The steps this person will actually see, for the dots (no widget step before lot 13). */
+    // Widgets are added and removed outside the app: asked again each time it comes back (useWidgetPlacement).
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (placing != null && Widget.isPlaced(this)) placed();
+        else render();
+    }
+
+    /** First setup only, where the launcher can add the widget itself and it is not there yet. */
+    private boolean placeNext() {
+        return firstSetup() && Widget.canPin(this) && !Widget.isPlaced(this);
+    }
+
+    /** The choice is saved: on to the widget question, the summary or out. */
+    private void finishSteps(String then, boolean place) {
+        if (place) {
+            placing = then;
+            render();
+        } else if (then.equals("leave")) {
+            leave();
+        }
+    }
+
+    private void placed() {
+        boolean out = placing.equals("leave");
+        placing = null;
+        if (out) leave();
+        else render();
+    }
+
+    private void placeStep() {
+        LinearLayout c = new LinearLayout(this);
+        c.addView(new GuidePicture(this, R.drawable.widget_guide_result, 720f / 402, 0), gap(0));
+        TextView title = serif("Apetraho eo amin'ny \u00E9cran d'accueil ny widget?", 25, 31, e.ink);
+        title.setGravity(Gravity.CENTER);
+        c.addView(title, gap(18));
+        c.addView(whatIsWidget(), gap(18));
+        ScrollView sv = scroll(c, false);
+        sv.setFillViewport(true);
+        c.setGravity(Gravity.CENTER);
+        c.setPadding(e.side(28), 0, e.side(28), 0);
+        page(sv, e.footer(dots("place"), "Eny", new Runnable() {
+            public void run() {
+                Widget.pin(TenyHoAnaoActivity.this);
+                placed();
+            }
+        }, "Tsia", new Runnable() {
+            public void run() {
+                placed();
+            }
+        }));
+    }
+
+    private boolean firstSetup() {
+        return draft != null || placing != null ? startedEmpty : live(state).isEmpty();
+    }
+
+    /** The steps this person will actually see, for the dots. */
     private int[] dots(String s) {
         List<String> steps = new ArrayList<String>();
         if (firstSetup()) steps.add("intro");
         steps.add("feeling");
         if (!"unsure".equals(feeling)) steps.add("choose");
         if ((draft != null ? draft : state).situations.size() > 1) steps.add("order");
+        if (placing != null || placeNext()) steps.add("place");
         return new int[]{steps.size(), steps.indexOf(s)};
     }
 
@@ -275,7 +302,7 @@ public class TenyHoAnaoActivity extends Activity {
         ScrollView sv = new ScrollView(this);
         sv.setVerticalFadingEdgeEnabled(false);
         content.setOrientation(LinearLayout.VERTICAL);
-        content.setPadding(Ui.dp(this, 24), Ui.dp(this, 8), Ui.dp(this, 24), Ui.dp(this, tight ? 12 : 32));
+        content.setPadding(e.side(24), Ui.dp(this, 8), e.side(24), Ui.dp(this, tight ? 12 : 32));
         sv.addView(content);
         scroller = sv;
         return sv;
@@ -305,17 +332,13 @@ public class TenyHoAnaoActivity extends Activity {
         return t;
     }
 
-    private void comingSoon() {
-        Toast.makeText(this, "Ho avy tsy ho ela amin'ity version ity.", Toast.LENGTH_SHORT).show();
-    }
-
     private View whatIsWidget() {
-        TextView t = Ui.centered(this, "Inona ilay widget? ›", 16, accentText, true);
+        TextView t = Ui.centered(this, "Inona ilay widget? ›", 16, e.accentText, true);
         t.setMinHeight(Ui.dp(this, 44));
         t.setPadding(Ui.dp(this, 8), 0, Ui.dp(this, 8), 0);
         t.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                comingSoon(); // WidgetGuide: lot 13
+                startActivity(new Intent(TenyHoAnaoActivity.this, WidgetGuideActivity.class));
             }
         });
         return t;
@@ -325,11 +348,11 @@ public class TenyHoAnaoActivity extends Activity {
         LinearLayout c = new LinearLayout(this);
         c.setGravity(Gravity.CENTER_HORIZONTAL);
         c.addView(new Sunrise(this), new LinearLayout.LayoutParams(Ui.dp(this, 160), Ui.dp(this, 92 + 12)));
-        TextView title = serif("Teny ho anao", 34, 40, ink);
+        TextView title = serif("Teny ho anao", 34, 40, e.ink);
         title.setGravity(Gravity.CENTER);
         c.addView(title, gap(18));
         TextView text = Ui.text(this, "Eto no misafidy ny teny hiseho ao amin'ny widget. Teny ampaherezana anao"
-                + " mifanaraka amin'izay toe-javatra hiainanao.", 18, ink, false);
+                + " mifanaraka amin'izay toe-javatra hiainanao.", 18, e.ink, false);
         text.setGravity(Gravity.CENTER);
         Ui.lineHeight(text, 28);
         c.addView(text, gap(18));
@@ -337,8 +360,8 @@ public class TenyHoAnaoActivity extends Activity {
         ScrollView sv = scroll(c, false);
         sv.setFillViewport(true);
         c.setGravity(Gravity.CENTER);
-        c.setPadding(Ui.dp(this, 28), 0, Ui.dp(this, 28), 0);
-        page(sv, footer(dots("intro"), "Hanohy", new Runnable() {
+        c.setPadding(e.side(28), 0, e.side(28), 0);
+        page(sv, e.footer(dots("intro"), "Hanohy", new Runnable() {
             public void run() {
                 edit("feeling");
             }
@@ -351,14 +374,14 @@ public class TenyHoAnaoActivity extends Activity {
 
     private void feelingStep(List<LifeSituations.Active> shown) {
         LinearLayout c = new LinearLayout(this);
-        c.addView(serif("Manahoana ny toe-ponao ankehitriny?", 25, 31, ink));
+        c.addView(serif("Manahoana ny toe-ponao ankehitriny?", 25, 31, e.ink));
         // Under the question, small and in italics (MG1865 text, as in the reader).
         SpannableStringBuilder ep = new SpannableStringBuilder("“Mankanesa aty amiko, ianareo rehetra izay miasa fatratra"
                 + " sy mavesatra entana, fa Izaho no hanome anareo fitsaharana.” ");
         int at = ep.length();
         ep.append("Matio 11:28");
         ep.setSpan(new StyleSpan(Typeface.BOLD), at, ep.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        TextView epigraph = Ui.text(this, ep, 13, muted, false);
+        TextView epigraph = Ui.text(this, ep, 13, e.muted, false);
         epigraph.setTypeface(Typeface.SERIF, Typeface.ITALIC);
         Ui.lineHeight(epigraph, 19);
         c.addView(epigraph, gap(10));
@@ -391,15 +414,16 @@ public class TenyHoAnaoActivity extends Activity {
             }), tl);
         }
         // Choosing not to say ends here, keeping the Fampaherezana tsotra.
-        page(scroll(c, true), footer(dots("feeling"), "unsure".equals(feeling) ? "Vita" : "Manaraka", new Runnable() {
+        page(scroll(c, true), e.footer(dots("feeling"), "unsure".equals(feeling) && !placeNext() ? "Vita" : "Manaraka", new Runnable() {
             public void run() {
                 if (!"unsure".equals(feeling)) {
                     step = "choose";
                     render();
                     return;
                 }
+                boolean place = placeNext();
                 draft = null;
-                leave();
+                finishSteps("leave", place);
             }
         }, "Hiverina", new Runnable() {
             public void run() {
@@ -421,23 +445,23 @@ public class TenyHoAnaoActivity extends Activity {
         box.setPadding(Ui.dp(this, hint != null ? 28 : 12), Ui.dp(this, hint != null ? 10 : 7),
                 Ui.dp(this, hint != null ? 28 : 12), Ui.dp(this, hint != null ? 10 : 7));
         if (hint == null) box.setMinimumHeight(Ui.dp(this, 76));
-        f.setBackgroundDrawable(framed(on ? accentTint : card, on ? accentText : line, 2, 18));
+        f.setBackgroundDrawable(e.framed(on ? e.accentTint : e.card, on ? e.accentText : e.line, 2, 18));
         if (artId != 0) {
             ImageView img = new ImageView(this);
             img.setImageResource(artId);
             box.addView(img, new LinearLayout.LayoutParams(Ui.dp(this, 40), Ui.dp(this, 40)));
         }
-        TextView t = Ui.centered(this, label, 17, ink, true);
+        TextView t = Ui.centered(this, label, 17, e.ink, true);
         Ui.lineHeight(t, 22);
         box.addView(t);
         if (hint != null) {
-            TextView h = Ui.centered(this, hint, 13, muted, false);
+            TextView h = Ui.centered(this, hint, 13, e.muted, false);
             Ui.lineHeight(h, 17);
             box.addView(h);
         }
         f.addView(box, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, ViewGroup.LayoutParams.FILL_PARENT));
         if (on) {
-            TextView tick = Ui.text(this, "✓", 18, accentText, true);
+            TextView tick = Ui.text(this, "✓", 18, e.accentText, true);
             FrameLayout.LayoutParams kl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
                     ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT);
             kl.topMargin = Ui.dp(this, 6);
@@ -457,8 +481,8 @@ public class TenyHoAnaoActivity extends Activity {
         Set<String> chosen = new HashSet<String>();
         for (LifeSituations.Active a : draft.situations) chosen.add(a.id);
         LinearLayout c = new LinearLayout(this);
-        c.addView(serif("Safidio ny karazana teny fampaherezana tianao hiseho eo amin'ny widget", 23, 30, ink));
-        TextView lead = Ui.text(this, "Azonao atao ny misafidy maromaro.", 16, muted, false);
+        c.addView(serif("Safidio ny karazana teny fampaherezana tianao hiseho eo amin'ny widget", 23, 30, e.ink));
+        TextView lead = Ui.text(this, "Azonao atao ny misafidy maromaro.", 16, e.muted, false);
         Ui.lineHeight(lead, 24);
         c.addView(lead, gap(12));
         // The general calendar: ticked until a situation is chosen, and ticking it again clears them.
@@ -476,11 +500,11 @@ public class TenyHoAnaoActivity extends Activity {
             fc.setGravity(Gravity.CENTER_VERTICAL);
             fc.setMinimumHeight(Ui.dp(this, 40));
             fc.setPadding(Ui.dp(this, 6), 0, Ui.dp(this, 14), 0);
-            fc.setBackgroundDrawable(Ui.rounded(this, chip, 20, 0));
+            fc.setBackgroundDrawable(Ui.rounded(this, e.chip, 20, 0));
             ImageView img = new ImageView(this);
             img.setImageResource(art(feeling));
             fc.addView(img, new LinearLayout.LayoutParams(Ui.dp(this, 28), Ui.dp(this, 28)));
-            TextView ft = Ui.text(this, "Ny safidinao · " + picked, 14, ink, true);
+            TextView ft = Ui.text(this, "Ny safidinao · " + picked, 14, e.ink, true);
             ft.setPadding(Ui.dp(this, 6), 0, 0, 0);
             fc.addView(ft);
             fc.setOnClickListener(new View.OnClickListener() {
@@ -503,11 +527,11 @@ public class TenyHoAnaoActivity extends Activity {
                 more.setPadding(Ui.dp(this, 18), 0, Ui.dp(this, 18), 0);
                 GradientDrawable dash = new GradientDrawable();
                 dash.setCornerRadius(Ui.dp(this, 18));
-                dash.setStroke(Ui.dp(this, 1.5f), edge, Ui.dp(this, 5), Ui.dp(this, 4));
+                dash.setStroke(Ui.dp(this, 1.5f), e.edge, Ui.dp(this, 5), Ui.dp(this, 4));
                 more.setBackgroundDrawable(dash);
-                more.addView(Ui.text(this, "Hijery ny toe-javatra rehetra", 17, ink, true),
+                more.addView(Ui.text(this, "Hijery ny toe-javatra rehetra", 17, e.ink, true),
                         new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-                more.addView(Ui.text(this, "▾", 16, muted, true));
+                more.addView(Ui.text(this, "▾", 16, e.muted, true));
                 more.setOnClickListener(new View.OnClickListener() {
                     public void onClick(View v) {
                         showAll = true;
@@ -527,7 +551,7 @@ public class TenyHoAnaoActivity extends Activity {
                 final boolean open = theme[0].equals(openTheme);
                 LinearLayout tc = new LinearLayout(this);
                 tc.setOrientation(LinearLayout.VERTICAL);
-                tc.setBackgroundDrawable(framed(card, line, 1.5f, 18));
+                tc.setBackgroundDrawable(e.framed(e.card, e.line, 1.5f, 18));
                 LinearLayout head = new LinearLayout(this);
                 head.setGravity(Gravity.CENTER_VERTICAL);
                 head.setMinimumHeight(Ui.dp(this, 60));
@@ -535,14 +559,14 @@ public class TenyHoAnaoActivity extends Activity {
                 View dot = new View(this);
                 dot.setBackgroundDrawable(Ui.rounded(this, THEME_DOT.get(theme[0]).intValue(), 6, 0));
                 head.addView(dot, new LinearLayout.LayoutParams(Ui.dp(this, 12), Ui.dp(this, 12)));
-                TextView tt = Ui.text(this, theme[1], 17, ink, true);
+                TextView tt = Ui.text(this, theme[1], 17, e.ink, true);
                 Ui.lineHeight(tt, 22);
                 LinearLayout.LayoutParams ttl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
                 ttl.leftMargin = Ui.dp(this, 12);
                 ttl.rightMargin = Ui.dp(this, 12);
                 head.addView(tt, ttl);
                 head.addView(Ui.text(this, ticked > 0 ? ticked + " / " + list.size() : String.valueOf(list.size()), 14,
-                        ticked > 0 ? accentText : muted, false));
+                        ticked > 0 ? e.accentText : e.muted, false));
                 head.setOnClickListener(new View.OnClickListener() {
                     public void onClick(View v) {
                         openTheme = open ? null : theme[0];
@@ -560,16 +584,17 @@ public class TenyHoAnaoActivity extends Activity {
                 c.addView(tc, gap(12));
             }
         }
-        page(scroll(c, false), footer(dots("choose"), count > 1 ? "Manaraka" : "Vita", new Runnable() {
+        page(scroll(c, false), e.footer(dots("choose"), count > 1 || placeNext() ? "Manaraka" : "Vita", new Runnable() {
             public void run() {
                 if (count > 1) {
                     step = "order";
                     render();
                     return;
                 }
+                boolean place = placeNext();
                 commitDraft();
                 // Fampaherezana tsotra: no plan to sum up, back where the person came from.
-                if (count == 0) leave();
+                finishSteps(count == 0 ? "leave" : "summary", place);
             }
         }, "Hiverina", new Runnable() {
             public void run() {
@@ -596,7 +621,7 @@ public class TenyHoAnaoActivity extends Activity {
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
         if (framed) {
-            box.setBackgroundDrawable(framed(card, chosen ? accentText : line, 2, 18));
+            box.setBackgroundDrawable(e.framed(e.card, chosen ? e.accentText : e.line, 2, 18));
             box.setPadding(Ui.dp(this, 18), Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 10));
         } else {
             box.setBackgroundDrawable(topLine());
@@ -611,17 +636,17 @@ public class TenyHoAnaoActivity extends Activity {
         } else {
             LinearLayout l = new LinearLayout(this);
             l.setOrientation(LinearLayout.VERTICAL);
-            TextView t = Ui.text(this, label, 17, ink, true);
+            TextView t = Ui.text(this, label, 17, e.ink, true);
             Ui.lineHeight(t, 22);
             l.addView(t);
-            TextView h = Ui.text(this, hint, 14, muted, false);
+            TextView h = Ui.text(this, hint, 14, e.muted, false);
             Ui.lineHeight(h, 19);
             l.addView(h);
             content = l;
         }
         main.addView(content, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        TextView check = Ui.centered(this, chosen ? "✓" : "", 15, onAccent, true);
-        check.setBackgroundDrawable(chosen ? framed(accent, accent, 2, 14) : framed(0, accentText, 2, 14));
+        TextView check = Ui.centered(this, chosen ? "✓" : "", 15, e.onAccent, true);
+        check.setBackgroundDrawable(chosen ? e.framed(e.accent, e.accent, 2, 14) : e.framed(0, e.accentText, 2, 14));
         LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(Ui.dp(this, 28), Ui.dp(this, 28));
         cl.leftMargin = Ui.dp(this, 12);
         main.addView(check, cl);
@@ -632,7 +657,7 @@ public class TenyHoAnaoActivity extends Activity {
         });
         box.addView(main);
         final boolean open = sampleKey.equals(sampleId);
-        TextView link = Ui.text(this, open ? "Ohatra ▾" : "Ohatra ▸", 14, accentText, true);
+        TextView link = Ui.text(this, open ? "Ohatra ▾" : "Ohatra ▸", 14, e.accentText, true);
         link.setPadding(0, Ui.dp(this, 6), Ui.dp(this, 12), Ui.dp(this, 6));
         link.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
@@ -645,7 +670,7 @@ public class TenyHoAnaoActivity extends Activity {
         if (open && sample != null) {
             LinearLayout q = new LinearLayout(this);
             q.setOrientation(LinearLayout.VERTICAL);
-            q.setBackgroundDrawable(Ui.rounded(this, quote, 12, 0));
+            q.setBackgroundDrawable(Ui.rounded(this, e.quote, 12, 0));
             q.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), Ui.dp(this, 14));
             q.addView(verseQuote(sample, false));
             LinearLayout.LayoutParams ql = gap(4);
@@ -688,16 +713,16 @@ public class TenyHoAnaoActivity extends Activity {
     private View verseQuote(String[] verse, boolean large) {
         LinearLayout v = new LinearLayout(this);
         v.setOrientation(LinearLayout.VERTICAL);
-        TextView text = Ui.text(this, verse[1], large ? 23 : 17, ink, false);
+        TextView text = Ui.text(this, verse[1], large ? 23 : 17, e.ink, false);
         text.setTypeface(Typeface.SERIF);
         Ui.lineHeight(text, large ? 33 : 26);
         v.addView(text);
         LinearLayout ref = new LinearLayout(this);
         ref.setGravity(Gravity.CENTER_VERTICAL);
         View rule = new View(this);
-        rule.setBackgroundColor(accentText);
+        rule.setBackgroundColor(e.accentText);
         ref.addView(rule, new LinearLayout.LayoutParams(Ui.dp(this, 24), Math.max(1, Ui.dp(this, 1.5f))));
-        TextView r = Ui.text(this, verse[0], 14, accentText, true);
+        TextView r = Ui.text(this, verse[0], 14, e.accentText, true);
         r.setPadding(Ui.dp(this, 10), 0, 0, 0);
         ref.addView(r);
         v.addView(ref, gap(10));
@@ -717,10 +742,10 @@ public class TenyHoAnaoActivity extends Activity {
     private View facts(LifeSituations.Situation s, int shown) {
         LinearLayout f = new LinearLayout(this);
         f.setOrientation(LinearLayout.VERTICAL);
-        TextView label = Ui.text(this, "Loahevitra", 13, muted, true);
+        TextView label = Ui.text(this, "Loahevitra", 13, e.muted, true);
         Ui.lineHeight(label, 17);
         f.addView(label);
-        TextView title = Ui.text(this, s.label, 17, ink, true);
+        TextView title = Ui.text(this, s.label, 17, e.ink, true);
         Ui.lineHeight(title, 22);
         f.addView(title, gap(2));
         LinearLayout.LayoutParams tl = gap(6);
@@ -728,7 +753,7 @@ public class TenyHoAnaoActivity extends Activity {
         f.addView(lengthTag(s), tl);
         String cadence = cadenceText(s);
         if (cadence != null) {
-            TextView c = Ui.text(this, cadence, 14, muted, false);
+            TextView c = Ui.text(this, cadence, 14, e.muted, false);
             Ui.lineHeight(c, 19);
             f.addView(c, gap(6));
         }
@@ -740,11 +765,11 @@ public class TenyHoAnaoActivity extends Activity {
     private View lengthTag(LifeSituations.Situation s) {
         Flow tag = new Flow(this, 6);
         tag.setPadding(Ui.dp(this, 10), Ui.dp(this, 5), Ui.dp(this, 10), Ui.dp(this, 5));
-        tag.setBackgroundDrawable(Ui.rounded(this, chip, 8, 0));
-        TextView l = Ui.text(this, LENGTH_TITLE + ":", 13, muted, true);
+        tag.setBackgroundDrawable(Ui.rounded(this, e.chip, 8, 0));
+        TextView l = Ui.text(this, LENGTH_TITLE + ":", 13, e.muted, true);
         Ui.lineHeight(l, 19);
         tag.addView(l);
-        TextView v = Ui.text(this, lengthText(s), 15, ink, true);
+        TextView v = Ui.text(this, lengthText(s), 15, e.ink, true);
         Ui.lineHeight(v, 19);
         tag.addView(v);
         return tag;
@@ -760,14 +785,14 @@ public class TenyHoAnaoActivity extends Activity {
             @Override
             protected void onDraw(Canvas c) {
                 float r = getHeight() / 2f;
-                paint.setColor(line);
+                paint.setColor(e.line);
                 c.drawRoundRect(new RectF(0, 0, getWidth(), getHeight()), r, r, paint);
-                paint.setColor(accentText);
+                paint.setColor(e.accentText);
                 c.drawRoundRect(new RectF(0, 0, getWidth() * (float) shown / days, getHeight()), r, r, paint);
             }
         };
         row.addView(bar, new LinearLayout.LayoutParams(0, Ui.dp(this, 6), 1));
-        TextView n = Ui.text(this, shown + " / " + days, 14, muted, false);
+        TextView n = Ui.text(this, shown + " / " + days, 14, e.muted, false);
         n.setPadding(Ui.dp(this, 10), 0, 0, 0);
         row.addView(n);
         return row;
@@ -775,13 +800,13 @@ public class TenyHoAnaoActivity extends Activity {
 
     private void orderStep() {
         LinearLayout c = new LinearLayout(this);
-        c.addView(serif("Alaharo araka izay tianao", 23, 30, ink));
-        TextView lead = Ui.text(this, "Andininy iray isan'andro, mifandimby araka io filaharana io.", 16, muted, false);
+        c.addView(serif("Alaharo araka izay tianao", 23, 30, e.ink));
+        TextView lead = Ui.text(this, "Andininy iray isan'andro, mifandimby araka io filaharana io.", 16, e.muted, false);
         Ui.lineHeight(lead, 24);
         c.addView(lead, gap(12));
         LinearLayout list = new LinearLayout(this);
         list.setOrientation(LinearLayout.VERTICAL);
-        list.setBackgroundDrawable(Ui.rounded(this, card, 20, 0));
+        list.setBackgroundDrawable(Ui.rounded(this, e.card, 20, 0));
         list.setPadding(Ui.dp(this, 18), 0, Ui.dp(this, 18), 0);
         for (int i = 0; i < draft.situations.size(); i++) {
             final LifeSituations.Active a = draft.situations.get(i);
@@ -791,7 +816,7 @@ public class TenyHoAnaoActivity extends Activity {
             row.setGravity(Gravity.CENTER_VERTICAL);
             row.setPadding(0, Ui.dp(this, 8), 0, Ui.dp(this, 8));
             if (i > 0) row.setBackgroundDrawable(topLine());
-            row.addView(Ui.text(this, String.valueOf(i + 1), 17, accentText, true),
+            row.addView(Ui.text(this, String.valueOf(i + 1), 17, e.accentText, true),
                     new LinearLayout.LayoutParams(Ui.dp(this, 24), ViewGroup.LayoutParams.WRAP_CONTENT));
             row.addView(facts(s, -1), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
             row.addView(arrow("▲", "Atsangano", i == 0, new Runnable() {
@@ -809,9 +834,11 @@ public class TenyHoAnaoActivity extends Activity {
             list.addView(row);
         }
         c.addView(list, gap(12));
-        page(scroll(c, false), footer(dots("order"), "Vita", new Runnable() {
+        page(scroll(c, false), e.footer(dots("order"), placeNext() ? "Manaraka" : "Vita", new Runnable() {
             public void run() {
+                boolean place = placeNext();
                 commitDraft();
+                finishSteps("summary", place);
             }
         }, "Hiverina", new Runnable() {
             public void run() {
@@ -822,7 +849,7 @@ public class TenyHoAnaoActivity extends Activity {
     }
 
     private View arrow(String glyph, String name, boolean disabled, final Runnable run) {
-        TextView t = Ui.centered(this, glyph, 16, muted, true);
+        TextView t = Ui.centered(this, glyph, 16, e.muted, true);
         t.setContentDescription(name);
         t.setLayoutParams(new LinearLayout.LayoutParams(Ui.dp(this, 44), Ui.dp(this, 44)));
         if (disabled) {
@@ -848,12 +875,16 @@ public class TenyHoAnaoActivity extends Activity {
         Map<String, Integer> positions = plans.planPositions(state.situations, today, state.since);
         LinearLayout c = new LinearLayout(this);
         boolean first = true;
+        if (Widget.canPin(this)) {
+            c.addView(widgetCard(Widget.isPlaced(this)), gap(0));
+            first = false;
+        }
         // A check-in takes the place of the verse.
         for (final LifeSituations.Active a : plans.checkInsDue(today, shownPlans)) {
             LifeSituations.Situation s = plans.byId(a.id);
             if (s == null) continue;
             LinearLayout hero = hero();
-            TextView q = serif("Mbola ao amin'ny « " + s.label + " » ve ianao?", 24, 32, ink);
+            TextView q = serif("Mbola ao amin'ny « " + s.label + " » ve ianao?", 24, 32, e.ink);
             q.setGravity(Gravity.CENTER);
             hero.addView(q);
             LinearLayout.LayoutParams tl = gap(16);
@@ -864,17 +895,17 @@ public class TenyHoAnaoActivity extends Activity {
                 Integer at = positions.get(a.id);
                 hero.addView(progress(at == null ? 0 : at.intValue(), s.days), gap(16 + 4));
             }
-            hero.addView(pill("Mbola eo", "filled", new Runnable() {
+            hero.addView(e.pill("Mbola eo", "filled", new Runnable() {
                 public void run() {
                     apply(TenyStore.stillIn(frozen(), a.id, today));
                 }
             }), gap(16));
-            hero.addView(pill("Efa nihatsara", "outline", new Runnable() {
+            hero.addView(e.pill("Efa nihatsara", "outline", new Runnable() {
                 public void run() {
                     apply(TenyStore.remove(frozen(), a.id));
                 }
             }), gap(12));
-            hero.addView(pill("Toe-javatra hafa", "quiet", new Runnable() {
+            hero.addView(e.pill("Toe-javatra hafa", "quiet", new Runnable() {
                 public void run() {
                     // This one ends, and the steps open to choose another.
                     apply(TenyStore.remove(frozen(), a.id));
@@ -886,7 +917,7 @@ public class TenyHoAnaoActivity extends Activity {
         }
         if (todayVerse != null) {
             LinearLayout hero = hero();
-            TextView eyebrow = Ui.text(this, "NY TENY ANIO", 13, muted, true);
+            TextView eyebrow = Ui.text(this, "NY TENY ANIO", 13, e.muted, true);
             if (Build.VERSION.SDK_INT >= 21) eyebrow.setLetterSpacing(0.8f / 13);
             hero.addView(eyebrow);
             hero.addView(verseQuote(todayVerse, true), gap(16));
@@ -896,9 +927,9 @@ public class TenyHoAnaoActivity extends Activity {
         LinearLayout head = new LinearLayout(this);
         head.setGravity(Gravity.CENTER_VERTICAL);
         head.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), 0);
-        head.addView(Ui.text(this, "Ny karazana teny ho anao", 15, ink, true),
+        head.addView(Ui.text(this, "Ny karazana teny ho anao", 15, e.ink, true),
                 new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        TextView ovay = Ui.text(this, "Ovay", 15, accentText, true);
+        TextView ovay = Ui.text(this, "Ovay", 15, e.accentText, true);
         ovay.setMinHeight(Ui.dp(this, 44));
         ovay.setGravity(Gravity.CENTER_VERTICAL);
         ovay.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), 0);
@@ -926,13 +957,13 @@ public class TenyHoAnaoActivity extends Activity {
         if (safety) {
             // NOTE: the RN app asks to confirm 117 (national emergency number) before release.
             TextView note = Ui.text(this, "Raha mavesatra loatra ny alahelo na olana manjo anao, manantona mpitsabo na"
-                    + " mpitondra fivavahana, na antsoy ny 117.", 14, ink, false);
+                    + " mpitondra fivavahana, na antsoy ny 117.", 14, e.ink, false);
             Ui.lineHeight(note, 21);
             note.setPadding(Ui.dp(this, 16), Ui.dp(this, 14), Ui.dp(this, 16), Ui.dp(this, 14));
-            note.setBackgroundDrawable(Ui.rounded(this, chip, 16, 0));
+            note.setBackgroundDrawable(Ui.rounded(this, e.chip, 16, 0));
             c.addView(note, gap(12));
         }
-        TextView where = Ui.text(this, "Aiza no hisehoany?", 15, ink, true);
+        TextView where = Ui.text(this, "Aiza no hisehoany?", 15, e.ink, true);
         where.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), 0);
         c.addView(where, gap(12 + 8));
         LinearLayout switches = cardBox();
@@ -949,20 +980,20 @@ public class TenyHoAnaoActivity extends Activity {
                     }
                 }));
         c.addView(switches, gap(12));
-        c.addView(linkRow("Lokon'ny widget"), gap(12));
-        c.addView(linkRow("Inona ilay widget?"), gap(12));
+        c.addView(linkRow("Lokon'ny widget", WidgetLookActivity.class), gap(12));
+        c.addView(linkRow("Inona ilay widget?", WidgetGuideActivity.class), gap(12));
         if (confirmClear) {
             LinearLayout hero = hero();
-            TextView t = Ui.text(this, "Hofafana daholo ve ny toe-javatra rehetra voafidy?", 17, ink, true);
+            TextView t = Ui.text(this, "Hofafana daholo ve ny toe-javatra rehetra voafidy?", 17, e.ink, true);
             Ui.lineHeight(t, 22);
             hero.addView(t);
-            hero.addView(pill("Fafao", "filled", new Runnable() {
+            hero.addView(e.pill("Fafao", "filled", new Runnable() {
                 public void run() {
                     confirmClear = false;
                     apply(TenyStore.EMPTY);
                 }
             }), gap(16));
-            hero.addView(pill("Aoka izay", "quiet", new Runnable() {
+            hero.addView(e.pill("Aoka izay", "quiet", new Runnable() {
                 public void run() {
                     confirmClear = false;
                     render();
@@ -970,7 +1001,7 @@ public class TenyHoAnaoActivity extends Activity {
             }), gap(12));
             c.addView(hero, gap(12));
         } else {
-            TextView clear = Ui.centered(this, "Fafao ny zava-drehetra", 16, muted, true);
+            TextView clear = Ui.centered(this, "Fafao ny zava-drehetra", 16, e.muted, true);
             clear.setMinHeight(Ui.dp(this, 48));
             clear.setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
@@ -1015,10 +1046,50 @@ public class TenyHoAnaoActivity extends Activity {
         }, 0);
     }
 
+    /** On adds the widget (the launcher's own card). Android can't take it off for the app: off only says how. */
+    private View widgetCard(final boolean placed) {
+        LinearLayout box = cardBox();
+        LinearLayout row = new LinearLayout(this);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.setMinimumHeight(Ui.dp(this, 60));
+        row.setPadding(0, Ui.dp(this, 8), 0, Ui.dp(this, 8));
+        FrameLayout badge = new FrameLayout(this);
+        badge.setBackgroundDrawable(Ui.rounded(this, e.accentTint, 22, 0));
+        badge.addView(new MenuIcons.Icon(this, MenuIcons.BUBBLE, e.accentText), new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+        row.addView(badge, new LinearLayout.LayoutParams(Ui.dp(this, 44), Ui.dp(this, 44)));
+        LinearLayout text = new LinearLayout(this);
+        text.setOrientation(LinearLayout.VERTICAL);
+        text.addView(Ui.text(this, "Widget", 17, e.ink, true));
+        text.addView(Ui.text(this, placed ? "\u2713 Eo amin'ny \u00E9cran d'accueil"
+                : "Tsy eo amin'ny \u00E9cran d'accueil", 14, placed ? e.accentText : e.muted, false));
+        LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+        tl.leftMargin = tl.rightMargin = Ui.dp(this, 12);
+        row.addView(text, tl);
+        row.addView(new Toggle(this, placed, placed ? e.accentText : e.edge, e.card),
+                new LinearLayout.LayoutParams(Ui.dp(this, 52), Ui.dp(this, 32)));
+        row.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                removeHint = placed;
+                if (!placed) Widget.pin(TenyHoAnaoActivity.this);
+                render();
+            }
+        });
+        box.addView(row);
+        if (placed && removeHint) {
+            TextView hint = Ui.text(this, "Raha esorina ny widget: tsindrio ela ilay widget eo amin'ny \u00E9cran"
+                    + " d'accueil.", 14, e.muted, false);
+            hint.setBackgroundDrawable(topLine());
+            hint.setPadding(0, Ui.dp(this, 12), 0, Ui.dp(this, 12));
+            box.addView(hint);
+        }
+        return box;
+    }
+
     private LinearLayout hero() {
         LinearLayout h = new LinearLayout(this);
         h.setOrientation(LinearLayout.VERTICAL);
-        h.setBackgroundDrawable(Ui.rounded(this, card, 24, 0));
+        h.setBackgroundDrawable(Ui.rounded(this, e.card, 24, 0));
         h.setPadding(Ui.dp(this, 24), Ui.dp(this, 24), Ui.dp(this, 24), Ui.dp(this, 22));
         return h;
     }
@@ -1026,22 +1097,22 @@ public class TenyHoAnaoActivity extends Activity {
     private LinearLayout cardBox() {
         LinearLayout b = new LinearLayout(this);
         b.setOrientation(LinearLayout.VERTICAL);
-        b.setBackgroundDrawable(Ui.rounded(this, card, 20, 0));
+        b.setBackgroundDrawable(Ui.rounded(this, e.card, 20, 0));
         b.setPadding(Ui.dp(this, 18), 0, Ui.dp(this, 18), 0);
         return b;
     }
 
-    private View linkRow(String label) {
+    private View linkRow(String label, final Class<?> screen) {
         LinearLayout row = cardBox();
         row.setOrientation(LinearLayout.HORIZONTAL);
         row.setGravity(Gravity.CENTER_VERTICAL);
         row.setMinimumHeight(Ui.dp(this, 56));
-        TextView t = Ui.text(this, label, 17, ink, true);
+        TextView t = Ui.text(this, label, 17, e.ink, true);
         row.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        row.addView(Ui.text(this, "›", 16, muted, true));
+        row.addView(Ui.text(this, "›", 16, e.muted, true));
         row.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                comingSoon(); // WidgetLook / WidgetGuide: lot 13
+                startActivity(new Intent(TenyHoAnaoActivity.this, screen));
             }
         });
         return row;
@@ -1055,16 +1126,16 @@ public class TenyHoAnaoActivity extends Activity {
         if (lined) row.setBackgroundDrawable(topLine());
         LinearLayout text = new LinearLayout(this);
         text.setOrientation(LinearLayout.VERTICAL);
-        TextView t = Ui.text(this, title, 17, ink, true);
+        TextView t = Ui.text(this, title, 17, e.ink, true);
         Ui.lineHeight(t, 22);
         text.addView(t);
         if (hint != null) {
-            TextView h = Ui.text(this, hint, 14, muted, false);
+            TextView h = Ui.text(this, hint, 14, e.muted, false);
             Ui.lineHeight(h, 19);
             text.addView(h);
         }
         row.addView(text, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        Toggle s = new Toggle(this, on, on ? accentText : edge, card);
+        Toggle s = new Toggle(this, on, on ? e.accentText : e.edge, e.card);
         LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(Ui.dp(this, 52), Ui.dp(this, 32));
         sl.leftMargin = Ui.dp(this, 12);
         row.addView(s, sl);
@@ -1076,67 +1147,9 @@ public class TenyHoAnaoActivity extends Activity {
         return row;
     }
 
-    /** Pill: the step's action filled, the others outlined ("quiet" for the one that changes nothing). */
-    private View pill(String label, String kind, final Runnable run) {
-        boolean filled = kind.equals("filled");
-        int color = filled ? onAccent : kind.equals("outline") ? accentText : ink;
-        TextView b = Ui.centered(this, label, 17, color, true);
-        b.setMinHeight(Ui.dp(this, 54));
-        b.setPadding(Ui.dp(this, 20), Ui.dp(this, 12), Ui.dp(this, 20), Ui.dp(this, 12));
-        b.setBackgroundDrawable(filled ? Ui.rounded(this, accent, 27, 0)
-                : framed(0, kind.equals("outline") ? accentText : edge, 1.5f, 27));
-        Ui.dimWhenPressed(b);
-        b.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                run.run();
-            }
-        });
-        return b;
-    }
-
-    /** StepFooter: the step dots, the next step as a wide pill, the quiet way back as text under it. */
-    private View footer(int[] dots, String next, Runnable onNext, String back, final Runnable onBack) {
-        LinearLayout f = new LinearLayout(this);
-        f.setOrientation(LinearLayout.VERTICAL);
-        f.setBackgroundColor(ground);
-        f.setPadding(Ui.dp(this, 24), Ui.dp(this, 14), Ui.dp(this, 24), Ui.dp(this, 12));
-        LinearLayout row = new LinearLayout(this);
-        row.setGravity(Gravity.CENTER);
-        for (int i = 0; i < dots[0]; i++) {
-            View d = new View(this);
-            d.setBackgroundDrawable(Ui.rounded(this, i == dots[1] ? accentText : edge, 3, 0));
-            LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(Ui.dp(this, i == dots[1] ? 20 : 6), Ui.dp(this, 6));
-            if (i > 0) dl.leftMargin = Ui.dp(this, 8);
-            row.addView(d, dl);
-        }
-        LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT);
-        rl.bottomMargin = Ui.dp(this, 12);
-        f.addView(row, rl);
-        f.addView(pill(next, "filled", onNext));
-        TextView b = Ui.centered(this, back, 16, muted, true);
-        b.setMinHeight(Ui.dp(this, 48));
-        b.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                onBack.run();
-            }
-        });
-        f.addView(b);
-        return f;
-    }
-
-    /** A rounded fill with a border (width in dp). */
-    private GradientDrawable framed(int fill, int border, float width, float radius) {
-        GradientDrawable d = new GradientDrawable();
-        d.setColor(fill);
-        d.setCornerRadius(Ui.dp(this, radius));
-        d.setStroke(Ui.dp(this, width), border);
-        return d;
-    }
-
     /** rowLine: a 1-wide line along the top. */
     private android.graphics.drawable.Drawable topLine() {
-        return new TopLine(line, Ui.dp(this, 1));
+        return new TopLine(e.line, Ui.dp(this, 1));
     }
 
     /** Draws only a line of the given height at the top of its bounds. */
@@ -1178,7 +1191,7 @@ public class TenyHoAnaoActivity extends Activity {
         }
 
         private int tone(float t) {
-            return ColorMath.mixHex(ground, accentText, t);
+            return ColorMath.mixHex(e.ground, e.accentText, t);
         }
 
         @Override

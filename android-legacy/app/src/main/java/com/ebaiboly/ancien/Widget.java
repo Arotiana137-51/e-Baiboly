@@ -10,15 +10,16 @@ import android.content.Intent;
 import android.database.Cursor;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
-import android.graphics.Paint;
 import android.graphics.PorterDuff;
-import android.graphics.RectF;
+import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.os.Bundle;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.AbsoluteSizeSpan;
+import android.text.style.RelativeSizeSpan;
+import android.text.style.StyleSpan;
 import android.text.style.TypefaceSpan;
 import android.view.View;
 import android.widget.RemoteViews;
@@ -37,8 +38,8 @@ import java.util.List;
  *
  * Android 1.6 RemoteViews can't tint or recolour a view: the card, the icons
  * and the divider are painted into bitmaps, and before Android 8 (no
- * autoSize) the verse's size travels as a span. The look follows the app's
- * colour; choosing another one is lot 13b. Refreshed every 30 minutes by the
+ * autoSize) the verse's size travels as a span. The look is WidgetLook's; the
+ * night one, read at each refresh. Refreshed every 30 minutes by the
  * launcher (widget_daily_verse_info) and whenever the app changes what it
  * shows (favorites, Teny ho anao, leaving the reader).
  */
@@ -46,8 +47,6 @@ public class Widget extends AppWidgetProvider {
     private static final String[] DAY_SHORT = {"Alh", "Alt", "Tal", "Alr", "Alk", "Zom", "Sab"};
     private static final String[] MONTH_SHORT = {"Jan", "Feb", "Mar", "Apr", "Mey", "Jon", "Jol", "Aog", "Sep", "Okt",
             "Nov", "Des"};
-    // DEFAULT_PRIMARY_COLOR_ID's hex in personalizationPalette.ts.
-    private static final int DEFAULT_ACCENT = 0xFF007991, WHITE = 0xFFFFFFFF, DARK_TEXT = 0xFF1B1B1B;
     private static final float CORNER_RADIUS_DP = 24;
     private static final int MAX_BITMAP_EDGE = 1400;
 
@@ -147,34 +146,24 @@ public class Widget extends AppWidgetProvider {
         }
     }
 
-    // ---- The look (lookForColor, 'small') ----
-
-    /** {background, text, accent}: the app's colour with whichever of white or black reads better. */
-    static int[] look(Context c) {
-        Integer primary = Palette.parseHex(c.getSharedPreferences(Palette.PREFS, Context.MODE_PRIVATE)
-                .getString("primary_color", null));
-        int background = primary != null ? primary.intValue() : DEFAULT_ACCENT;
-        int ink = ColorMath.contrast(background, WHITE) >= ColorMath.contrast(background, DARK_TEXT) ? WHITE : DARK_TEXT;
-        return new int[]{background, ink, ink};
-    }
-
     // ---- Rendering ----
 
     private static RemoteViews responsive(Context c, Bundle options) {
         Day day = today(c);
-        int[] look = look(c);
+        WidgetLook.Text style = WidgetLook.Text.load(c);
+        WidgetLook look = WidgetLook.shown(c, WidgetLook.load(c), style);
         if (Build.VERSION.SDK_INT >= 31) {
             // The launcher picks the largest class that fits, on every resize or rotation.
             java.util.Map<android.util.SizeF, RemoteViews> sizes = new java.util.HashMap<android.util.SizeF, RemoteViews>();
-            sizes.put(new android.util.SizeF(110, 110), build(c, day, look, 110, 110));
-            sizes.put(new android.util.SizeF(250, 110), build(c, day, look, 250, 110));
-            sizes.put(new android.util.SizeF(250, 250), build(c, day, look, 250, 250));
+            sizes.put(new android.util.SizeF(110, 110), build(c, day, look, style, 110, 110));
+            sizes.put(new android.util.SizeF(250, 110), build(c, day, look, style, 250, 110));
+            sizes.put(new android.util.SizeF(250, 250), build(c, day, look, style, 250, 250));
             return new RemoteViews(sizes);
         }
         // Portrait size of the placed widget in dp; 4 x 2 cells when unknown.
         int w = options == null ? 0 : options.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0);
         int h = options == null ? 0 : options.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0);
-        return build(c, day, look, w > 0 ? w : 250, h > 0 ? h : 110);
+        return build(c, day, look, style, w > 0 ? w : 250, h > 0 ? h : 110);
     }
 
     private static int ink(int color, int alpha) {
@@ -185,23 +174,25 @@ public class Widget extends AppWidgetProvider {
         return PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 23 ? PendingIntent.FLAG_IMMUTABLE : 0);
     }
 
-    private static RemoteViews build(Context c, Day day, int[] look, float widthDp, float heightDp) {
+    private static RemoteViews build(Context c, Day day, WidgetLook look, WidgetLook.Text style, float widthDp,
+                                     float heightDp) {
         RemoteViews views = new RemoteViews(c.getPackageName(), R.layout.widget_daily_verse);
-        int background = look[0], text = look[1], accent = look[2];
-        views.setImageViewBitmap(R.id.widget_bg, card(c, background, widthDp, heightDp));
+        int text = look.text;
+        views.setImageViewBitmap(R.id.widget_bg, card(c, look, widthDp, heightDp));
         // Size classes: the small one drops the secondary items; the verse grows with the card.
         boolean small = widthDp < 200, large = !small && heightDp >= 250;
         int secondary = small ? View.GONE : View.VISIBLE;
         views.setViewVisibility(R.id.widget_label, secondary);
-        views.setViewVisibility(R.id.widget_settings, View.GONE); // the look shortcut: lot 13b
-        views.setViewVisibility(R.id.widget_settings_hit, View.GONE);
+        views.setViewVisibility(R.id.widget_settings, secondary);
+        views.setViewVisibility(R.id.widget_settings_hit, secondary);
 
         views.setTextColor(R.id.widget_date, ink(text, 230));
         views.setTextColor(R.id.widget_label, ink(text, 179));
         views.setTextColor(R.id.widget_text, text);
-        views.setTextColor(R.id.widget_ref, accent);
+        views.setTextColor(R.id.widget_ref, look.accent);
         views.setTextColor(R.id.widget_translation, ink(text, 153));
         views.setImageViewBitmap(R.id.widget_divider, solid(ink(text, 51)));
+        views.setImageViewBitmap(R.id.widget_settings_icon, icon(c, R.drawable.ic_widget_tune, ink(text, 179), 16));
         // Pills for light or dark ink. setBackgroundResource reaches RemoteViews from Android 2.2;
         // before, the light pill of the layout stays.
         if (Build.VERSION.SDK_INT >= 8) {
@@ -219,7 +210,7 @@ public class Widget extends AppWidgetProvider {
             views.setTextViewText(R.id.widget_date, "E-BAIBOLY");
             views.setTextViewText(R.id.widget_label, "");
             views.setTextViewText(R.id.widget_text, verse(c, "Sokafy ny e-Baiboly hahitana ny andinin-teny androany.",
-                    small, large));
+                    style, small, large));
             views.setViewVisibility(R.id.widget_ref, View.GONE);
             views.setViewVisibility(R.id.widget_translation, View.GONE);
             views.setViewVisibility(R.id.widget_heart, View.GONE);
@@ -228,7 +219,7 @@ public class Widget extends AppWidgetProvider {
             views.setTextViewText(R.id.widget_label, day.label.toUpperCase());
             // Quotes around a verse; the check-in card's question stays bare.
             views.setTextViewText(R.id.widget_text, verse(c, day.verse != null ? "“" + day.text + "”"
-                    : day.text, small, large));
+                    : day.text, style, small, large));
             views.setViewVisibility(R.id.widget_ref, View.VISIBLE);
             views.setTextViewText(R.id.widget_ref, day.ref);
             views.setViewVisibility(R.id.widget_translation, small ? View.GONE : View.VISIBLE);
@@ -250,17 +241,25 @@ public class Widget extends AppWidgetProvider {
         }
         open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         views.setOnClickPendingIntent(R.id.widget_root, PendingIntent.getActivity(c, 0, open, flags()));
+        // The sliders at the end of the bottom line: straight to the look, then back to the home screen.
+        Intent settings = new Intent(c, WidgetLookActivity.class).putExtra("fromWidget", true)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        views.setOnClickPendingIntent(R.id.widget_settings_hit, PendingIntent.getActivity(c, 1, settings, flags()));
         return views;
     }
 
-    /** The verse in the serif face; before Android 8 at its size class's size (13, 15 or 16 sp). */
-    private static CharSequence verse(Context c, String text, boolean small, boolean large) {
+    /** The verse in the chosen typeface and size; before Android 8 from its size class's 13, 15 or 16 sp. */
+    private static CharSequence verse(Context c, String text, WidgetLook.Text style, boolean small, boolean large) {
         SpannableString s = new SpannableString(text);
-        s.setSpan(new TypefaceSpan("serif"), 0, s.length(), Spanned.SPAN_INCLUSIVE_EXCLUSIVE);
+        int whole = Spanned.SPAN_INCLUSIVE_EXCLUSIVE;
+        s.setSpan(new TypefaceSpan("sans".equals(style.font) ? "sans-serif" : "serif"), 0, s.length(), whole);
+        if ("italic".equals(style.font)) s.setSpan(new StyleSpan(Typeface.ITALIC), 0, s.length(), whole);
         if (Build.VERSION.SDK_INT < 26) {
-            float sp = small ? 13 : large ? 16 : 15;
+            float sp = (small ? 13 : large ? 16 : 15) * style.scale;
             s.setSpan(new AbsoluteSizeSpan(Math.round(sp * c.getResources().getDisplayMetrics().scaledDensity)), 0,
-                    s.length(), Spanned.SPAN_INCLUSIVE_EXCLUSIVE);
+                    s.length(), whole);
+        } else if (style.scale != 1) {
+            s.setSpan(new RelativeSizeSpan(style.scale), 0, s.length(), whole);
         }
         return s;
     }
@@ -270,16 +269,16 @@ public class Widget extends AppWidgetProvider {
         return v.b + ":" + v.c + ":" + v.v + (v.to > 0 ? "-" + v.to : "");
     }
 
-    /** The rounded card in the look's colour, sized to the placed widget. */
-    private static Bitmap card(Context c, int color, float widthDp, float heightDp) {
+    /** The rounded card, sized to the placed widget. */
+    private static Bitmap card(Context c, WidgetLook look, float widthDp, float heightDp) {
         float density = c.getResources().getDisplayMetrics().density;
-        int w = Math.max(1, Math.min(MAX_BITMAP_EDGE, Math.round(widthDp * density)));
-        int h = Math.max(1, Math.min(MAX_BITMAP_EDGE, Math.round(heightDp * density)));
-        Bitmap b = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
-        Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
-        paint.setColor(color);
-        float r = CORNER_RADIUS_DP * density;
-        new Canvas(b).drawRoundRect(new RectF(0, 0, w, h), r, r, paint);
+        float w = Math.min(MAX_BITMAP_EDGE, widthDp * density), h = Math.min(MAX_BITMAP_EDGE, heightDp * density);
+        // Before Android 5 the bitmap may travel inside the 1 MB message to the launcher, which stretches it back.
+        float shrink = Build.VERSION.SDK_INT >= 21 ? 1 : Math.min(1, (float) Math.sqrt(180000 / (w * h)));
+        int bw = Math.max(1, Math.round(w * shrink)), bh = Math.max(1, Math.round(h * shrink));
+        Bitmap b = Bitmap.createBitmap(bw, bh, Bitmap.Config.ARGB_8888);
+        Bitmap picture = look.photo ? WidgetLook.decode(WidgetLook.photoFile(c), bw, bh, true) : null;
+        look.paint(new Canvas(b), bw, bh, CORNER_RADIUS_DP * density * shrink, picture);
         return b;
     }
 
@@ -290,7 +289,7 @@ public class Widget extends AppWidgetProvider {
     }
 
     /** A white icon tinted with the ink (setColorFilter on the RN widget). */
-    private static Bitmap icon(Context c, int res, int color, int sizeDp) {
+    static Bitmap icon(Context c, int res, int color, int sizeDp) {
         int px = Math.round(sizeDp * c.getResources().getDisplayMetrics().density);
         Bitmap b = Bitmap.createBitmap(px, px, Bitmap.Config.ARGB_8888);
         Drawable d = c.getResources().getDrawable(res);
@@ -298,6 +297,24 @@ public class Widget extends AppWidgetProvider {
         d.setBounds(0, 0, px, px);
         d.draw(new Canvas(b));
         return b;
+    }
+
+    // ---- On the home screen (DailyVerseWidgetModule) ----
+
+    /** Android 8 and later, with a launcher that can add a widget for the app. */
+    static boolean canPin(Context c) {
+        return Build.VERSION.SDK_INT >= 26 && AppWidgetManager.getInstance(c).isRequestPinAppWidgetSupported();
+    }
+
+    /** The launcher shows its own "add to home screen?" card. */
+    static void pin(Context c) {
+        if (canPin(c)) AppWidgetManager.getInstance(c).requestPinAppWidget(new ComponentName(c, Widget.class), null, null);
+    }
+
+    static boolean isPlaced(Context c) {
+        AppWidgetManager manager = AppWidgetManager.getInstance(c);
+        int[] ids = manager == null ? null : manager.getAppWidgetIds(new ComponentName(c, Widget.class));
+        return ids != null && ids.length > 0;
     }
 
     // ---- The heart (WidgetHeartReceiver) ----
