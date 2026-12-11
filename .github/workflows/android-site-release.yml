@@ -15,8 +15,16 @@ name: Android site release
 #
 # Bump package.json version and versionCode in android/app/build.gradle
 # before running: a version already released is refused, never overwritten.
+#
+# "ancien" adds the Ancien app (Android 1.6 to 6.0), signed with the same key.
+# Tick it only once every row of docs/legacy-parity.md is ✔.
 on:
   workflow_dispatch:
+    inputs:
+      ancien:
+        description: "Add the Ancien app (Android 1.6 to 6.0)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -71,6 +79,10 @@ jobs:
       - name: Build databases
         run: yarn build:database
 
+      - name: Build the Ancien databases
+        if: ${{ inputs.ancien }}
+        run: yarn build:legacy-db
+
       - name: Restore the upload key
         run: |
           test -n "$KEYSTORE_BASE64" || { echo "Secret ANDROID_KEYSTORE_BASE64 is missing"; exit 1; }
@@ -92,14 +104,14 @@ jobs:
           KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
 
       - name: Build the site APKs
-        run: yarn build:direct
+        run: yarn build:direct ${{ inputs.ancien && '--ancien' || '' }}
 
       - name: Publish GitHub Release
         run: |
           V=${{ steps.version.outputs.version }}
           gh release create "v$V" dist/site/*.apk dist/site/SHA256SUMS.txt \
             --target "$GITHUB_SHA" \
-            --title "e-Baiboly $V (Android 7.0+, hors Google Play)" \
+            --title "e-Baiboly $V (hors Google Play)" \
             --notes "APK ho an'ny finday tsy manana Google Play. APK pour les téléphones sans Google Play. Page: https://arotiana137-51.github.io/e-Baiboly/download/ — SHA-256 dans SHA256SUMS.txt. Certificat : $SIGNING_CERT_SHA256"
         env:
           GH_TOKEN: ${{ github.token }}

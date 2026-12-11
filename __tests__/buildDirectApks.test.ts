@@ -1,6 +1,6 @@
 // The site APK names are what the download page links to and what
 // SHA256SUMS.txt lists, so a Gradle output rename must not slip through.
-const {ABI_LABELS, abiOfGradleApk, siteApkName} = require('../scripts/buildDirectApks');
+const {ABI_LABELS, abiOfGradleApk, siteApkName, ancienApkName} = require('../scripts/buildDirectApks');
 
 describe('buildDirectApks', () => {
   it('reads the ABI out of Gradle split APK names', () => {
@@ -21,6 +21,7 @@ describe('buildDirectApks', () => {
     expect(siteApkName('1.4.5', 'arm64-v8a')).toBe('e-Baiboly-1.4.5-arm64.apk');
     expect(siteApkName('1.4.5', 'armeabi-v7a')).toBe('e-Baiboly-1.4.5-armv7.apk');
     expect(siteApkName('1.4.5', 'universal')).toBe('e-Baiboly-1.4.5-universel.apk');
+    expect(ancienApkName('1.4.5')).toBe('e-Baiboly-Ancien-1.4.5.apk');
   });
 
   it('covers every ABI the Gradle build ships', () => {

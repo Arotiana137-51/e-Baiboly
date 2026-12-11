@@ -61,7 +61,12 @@
       var major = parseInt(m[1], 10), minor = parseInt(m[2] || '0', 10);
       var you = document.getElementById('you');
       if (you) you.innerHTML = 'Android ' + major + '.' + minor + ' no ananao. <small>Votre téléphone : Android ' + major + '.' + minor + '.</small>';
-      if (major < 7) { location.hash = 'ancien'; return; }
+      if (major < 7) {
+        location.hash = 'ancien';
+        var a = document.getElementById('apk-ancien');
+        if (a) a.className = 'here';
+        return;
+      }
       // navigator.platform says the processor most phone browsers run on;
       // armv8l is a 64-bit chip running 32-bit Android, which needs armv7.
       var p = (navigator.platform || '').toLowerCase(), abi = 'universal';

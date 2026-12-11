@@ -4,7 +4,7 @@
  * learn about updates, both served by GitHub Pages from docs/download/:
  *
  *   docs/download/index.html   the page, Malagasy first, then French
- *   docs/download/latest.json  {versionCode, versionName, page, apks[]}
+ *   docs/download/latest.json  {versionCode, versionName, page, apks[], ancien}
  *
  *   yarn build:download-page
  *
@@ -20,7 +20,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const {ABI_LABELS} = require('./buildDirectApks');
+const {ABI_LABELS, ancienApkName} = require('./buildDirectApks');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(REPO_ROOT, 'docs/download');
@@ -58,22 +58,36 @@ const parseSums = (text, version) => {
     .filter(Boolean);
 };
 
+/** The Ancien APK of this version in SHA256SUMS.txt, or null: then the page says it's coming. */
+const parseAncien = (text, version) => {
+  const name = ancienApkName(version);
+  const line = text
+    .split('\n')
+    .map(l => /^([0-9a-f]{64}) {2}(\S+)$/.exec(l.trim()))
+    .find(m => m && m[2] === name);
+  return line ? {name, sha256: line[1]} : null;
+};
+
 const apkUrl = (version, name) => `${REPO_URL}/releases/download/v${version}/${name}`;
 
 // With no APK published, versionCode is null so the app offers nothing:
 // an update prompt must never lead to a page with nothing to download.
-const buildLatest = ({version, versionCode, apks}) => ({
+// The Ancien app reads ancien.versionCode (Updates.java); null offers nothing.
+const buildLatest = ({version, versionCode, apks, ancien = null}) => ({
   versionCode: apks.length ? versionCode : null,
   versionName: version,
   page: PAGE_URL,
   minAndroid: '7.0',
   apks: apks.map(a => ({abi: a.abi, url: apkUrl(version, a.name), sha256: a.sha256})),
+  ancien: ancien
+    ? {versionCode, versionName: version, minAndroid: '1.6', url: apkUrl(version, ancien.name), sha256: ancien.sha256}
+    : null,
 });
 
 const escapeHtml = s =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const renderPage = ({version, apks, certSha256}) => {
+const renderPage = ({version, apks, ancien = null, certSha256}) => {
   const rows = apks
     .map(
       a => `      <tr id="apk-${escapeHtml(a.abi)}">
@@ -96,6 +110,24 @@ ${rows}
   </table>`
     : `  <p class="soon">Ho avy tsy ho ela. Mandritra izany, ampiasao ny <a href="https://play.google.com/store/apps/details?id=com.ebaiboly.app">Google Play</a>.<br>
     <small>Bientôt disponible. En attendant, utilisez Google Play.</small></p>`;
+
+  // Malagasy wording to be checked by the owner.
+  const old = ancien
+    ? `  <p>Version ${escapeHtml(version)} ho an'ireo finday ireo.<br><small>Version ${escapeHtml(version)} pour ces téléphones.</small></p>
+  <table>
+    <thead><tr><th>Rakitra / Fichier</th><th>Finday / Téléphone</th><th>SHA-256</th></tr></thead>
+    <tbody>
+      <tr id="apk-ancien">
+        <td><a href="${escapeHtml(apkUrl(version, ancien.name))}">${escapeHtml(ancien.name)}</a></td>
+        <td>Android 1.6 – 6.0</td>
+        <td class="hash">${escapeHtml(ancien.sha256)}</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">Rindrankajy misaraka io: tsy manolo ny e-Baiboly avy amin'ny Google Play izy, ary tsy soloin'io koa.<br>
+    <small>C'est une application à part : elle ne remplace pas celle de Google Play, et celle-ci ne la remplace pas.</small></p>`
+    : `  <p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
+    <small>La version pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>`;
 
   const cert = certSha256
     ? `  <p>Sonia nanaovana azy / Empreinte du certificat de signature (SHA-256) :<br><span class="hash">${escapeHtml(
@@ -136,8 +168,7 @@ ${modern}
     <small>La copie installée depuis Google Play et celle de ce site ne peuvent pas se mettre à jour l'une l'autre.</small></p>
 
   <h2 id="ancien">Android 1.6 hatramin'ny / à 6.0</h2>
-  <p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
-    <small>La version pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>
+${old}
 
   <h2>Ahoana no fametrahana azy? / Comment l'installer ?</h2>
   <ol>
@@ -165,7 +196,12 @@ ${cert}
       var major = parseInt(m[1], 10), minor = parseInt(m[2] || '0', 10);
       var you = document.getElementById('you');
       if (you) you.innerHTML = 'Android ' + major + '.' + minor + ' no ananao. <small>Votre téléphone : Android ' + major + '.' + minor + '.</small>';
-      if (major < 7) { location.hash = 'ancien'; return; }
+      if (major < 7) {
+        location.hash = 'ancien';
+        var a = document.getElementById('apk-ancien');
+        if (a) a.className = 'here';
+        return;
+      }
       // navigator.platform says the processor most phone browsers run on;
       // armv8l is a 64-bit chip running 32-bit Android, which needs armv7.
       var p = (navigator.platform || '').toLowerCase(), abi = 'universal';
@@ -187,20 +223,23 @@ const main = () => {
   const versionCode = versionCodeFromGradle(
     fs.readFileSync(path.join(REPO_ROOT, 'android/app/build.gradle'), 'utf8'),
   );
-  const apks = fs.existsSync(SUMS_PATH) ? parseSums(fs.readFileSync(SUMS_PATH, 'utf8'), version) : [];
+  const sumsText = fs.existsSync(SUMS_PATH) ? fs.readFileSync(SUMS_PATH, 'utf8') : '';
+  const apks = parseSums(sumsText, version);
+  const ancien = parseAncien(sumsText, version);
   if (apks.length && !apks.some(a => a.abi === 'universal')) {
     throw new Error(`${SUMS_PATH} has no universal APK for ${version}`);
   }
   const certSha256 = process.env.SIGNING_CERT_SHA256 || '';
 
   fs.mkdirSync(OUT_DIR, {recursive: true});
-  fs.writeFileSync(path.join(OUT_DIR, 'index.html'), renderPage({version, apks, certSha256}));
+  fs.writeFileSync(path.join(OUT_DIR, 'index.html'), renderPage({version, apks, ancien, certSha256}));
   fs.writeFileSync(
     path.join(OUT_DIR, 'latest.json'),
-    JSON.stringify(buildLatest({version, versionCode, apks}), null, 2) + '\n',
+    JSON.stringify(buildLatest({version, versionCode, apks, ancien}), null, 2) + '\n',
   );
   console.log(
-    `docs/download/ written for ${version} (versionCode ${versionCode}), ${apks.length} APK(s) listed.`,
+    `docs/download/ written for ${version} (versionCode ${versionCode}), ${apks.length} APK(s) listed` +
+      (ancien ? ', and the Ancien one.' : '.'),
   );
 };
 
@@ -213,4 +252,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = {versionCodeFromGradle, parseSums, buildLatest, renderPage};
+module.exports = {versionCodeFromGradle, parseSums, parseAncien, buildLatest, renderPage};

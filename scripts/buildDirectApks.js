@@ -6,12 +6,16 @@
  *
  *   yarn build:direct              # gradle assembleRelease -Pdistribution=direct
  *   yarn build:direct --skip-gradle  # only collect APKs already built
+ *   yarn build:direct --ancien     # also the Ancien app (Android 1.6 to 6.0),
+ *                                  # after `yarn build:legacy-db`; only once
+ *                                  # every row of docs/legacy-parity.md is ✔
  *
  * Needs android/keystore.properties (the upload key, as for a Play build) and
  * the prod databases (`yarn build:database` if the source data changed).
  *
  * Output, in dist/site/ (git-ignored):
  *   e-Baiboly-<version>-<abi>.apk   one per processor, plus -universel
+ *   e-Baiboly-Ancien-<version>.apk  with --ancien, same upload key
  *   SHA256SUMS.txt                  `sha256sum -c` format, shown on the site
  */
 
@@ -24,6 +28,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const ANDROID_DIR = path.join(REPO_ROOT, 'android');
 const APK_DIR = path.join(ANDROID_DIR, 'app/build/outputs/apk/release');
 const OUT_DIR = path.join(REPO_ROOT, 'dist/site');
+const ANCIEN_DIR = path.join(REPO_ROOT, 'android-legacy');
+const ANCIEN_APK = path.join(ANCIEN_DIR, 'app/build/outputs/apk/release/app-release.apk');
 
 // Gradle's split outputs are app-<abi>-release.apk and app-universal-release.apk.
 // The site names say which phone each one is for; the universal one is named
@@ -44,23 +50,34 @@ const abiOfGradleApk = fileName => {
 
 const siteApkName = (version, abi) => `e-Baiboly-${version}-${ABI_LABELS[abi]}.apk`;
 
+// A separate app (com.ebaiboly.ancien): it never replaces the Play copy.
+const ancienApkName = version => `e-Baiboly-Ancien-${version}.apk`;
+
 const sha256 = filePath => crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
 
-const runGradle = () => {
+const runGradle = (cwd, args) => {
   const gradlew = process.platform === 'win32' ? 'gradlew.bat' : './gradlew';
-  const result = spawnSync(gradlew, ['assembleRelease', '-Pdistribution=direct'], {
-    cwd: ANDROID_DIR,
+  const result = spawnSync(gradlew, args, {
+    cwd,
     stdio: 'inherit',
     shell: process.platform === 'win32',
   });
   if (result.status !== 0) {
-    throw new Error(`gradle assembleRelease -Pdistribution=direct failed (exit ${result.status})`);
+    throw new Error(`gradle ${args.join(' ')} in ${path.relative(REPO_ROOT, cwd)} failed (exit ${result.status})`);
   }
 };
 
 const main = () => {
   const {version} = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8'));
-  if (!process.argv.includes('--skip-gradle')) runGradle();
+  const withAncien = process.argv.includes('--ancien');
+  if (!process.argv.includes('--skip-gradle')) {
+    runGradle(ANDROID_DIR, ['assembleRelease', '-Pdistribution=direct']);
+    if (withAncien) runGradle(ANCIEN_DIR, ['assembleRelease']);
+  }
+  // Without android/keystore.properties Gradle writes app-release-unsigned.apk.
+  if (withAncien && !fs.existsSync(ANCIEN_APK)) {
+    throw new Error(`No signed Ancien APK at ${path.relative(REPO_ROOT, ANCIEN_APK)}: is android/keystore.properties there?`);
+  }
 
   const built = fs.existsSync(APK_DIR) ? fs.readdirSync(APK_DIR).filter(abiOfGradleApk) : [];
   const missing = Object.keys(ABI_LABELS).filter(
@@ -80,6 +97,11 @@ const main = () => {
       return {name, hash: sha256(dest), size: fs.statSync(dest).size};
     })
     .sort((a, b) => a.name.localeCompare(b.name));
+  if (withAncien) {
+    const dest = path.join(OUT_DIR, ancienApkName(version));
+    fs.copyFileSync(ANCIEN_APK, dest);
+    sums.push({name: path.basename(dest), hash: sha256(dest), size: fs.statSync(dest).size});
+  }
 
   fs.writeFileSync(
     path.join(OUT_DIR, 'SHA256SUMS.txt'),
@@ -98,4 +120,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = {ABI_LABELS, abiOfGradleApk, siteApkName};
+module.exports = {ABI_LABELS, abiOfGradleApk, siteApkName, ancienApkName};
