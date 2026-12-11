@@ -58,7 +58,7 @@ const parseSums = (text, version) => {
     .filter(Boolean);
 };
 
-/** The Ancien APK of this version in SHA256SUMS.txt, or null: then the page says it's coming. */
+/** The old phones' APK of this version in SHA256SUMS.txt, or null: then the page says it's coming. */
 const parseAncien = (text, version) => {
   const name = ancienApkName(version);
   const line = text
@@ -72,7 +72,7 @@ const apkUrl = (version, name) => `${REPO_URL}/releases/download/v${version}/${n
 
 // With no APK published, versionCode is null so the app offers nothing:
 // an update prompt must never lead to a page with nothing to download.
-// The Ancien app reads ancien.versionCode (Updates.java); null offers nothing.
+// The app for old phones reads ancien.versionCode (Updates.java); null offers nothing.
 const buildLatest = ({version, versionCode, apks, ancien = null}) => ({
   versionCode: apks.length ? versionCode : null,
   versionName: version,
@@ -239,7 +239,7 @@ const main = () => {
   );
   console.log(
     `docs/download/ written for ${version} (versionCode ${versionCode}), ${apks.length} APK(s) listed` +
-      (ancien ? ', and the Ancien one.' : '.'),
+      (ancien ? ', and the one for old phones.' : '.'),
   );
 };
 

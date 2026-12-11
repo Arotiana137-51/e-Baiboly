@@ -229,7 +229,7 @@ sur API 23 et 34) :
 | 16a | APK de 13 Mo au lieu de 35 (bases compressées, décompressées en arrière-plan), barre d'état, curseurs animés, menu | 858e2b7 |
 | 16b | Sélecteur d'heure coloré ; CI verte sur Android 4.1, 4.4, 6 et 14 (captures vides sur 4.1 : l'émulateur n'y dessine rien) | 3290fe0 |
 | 16c | Captures côte à côte avec l'appli du Play Store (25 écrans), 7 écrans corrigés | 18ee3af, d828603 |
-| 17a | Signature release avec la clé d'envoi de l'appli RN (même clé partout, choix du mainteneur le 11 déc. 2026 ; v1 + v2, vérifiée pour Android 1.6) ; `yarn build:direct --ancien`, `e-Baiboly-Ancien-<version>.apk` sur la page et clé `ancien` de `latest.json` ; case « ancien » du workflow, décochée par défaut | acd2dc2 |
+| 17a | Signature release avec la clé d'envoi de l'appli RN (même clé partout, choix du mainteneur le 11 déc. 2026 ; v1 + v2, vérifiée pour Android 1.6) ; `yarn build:direct --ancien`, `e-Baiboly-<version>-finday-taloha.apk` sur la page et clé `ancien` de `latest.json` ; case « ancien » du workflow, décochée par défaut | acd2dc2 |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode
@@ -304,7 +304,7 @@ téléphone), compiler, tester, commit, push.
 | 14 | Personnalisation des couleurs, partage en image (Canvas, et « Zarao » des feuilles d'actions), signalement d'erreur (SMS / e-mail sous 4.1, et « Misy diso? » des feuilles d'actions), tutoriels, à propos / aide / confidentialité, écran allumé, nom de Jésus en couleur | `PersonalizationScreen.tsx`, `ThemeContext`, `personalizationPalette.ts`, `ShareCard`, `ShareCardModal`, `ReportIssueModal`, `issueReportQueue.ts`, `OnboardingGateScreen.tsx`, `TutorialContext`, `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx`, `KeepAwakeModule.kt`, `JesusNameContext` |
 | 15 | Mise à jour depuis le site ; correctifs de texte par Internet sur 4.1+ (TLS 1.2 activé à la main sur 4.1–4.4), même format que `docs/patches/` | `appUpdate.ts`, `PatchManager.ts`, `patchSchema.ts` |
 | 16 | Aspect visuel final (section « Aspect visuel » de la liste), restes du lot 6, captures côte à côte RN / Ancien validées par le mainteneur, taille de l'APK et de la base (section « Points à surveiller ») | `docs/legacy-ui-spec.md` |
-| 17 | Publication Ancien : signature release, `e-Baiboly-Ancien-<version>.apk` sur la page de téléchargement (`scripts/buildDownloadPage.js`, la page propose déjà « bientôt disponible » sous Android 7), test sur de vrais vieux téléphones avec le mainteneur | `docs/download/`, `android-site-release.yml` |
+| 17 | Publication Ancien : signature release, `e-Baiboly-<version>-finday-taloha.apk` sur la page de téléchargement (`scripts/buildDownloadPage.js`, la page propose déjà « bientôt disponible » sous Android 7), test sur de vrais vieux téléphones avec le mainteneur | `docs/download/`, `android-site-release.yml` |
 
 La version Ancien n'est publiée qu'au lot 17, quand **toutes** les lignes de
 `docs/legacy-parity.md` sont à ✔.

@@ -21,7 +21,7 @@ describe('buildDirectApks', () => {
     expect(siteApkName('1.4.5', 'arm64-v8a')).toBe('e-Baiboly-1.4.5-arm64.apk');
     expect(siteApkName('1.4.5', 'armeabi-v7a')).toBe('e-Baiboly-1.4.5-armv7.apk');
     expect(siteApkName('1.4.5', 'universal')).toBe('e-Baiboly-1.4.5-universel.apk');
-    expect(ancienApkName('1.4.5')).toBe('e-Baiboly-Ancien-1.4.5.apk');
+    expect(ancienApkName('1.4.5')).toBe('e-Baiboly-1.4.5-finday-taloha.apk');
   });
 
   it('covers every ABI the Gradle build ships', () => {

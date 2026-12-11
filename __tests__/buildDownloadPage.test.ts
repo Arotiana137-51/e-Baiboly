@@ -39,15 +39,15 @@ describe('buildDownloadPage', () => {
   });
 
   it('offers the Ancien app only once its APK is published', () => {
-    const withAncien = `${sums}\n${HASH}  e-Baiboly-Ancien-1.4.6.apk\n${HASH}  e-Baiboly-Ancien-1.4.5.apk`;
+    const withAncien = `${sums}\n${HASH}  e-Baiboly-1.4.6-finday-taloha.apk\n${HASH}  e-Baiboly-1.4.5-finday-taloha.apk`;
     const ancien = parseAncien(withAncien, '1.4.6');
-    expect(ancien).toEqual({name: 'e-Baiboly-Ancien-1.4.6.apk', sha256: HASH});
+    expect(ancien).toEqual({name: 'e-Baiboly-1.4.6-finday-taloha.apk', sha256: HASH});
     expect(parseAncien(sums, '1.4.6')).toBeNull();
     // Updates.java reads ancien.versionCode.
     const latest = buildLatest({version: '1.4.6', versionCode: 33, apks: parseSums(sums, '1.4.6'), ancien});
     expect(latest.ancien.versionCode).toBe(33);
     expect(latest.ancien.url).toBe(
-      'https://github.com/arotiana137-51/e-Baiboly/releases/download/v1.4.6/e-Baiboly-Ancien-1.4.6.apk',
+      'https://github.com/arotiana137-51/e-Baiboly/releases/download/v1.4.6/e-Baiboly-1.4.6-finday-taloha.apk',
     );
     expect(buildLatest({version: '1.4.6', versionCode: 33, apks: []}).ancien).toBeNull();
     const page = renderPage({version: '1.4.6', apks: [], ancien, certSha256: ''});
@@ -60,7 +60,7 @@ describe('buildDownloadPage', () => {
     const html = renderPage({
       version: '1.4.6',
       apks: parseSums(sums, '1.4.6'),
-      ancien: {name: 'e-Baiboly-Ancien-1.4.6.apk', sha256: HASH},
+      ancien: {name: 'e-Baiboly-1.4.6-finday-taloha.apk', sha256: HASH},
       certSha256: '',
     });
     const script = /<script>([\s\S]*)<\/script>/.exec(html)?.[1] ?? '';

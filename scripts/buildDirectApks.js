@@ -2,11 +2,11 @@
 /**
  * Builds the APKs offered on the official site (GitHub Releases), for phones
  * where Google Play is missing or no longer opens. Android 7.0+ only: older
- * phones get the separate "Ancien" app.
+ * phones get a separate app made for them, with every feature (android-legacy/).
  *
  *   yarn build:direct              # gradle assembleRelease -Pdistribution=direct
  *   yarn build:direct --skip-gradle  # only collect APKs already built
- *   yarn build:direct --ancien     # also the Ancien app (Android 1.6 to 6.0),
+ *   yarn build:direct --ancien     # also the app for old phones (Android 1.6 to 6.0),
  *                                  # after `yarn build:legacy-db`; only once
  *                                  # every row of docs/legacy-parity.md is ✔
  *
@@ -15,7 +15,7 @@
  *
  * Output, in dist/site/ (git-ignored):
  *   e-Baiboly-<version>-<abi>.apk   one per processor, plus -universel
- *   e-Baiboly-Ancien-<version>.apk  with --ancien, same upload key
+ *   e-Baiboly-<version>-finday-taloha.apk  with --ancien, same upload key
  *   SHA256SUMS.txt                  `sha256sum -c` format, shown on the site
  */
 
@@ -50,8 +50,10 @@ const abiOfGradleApk = fileName => {
 
 const siteApkName = (version, abi) => `e-Baiboly-${version}-${ABI_LABELS[abi]}.apk`;
 
-// A separate app (com.ebaiboly.ancien): it never replaces the Play copy.
-const ancienApkName = version => `e-Baiboly-Ancien-${version}.apk`;
+// The app for old phones, not an old version: a separate app (com.ebaiboly.ancien)
+// with every feature, that never replaces the Play copy. Named like the others,
+// by the phone it is for ("finday taloha", as on the download page).
+const ancienApkName = version => `e-Baiboly-${version}-finday-taloha.apk`;
 
 const sha256 = filePath => crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
 

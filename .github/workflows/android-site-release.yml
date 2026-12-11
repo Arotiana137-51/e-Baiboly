@@ -16,13 +16,14 @@ name: Android site release
 # Bump package.json version and versionCode in android/app/build.gradle
 # before running: a version already released is refused, never overwritten.
 #
-# "ancien" adds the Ancien app (Android 1.6 to 6.0), signed with the same key.
+# "ancien" adds the app for old phones (Android 1.6 to 6.0, every feature of the
+# RN app), signed with the same key.
 # Tick it only once every row of docs/legacy-parity.md is ✔.
 on:
   workflow_dispatch:
     inputs:
       ancien:
-        description: "Add the Ancien app (Android 1.6 to 6.0)"
+        description: "Add the app for old phones (Android 1.6 to 6.0)"
         type: boolean
         default: false
 
@@ -79,7 +80,7 @@ jobs:
       - name: Build databases
         run: yarn build:database
 
-      - name: Build the Ancien databases
+      - name: Build the databases of the app for old phones
         if: ${{ inputs.ancien }}
         run: yarn build:legacy-db
 
