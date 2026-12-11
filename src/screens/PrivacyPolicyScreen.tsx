@@ -94,7 +94,7 @@ const PrivacyPolicyScreen = ({navigation, route}: Props) => {
     return [
       'Faneken\'ny e-Baiboly hiaro ny tsiambaratelonao',
       '',
-      'Nohavaozina farany: 2026-09-01',
+      'Nohavaozina farany: 2026-12-11',
       '',
       "Rindrankajy famakiana ny Baiboly sy ny fihirana ity. Zaraina maimaimpoana ary tsy misy zavatra amidy ao anatin'ny rindrankajy.",
       '',
@@ -110,6 +110,7 @@ const PrivacyPolicyScreen = ({navigation, route}: Props) => {
       "- Tsy mila kaonty ianao,  tsy mitahiry na maka \"informations\"  momba anao izahay , hajainay ny \"vie privée anao\" ",
       "- Ny ankafizinao, ny tantaram-pamakianao, ary ny fandrindrana dia tehirizina ao amin'ny finday ihany. Tsy misy makany amin'ny serveur ny e-Baiboly",
       "- Rehefa mampiasa ny teboka \"Manao fitaterana izay diso\" ihany ianao, vao mety halefan'ny rindrankajy any amin'ny \"developeur\" ny hevitrao. Isaorana mialoha noho izany ianao.",
+      "- Raha mijanona tampoka (crash) ny rindrankajy, dia alefany ho azy any amin'ny \"developeur\" ny tatitra ara-teknika (ny hafatry ny olana sy ny toerana nisy azy ao amin'ny programa, tsy misy données manokana) rehefa misokatra indray izy, mba hanitsiana ny olana.",
       "- Tsy ampiasaina anaovana \"entrainement na IA\" ny données anao.",
       '',
       // DRAFT MG translation of the Cloudflare/reporting disclosure below —   
@@ -156,7 +157,7 @@ const PrivacyPolicyScreen = ({navigation, route}: Props) => {
     return [
       'Privacy Policy (e-Baiboly)',
       '',
-      'Last updated: 2026-09-01',
+      'Last updated: 2026-12-11',
       '',
       'This app is a Bible and hymnal reader. It does not include in-app purchases or payments.',
       '',
@@ -171,6 +172,7 @@ const PrivacyPolicyScreen = ({navigation, route}: Props) => {
       '- No account is required. We respect your privacy',
       '- Your favorites, history, and settings are stored locally on your device.',
       '- If you use the “Report issue” feature, the app may send the reported text/reference and your comment to the developer endpoint configured in the app.',
+      '- Crash reports: if the app crashes, a technical report (error message and stack trace, with no personal data) is sent to the same developer endpoint on the next launch so the bug can be fixed.',
       '',
       '## Issue Reporting and Cloudflare',
       'The "Report issue" feature is optional. When you submit a report, the app sends your report over HTTPS to a developer endpoint hosted on Cloudflare Workers.',
