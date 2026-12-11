@@ -62,8 +62,11 @@ fichier est le témoin qu'on se passe.
   Ce code attend sur la branche `feature/report-worker-site-route` (partie de `main`,
   à fusionner par le mainteneur). La phrase sur les plantages de l'app du Play Store
   attend sur `feature/crash-reports-privacy-note` (malgache à relire).
+- **Captures côte à côte (11 déc.) :** 25 écrans, 7 corrigés ; page pour le mainteneur
+  https://claude.ai/artifact/Hzwph4Yeq2M2yevTMk8HY4 (privée, à lui de la partager). Pas encore comparés : la barre
+  « Annuler », la carte de partage, le signalement, le lecteur du culte.
 - **Prochain pas exact :** relecture du malgache de confidentialité par le mainteneur,
-  validation de l'aspect, puis lot 17 (signature, page de téléchargement, clé `ancien`
+  validation de l'aspect sur cette page, puis lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.
 - **Certificats :** github.io passe par Let's Encrypt, qu'Android ne connaît que
   depuis la 7.1.1. `Net` apporte ces racines. Le navigateur d'un vieux téléphone

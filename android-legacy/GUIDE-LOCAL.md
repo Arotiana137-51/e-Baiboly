@@ -244,8 +244,10 @@ Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Les captures CI ne montrent que l'accueil. Le 8 décembre 2026, la session
   locale a vu sur émulateur (API 23 et 34) le lecteur Bible et cantiques, la
   sélection et ses poignées, la feuille d'actions et la bulle de note
-  (captures non versionnées). Les captures côte à côte avec l'appli RN restent
-  à faire.
+  (captures non versionnées). Le 11 décembre 2026 : captures côte à côte avec
+  l'appli du Play Store 1.4.5 sur émulateur Android 14, 25 écrans, 7 corrigés
+  (18ee3af, d828603), page de comparaison pour le mainteneur :
+  https://claude.ai/artifact/Hzwph4Yeq2M2yevTMk8HY4 (privée).
 - QR codes sur la page de téléchargement.
 
 Lots suivants : **9** mode culte ; **10** dictionnaire et références

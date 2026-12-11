@@ -24,11 +24,11 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 |---|---|---|---|
 | Base Bible (versets, livres, références croisées, dictionnaire, vocabulaire) | `assets/data/*/BibleMG65.*` | `yarn build:legacy-db` → `dist/legacy-db/BibleMG65.db` | ✔ (contenu) |
 | Base cantiques (cantiques, strophes, vocabulaire) | `assets/data/*/Hymns.*` | `dist/legacy-db/Hymns.db` | ✔ (contenu) |
-| Recherche plein texte (FTS5) | `VersesFts`, `HymnsFts`, `HymnVersesFts` | tables `*Plain` (même normalisation) + FTS3 si présent, sinon `LIKE` | ☐ |
-| Recherche approchée (trigrammes) | `VocabularyTrigram` | trigrammes recalculés en Java depuis `Vocabulary` | ☐ |
+| Recherche plein texte (FTS5) | `VersesFts`, `HymnsFts`, `HymnVersesFts` | tables `*Plain` (même normalisation) + FTS3 si présent, sinon `LIKE` | ✔ (`SearchParityTest` : mêmes résultats, même ordre que le RN ; écran de résultats comparé le 11 déc.) |
+| Recherche approchée (trigrammes) | `VocabularyTrigram` | trigrammes recalculés en Java depuis `Vocabulary` | ✔ (`SearchParityTest` : fautes de frappe corrigées par le vocabulaire et classement par trigrammes, comme le RN) |
 | Version du contenu | `PRAGMA user_version`, `dbVersions.ts` | même `user_version` | ✔ |
 | Correctifs de texte par Internet | `PatchManager.ts`, `patchSchema.ts`, `docs/patches/` | `Patches` : mêmes fichiers et mêmes contrôles (`PatchesTest` sur tous les correctifs publiés), Android 4.1+ ; la base n'est recopiée que si elle est plus ancienne que celle de l'appli ; racines Let's Encrypt fournies dans l'appli (inconnues d'Android avant 7.1.1) | ◐ (essayé sur émulateur API 23 : faux correctif appliqué et gardé, fichier invalide refusé, vrai site joint ; Android 4.1 à 4.4 : github.io n'accepte aucun de leurs chiffrements, ils passent par le Worker Cloudflare (`Net.site`), déployé et joint par les émulateurs 4.1 et 4.4 ; Android 5 pas essayé) |
-| Stockage des préférences et données | AsyncStorage | SharedPreferences + SQLite utilisateur | ☐ |
+| Stockage des préférences et données | AsyncStorage | SharedPreferences + SQLite utilisateur | ✔ (SharedPreferences « ancien », clés et JSON du RN : `Store`, `Notes`, `Marks`) |
 
 ## Écrans (`src/navigation/RootNavigator.tsx`)
 
@@ -60,7 +60,7 @@ Lot 6 (7 déc. 2026) : le projet `android-legacy/` compile en CI (workflow « An
 | À propos, confidentialité, aide (`AboutActivity`, `PrivacyPolicyActivity`, `HelpActivity` « Toro-lalana » ; texte tiré du code RN par `scripts/legacyTexts.mjs`) | `AboutScreen.tsx`, `HelpScreen.tsx`, `PrivacyPolicyScreen.tsx` | 14a, 14d | ◐ (essayé sur émulateur API 23 ; lien « naoty » gardé : choix du mainteneur ; texte de confidentialité complété pour cette version, malgache à relire) |
 | Écran allumé pendant la lecture (`MainActivity.onResume`, interrupteur dans À propos, clé `@keep_screen_on`). Nom de Jésus : le RN change seulement Jesosy / Jesoa, sans couleur ; fait au lot 6 | `useKeepAwake.ts`, `KeepAwakeModule.kt`, `JesusNameContext` | 14a | ◐ |
 | Mise à jour depuis le site (`Updates` : clé `ancien.versionCode` de `docs/download/latest.json`, reproposée après 3 jours, « Havaozina » ouvre la page de téléchargement) | `appUpdate.ts` (saveur direct), `UpdatePromptModal` | 15 | ◐ (essayé sur émulateur API 23 avec un faux site ; Android 4.1 à 4.4 : par le Worker, comme les correctifs, mais leur navigateur n'ouvrira sans doute pas la page de téléchargement ; `scripts/buildDownloadPage.js` doit écrire la clé `ancien` au lot 17) |
-| Annuler | `UndoBar` | 8 | ☐ |
+| Annuler | `UndoBar` | 8 | ◐ (`UndoBar` dans le lecteur et les notes ; comparaison côte à côte à refaire) |
 
 ## Reste du lot 6
 
@@ -80,11 +80,11 @@ Valeurs : `docs/legacy-ui-spec.md` (tirée du code de `main`, commit 304ffd4).
 
 | Élément | Source React Native | Ancien | État |
 |---|---|---|---|
-| Palette et couleurs personnalisables | `src/theme/personalizationPalette.ts` | ressources générées, sur le modèle de `scripts/generateAndroidThemeColors.js` | ☐ |
-| Typographie | `src/constants/Typography.ts`, `src/theme/responsive.ts` | mêmes tailles et graisses, polices embarquées s'il y en a | ☐ |
-| Icônes et illustrations | `assets/illustrations/*.svg`, `AppIcons/`, `MenuIcons` | SVG → PNG par densité à la construction | ☐ |
-| Formes (coins, ombres, pastilles) | `StyleSheet` | `shape` drawables, 9-patch | ☐ |
-| Animations (pastille glissante, menus) | `useSlidingPill`, Reanimated | animations simples, même écran final | ☐ |
+| Palette et couleurs personnalisables | `src/theme/personalizationPalette.ts` | ressources générées, sur le modèle de `scripts/generateAndroidThemeColors.js` | ◐ (captures côte à côte du 11 déc. identiques, à valider par le mainteneur) |
+| Typographie | `src/constants/Typography.ts`, `src/theme/responsive.ts` | mêmes tailles et graisses, polices embarquées s'il y en a | ◐ (mêmes tailles au pixel près ; le RN coupe ses lignes autrement et tronque des lettres, l'Ancien non, exprès ; graisse 500 en normal comme le RN avant Android 9) |
+| Icônes et illustrations | `assets/illustrations/*.svg`, `AppIcons/`, `MenuIcons` | SVG → PNG par densité à la construction | ◐ (identiques sur les captures du 11 déc.) |
+| Formes (coins, ombres, pastilles) | `StyleSheet` | `shape` drawables, 9-patch | ◐ (ombre de la pastille Baiboly / Fihirana ajoutée le 11 déc., à partir d'Android 5.0 comme toute ombre) |
+| Animations (pastille glissante, menus) | `useSlidingPill`, Reanimated | animations simples, même écran final | ◐ (mêmes écrans finaux ; les animations ne se comparent pas en image) |
 
 ## Points à surveiller
 
