@@ -154,7 +154,9 @@ public class BibleSelectActivity extends Activity {
                 if (step > BOOK) go(step - 1);
             }
         });
-        row.addView(back, new LinearLayout.LayoutParams(Ui.dp(this, 56), Ui.dp(this, 56)));
+        LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(Ui.dp(this, 56), Ui.dp(this, 56));
+        bl.topMargin = -Ui.dp(this, 15); // backButton marginTop -15: the row is 41 dp, not 56
+        row.addView(back, bl);
 
         LinearLayout titles = new LinearLayout(this);
         titles.setOrientation(LinearLayout.VERTICAL);
@@ -273,7 +275,9 @@ public class BibleSelectActivity extends Activity {
         // Two columns side by side, each scrolling on its own.
         LinearLayout columns = new LinearLayout(this);
         int gap = Ui.dp(this, 12);
-        columns.setPadding(gap, gap, gap, 0);
+        // twoColumnRow paddingBottom 12 + bottomScrollSpacerAdjusted (round(89 x 0.5) + 7):
+        // the columns stop above the floating pill.
+        columns.setPadding(gap, gap, gap, Ui.dp(this, 12 + 45 + 7));
         oldColumn = new LinearLayout(this);
         newColumn = new LinearLayout(this);
         LinearLayout.LayoutParams left = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.FILL_PARENT, 1);
@@ -384,7 +388,7 @@ public class BibleSelectActivity extends Activity {
 
     private ScrollView scroll(LinearLayout inner) {
         inner.setOrientation(LinearLayout.VERTICAL);
-        inner.setPadding(0, 0, 0, Ui.dp(this, 80)); // room above the floating pill
+        inner.setPadding(0, 0, 0, Ui.dp(this, 8)); // columnContent paddingBottom
         ScrollView s = new ScrollView(this);
         s.addView(inner);
         return s;

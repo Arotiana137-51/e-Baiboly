@@ -36,6 +36,18 @@ final class BottomNav {
         FrameLayout frame = new FrameLayout(a);
         frame.setBackgroundDrawable(Ui.rounded(a, Palette.alpha(p.readerBackground, 0.85f), 999,
                 Palette.alpha(p.divider, p.dark ? 0.38f : 0.5f)));
+        // segmentedTrack elevation 7; no shadows before Android 5.0.
+        if (android.os.Build.VERSION.SDK_INT >= 21) {
+            frame.setElevation(Ui.dp(a, 7));
+            // A see-through background with a border gives no outline, hence no shadow.
+            frame.setOutlineProvider(new android.view.ViewOutlineProvider() {
+                @Override
+                public void getOutline(View v, android.graphics.Outline o) {
+                    o.setRoundRect(0, 0, v.getWidth(), v.getHeight(), v.getHeight() / 2f);
+                    o.setAlpha(1f);
+                }
+            });
+        }
         int inner = Ui.dp(a, 4);
         int h = Ui.dp(a, Math.max(38, Ui.scale(a, 42, true)));
         // The active pill: absolute, top / bottom / left 4, width (track - 10) / 2.

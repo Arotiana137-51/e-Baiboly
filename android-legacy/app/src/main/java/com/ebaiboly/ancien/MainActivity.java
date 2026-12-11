@@ -39,6 +39,8 @@ public class MainActivity extends Activity implements Menu.Host {
     private static final long DOUBLE_TAP_MS = 280;
     private Palette p;
     private float fontScale;
+    /** Before anything was read: Marka 16, as MainScreen.tsx (defaultBook, currentChapter 16). */
+    static final int FIRST_BOOK = 41, FIRST_CHAPTER = 16;
     private SharedPreferences prefs;
     private TextView title;
     private ListView list;
@@ -622,8 +624,8 @@ public class MainActivity extends Activity implements Menu.Host {
                 Intent pick = new Intent(MainActivity.this,
                         hymnMode ? HymnSelectActivity.class : BibleSelectActivity.class);
                 pick.putExtra("category", hymnCategory);
-                pick.putExtra("book", prefs.getInt("book", 1));
-                pick.putExtra("chapter", prefs.getInt("chapter", 1));
+                pick.putExtra("book", prefs.getInt("book", FIRST_BOOK));
+                pick.putExtra("chapter", prefs.getInt("chapter", FIRST_CHAPTER));
                 startActivityForResult(pick, hymnMode ? PICK_HYMN : PICK_BIBLE);
             }
         });
@@ -681,7 +683,7 @@ public class MainActivity extends Activity implements Menu.Host {
     private void show() {
         nav.paint(hymnMode);
         // Leaving the chapter or hymn closes its note (MainScreen.tsx).
-        if (bubble != null && !bubble.at(!hymnMode, prefs.getInt("book", 1), prefs.getInt("chapter", 1),
+        if (bubble != null && !bubble.at(!hymnMode, prefs.getInt("book", FIRST_BOOK), prefs.getInt("chapter", FIRST_CHAPTER),
                 prefs.getString("hymn", "ffpm_1"))) {
             dropBubble();
         }
@@ -690,7 +692,7 @@ public class MainActivity extends Activity implements Menu.Host {
         if (highlighter != null) highlighter.clear();
         try {
             if (hymnMode) showHymn(prefs.getString("hymn", "ffpm_1"));
-            else showChapter(prefs.getInt("book", 1), prefs.getInt("chapter", 1));
+            else showChapter(prefs.getInt("book", FIRST_BOOK), prefs.getInt("chapter", FIRST_CHAPTER));
         } catch (Db.NoSpaceException e) {
             showMessage("Tsy ampy ny toerana ao amin'ny finday: mila "
                     + (e.neededBytes / (1024 * 1024) + 1) + " Mo malalaka ny e-Baiboly.");
@@ -903,7 +905,9 @@ public class MainActivity extends Activity implements Menu.Host {
             }
         }
         list.setAdapter(new Rows(rows));
-        list.setSelection(range ? 0 : target);
+        // A new adapter starts at the top. setSelection(0) before the first measure
+        // would put the heading against the bar, without the 14 dp padding.
+        if (!range && target > 0) list.setSelection(target);
     }
 
     /** 3.7: shown over a verse range; its button brings back the whole chapter. */
@@ -929,7 +933,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
     /** ‹‹ / ››: the chapter before or after, across books (Genesisy 1 .. Apokalypsy 22). */
     private void stepChapter(int step) {
-        int book = prefs.getInt("book", 1), chapter = prefs.getInt("chapter", 1) + step;
+        int book = prefs.getInt("book", FIRST_BOOK), chapter = prefs.getInt("chapter", FIRST_CHAPTER) + step;
         try {
             SQLiteDatabase db = Db.bible(this);
             if (chapter < 1) {
@@ -1074,7 +1078,6 @@ public class MainActivity extends Activity implements Menu.Host {
             rows.add(stanzaBlock(0, null, null, chorus, true));
         }
         list.setAdapter(new Rows(rows));
-        list.setSelection(0);
     }
 
     /** Title 24 x s weight 800 (fixed line height 24), then note and authors 13 x s italic. */
@@ -1086,6 +1089,7 @@ public class MainActivity extends Activity implements Menu.Host {
         box.setPadding(Ui.dp(this, 2), Ui.dp(this, 2), Ui.dp(this, 2), Ui.dp(this, 14));
         if (!empty(hymnTitle)) {
             TextView t = Ui.text(this, hymnTitle, 24 * fontScale, p.readerText, true);
+            Ui.lineHeight(t, 24); // HymnReaderView headerTitle: lineHeight 24, not scaled
             box.addView(t);
         }
         String[] small = {note, authors};

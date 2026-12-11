@@ -92,7 +92,14 @@ final class Menu {
 
         View bar = (View) anchor.getParent();
         int[] at = new int[2];
-        bar.getLocationInWindow(at);
+        // From Android 11 a popup is laid out under the status bar unless it is laid
+        // out in the screen; then it covers the bar, as the RN modal, in screen coordinates.
+        if (android.os.Build.VERSION.SDK_INT >= 29) {
+            popup.setIsLaidOutInScreen(true);
+            bar.getLocationOnScreen(at);
+        } else {
+            bar.getLocationInWindow(at);
+        }
         int barTop = at[1], barBottom = at[1] + bar.getHeight();
         // Without the navigation bar, which the window may run under.
         android.graphics.Rect visible = new android.graphics.Rect();

@@ -41,9 +41,10 @@ public class FavoritesActivity extends Activity {
         LinearLayout column = new LinearLayout(this);
         column.setOrientation(LinearLayout.VERTICAL);
         column.addView(Ui.stackHeader(this, p, "Ankafizina", null));
-        // TEXT_STYLES.heading (20, weight 600) on navBackground, a light rule below.
+        // TEXT_STYLES.heading (20) on navBackground, a light rule below. Its weight 600 with
+        // fontFamily "Roboto" shows regular in the RN app (screenshots side by side).
         TextView heading = Ui.text(this, hymnMode ? "Ankafizina ao anaty Fihirana" : "Ankafizina ao anaty Baiboly",
-                20, 0xFFFFFFFF, true);
+                20, 0xFFFFFFFF, false);
         int pad = Ui.dp(this, 16);
         heading.setPadding(pad, pad, pad, pad);
         heading.setBackgroundColor(p.navBackground);
