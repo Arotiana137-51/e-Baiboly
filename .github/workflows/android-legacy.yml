@@ -117,6 +117,10 @@ jobs:
             cat shots/crash-api${{ matrix.api }}.txt
             adb logcat -d -s ancien:V > shots/log-api${{ matrix.api }}.txt || true
             cat shots/log-api${{ matrix.api }}.txt
+            # TEMP: can the phone's own browser open the site? Remove once read.
+            if [ ${{ matrix.api }} -lt 23 ]; then adb shell am start -a android.intent.action.VIEW -d https://arotiana137-51.github.io/e-Baiboly/; sleep 25; adb shell screencap -p /data/local/tmp/b-site.png; adb pull /data/local/tmp/b-site.png shots/browser-site-api${{ matrix.api }}.png; fi
+            if [ ${{ matrix.api }} -lt 23 ]; then adb shell am start -a android.intent.action.VIEW -d https://github.com/arotiana137-51/e-Baiboly/releases; sleep 25; adb shell screencap -p /data/local/tmp/b-releases.png; adb pull /data/local/tmp/b-releases.png shots/browser-releases-api${{ matrix.api }}.png; fi
+            if [ ${{ matrix.api }} -lt 23 ]; then adb shell am start -a android.intent.action.VIEW -d https://smartbaiboly-issue-report.arotianarandria.workers.dev/site/patches/bible/index.json; sleep 20; adb shell screencap -p /data/local/tmp/b-worker.png; adb pull /data/local/tmp/b-worker.png shots/browser-worker-api${{ matrix.api }}.png; fi
 
       - uses: actions/upload-artifact@v4
         if: always()
