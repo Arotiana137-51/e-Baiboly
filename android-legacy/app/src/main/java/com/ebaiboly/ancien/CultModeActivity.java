@@ -107,14 +107,16 @@ public class CultModeActivity extends Activity {
         row.setPadding(pad, pad, pad, pad);
         TextView back = Ui.text(this, "‹", 28, 0xFFFFFFFF, false);
         back.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), 0);
-        Ui.lineHeight(back, 30);
+        // backButtonText lineHeight 30: a one-line text ignores line spacing, so a 30 dp box.
+        back.setIncludeFontPadding(false);
+        back.setGravity(Gravity.CENTER_VERTICAL);
         back.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
                 finish();
             }
         });
-        row.addView(back);
-        TextView title = Ui.text(this, "Fotoam-pivavahana", 20, 0xFFFFFFFF, true);
+        row.addView(back, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, Ui.dp(this, 30)));
+        TextView title = Ui.heading(this, "Fotoam-pivavahana", 0xFFFFFFFF);
         LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
         tl.leftMargin = Ui.dp(this, 8);
         row.addView(title, tl);

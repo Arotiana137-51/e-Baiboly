@@ -31,6 +31,17 @@ final class Ui {
         return t;
     }
 
+    /**
+     * TEXT_STYLES.heading (Typography.ts): 20, line height 24, letter spacing -0.5.
+     * Its weight 600 with fontFamily "Roboto" shows regular in the RN app.
+     */
+    static TextView heading(Context c, CharSequence s, int color) {
+        TextView t = text(c, s, 20, color, false);
+        lineHeight(t, 24);
+        if (android.os.Build.VERSION.SDK_INT >= 21) t.setLetterSpacing(-0.5f / 20);
+        return t;
+    }
+
     static TextView centered(Context c, CharSequence s, float sp, int color, boolean bold) {
         TextView t = text(c, s, sp, color, bold);
         t.setGravity(Gravity.CENTER);

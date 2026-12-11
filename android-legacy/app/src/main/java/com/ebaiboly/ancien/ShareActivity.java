@@ -151,6 +151,19 @@ public class ShareActivity extends Activity {
 
         Stage(Context c) {
             super(c);
+            if (Build.VERSION.SDK_INT >= 21) {
+                // ShareCardModal preview: elevation 6 around the card, not the whole view.
+                setElevation(Ui.dp(c, 6));
+                setOutlineProvider(new android.view.ViewOutlineProvider() {
+                    @Override
+                    public void getOutline(View v, android.graphics.Outline o) {
+                        float scale = Math.min((float) v.getWidth() / ShareCard.WIDTH, (float) v.getHeight() / ShareCard.HEIGHT);
+                        int w = Math.round(ShareCard.WIDTH * scale), h = Math.round(ShareCard.HEIGHT * scale);
+                        int l = (v.getWidth() - w) / 2, t = (v.getHeight() - h) / 2;
+                        o.setRoundRect(l, t, l + w, t + h, Ui.dp(v.getContext(), 14));
+                    }
+                });
+            }
         }
 
         void changed() {
@@ -161,6 +174,7 @@ public class ShareActivity extends Activity {
         @Override
         protected void onSizeChanged(int w, int h, int ow, int oh) {
             changed();
+            if (Build.VERSION.SDK_INT >= 21) invalidateOutline();
         }
 
         @Override

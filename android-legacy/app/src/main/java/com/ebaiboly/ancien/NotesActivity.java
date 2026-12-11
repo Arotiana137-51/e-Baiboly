@@ -64,7 +64,7 @@ public class NotesActivity extends Activity {
         strip.setBackgroundColor(p.navBackground);
         int pad = Ui.dp(this, 16);
         strip.setPadding(pad, pad, pad, pad);
-        strip.addView(Ui.text(this, "Ireo Naoty", 20, 0xFFFFFFFF, true),
+        strip.addView(Ui.heading(this, "Ireo Naoty", 0xFFFFFFFF),
                 new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
         LinearLayout share = new LinearLayout(this);
         share.setGravity(Gravity.CENTER_VERTICAL);

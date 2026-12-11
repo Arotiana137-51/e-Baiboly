@@ -76,7 +76,11 @@ public class BibleSelectActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 14) root.setFitsSystemWindows(true);
         LinearLayout column = new LinearLayout(this);
         column.setOrientation(LinearLayout.VERTICAL);
-        column.addView(buildTabs(), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 62)));
+        View tabBar = buildTabs();
+        // The Boky / Toko / Andininy tabs are MainScreen's: worship mode's picker has none.
+        if (!getIntent().getBooleanExtra("pickOnly", false)) {
+            column.addView(tabBar, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 62)));
+        }
         column.addView(buildHeader());
         content = new FrameLayout(this);
         column.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, 0, 1));
@@ -93,11 +97,53 @@ public class BibleSelectActivity extends Activity {
             });
             nav.paint(false);
             root.addView(nav.view, nav.params());
+            worship(root);
         }
         Ui.blueLightVeil(root, p);
         setContentView(root);
         Ui.statusBar(this, p.navBackground);
         go(BOOK);
+    }
+
+    /**
+     * MainScreen draws worship's progress (under the tabs) and controls over its
+     * inline Bible selector too. Here ‹ › go back to the reader on the entry
+     * (cultShow), ■ ends the session and the selector stays.
+     */
+    private void worship(final FrameLayout root) {
+        final CultMode cult = CultMode.load(this);
+        if (!cult.active()) return;
+        final CultPlayer.Progress progress = new CultPlayer.Progress(this, p);
+        progress.set(cult.index(), cult.entries.size());
+        FrameLayout.LayoutParams pl = CultPlayer.Progress.params(this);
+        pl.topMargin += Ui.dp(this, 62);
+        root.addView(progress, pl);
+        final CultPlayer.Bar[] bar = new CultPlayer.Bar[1];
+        bar[0] = new CultPlayer.Bar(this, p, new CultPlayer.Listener() {
+            public void prev() {
+                cult.prev();
+                show();
+            }
+
+            public void stop() {
+                cult.toggle(Boolean.FALSE);
+                root.removeView(progress);
+                root.removeView(bar[0]);
+                Tour.notify(BibleSelectActivity.this, "cultStopped");
+            }
+
+            public void next() {
+                cult.next();
+                show();
+            }
+
+            private void show() {
+                setResult(RESULT_OK, new Intent().putExtra("cultShow", true));
+                finish();
+            }
+        });
+        bar[0].set(cult.isFirst(), cult.isLast());
+        root.addView(bar[0], CultPlayer.Bar.params(this));
     }
 
     @Override
@@ -442,7 +488,8 @@ public class BibleSelectActivity extends Activity {
     private void showChapters() {
         int count = books.get(indexOf(book))[1];
         LinearLayout grid = grid(count, 6, 16, 14, 50);
-        grid.setPadding(Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 80));
+        // gridContentContainer: paddingHorizontal 12, paddingVertical 16.
+        grid.setPadding(Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 80));
         ScrollView s = new ScrollView(this);
         s.addView(grid);
         content.addView(s);
@@ -464,11 +511,16 @@ public class BibleSelectActivity extends Activity {
         }
         LinearLayout page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
-        page.setPadding(Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 80));
+        page.setPadding(Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 80));
 
         LinearLayout head = new LinearLayout(this);
         head.setOrientation(LinearLayout.VERTICAL);
         head.setPadding(Ui.dp(this, 6), 0, Ui.dp(this, 6), Ui.dp(this, 12));
+        // verseHeader: the hint, then (before the first tap) the whole-chapter button, gap 8.
+        TextView hint = Ui.centered(this, armed == 0 ? "Tsindrio ny andininy voalohany."
+                : "Tsindrio ny andininy farany (na ny voalohany indray raha andininy tokana).", 14, p.textSecondary, false);
+        Ui.lineHeight(hint, 20);
+        head.addView(hint);
         if (armed == 0 && count > 0) {
             TextView whole = Ui.centered(this, "Toko manontolo (1–" + count + ")", 16, 0xFFFFFFFF, true);
             whole.setBackgroundDrawable(Ui.rounded(this, p.accent, 14, 0));
@@ -480,20 +532,20 @@ public class BibleSelectActivity extends Activity {
             });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
                     ViewGroup.LayoutParams.WRAP_CONTENT);
-            lp.bottomMargin = Ui.dp(this, 8);
+            lp.topMargin = Ui.dp(this, 8);
             head.addView(whole, lp);
         }
-        TextView hint = Ui.centered(this, armed == 0 ? "Tsindrio ny andininy voalohany."
-                : "Tsindrio ny andininy farany (na ny voalohany indray raha andininy tokana).", 14, p.textSecondary, false);
-        Ui.lineHeight(hint, 20);
-        head.addView(hint);
         page.addView(head);
         if (count == 0) {
             TextView none = Ui.centered(this, "Tsy misy andininy.", 15, p.textSecondary, false);
             none.setPadding(0, Ui.dp(this, 18), 0, Ui.dp(this, 18));
             page.addView(none);
         } else {
-            page.addView(grid(count, 7, 14, 12, 45));
+            // rowGap 10 also runs between the list header (hint, button) and the first row.
+            LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            gl.topMargin = Ui.dp(this, 10);
+            page.addView(grid(count, 7, 14, 12, 45), gl);
         }
         ScrollView s = new ScrollView(this);
         s.addView(page);
@@ -514,6 +566,7 @@ public class BibleSelectActivity extends Activity {
                 row = new LinearLayout(this);
                 LinearLayout.LayoutParams rp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT,
                         ViewGroup.LayoutParams.WRAP_CONTENT);
+                if (n > 1) rp.topMargin = Ui.dp(this, 10); // gridContentContainer rowGap 10
                 grid.addView(row, rp);
             }
             final int number = n;

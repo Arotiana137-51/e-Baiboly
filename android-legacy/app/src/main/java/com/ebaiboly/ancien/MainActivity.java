@@ -1488,6 +1488,16 @@ public class MainActivity extends Activity implements Menu.Host {
             else refreshCult();
             return;
         }
+        if (request == PICK_BIBLE && cult.active()) {
+            // The selector has worship's controls too: ■ may have ended the session,
+            // ‹ or › asks to show the entry they moved to.
+            cult = CultMode.load(this);
+            if (data != null && data.getBooleanExtra("cultShow", false)) {
+                showCultEntry();
+                return;
+            }
+            refreshCult();
+        }
         if (result != RESULT_OK || data == null) return;
         if (request == HELP) {
             startTour(data.getStringExtra("tour"));

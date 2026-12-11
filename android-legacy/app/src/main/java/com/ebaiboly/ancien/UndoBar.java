@@ -34,6 +34,7 @@ final class UndoBar {
         LinearLayout b = new LinearLayout(c);
         b.setGravity(Gravity.CENTER_VERTICAL);
         b.setBackgroundDrawable(Ui.rounded(c, 0xFF323232, 10, 0));
+        if (android.os.Build.VERSION.SDK_INT >= 21) b.setElevation(Ui.dp(c, 6)); // elevation 6, as the RN bar
         b.setMinimumHeight(Ui.dp(c, 48));
         b.setPadding(Ui.dp(c, 16), 0, Ui.dp(c, 8), 0);
         b.setClickable(true);
