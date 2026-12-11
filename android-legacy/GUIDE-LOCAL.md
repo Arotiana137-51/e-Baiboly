@@ -229,6 +229,7 @@ sur API 23 et 34) :
 | 16a | APK de 13 Mo au lieu de 35 (bases compressées, décompressées en arrière-plan), barre d'état, curseurs animés, menu | 858e2b7 |
 | 16b | Sélecteur d'heure coloré ; CI verte sur Android 4.1, 4.4, 6 et 14 (captures vides sur 4.1 : l'émulateur n'y dessine rien) | 3290fe0 |
 | 16c | Captures côte à côte avec l'appli du Play Store (25 écrans), 7 écrans corrigés | 18ee3af, d828603 |
+| 16d | Comparaison complétée (34 écrans) : culte (choix sans onglets, boutons pendant une séance), notes, « Annuler », partage, signalement ; style « heading » commun | 8cd0cd7 |
 | 17a | Signature release avec la clé d'envoi de l'appli RN (même clé partout, choix du mainteneur le 11 déc. 2026 ; v1 + v2, vérifiée pour Android 1.6) ; `yarn build:direct --ancien`, `e-Baiboly-<version>-finday-taloha.apk` sur la page et clé `ancien` de `latest.json` ; case « ancien » du workflow, décochée par défaut | acd2dc2 |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
