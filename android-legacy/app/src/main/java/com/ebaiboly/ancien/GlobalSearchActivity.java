@@ -189,6 +189,14 @@ public class GlobalSearchActivity extends Activity {
                 search();
             }
         });
+        // TextInput blurOnSubmit: Enter (or the keyboard's own key) puts the keyboard away.
+        input.setOnEditorActionListener(new android.widget.TextView.OnEditorActionListener() {
+            public boolean onEditorAction(android.widget.TextView v, int id, android.view.KeyEvent e) {
+                ((android.view.inputmethod.InputMethodManager) getSystemService(INPUT_METHOD_SERVICE))
+                        .hideSoftInputFromWindow(v.getWindowToken(), 0);
+                return true;
+            }
+        });
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
         lp.leftMargin = Ui.dp(this, 10);
         bar.addView(input, lp);
@@ -737,6 +745,7 @@ public class GlobalSearchActivity extends Activity {
             int ph = Ui.dp(getContext(), clamp(h * 0.07f, 8, 20)), pv = Ui.dp(getContext(), clamp(h * 0.03f, 3, 10));
             count.setPadding(ph, pv, ph, pv);
             margin(title, 0, clamp(h * 0.06f, 4, 16));
+            margin(count, 0, 0); // the pill hugs its number, as alignItems center does
             margin(caption, clamp(h * 0.05f, 4, 12), 0);
             margin(chevron, clamp(h * 0.06f, 6, 14), 0);
         }

@@ -121,7 +121,7 @@ public class HymnSelectActivity extends Activity {
         }
         range = Ui.centered(this, " ", 13, 0xD9FFFFFF, false);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.FILL_PARENT, Ui.dp(this, 18));
-        lp.topMargin = Ui.dp(this, 10);
+        // categoryRange: right under the chips (their paddingBottom RANGE_GAP 6), marginBottom 10.
         lp.bottomMargin = Ui.dp(this, 10);
         bar.addView(range, lp);
         return bar;
