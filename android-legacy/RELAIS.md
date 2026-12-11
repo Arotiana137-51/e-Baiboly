@@ -59,6 +59,9 @@ fichier est le témoin qu'on se passe.
 - **Attention :** ce code n'est pas dans `main`. Un déploiement fait depuis `main`
   retirerait la route `/site` et remettrait le bug des codes HTTP. Version d'avant :
   23efeee1-2ade-4a9f-8e38-86a6204c9e0d. Ne jamais déployer sans son accord.
+  Ce code attend sur la branche `feature/report-worker-site-route` (partie de `main`,
+  à fusionner par le mainteneur). La phrase sur les plantages de l'app du Play Store
+  attend sur `feature/crash-reports-privacy-note` (malgache à relire).
 - **Prochain pas exact :** relecture du malgache de confidentialité par le mainteneur,
   validation de l'aspect, puis lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.
