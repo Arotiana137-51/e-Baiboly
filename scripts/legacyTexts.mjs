@@ -25,7 +25,7 @@ const lines = name => {
 // change there can't be missed.
 // Malagasy wording to be checked by the owner.
 const ANCIEN = {
-  date: '2026-12-10',
+  date: '2026-12-11',
   mg: {
     'Rindrankajy famakiana ny Baiboly': [
       '',
@@ -33,10 +33,13 @@ const ANCIEN = {
       "- Natao ho an'ny finday Android 1.6 hatramin'ny 6.0 ity version ity.",
       "- Tsy tohanan'i Google intsony ireo Android ireo, fa izahay kosa mbola mikarakara sy manavao ny e-Baiboly ho azy ireo.",
     ],
+    // The RN line said only the report button sends anything; crashes are sent too.
     '- Rehefa mampiasa ny teboka': [
+      "- Rehefa mampiasa ny teboka \"Manao fitaterana izay diso\" ianao, dia mety halefan'ny rindrankajy any amin'ny \"developeur\" ny hevitrao. Isaorana mialoha noho izany ianao.",
       '- Raha mijanona tampoka (crash) ny rindrankajy, dia mety halefany ho azy any amin\'ny "developeur" ny antony teknika: ny version-ny e-Baiboly sy ny Android, ary ny toerana nisy ny olana ao amin\'ny programa. Tsy misy anarana na laharana finday ao.',
     ],
     '- Ny fitaterana dia natao': [
+      "- Mba tsy hisy fitaterana be loatra indray mandeha, ny adiresy IP an'ny finday no ampiasain'ny \"endpoint\" hanisana ny fitaterana alefa ao anatin'ny 10 minitra. Tsy alefa miaraka amin'ny fitaterana io adiresy IP io.",
       '- Android 4.0 sy ny taloha kokoa: tsy mifandray amin\'ny Internet ny rindrankajy. Ny SMS na ny mailakao no mandefa ny fitaterana, ka ho hitan\'ny "developeur" ny laharanao na ny mailakao.',
     ],
     '- Ny données alefa': "- Manomboka amin'ny Android 4.1, ny données alefa ho an'ny fitaterana izay diso dia mandeha amin'ny alalan'ny HTTPS.",
@@ -55,6 +58,7 @@ const ANCIEN = {
       '- If the app crashes, it may send the technical cause to the developer by itself: the e-Baiboly and Android versions, and where in the program it happened. No name or phone number is included.',
     ],
     '- Issue reports are intended': [
+      "- To stop floods of reports, the endpoint uses the IP address of your connection to count how many times reports are sent within 10 minutes. The IP address is not passed on with the report.",
       '- Android 4.0 and older: the app does not connect to the Internet. Your own SMS or e-mail carries the report, so the developer sees your phone number or e-mail address.',
     ],
     '- Data transmitted for reporting': '- From Android 4.1, data transmitted for reporting is sent over HTTPS.',
@@ -70,7 +74,9 @@ const ancien = (text, extra) => {
     const key = [...left].find(start => line.startsWith(start));
     if (!key) return [line];
     left.delete(key);
-    return typeof extra[key] === 'string' ? [extra[key]] : [line, ...extra[key]];
+    if (typeof extra[key] === 'string') return [extra[key]];
+    const added = extra[key].filter(l => l === '' || !text.includes(l));
+    return key === '- Rehefa mampiasa ny teboka' ? added : [line, ...added];
   });
   if (left.size > 0) throw new Error(`not in the RN text any more: ${[...left].join(' | ')}`);
   return out;
