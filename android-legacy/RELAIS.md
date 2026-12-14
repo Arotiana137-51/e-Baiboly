@@ -77,6 +77,13 @@ fichier est le témoin qu'on se passe.
   GitHub donne 404, un autre nom est refusé, `/site` répond toujours. Pas encore de
   vrai téléchargement : aucune version ne contient l'APK pour téléphones anciens.
   Le même code du Worker est sur `feature/report-worker-site-route` (d1b3149).
+- **État du site (14 déc.) :** `main` n'a rien de la distribution hors Google Play
+  (ni `build:direct`, ni page de téléchargement, ni workflow « Android site release ») :
+  tout est sur cette branche. github.io/e-Baiboly/download/ donne 404, aucune version
+  GitHub publiée, pas de secrets `ANDROID_KEYSTORE_*` dans le dépôt. Le workflow ne peut
+  pas tourner hors de `main` (GitHub : « your workflow must be in the default branch »).
+  Le mainteneur ne veut pas fusionner : chemin possible, APK construits ici avec sa clé,
+  version GitHub créée avec `gh`, et seulement `docs/download/` posé sur `main`, avec son accord.
 - **Prochain pas exact :** relecture du malgache de confidentialité et de la page de
   téléchargement par le mainteneur, validation de l'aspect sur cette page, puis la suite du lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.
