@@ -81,8 +81,8 @@ fichier est le témoin qu'on se passe.
   - Malagasy **à relire** par le mainteneur : section « Teny ho anao » (phrase
     d'intro, 3 étapes, phrase de confidentialité), « Ao anatiny » (Teny ho anao,
     Widget, Loko manokana…), fiche sécurité, carte de téléchargement.
-- **Ailleurs :** un aperçu privé de la page existe encore sur claude.ai (à
-  supprimer si le mainteneur le demande). Émulateurs arrêtés, mode démo désactivé.
+- **Ailleurs :** l'aperçu privé de la page sur claude.ai a été supprimé à la demande
+  du mainteneur. Émulateurs arrêtés, mode démo désactivé.
 
 ### Historique
 
