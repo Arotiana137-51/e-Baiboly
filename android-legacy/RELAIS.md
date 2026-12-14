@@ -37,27 +37,17 @@ fichier est le témoin qu'on se passe.
 - **Dernière main :** session locale (VS Code), 14 décembre 2026, fin d'après-midi.
 - **Derniers commits :** cette branche `13251ce` puis ce relais ; `main` `7e853f2`
   (page de téléchargement seulement). Rien en cours, rien de non poussé.
-- **Prochain pas exact : le libellé du widget.** Dans l'appli RN, à la taille par
-  défaut du widget (4×2), le libellé du bas d'un jour de programme « Teny ho anao »
-  s'affiche « 'ENY HO ANA… » : coupé, et la première lettre rognée. Élargi sur
-  toute la largeur, il s'affiche en entier : « TENY HO ANAO · 1/21 ».
-  - Reproduire : émulateur `ancien_api34` (l'APK du site 1.4.5 y est), menu ›
-    Widget (« Teny ho anao ») › Hanohy › « Kivy » › Manaraka › cocher « Kivy sy
-    reraka am-po » › Manaraka… › « Eny » pour mettre le widget › Add to home screen.
-  - Code : `android/app/src/main/res/layout/widget_daily_verse.xml`, TextView
-    `widget_label` (largeur 0dp poids 1, `gravity="end"`, `ellipsize="end"`,
-    `letterSpacing="0.08"`, `textAllCaps`), rempli par
-    `DailyVerseWidgetProvider.kt` (`feed.label`, ligne ~263) ; le texte vient de
-    `planLabel` dans `src/services/widget/dailyVerseWidget.ts`.
-  - Piste, **non vérifiée** : `gravity="end"` + `ellipsize="end"` + `letterSpacing`
-    décale le texte et rogne son début. À essayer : `gravity` start, ou un libellé
-    plus court quand la place manque, puis vérifier aux tailles 2×2, 4×2, 5×2.
-  - L'appli pour téléphones anciens a le même réglage
-    (`android-legacy/app/src/main/res/layout/` widget, `gravity="right"`,
-    `letterSpacing` ignoré avant Android 5) : corriger pareil pour la parité.
-  - **Question au mainteneur avant de coder :** sur quelle branche va la
-    correction de l'appli RN (celle-ci, ou une branche partie de `main` /
-    `release/1.4.5`) ? Ne jamais toucher la copie de travail d'App_Playstore.
+- **Libellé du widget : corrigé** (`5170e2e`, sur cette branche, choix du mainteneur :
+  « la branche qui détient toutes les nouvelles choses »). Cause : `letterSpacing` sur
+  `widget_label` (ellipsize + alignement à droite) ; retiré dans les deux applis
+  (`android/.../widget_daily_verse.xml` et `android-legacy/.../widget_daily_verse.xml`).
+  Vérifié sur émulateur API 34 à la taille 4×2 : appli pour téléphones anciens (build
+  debug) et appli RN (APK du site reconstruit et signé, installé par-dessus la 1.4.5) :
+  « 'ENY HO ANA… » devient « TENY HO ANAO … ». Les APK publiés (v1.4.5) n'ont pas encore
+  la correction : elle partira avec la prochaine version, du site comme du Play Store.
+- **Question au mainteneur :** à la taille 4×2, le compteur « · 1/21 » ne tient pas et
+  disparaît derrière « … ». Le montrer quand même (libellé plus court, par exemple
+  « 1/21 » seul ou « TENY HO ANAO 1/21 », ou texte plus petit) est un choix de texte : à lui.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
@@ -172,4 +162,4 @@ fichier est le témoin qu'on se passe.
   supposition (`Widget.build`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique.
-- **Main donnée à :** la prochaine session (nouveau modèle), le 14 décembre 2026 : commencer par la question de branche ci-dessus, puis le libellé du widget.
+- **Main donnée à :** la prochaine session. Le libellé du widget est fait ; restent la question du compteur « 1/21 » et la relecture du malgache.
