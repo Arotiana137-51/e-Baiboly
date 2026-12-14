@@ -105,4 +105,11 @@ describe('buildDownloadPage', () => {
     expect(run('Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)').kind).toBe('js phone ios');
     expect(run('Mozilla/5.0 (Windows NT 10.0)', 'Win32', '#android-5').kind).toBe('js phone old');
   });
+
+  it('counts the situations of "Teny ho anao" as the app does', () => {
+    const src = require('fs').readFileSync(require('path').join(__dirname, '../src/constants/lifeSituations.ts'), 'utf8');
+    const union = /export type SituationId =([^;]*);/.exec(src)?.[1] ?? '';
+    const count = (union.match(/'[a-z]+'/g) ?? []).length;
+    expect(renderPage({version: '1.4.6', apks: [], certSha256: ''})).toContain(`${count} toe-javatra`);
+  });
 });
