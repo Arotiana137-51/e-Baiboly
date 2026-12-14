@@ -14,8 +14,8 @@
  * Run it after the GitHub Release for this version exists (lot 4 automates
  * both). Set SIGNING_CERT_SHA256 to show the signing certificate fingerprint.
  *
- * docs/download/e-baiboly.png, ecran.jpg and partage.jpg (link preview) are kept
- * in git, not generated.
+ * docs/download/e-baiboly.png, telefaona.jpg, telefaona-kely.jpg and partage.jpg
+ * (link preview) are kept in git, not generated.
  */
 
 const fs = require('fs');
@@ -94,6 +94,44 @@ const PRIVACY_URL = 'https://arotiana137-51.github.io/ebaiboly-privacy-policy/pr
 const mo = bytes => (bytes ? `${Math.round(bytes / 1e6)} Mo` : '');
 const meta = (size, version) => [mo(size), `version ${version}`].filter(Boolean).join(' · ');
 
+// Line icons for the feature list (old browsers without SVG just skip them).
+const icon = d =>
+  `<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICONS = {
+  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>',
+  cult: '<path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/>',
+  book: '<path d="M4 5c3-1.5 5.5-1.5 8 0v15c-2.5-1.5-5-1.5-8 0z"/><path d="M12 5c2.5-1.5 5-1.5 8 0v15c-3-1.5-5.5-1.5-8 0"/>',
+  heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  creed: '<path d="M12 3v18M7 8h10"/>',
+};
+
+// Malagasy wording to be checked by the owner. Feature names are the app's own.
+const FEATURES = [
+  ['search', 'Fikarohana', 'Tadiavo teny iray ao amin\'ny Baiboly sy ny fihirana rehetra.', 'Cherchez un mot dans toute la Bible et tous les cantiques.'],
+  ['cult', 'Fotoam-pivavahana', 'Alaharo mialoha ny vakiteny sy ny hira, dia tsindrio fotsiny ‹ › mandritra ny fotoana.', 'Préparez les lectures et les cantiques du culte, puis passez de l\'un à l\'autre avec ‹ ›.'],
+  ['book', 'Diksionera', '3 167 teny ao amin\'ny Baiboly voahazava.', '3 167 mots de la Bible expliqués.'],
+  ['heart', 'Ankafizina sy Naoty', 'Tehirizo ny andininy tianao ary soraty ny eritreritrao.', 'Gardez vos versets préférés et notez vos réflexions.'],
+  ['sun', 'Sakafom-panahy', 'Andinin\'tsoratra masina iray isa-maraina amin\'ny 7 ora.', 'Un verset chaque matin à 7 h.'],
+  ['creed', 'Fanekem-pinoana', 'Apostolika, Nikeana, araka ny Soratra Masina, sy ny an\'ireo vavolombelona.', 'Les confessions de foi apostolique, de Nicée et les autres.'],
+];
+
+// Counted in the bundled databases (Books, Verses, Hymns, Dictionary).
+const FIGURES = [
+  ['66', 'boky', 'livres'],
+  ['31 099', 'andininy', 'versets'],
+  ['1 312', 'fihirana', 'cantiques'],
+  ['3 167', 'teny voahazava', 'mots expliqués'],
+];
+
+const NEVER = [
+  ['Ny laharan\'ny olona fantatrao', 'Vos contacts'],
+  ['Ny SMS', 'Vos SMS'],
+  ['Ny toerana misy anao', 'Votre position'],
+  ['Ny fakantsary', 'L\'appareil photo'],
+  ['Ny mikrô', 'Le micro'],
+];
+
 // The page must open on the oldest phone browsers: no CSS variables, no
 // flexbox, grid only inside @supports, ES3 script. Without the script (or on a
 // computer) it shows every file; on a phone the script shows only the right one.
@@ -106,13 +144,13 @@ const CSS = `
     small{font-size:15px;color:#6B5A44}
     img{max-width:100%;border:0}
     .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-    .hero{background:#004E64;color:#fff;padding:0 0 44px}
+    .hero{background:#004E64;color:#fff;padding:0 0 8px}
     .top{padding:18px 0 0}
     .brand{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
     .brand img{vertical-align:middle;margin-right:10px;-webkit-border-radius:10px;border-radius:10px}
-    h1{font-size:36px;line-height:1.05;margin:30px 0 0}
-    h1 small{display:block;color:#BFE0E8;font-size:18px;font-weight:400;margin-top:10px}
-    .lead{color:#E3F1F4;margin:18px 0 0;max-width:36em}
+    h1{font-size:38px;line-height:1.05;margin:30px 0 0;letter-spacing:-.5px}
+    h1 small{display:block;color:#BFE0E8;font-size:18px;font-weight:400;margin-top:10px;letter-spacing:0}
+    .lead{color:#E3F1F4;margin:18px 0 0;max-width:34em}
     .lead small{color:#BFE0E8}
     .card{background:#FBF3E6;color:#2B2116;-webkit-border-radius:20px;border-radius:20px;padding:20px;margin-top:26px;max-width:520px;-webkit-box-shadow:0 18px 40px rgba(0,0,0,.28);box-shadow:0 18px 40px rgba(0,0,0,.28)}
     .card p{margin:0 0 10px}
@@ -130,12 +168,24 @@ const CSS = `
     .meta{font-size:14px;color:#6B5A44;text-align:center}
     .aside{font-size:15px}
     .url{font-weight:700;color:#004E64;word-wrap:break-word}
-    .shot{display:none}
-    .list,.safe,.how{padding:52px 0}
-    h2{font-size:30px;line-height:1.1;margin:0 0 26px;color:#004E64}
-    h2 small{display:block;font-size:17px;font-weight:400;margin-top:8px}
+    .shot{max-width:410px;margin:34px auto 0}
+    .shot div{padding-top:122%;background:url(telefaona-kely.jpg) 0 0 no-repeat;-webkit-background-size:100% auto;background-size:100% auto}
+    .band{padding:56px 0}
+    h2{font-size:30px;line-height:1.1;margin:0 0 26px;color:#004E64;letter-spacing:-.3px}
+    h2 small{display:block;font-size:17px;font-weight:400;margin-top:8px;letter-spacing:0}
     h3{font-size:20px;line-height:1.25;margin:0 0 6px}
     h3 small{display:block;font-size:15px;font-weight:400}
+    .figs{padding:34px 0 26px;background:#F2E6D5}
+    .fig{display:inline-block;vertical-align:top;width:49%;margin:0 0 16px}
+    .fig b{display:block;font-size:34px;line-height:1.1;color:#004E64;letter-spacing:-.5px}
+    .fig span{display:block;font-weight:700}
+    .fig small{font-size:14px}
+    .feat{display:block;margin:0 0 26px;padding-left:46px;position:relative}
+    .feat svg{position:absolute;left:0;top:0;color:#007991}
+    .feat b{display:block;font-size:19px}
+    .verse{background:#007991;color:#fff;text-align:center;padding:54px 0}
+    .verse p{font-size:26px;line-height:1.3;font-weight:700;max-width:24em;margin:0 auto}
+    .verse small{display:block;color:#D6EEF3;font-size:16px;font-weight:400;margin-top:14px}
     .col{margin-bottom:34px}
     .scroll{overflow-x:auto}
     table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 14px}
@@ -151,21 +201,27 @@ const CSS = `
     .phone .list{display:none}
     .phone.all .list{display:block}
     .safe{background:#F2E6D5}
-    .why{font-size:19px;max-width:42em;margin:0}
+    .why{font-size:19px;max-width:40em;margin:0 0 34px}
     .why small{font-size:16px}
-    .pts{list-style:none;margin:30px 0 0;padding:0}
-    .pts li{position:relative;padding:0 0 0 46px;margin:0 0 22px}
-    .pts li:before{content:"";position:absolute;left:0;top:2px;width:30px;height:30px;-webkit-border-radius:15px;border-radius:15px;background:#007991}
-    .pts li:after{content:"";position:absolute;left:11px;top:8px;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
-    .pts b{display:block;font-size:19px;color:#004E64}
-    .warn{font-weight:700;margin:8px 0 0}
-    .expert{font-size:14px;margin:26px 0 0;color:#6B5A44}
+    .facts{margin:0 0 30px}
+    .fact{padding:14px 0;border-top:1px solid #E2D1BB}
+    .fact b{display:block;color:#004E64;font-size:14px}
+    .never{background:#004E64;color:#fff;-webkit-border-radius:20px;border-radius:20px;padding:24px}
+    .never h3{color:#fff;margin-bottom:14px}
+    .never h3 small{color:#BFE0E8}
+    .never ul{list-style:none;margin:0;padding:0}
+    .never li{position:relative;padding:9px 0 9px 40px;border-top:1px solid rgba(255,255,255,.15)}
+    .never li small{color:#BFE0E8}
+    .never li:before,.never li:after{content:"";position:absolute;left:8px;top:21px;width:18px;height:3px;background:#FFD60A;-webkit-border-radius:2px;border-radius:2px;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+    .never li:after{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
+    .warn{font-weight:700;margin:28px 0 0}
+    .expert{font-size:14px;margin:20px 0 0;color:#6B5A44}
     .steps{list-style:none;margin:0;padding:0;counter-reset:s}
     .steps li{position:relative;padding:0 0 0 54px;margin:0 0 24px;counter-increment:s}
     .steps li:before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;line-height:38px;text-align:center;-webkit-border-radius:19px;border-radius:19px;background:#004E64;color:#fff;font-weight:700}
-    .share{background:#004E64;color:#fff;-webkit-border-radius:20px;border-radius:20px;padding:22px;margin-top:12px}
+    .share{background:#FFD60A;color:#2B2116;-webkit-border-radius:20px;border-radius:20px;padding:22px;margin-top:12px}
     .share b{display:block;font-size:22px;margin-bottom:6px}
-    .share small{color:#BFE0E8}
+    .share small{color:#4A3D2A}
     .foot{background:#00384A;color:#D6EEF3;padding:34px 0;font-size:15px}
     .foot a{color:#fff}
     .foot p{margin:0 0 8px}
@@ -178,21 +234,26 @@ const CSS = `
       td+td+td:before{content:" · "}
     }
     @media (min-width:700px){
-      h1{font-size:48px}
-      h2{font-size:36px}
+      h1{font-size:52px}
+      h2{font-size:38px}
       .card{padding:26px}
+      .fig{width:24%}
+      .fig b{font-size:44px}
+      .feat{display:inline-block;vertical-align:top;width:48%;margin-right:2%}
+      .verse p{font-size:34px}
+    }
+    @media (min-width:1000px){
+      .feat{width:31%}
     }
     @supports (display:grid){
       @media (min-width:880px){
-        .hero{padding-bottom:64px}
-        .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:64px;align-items:end}
+        .hero{padding-bottom:0}
+        .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 480px;column-gap:48px;align-items:end}
         .top{grid-column:1/-1}
-        .shot{display:block}
-        .frame{position:relative;z-index:2;width:300px;height:600px;margin:0 0 -150px;padding:11px;background:#0F1A1E;border-radius:44px;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #2C3D43}
-        .scr{height:100%;border-radius:34px;background:#F6EBD9 url(ecran.jpg) center top/100% auto no-repeat}
-        .list{padding-top:76px}
-        .cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:48px}
-        .pts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px}
+        .intro{padding-bottom:60px}
+        .shot{margin:20px 0 0;max-width:480px}
+        .shot div{background-image:url(telefaona.jpg)}
+        .cols,.safe .two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:56px;align-items:start}
         .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
       }
     }
@@ -200,29 +261,28 @@ const CSS = `
       body{background:#141414;color:#EDEDED}
       small,.note,.meta,th,.h,.expert{color:#A9A196}
       a{color:#5CC6DD}
-      h2,.pts b,.url{color:#7FD3E6}
-      .hero{background:#003C4E}
+      h2,.url,.fact b,.fig b{color:#7FD3E6}
       .card{background:#1F1F1F;color:#EDEDED}
       .card small{color:#A9A196}
       .soon,.card .soon,.btn.off{background:#2A2A2A;color:#EDEDED}
-      .safe{background:#1B1B1B}
-      th,td,tr{border-color:#333}
+      .safe,.figs{background:#1B1B1B}
+      th,td,tr,.fact{border-color:#333}
       tr.here td{background:#3B3412}
-      .share{background:#003C4E}
+      .feat svg{color:#5CC6DD}
+      .verse{background:#00566B}
       .foot{background:#002A37}
-      .scr{background-color:#1F1F1F}
     }`;
 
 const renderPage = ({version, apks, ancien = null, certSha256}) => {
   const e = escapeHtml;
   const universal = apks.find(a => a.abi === 'universal');
+  const lightest = Math.min(...apks.map(a => a.size).filter(Boolean));
   const oldUrl = ancien ? apkUrl(version, ancien.name) : '';
   const btn = (href, mg, fr, cls = '') =>
     `<a class="btn${cls}" href="${e(href)}">${mg}<small>${fr}</small></a>`;
 
   const soonNew = `<p class="soon">Ho avy tsy ho ela. Mandritra izany, ampiasao ny <a href="${PLAY_URL}">Google Play</a>.<br>
           <small>Bientôt disponible. En attendant, utilisez Google Play.</small></p>`;
-  // Malagasy wording to be checked by the owner.
   const soonOld = `<p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
           <small>L'application pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>`;
 
@@ -255,13 +315,19 @@ ${rows}
     picks[a.abi] = {u: e(apkUrl(version, a.name)), z: e(meta(a.size, version))};
   });
 
+  const figures = FIGURES.map(([n, mg, fr]) => `<div class="fig"><b>${n}</b><span>${mg}</span><small>${fr}</small></div>`).join('\n        ');
+  const features = FEATURES.map(
+    ([ic, name, mg, fr]) => `<div class="feat">${icon(ICONS[ic])}<b>${name}</b>${mg}<br><small>${fr}</small></div>`,
+  ).join('\n        ');
+  const never = NEVER.map(([mg, fr]) => `<li>${mg}<br><small>${fr}</small></li>`).join('\n            ');
+
   return `<!DOCTYPE html>
 <html lang="mg">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alaivo ny e-Baiboly</title>
-  <meta name="description" content="Alaivo maimaimpoana ny e-Baiboly: Baiboly malagasy (1865) sy fihirana FFPM, Fanampiny, Antema, tsy mila Internet, ho an'ny finday Android rehetra, na ireo taloha aza. Téléchargez la Bible malgache hors ligne.">
+  <meta name="description" content="Alaivo maimaimpoana ny e-Baiboly: Baiboly malagasy (1865) sy fihirana FFPM, Fifohazana, Fanampiny, Antema, tsy mila Internet, ho an'ny finday Android rehetra, na ireo taloha aza. Téléchargez la Bible malgache hors ligne.">
   <meta name="theme-color" content="#004E64">
   <link rel="icon" href="e-baiboly.png">
   <link rel="canonical" href="${PAGE_URL}">
@@ -283,8 +349,8 @@ ${rows}
       <div class="top"><a class="brand" href="../"><img src="e-baiboly.png" width="40" height="40" alt="">e-Baiboly</a></div>
       <div class="intro">
         <h1>Alaivo ny e-Baiboly<small>Téléchargez e-Baiboly</small></h1>
-        <p class="lead">Ny Baiboly malagasy (1865) sy ny fihirana FFPM, Fanampiny ary Antema. Maimaimpoana ary tsy mila Internet.<br>
-          <small>La Bible malgache (1865) et les cantiques FFPM, Fanampiny et Antema. Gratuite, sans Internet.</small></p>
+        <p class="lead">Ny Baiboly malagasy (1865) sy ny fihirana FFPM, Fifohazana, Fanampiny ary Antema. Maimaimpoana ary tsy mila Internet.<br>
+          <small>La Bible malgache (1865) et les cantiques FFPM, Fifohazana, Fanampiny et Antema. Gratuite, sans Internet.</small></p>
         <div class="card">
           <div class="st st-pc">
             <p class="you">Sokafy amin'ny findainao ity pejy ity: hasehony anao izay mety aminy.<br>
@@ -298,7 +364,9 @@ ${rows}
               <small>Votre téléphone : Android 7.0 ou plus récent.</small></p>
             ${universal
               ? `<a class="btn" id="go-new" href="${e(apkUrl(version, universal.name))}">Alaivo ny e-Baiboly<small>Télécharger e-Baiboly</small></a>
-            <p class="meta" id="sz-new">${e(meta(universal.size, version))}</p>`
+            <p class="meta" id="sz-new">${e(meta(universal.size, version))}</p>
+            <p class="aside" id="lighter">Misy rakitra maivana kokoa${isFinite(lightest) ? ` (${e(mo(lightest))})` : ''} ao amin'ny <a class="all-btn" href="#lisitra">lisitra</a>, raha fantatrao ny karazana processeur-nao.<br>
+              <small>Des fichiers plus légers sont dans la <a class="all-btn" href="#lisitra">liste</a>, si vous connaissez le processeur de votre téléphone.</small></p>`
               : soonNew}
             <p class="aside">Manana Google Play ianao? Aleo <a href="${PLAY_URL}">alaina ao</a>, fa ho azy ny fanavaozana.<br>
               <small>Vous avez Google Play ? Prenez-la plutôt <a href="${PLAY_URL}">là-bas</a> : les mises à jour s'y font toutes seules.</small></p>
@@ -331,11 +399,30 @@ ${rows}
           </div>
         </div>
       </div>
-      <div class="shot"><div class="frame"><div class="scr" role="img" aria-label="e-Baiboly: Marka 16"></div></div></div>
+      <div class="shot"><div role="img" aria-label="e-Baiboly: FFPM 1 sy Marka 16"></div></div>
     </div>
   </div>
 
-  <div class="list" id="lisitra">
+  <div class="figs">
+    <div class="wrap">
+        ${figures}
+    </div>
+  </div>
+
+  <div class="band" id="anatiny">
+    <div class="wrap">
+      <h2>Ao anatiny<small>Ce qu'elle contient</small></h2>
+        ${features}
+    </div>
+  </div>
+
+  <div class="verse">
+    <div class="wrap">
+      <p>« Fanilon'ny tongotro sy fanazavana ny lalako ny teninao. »<small>Salamo 119:105</small></p>
+    </div>
+  </div>
+
+  <div class="band list" id="lisitra">
     <div class="wrap">
       <h2>Ny rakitra rehetra<small>Tous les fichiers</small></h2>
       <div class="cols">
@@ -353,21 +440,29 @@ ${rows}
     </div>
   </div>
 
-  <div class="safe" id="fiarovana">
+  <div class="band safe" id="fiarovana">
     <div class="wrap">
       <h2>Azo antoka toy ny ao amin'ny Google Play<small>Aussi sûre que sur Google Play</small></h2>
       <p class="why">Android 7.0 farafahakeliny no takian'ny e-Baiboly ao amin'ny Google Play, ka tsy afaka mametraka azy intsony ny finday taloha kokoa. Izay irery no antony nanaovanay ity pejy ity: mba hahazoan'ny rehetra ny Baiboly, na dia tsy manana Google Play aza.<br>
         <small>Sur Google Play, e-Baiboly demande au moins Android 7.0 : les téléphones plus anciens ne peuvent plus l'installer. C'est la seule raison de cette page : que chacun puisse avoir la Bible, même sans Google Play.</small></p>
-      <ul class="pts">
-        <li><b>Mpamoaka iray ihany</b>Izahay mamoaka ny e-Baiboly ao amin'ny Google Play ihany no mamoaka ireo rakitra ireo.<br>
-          <small>Les mêmes auteurs : ces fichiers sont publiés par ceux qui publient e-Baiboly sur Google Play.</small></li>
-        <li><b>Voasonia</b>Mitondra ny sonianay ny rakitra tsirairay. Tsy manaiky fanavaozana tsy mitondra io sonia io ny Android, ka tsy misy afaka manolo azy amin'ny dika novaina.<br>
-          <small>Signée : chaque fichier porte notre signature. Android refuse toute mise à jour qui n'a pas la même : personne ne peut la remplacer par une copie modifiée.</small></li>
-        <li><b>Tsy mitsikilo</b>Tsy mangataka ny lisitry ny olona fantatrao, ny SMS, ny toerana misy anao, ny fakantsary na ny mikrô izy. Tsy misy dokambarotra, tsy mila kaonty.<br>
-          <small>Rien d'indiscret : elle ne demande ni vos contacts, ni vos SMS, ni votre position, ni l'appareil photo, ni le micro. Pas de publicité, pas de compte.</small></li>
-        <li><b>Kaody ampahibemaso</b>Azon'ny rehetra jerena sy hamarinina ao amin'ny <a href="${REPO_URL}">GitHub</a> ny kaody nanaovana azy.<br>
-          <small>Code public : chacun peut le lire et le vérifier sur GitHub.</small></li>
-      </ul>
+      <div class="two">
+        <div class="facts">
+          <div class="fact"><b>Mpamoaka / Éditeur</b>Izahay mamoaka ny e-Baiboly ao amin'ny Google Play ihany no mamoaka ireo rakitra ireo.<br>
+            <small>Les fichiers sont publiés par ceux qui publient e-Baiboly sur Google Play.</small></div>
+          <div class="fact"><b>Sonia / Signature</b>Mitondra ny sonianay ny rakitra tsirairay. Tsy manaiky fanavaozana tsy mitondra io sonia io ny Android, ka tsy misy afaka manolo azy amin'ny dika novaina.<br>
+            <small>Chaque fichier porte notre signature. Android refuse toute mise à jour qui n'a pas la même : personne ne peut la remplacer par une copie modifiée.</small></div>
+          <div class="fact"><b>Kaody / Code</b>Azon'ny rehetra jerena sy hamarinina ao amin'ny <a href="${REPO_URL}">GitHub</a> ny kaody nanaovana azy.<br>
+            <small>Le code source est public : chacun peut le lire et le vérifier.</small></div>
+          <div class="fact"><b>Vidiny / Prix</b>Maimaimpoana. Tsy misy dokambarotra, tsy mila kaonty.<br>
+            <small>Gratuite. Pas de publicité, pas de compte.</small></div>
+        </div>
+        <div class="never">
+          <h3>Tsy angatahany mihitsy<small>Ce qu'elle ne demande jamais</small></h3>
+          <ul>
+            ${never}
+          </ul>
+        </div>
+      </div>
       <p class="warn">Raiso eto na ao amin'ny Google Play ihany ny e-Baiboly.<br>
         <small>Ne prenez e-Baiboly qu'ici ou sur Google Play.</small></p>
 ${certSha256
@@ -377,7 +472,7 @@ ${certSha256
     : ''}    </div>
   </div>
 
-  <div class="how">
+  <div class="band">
     <div class="wrap">
       <h2>Ahoana no fametrahana azy?<small>Comment l'installer ?</small></h2>
       <ol class="steps">
@@ -425,8 +520,11 @@ ${certSha256
       if (kind === 'new') {
         // navigator.platform names the processor most phone browsers run on;
         // armv8l is a 64-bit chip running 32-bit Android, which needs armv7.
+        // Recent Chrome always says "Linux armv81", whatever the chip: then
+        // only the universal file is sure to install.
         var p = (navigator.platform || '').toLowerCase(), abi = 'universal';
-        if (p.indexOf('aarch64') >= 0 || p.indexOf('arm64') >= 0) abi = 'arm64-v8a';
+        if (p.indexOf('armv81') >= 0) abi = 'universal';
+        else if (p.indexOf('aarch64') >= 0 || p.indexOf('arm64') >= 0) abi = 'arm64-v8a';
         else if (p.indexOf('arm') >= 0) abi = 'armeabi-v7a';
         else if (p.indexOf('x86_64') >= 0) abi = 'x86_64';
         else if (p.indexOf('i686') >= 0 || p.indexOf('x86') >= 0) abi = 'x86';
@@ -435,6 +533,7 @@ ${certSha256
           el('go-new').href = A[abi].u;
           el('sz-new').innerHTML = A[abi].z;
           el('apk-' + abi).className = 'here';
+          if (abi !== 'universal' && el('lighter')) el('lighter').style.display = 'none';
         }
       }
       var links = document.getElementsByTagName('a');

@@ -74,12 +74,12 @@ describe('buildDownloadPage', () => {
     const html = renderPage({version: '1.4.6', apks: parseSums(sums, '1.4.6'), certSha256: ''});
     const script = /<script>([\s\S]*)<\/script>/.exec(html)?.[1] ?? '';
     const run = (userAgent: string, platform = '', hash = '') => {
-      const els: Record<string, {className: string; innerHTML: string; href: string}> = {};
+      const els: Record<string, {className: string; innerHTML: string; href: string; style: {display?: string}}> = {};
       const root = {className: ''};
       const document = {
         documentElement: root,
         getElementById: (id: string) =>
-          html.includes(`id="${id}"`) ? (els[id] = els[id] || {className: '', innerHTML: '', href: ''}) : null,
+          html.includes(`id="${id}"`) ? (els[id] = els[id] || {className: '', innerHTML: '', href: '', style: {}}) : null,
         getElementsByTagName: () => [],
       };
       require('vm').runInNewContext(script, {navigator: {userAgent, platform}, location: {hash}, document});
@@ -91,6 +91,10 @@ describe('buildDownloadPage', () => {
     expect(recent.kind).toBe('js phone new');
     expect(recent.els['go-new'].href).toMatch(/e-Baiboly-1\.4\.6-arm64\.apk$/);
     expect(recent.els['apk-arm64-v8a'].className).toBe('here');
+    // Recent Chrome hides the chip behind a frozen "Linux armv81": only the universal file is safe.
+    const frozen = run('Mozilla/5.0 (Linux; Android 10; K) Chrome/131.0', 'Linux armv81');
+    expect(frozen.els['go-new'].href).toMatch(/e-Baiboly-1\.4\.6-universel\.apk$/);
+    expect(run('Mozilla/5.0 (Linux; Android 9; SM-J400F) Chrome/90.0', 'Linux armv8l').els['go-new'].href).toMatch(/armv7\.apk$/);
     const old = run('Mozilla/5.0 (Linux; U; Android 4.4.2; fr-fr; SM-G530H) AppleWebKit/534.30');
     expect(old.kind).toBe('js phone old');
     expect(old.els['ver-mg'].innerHTML).toBe('Android 4.4');
