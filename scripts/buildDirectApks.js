@@ -58,7 +58,8 @@ const ancienApkName = version => `e-Baiboly-${version}-finday-taloha.apk`;
 const sha256 = filePath => crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
 
 const runGradle = (cwd, args) => {
-  const gradlew = process.platform === 'win32' ? 'gradlew.bat' : './gradlew';
+  // An explicit path: cmd may be set not to look in the current folder.
+  const gradlew = process.platform === 'win32' ? '.\\gradlew.bat' : './gradlew';
   const result = spawnSync(gradlew, args, {
     cwd,
     stdio: 'inherit',

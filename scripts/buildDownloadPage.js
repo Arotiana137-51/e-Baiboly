@@ -127,7 +127,7 @@ ${rows}
   <p class="note">Rindrankajy misaraka io: tsy manolo ny e-Baiboly avy amin'ny Google Play izy, ary tsy soloin'io koa.<br>
     <small>C'est une application à part : elle ne remplace pas celle de Google Play, et celle-ci ne la remplace pas.</small></p>`
     : `  <p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
-    <small>La version pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>`;
+    <small>L'application pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>`;
 
   const cert = certSha256
     ? `  <p>Sonia nanaovana azy / Empreinte du certificat de signature (SHA-256) :<br><span class="hash">${escapeHtml(
