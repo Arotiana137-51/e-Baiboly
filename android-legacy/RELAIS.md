@@ -77,13 +77,20 @@ fichier est le témoin qu'on se passe.
   GitHub donne 404, un autre nom est refusé, `/site` répond toujours. Pas encore de
   vrai téléchargement : aucune version ne contient l'APK pour téléphones anciens.
   Le même code du Worker est sur `feature/report-worker-site-route` (d1b3149).
-- **État du site (14 déc.) :** `main` n'a rien de la distribution hors Google Play
-  (ni `build:direct`, ni page de téléchargement, ni workflow « Android site release ») :
-  tout est sur cette branche. github.io/e-Baiboly/download/ donne 404, aucune version
-  GitHub publiée, pas de secrets `ANDROID_KEYSTORE_*` dans le dépôt. Le workflow ne peut
-  pas tourner hors de `main` (GitHub : « your workflow must be in the default branch »).
-  Le mainteneur ne veut pas fusionner : chemin possible, APK construits ici avec sa clé,
-  version GitHub créée avec `gh`, et seulement `docs/download/` posé sur `main`, avec son accord.
+- **Site publié le 14 déc. 2026 (accord du mainteneur) :** version GitHub v1.4.5
+  « hors Google Play » (tag sur 9872015, 5 APK Android 7.0+ signés avec la clé d'envoi
+  BF:A9:9C:2F…:9E:99:C6, mêmes bases que `release/1.4.5`), page `docs/download/` et
+  lien depuis l'accueil posés seuls sur `main` (7b23d17, sans fusion), même contenu sur
+  cette branche (37ab6a4). `ancien` vaut `null` : l'appli pour téléphones anciens n'est
+  pas publiée. Vérifié en ligne : page, `latest.json` (aussi par le Worker), les 5 liens.
+  Le workflow « Android site release » n'a pas servi (il n'existe pas sur `main`, et les
+  secrets `ANDROID_KEYSTORE_*` manquent) : build fait sur ce PC.
+- **Build du site sur ce PC, pièges :** depuis `App_AndroidLegacy`, un chemin du build
+  natif de reanimated dépasse 260 caractères (« build.ninja still dirty after 100
+  tries ») : construire depuis un worktree au chemin court (`C:\Users\Arotiana\ebw`).
+  `subst` ne suffit pas (Node résout le vrai chemin). Ne pas lancer `yarn build:database`
+  ici : il refait une base de la Bible différente (version 20261214) ; les bases suivies
+  par git sont celles du Play Store.
 - **Prochain pas exact :** relecture du malgache de confidentialité et de la page de
   téléchargement par le mainteneur, validation de l'aspect sur cette page, puis la suite du lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.
