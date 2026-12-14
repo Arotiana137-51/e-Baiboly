@@ -70,8 +70,10 @@ fichier est le témoin qu'on se passe.
   `com.ebaiboly.ancien`). Le workflow « Android site release » n'ajoute l'APK Ancien
   que si on coche « ancien ». Il n'existe que sur cette branche, pas sur `main`.
 - **Navigateur des vieux téléphones (11 déc.) :** Android 4.4 refuse les certificats de
-  github.io, GitHub et du Worker (voir « Points à surveiller » de la liste). Question
-  posée au mainteneur : mise à jour téléchargée dans l'appli, ou partage seulement.
+  github.io, GitHub et du Worker. Choix du mainteneur (14 déc.) : la mise à jour se
+  télécharge dans l'appli (lot 17b, `Updates.download`, `Net.apk`), par la nouvelle route
+  `GET /apk/...` du Worker, **à déployer** (même commande que le 10 déc.). Le même code
+  du Worker doit aller sur `feature/report-worker-site-route`.
 - **Prochain pas exact :** relecture du malgache de confidentialité et de la page de
   téléchargement par le mainteneur, validation de l'aspect sur cette page, puis la suite du lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.

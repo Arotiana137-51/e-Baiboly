@@ -231,6 +231,7 @@ sur API 23 et 34) :
 | 16c | Captures côte à côte avec l'appli du Play Store (25 écrans), 7 écrans corrigés | 18ee3af, d828603 |
 | 16d | Comparaison complétée (34 écrans) : culte (choix sans onglets, boutons pendant une séance), notes, « Annuler », partage, signalement ; style « heading » commun | 8cd0cd7 |
 | 17a | Signature release avec la clé d'envoi de l'appli RN (même clé partout, choix du mainteneur le 11 déc. 2026 ; v1 + v2, vérifiée pour Android 1.6) ; `yarn build:direct --ancien`, `e-Baiboly-<version>-finday-taloha.apk` sur la page et clé `ancien` de `latest.json` ; case « ancien » du workflow, décochée par défaut | acd2dc2 |
+| 17b | « Havaozina » télécharge la mise à jour dans l'appli (Worker `GET /apk/...`, SHA-256 de `latest.json`, installateur d'Android) : le navigateur de ces téléphones refuse les certificats ; route du Worker à déployer | b132f05 |
 
 Restes connus (aussi listés dans `docs/legacy-parity.md`) :
 - Lot 6 : interrupteurs Jesosy/Jesoa et soleil/lune animés, mode

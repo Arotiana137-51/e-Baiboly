@@ -44,6 +44,7 @@ const ANCIEN = {
     ],
     '- Ny données alefa': "- Manomboka amin'ny Android 4.1, ny données alefa ho an'ny fitaterana izay diso dia mandeha amin'ny alalan'ny HTTPS.",
     '- Ny fifandraisana Internet': [
+      "- Raha manaiky ny version vaovao ianao, dia alain'ny rindrankajy amin'ny alalan'ny Cloudflare izy, hamarininy fa tsy niova, ary ny Android no mametraka azy.",
       "- Manomboka amin'ny Android 4.1, ny rindrankajy dia manontany ny tranonkalan'ny e-Baiboly (GitHub, na Cloudflare ho an'ny Android 4.1 hatramin'ny 4.4) raha misy fanitsiana lahatsoratra na version vaovao. Tsy asiana données momba anao izany.",
     ],
   },
@@ -63,6 +64,7 @@ const ANCIEN = {
     ],
     '- Data transmitted for reporting': '- From Android 4.1, data transmitted for reporting is sent over HTTPS.',
     '- Internet access may be used': [
+      '- If you accept a new version, the app downloads it through Cloudflare, checks that it was not altered, and Android installs it.',
       '- From Android 4.1, the app asks the e-Baiboly site (GitHub, or Cloudflare on Android 4.1 to 4.4) whether there are text corrections or a new version. No data about you is added to these requests.',
     ],
   },

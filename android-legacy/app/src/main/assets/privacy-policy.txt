@@ -47,6 +47,7 @@ Arakaraky ny safidinao ihany ny fampiasana ny teboka "Manao fitaterana izay diso
 
 ## Fahazoan-dalana
 - Ny fifandraisana Internet dia mety ampiasaina ho an'ny endri-drindrankajy (ohatra: ny fitaterana).
+- Raha manaiky ny version vaovao ianao, dia alain'ny rindrankajy amin'ny alalan'ny Cloudflare izy, hamarininy fa tsy niova, ary ny Android no mametraka azy.
 - Manomboka amin'ny Android 4.1, ny rindrankajy dia manontany ny tranonkalan'ny e-Baiboly (GitHub, na Cloudflare ho an'ny Android 4.1 hatramin'ny 4.4) raha misy fanitsiana lahatsoratra na version vaovao. Tsy asiana données momba anao izany.
 - Ny rindrankajy dia mety mangataka fahazoan-dalana hampiseho fampahatsiarovana "notifications" ("Oh:Ora famakiana tiana") — angataina izany raha alefanao io endri-drindrankajy tsy an-tery io.Tsy misy données alefa na angonina.
 
@@ -109,6 +110,7 @@ The "Report issue" feature is optional. When you submit a report, the app sends 
 
 ## Permissions
 - Internet access may be used for optional features (for example, reporting).
+- If you accept a new version, the app downloads it through Cloudflare, checks that it was not altered, and Android installs it.
 - From Android 4.1, the app asks the e-Baiboly site (GitHub, or Cloudflare on Android 4.1 to 4.4) whether there are text corrections or a new version. No data about you is added to these requests.
 - The app may request notification permission to show a reminder ("Ora famakiana tiana" / preferred reading-time reminder). This is only requested if you turn that optional feature on. The reminder is delivered entirely on your device — nothing is collected or transmitted for it.
 
