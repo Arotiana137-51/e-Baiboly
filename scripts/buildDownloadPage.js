@@ -14,8 +14,8 @@
  * Run it after the GitHub Release for this version exists (lot 4 automates
  * both). Set SIGNING_CERT_SHA256 to show the signing certificate fingerprint.
  *
- * The page must open on the oldest phone browsers (Android 2.x): plain HTML
- * that works with JS off, CSS without variables or flexbox, ES3 script.
+ * docs/download/e-baiboly.png, ecran.jpg and partage.jpg (link preview) are kept
+ * in git, not generated.
  */
 
 const fs = require('fs');
@@ -30,11 +30,11 @@ const PAGE_URL = 'https://arotiana137-51.github.io/e-Baiboly/download/';
 
 // Which phones each APK is for, shown next to its link.
 const ABI_HINTS = {
-  'armeabi-v7a': 'ARM 32 bits (finday taloha / anciens téléphones)',
-  'arm64-v8a': 'ARM 64 bits (finday maro ankehitriny / la plupart des téléphones récents)',
+  'armeabi-v7a': 'ARM 32 bits',
+  'arm64-v8a': "ARM 64 bits (ny ankamaroan'ny finday / la plupart des téléphones)",
   x86: 'Intel 32 bits',
   x86_64: 'Intel 64 bits (Chromebook)',
-  universal: 'Ho an\'ny finday rehetra, lehibe kokoa / pour tous, plus gros',
+  universal: "Ho an'ny finday rehetra, lehibe kokoa / pour tous, plus gros",
 };
 
 const versionCodeFromGradle = gradle => {
@@ -87,130 +87,360 @@ const buildLatest = ({version, versionCode, apks, ancien = null}) => ({
 const escapeHtml = s =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.ebaiboly.app';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6812651289';
+const PRIVACY_URL = 'https://arotiana137-51.github.io/ebaiboly-privacy-policy/privacy-policy.html';
+
+const mo = bytes => (bytes ? `${Math.round(bytes / 1e6)} Mo` : '');
+const meta = (size, version) => [mo(size), `version ${version}`].filter(Boolean).join(' · ');
+
+// The page must open on the oldest phone browsers: no CSS variables, no
+// flexbox, grid only inside @supports, ES3 script. Without the script (or on a
+// computer) it shows every file; on a phone the script shows only the right one.
+const CSS = `
+    html{-webkit-text-size-adjust:100%}
+    *{-webkit-box-sizing:border-box;box-sizing:border-box}
+    body{margin:0;background:#FBF3E6;color:#2B2116;font:17px/1.55 Roboto,"Segoe UI",Helvetica,Arial,sans-serif}
+    a{color:#007991}
+    a:focus{outline:3px solid #FFD60A;outline-offset:2px}
+    small{font-size:15px;color:#6B5A44}
+    img{max-width:100%;border:0}
+    .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+    .hero{background:#004E64;color:#fff;padding:0 0 44px}
+    .top{padding:18px 0 0}
+    .brand{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+    .brand img{vertical-align:middle;margin-right:10px;-webkit-border-radius:10px;border-radius:10px}
+    h1{font-size:36px;line-height:1.05;margin:30px 0 0}
+    h1 small{display:block;color:#BFE0E8;font-size:18px;font-weight:400;margin-top:10px}
+    .lead{color:#E3F1F4;margin:18px 0 0;max-width:36em}
+    .lead small{color:#BFE0E8}
+    .card{background:#FBF3E6;color:#2B2116;-webkit-border-radius:20px;border-radius:20px;padding:20px;margin-top:26px;max-width:520px;-webkit-box-shadow:0 18px 40px rgba(0,0,0,.28);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+    .card p{margin:0 0 10px}
+    .st{display:none}
+    .st-pc{display:block}
+    .js .st-pc{display:none}
+    .ios .st-ios,.old .st-old,.new .st-new,.unk .st-unk{display:block}
+    .you{font-weight:700;font-size:19px;line-height:1.35}
+    .you small{font-weight:400}
+    .btn{display:block;background:#FFD60A;color:#2B2116;text-decoration:none;font-weight:700;font-size:20px;line-height:1.25;text-align:center;padding:14px 16px;margin:14px 0 8px;-webkit-border-radius:14px;border-radius:14px}
+    .btn small{display:block;font-size:15px;font-weight:400;color:#4A3D2A}
+    .btn.teal{background:#007991;color:#fff}
+    .btn.teal small{color:#D6EEF3}
+    .btn.off{background:#F2E6D5;color:#6B5A44}
+    .meta{font-size:14px;color:#6B5A44;text-align:center}
+    .aside{font-size:15px}
+    .url{font-weight:700;color:#004E64;word-wrap:break-word}
+    .shot{display:none}
+    .list,.safe,.how{padding:52px 0}
+    h2{font-size:30px;line-height:1.1;margin:0 0 26px;color:#004E64}
+    h2 small{display:block;font-size:17px;font-weight:400;margin-top:8px}
+    h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+    h3 small{display:block;font-size:15px;font-weight:400}
+    .col{margin-bottom:34px}
+    .scroll{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 14px}
+    th{text-align:left;font-size:13px;color:#6B5A44;padding:8px 12px 8px 0;border-bottom:2px solid #E2D1BB}
+    td{padding:12px 12px 12px 0;border-bottom:1px solid #E2D1BB;vertical-align:top}
+    td a{font-weight:700;text-decoration:none}
+    tr.here td{background:#FFF1A8}
+    .h{font-family:Menlo,Consolas,monospace;font-size:12px;color:#6B5A44;word-wrap:break-word;word-break:break-all}
+    td .h{display:block;margin-top:4px;font-weight:400}
+    .soon{background:#F2E6D5;-webkit-border-radius:16px;border-radius:16px;padding:16px 18px;margin:10px 0}
+    .card .soon{background:#fff}
+    .note{font-size:15px;color:#6B5A44}
+    .phone .list{display:none}
+    .phone.all .list{display:block}
+    .safe{background:#F2E6D5}
+    .why{font-size:19px;max-width:42em;margin:0}
+    .why small{font-size:16px}
+    .pts{list-style:none;margin:30px 0 0;padding:0}
+    .pts li{position:relative;padding:0 0 0 46px;margin:0 0 22px}
+    .pts li:before{content:"";position:absolute;left:0;top:2px;width:30px;height:30px;-webkit-border-radius:15px;border-radius:15px;background:#007991}
+    .pts li:after{content:"";position:absolute;left:11px;top:8px;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+    .pts b{display:block;font-size:19px;color:#004E64}
+    .warn{font-weight:700;margin:8px 0 0}
+    .expert{font-size:14px;margin:26px 0 0;color:#6B5A44}
+    .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+    .steps li{position:relative;padding:0 0 0 54px;margin:0 0 24px;counter-increment:s}
+    .steps li:before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;line-height:38px;text-align:center;-webkit-border-radius:19px;border-radius:19px;background:#004E64;color:#fff;font-weight:700}
+    .share{background:#004E64;color:#fff;-webkit-border-radius:20px;border-radius:20px;padding:22px;margin-top:12px}
+    .share b{display:block;font-size:22px;margin-bottom:6px}
+    .share small{color:#BFE0E8}
+    .foot{background:#00384A;color:#D6EEF3;padding:34px 0;font-size:15px}
+    .foot a{color:#fff}
+    .foot p{margin:0 0 8px}
+    @media (max-width:640px){
+      thead{display:none}
+      table,tbody,tr{display:block;width:100%}
+      tr{padding:12px 0;border-bottom:1px solid #E2D1BB}
+      td{display:inline;border:0;padding:0}
+      td:first-child{display:block;padding-bottom:4px}
+      td+td+td:before{content:" · "}
+    }
+    @media (min-width:700px){
+      h1{font-size:48px}
+      h2{font-size:36px}
+      .card{padding:26px}
+    }
+    @supports (display:grid){
+      @media (min-width:880px){
+        .hero{padding-bottom:64px}
+        .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:64px;align-items:end}
+        .top{grid-column:1/-1}
+        .shot{display:block}
+        .frame{position:relative;z-index:2;width:300px;height:600px;margin:0 0 -150px;padding:11px;background:#0F1A1E;border-radius:44px;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #2C3D43}
+        .scr{height:100%;border-radius:34px;background:#F6EBD9 url(ecran.jpg) center top/100% auto no-repeat}
+        .list{padding-top:76px}
+        .cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:48px}
+        .pts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px}
+        .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
+      }
+    }
+    @media (prefers-color-scheme:dark){
+      body{background:#141414;color:#EDEDED}
+      small,.note,.meta,th,.h,.expert{color:#A9A196}
+      a{color:#5CC6DD}
+      h2,.pts b,.url{color:#7FD3E6}
+      .hero{background:#003C4E}
+      .card{background:#1F1F1F;color:#EDEDED}
+      .card small{color:#A9A196}
+      .soon,.card .soon,.btn.off{background:#2A2A2A;color:#EDEDED}
+      .safe{background:#1B1B1B}
+      th,td,tr{border-color:#333}
+      tr.here td{background:#3B3412}
+      .share{background:#003C4E}
+      .foot{background:#002A37}
+      .scr{background-color:#1F1F1F}
+    }`;
+
 const renderPage = ({version, apks, ancien = null, certSha256}) => {
-  const rows = apks
-    .map(
-      a => `      <tr id="apk-${escapeHtml(a.abi)}">
-        <td><a href="${escapeHtml(apkUrl(version, a.name))}">${escapeHtml(a.name)}</a></td>
-        <td>${escapeHtml(ABI_HINTS[a.abi])}</td>
-        <td class="hash">${escapeHtml(a.sha256)}</td>
-      </tr>`,
-    )
-    .join('\n');
+  const e = escapeHtml;
+  const universal = apks.find(a => a.abi === 'universal');
+  const oldUrl = ancien ? apkUrl(version, ancien.name) : '';
+  const btn = (href, mg, fr, cls = '') =>
+    `<a class="btn${cls}" href="${e(href)}">${mg}<small>${fr}</small></a>`;
 
-  const modern = apks.length
-    ? `  <p id="pick" class="pick">Tsy fantatrao izay hakana? Raiso ilay <a href="${escapeHtml(
-        apkUrl(version, apks.find(a => a.abi === 'universal').name),
-      )}">universel</a>.<br><small>Vous ne savez pas lequel prendre ? Prenez l'universel.</small></p>
-  <table>
-    <thead><tr><th>Rakitra / Fichier</th><th>Finday / Téléphone</th><th>SHA-256</th></tr></thead>
-    <tbody>
-${rows}
-    </tbody>
-  </table>`
-    : `  <p class="soon">Ho avy tsy ho ela. Mandritra izany, ampiasao ny <a href="https://play.google.com/store/apps/details?id=com.ebaiboly.app">Google Play</a>.<br>
-    <small>Bientôt disponible. En attendant, utilisez Google Play.</small></p>`;
-
+  const soonNew = `<p class="soon">Ho avy tsy ho ela. Mandritra izany, ampiasao ny <a href="${PLAY_URL}">Google Play</a>.<br>
+          <small>Bientôt disponible. En attendant, utilisez Google Play.</small></p>`;
   // Malagasy wording to be checked by the owner.
-  const old = ancien
-    ? `  <p>Version ${escapeHtml(version)} ho an'ireo finday ireo.<br><small>Version ${escapeHtml(version)} pour ces téléphones.</small></p>
-  <table>
-    <thead><tr><th>Rakitra / Fichier</th><th>Finday / Téléphone</th><th>SHA-256</th></tr></thead>
-    <tbody>
-      <tr id="apk-ancien">
-        <td><a href="${escapeHtml(apkUrl(version, ancien.name))}">${escapeHtml(ancien.name)}</a></td>
-        <td>Android 1.6 – 6.0</td>
-        <td class="hash">${escapeHtml(ancien.sha256)}</td>
-      </tr>
-    </tbody>
-  </table>
-  <p class="note">Rindrankajy misaraka io: tsy manolo ny e-Baiboly avy amin'ny Google Play izy, ary tsy soloin'io koa.<br>
-    <small>C'est une application à part : elle ne remplace pas celle de Google Play, et celle-ci ne la remplace pas.</small></p>`
-    : `  <p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
-    <small>L'application pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>`;
+  const soonOld = `<p class="soon">Eo am-panamboarana ny e-Baiboly ho an'ireo finday ireo, miaraka amin'ny fahafahana rehetra. Ho avy tsy ho ela.<br>
+          <small>L'application pour ces téléphones, avec toutes les fonctions, est en préparation.</small></p>`;
 
-  const cert = certSha256
-    ? `  <p>Sonia nanaovana azy / Empreinte du certificat de signature (SHA-256) :<br><span class="hash">${escapeHtml(
-        certSha256,
-      )}</span></p>\n`
-    : '';
+  const row = (id, href, name, hint, size, sha) => `            <tr id="${e(id)}">
+              <td><a href="${e(href)}">${e(name)}</a><span class="h">SHA-256 ${e(sha)}</span></td>
+              <td>${e(hint)}</td>
+              <td>${e(mo(size))}</td>
+            </tr>`;
+  const table = rows => `<div class="scroll"><table>
+          <thead><tr><th>Rakitra / Fichier</th><th>Finday / Téléphone</th><th>Habe / Taille</th></tr></thead>
+          <tbody>
+${rows}
+          </tbody>
+        </table></div>`;
+
+  const listNew = apks.length
+    ? `${table(apks.map(a => row(`apk-${a.abi}`, apkUrl(version, a.name), a.name, ABI_HINTS[a.abi], a.size, a.sha256)).join('\n'))}
+        <p class="note">Tsy fantatrao izay hakana? Raiso ilay <a href="${e(apkUrl(version, universal.name))}">universel</a>.<br>
+          <small>Vous ne savez pas lequel prendre ? Prenez l'universel.</small></p>`
+    : soonNew;
+  const listOld = ancien
+    ? `${table(row('apk-ancien', oldUrl, ancien.name, 'Android 1.6 – 6.0', ancien.size, ancien.sha256))}
+        <p class="note">Rindrankajy misaraka io: tsy manolo ny e-Baiboly avy amin'ny Google Play izy, ary tsy soloin'io koa.<br>
+          <small>C'est une application à part : elle ne remplace pas celle de Google Play, et celle-ci ne la remplace pas.</small></p>`
+    : soonOld;
+
+  // What the script needs to point the button at this phone's processor.
+  const picks = {};
+  apks.forEach(a => {
+    picks[a.abi] = {u: e(apkUrl(version, a.name)), z: e(meta(a.size, version))};
+  });
 
   return `<!DOCTYPE html>
 <html lang="mg">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haka ny e-Baiboly / Télécharger e-Baiboly</title>
-  <meta name="description" content="Alaivo maimaimpoana ny e-Baiboly ho an'ny finday Android rehetra. Téléchargez e-Baiboly pour tous les téléphones Android.">
-  <style>
-    body { margin: 0 auto; padding: 24px 12px; max-width: 680px; font-family: sans-serif; font-size: 17px; line-height: 1.5; color: #222; background: #fff; }
-    h1 { font-size: 28px; margin: 0 0 4px; }
-    h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #ddd; }
-    small { color: #555; }
-    table { border-collapse: collapse; width: 100%; font-size: 15px; }
-    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; vertical-align: top; }
-    tr.here td { background: #fff3c4; font-weight: bold; }
-    .hash { font-family: monospace; font-size: 11px; word-wrap: break-word; word-break: break-all; }
-    .pick, .soon, .note { background: #f2f6fb; border: 1px solid #c9d8ea; padding: 10px; }
-    a { color: #0b57d0; }
-    footer { margin-top: 40px; font-size: 14px; color: #555; }
+  <title>Alaivo ny e-Baiboly</title>
+  <meta name="description" content="Alaivo maimaimpoana ny e-Baiboly: Baiboly malagasy (1865) sy fihirana FFPM, Fanampiny, Antema, tsy mila Internet, ho an'ny finday Android rehetra, na ireo taloha aza. Téléchargez la Bible malgache hors ligne.">
+  <meta name="theme-color" content="#004E64">
+  <link rel="icon" href="e-baiboly.png">
+  <link rel="canonical" href="${PAGE_URL}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="e-Baiboly">
+  <meta property="og:title" content="Alaivo ny e-Baiboly">
+  <meta property="og:description" content="Baiboly malagasy sy fihirana, maimaimpoana ary tsy mila Internet, ho an'ny finday Android rehetra, na ireo taloha aza.">
+  <meta property="og:url" content="${PAGE_URL}">
+  <meta property="og:image" content="${PAGE_URL}partage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>${CSS}
   </style>
 </head>
 <body>
-  <h1>e-Baiboly</h1>
-  <p>Ny Baiboly malagasy (1865) sy ny fihirana, tsy mila Internet, ho an'ny finday Android rehetra.<br>
-    <small>La Bible malgache et les cantiques, hors ligne, pour tous les téléphones Android.</small></p>
-  <p id="you"></p>
+  <div class="hero">
+    <div class="wrap">
+      <div class="top"><a class="brand" href="../"><img src="e-baiboly.png" width="40" height="40" alt="">e-Baiboly</a></div>
+      <div class="intro">
+        <h1>Alaivo ny e-Baiboly<small>Téléchargez e-Baiboly</small></h1>
+        <p class="lead">Ny Baiboly malagasy (1865) sy ny fihirana FFPM, Fanampiny ary Antema. Maimaimpoana ary tsy mila Internet.<br>
+          <small>La Bible malgache (1865) et les cantiques FFPM, Fanampiny et Antema. Gratuite, sans Internet.</small></p>
+        <div class="card">
+          <div class="st st-pc">
+            <p class="you">Sokafy amin'ny findainao ity pejy ity: hasehony anao izay mety aminy.<br>
+              <small>Ouvrez cette page sur votre téléphone : elle vous montrera le fichier qui lui convient.</small></p>
+            <p class="url">arotiana137-51.github.io/e-Baiboly/download</p>
+            ${btn('#lisitra', 'Jereo ny rakitra rehetra', 'Voir tous les fichiers', ' teal')}
+            <p class="meta"><a href="${PLAY_URL}">Google Play</a> · <a href="${APP_STORE_URL}">App Store</a></p>
+          </div>
+          <div class="st st-new">
+            <p class="you">Android 7.0 na vaovao kokoa no ananao.<br>
+              <small>Votre téléphone : Android 7.0 ou plus récent.</small></p>
+            ${universal
+              ? `<a class="btn" id="go-new" href="${e(apkUrl(version, universal.name))}">Alaivo ny e-Baiboly<small>Télécharger e-Baiboly</small></a>
+            <p class="meta" id="sz-new">${e(meta(universal.size, version))}</p>`
+              : soonNew}
+            <p class="aside">Manana Google Play ianao? Aleo <a href="${PLAY_URL}">alaina ao</a>, fa ho azy ny fanavaozana.<br>
+              <small>Vous avez Google Play ? Prenez-la plutôt <a href="${PLAY_URL}">là-bas</a> : les mises à jour s'y font toutes seules.</small></p>
+            <p class="aside"><a class="all-btn" href="#lisitra">Hijery ny rakitra rehetra</a> <small>· Voir tous les fichiers</small></p>
+          </div>
+          <div class="st st-old">
+            <p class="you"><span id="ver-mg">Android 6.0 na taloha kokoa</span> no ananao.<br>
+              <small>Votre téléphone : <span id="ver-fr">Android 6.0 ou plus ancien</span>.</small></p>
+            ${ancien
+              ? `<p>Ho azy ity: ny e-Baiboly ho an'ny finday taloha, misy ny fahafahana rehetra.<br>
+              <small>Pour lui : e-Baiboly pour téléphones anciens, avec toutes les fonctions.</small></p>
+            ${btn(oldUrl, 'Alaivo ny e-Baiboly', 'Télécharger e-Baiboly')}
+            <p class="meta">${e(meta(ancien.size, version))}</p>`
+              : soonOld}
+            <p class="aside"><a href="#fiarovana">Nahoana no tsy ao amin'ny Google Play?</a> <small>· Pourquoi pas sur Google Play ?</small></p>
+          </div>
+          <div class="st st-unk">
+            <p class="you">Android firy no ananao?<br>
+              <small>Quelle version d'Android avez-vous ?</small></p>
+            <p class="meta">Paramètres › À propos du téléphone</p>
+            ${universal ? btn(apkUrl(version, universal.name), 'Android 7.0 na vaovao kokoa', `Android 7.0 ou plus récent · ${e(meta(universal.size, version))}`) : ''}
+            ${ancien
+              ? btn(oldUrl, 'Android 1.6 – 6.0', `Téléphones anciens · ${e(meta(ancien.size, version))}`)
+              : btn('#ancien', 'Android 1.6 – 6.0', 'Bientôt disponible', ' off')}
+          </div>
+          <div class="st st-ios">
+            <p class="you">Ao amin'ny App Store ny e-Baiboly ho an'ny iPhone sy iPad.<br>
+              <small>Sur iPhone et iPad, e-Baiboly est sur l'App Store.</small></p>
+            ${btn(APP_STORE_URL, 'App Store', "Ouvrir l'App Store")}
+          </div>
+        </div>
+      </div>
+      <div class="shot"><div class="frame"><div class="scr" role="img" aria-label="e-Baiboly: Marka 16"></div></div></div>
+    </div>
+  </div>
 
-  <h2 id="android7">Android 7.0 na vaovao kokoa / et plus récent — version ${escapeHtml(version)}</h2>
-${modern}
-  <p class="note">Ny e-Baiboly avy amin'ny Google Play sy ny avy eto dia tsy afaka manavao ny iray sy ny iray.<br>
-    <small>La copie installée depuis Google Play et celle de ce site ne peuvent pas se mettre à jour l'une l'autre.</small></p>
+  <div class="list" id="lisitra">
+    <div class="wrap">
+      <h2>Ny rakitra rehetra<small>Tous les fichiers</small></h2>
+      <div class="cols">
+        <div class="col" id="android7">
+          <h3>Android 7.0 na vaovao kokoa<small>Android 7.0 et plus récent · version ${e(version)}</small></h3>
+        ${listNew}
+          <p class="note">Ny e-Baiboly avy amin'ny Google Play sy ny avy eto dia tsy afaka manavao ny iray sy ny iray.<br>
+            <small>La copie installée depuis Google Play et celle de ce site ne peuvent pas se mettre à jour l'une l'autre.</small></p>
+        </div>
+        <div class="col" id="ancien">
+          <h3>Finday taloha: Android 1.6 – 6.0<small>Téléphones anciens : Android 1.6 à 6.0</small></h3>
+        ${listOld}
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <h2 id="ancien">Android 1.6 hatramin'ny / à 6.0</h2>
-${old}
+  <div class="safe" id="fiarovana">
+    <div class="wrap">
+      <h2>Azo antoka toy ny ao amin'ny Google Play<small>Aussi sûre que sur Google Play</small></h2>
+      <p class="why">Android 7.0 farafahakeliny no takian'ny e-Baiboly ao amin'ny Google Play, ka tsy afaka mametraka azy intsony ny finday taloha kokoa. Izay irery no antony nanaovanay ity pejy ity: mba hahazoan'ny rehetra ny Baiboly, na dia tsy manana Google Play aza.<br>
+        <small>Sur Google Play, e-Baiboly demande au moins Android 7.0 : les téléphones plus anciens ne peuvent plus l'installer. C'est la seule raison de cette page : que chacun puisse avoir la Bible, même sans Google Play.</small></p>
+      <ul class="pts">
+        <li><b>Mpamoaka iray ihany</b>Izahay mamoaka ny e-Baiboly ao amin'ny Google Play ihany no mamoaka ireo rakitra ireo.<br>
+          <small>Les mêmes auteurs : ces fichiers sont publiés par ceux qui publient e-Baiboly sur Google Play.</small></li>
+        <li><b>Voasonia</b>Mitondra ny sonianay ny rakitra tsirairay. Tsy manaiky fanavaozana tsy mitondra io sonia io ny Android, ka tsy misy afaka manolo azy amin'ny dika novaina.<br>
+          <small>Signée : chaque fichier porte notre signature. Android refuse toute mise à jour qui n'a pas la même : personne ne peut la remplacer par une copie modifiée.</small></li>
+        <li><b>Tsy mitsikilo</b>Tsy mangataka ny lisitry ny olona fantatrao, ny SMS, ny toerana misy anao, ny fakantsary na ny mikrô izy. Tsy misy dokambarotra, tsy mila kaonty.<br>
+          <small>Rien d'indiscret : elle ne demande ni vos contacts, ni vos SMS, ni votre position, ni l'appareil photo, ni le micro. Pas de publicité, pas de compte.</small></li>
+        <li><b>Kaody ampahibemaso</b>Azon'ny rehetra jerena sy hamarinina ao amin'ny <a href="${REPO_URL}">GitHub</a> ny kaody nanaovana azy.<br>
+          <small>Code public : chacun peut le lire et le vérifier sur GitHub.</small></li>
+      </ul>
+      <p class="warn">Raiso eto na ao amin'ny Google Play ihany ny e-Baiboly.<br>
+        <small>Ne prenez e-Baiboly qu'ici ou sur Google Play.</small></p>
+${certSha256
+    ? `      <p class="expert">Ho an'ny manam-pahaizana: SHA-256 an'ny sonia. Ny an'ny rakitra tsirairay dia ao amin'ny lisitra.<br>
+        Pour les experts : empreinte SHA-256 du certificat de signature ; celle de chaque fichier est dans la liste.<br>
+        <span class="h">${e(certSha256)}</span></p>\n`
+    : ''}    </div>
+  </div>
 
-  <h2>Ahoana no fametrahana azy? / Comment l'installer ?</h2>
-  <ol>
-    <li>Tsindrio ny rakitra .apk mifanaraka amin'ny findainao.<br><small>Touchez le fichier .apk qui correspond à votre téléphone.</small></li>
-    <li>Rehefa vita ny fakana azy, sokafy ilay rakitra.<br><small>Une fois téléchargé, ouvrez le fichier.</small></li>
-    <li>Raha mangataka alalana ny finday, avelao ny « Loharano tsy fantatra » (Sources inconnues), dia tsindrio « Installer ».<br><small>Si le téléphone le demande, autorisez les « sources inconnues », puis touchez « Installer ».</small></li>
-  </ol>
+  <div class="how">
+    <div class="wrap">
+      <h2>Ahoana no fametrahana azy?<small>Comment l'installer ?</small></h2>
+      <ol class="steps">
+        <li>Tsindrio ny bokotra hakana ilay rakitra.<br><small>Touchez le bouton pour télécharger le fichier.</small></li>
+        <li>Rehefa tonga ilay rakitra, sokafy.<br><small>Une fois téléchargé, ouvrez le fichier.</small></li>
+        <li>Raha mangataka alalana ny finday, ekeo ny « Loharano tsy fantatra » (Sources inconnues), dia tsindrio « Installer ». Manontany izany izy amin'ny app rehetra tsy avy amin'ny Google Play.<br>
+          <small>Si le téléphone le demande, autorisez les « sources inconnues », puis touchez « Installer ». Il le demande pour toute app qui ne vient pas de Google Play.</small></li>
+      </ol>
+      <div class="share"><b>Zarao</b>Tsy mila Internet ny namanao: alefaso aminy amin'ny Bluetooth, Xender, SHAREit na karatra SD ilay rakitra .apk.<br>
+        <small>Partagez : votre entourage n'a pas besoin d'Internet. Envoyez-lui le fichier .apk par Bluetooth, Xender, SHAREit ou carte SD.</small></div>
+    </div>
+  </div>
 
-  <h2>Zarao / Partagez</h2>
-  <p>Tsy mila Internet ny namanao: alefaso aminy amin'ny Bluetooth, Xender, SHAREit na karatra SD ilay rakitra .apk.<br>
-    <small>Votre entourage n'a pas besoin d'Internet : envoyez-lui le fichier .apk par Bluetooth, Xender, SHAREit ou carte SD.</small></p>
-
-  <h2>Fiarovana / Sécurité</h2>
-  <p>Raiso eto ihany ny e-Baiboly. Ny SHA-256 eo amin'ny tabilao no hanamarinana fa tsy niova ilay rakitra.<br>
-    <small>Ne téléchargez e-Baiboly qu'ici. Le SHA-256 du tableau permet de vérifier que le fichier n'a pas été modifié.</small></p>
-${cert}
-  <footer><a href="../">e-Baiboly</a> · <a href="${REPO_URL}/releases">GitHub Releases</a></footer>
+  <div class="foot">
+    <div class="wrap">
+      <p><a href="../">e-Baiboly</a> · <a href="${PLAY_URL}">Google Play</a> · <a href="${APP_STORE_URL}">App Store</a> · <a href="${REPO_URL}">GitHub</a> · <a href="${PRIVACY_URL}">Tsiambaratelo / Confidentialité</a></p>
+      <p>arotianarandria@proton.me</p>
+      <p>© 2026 Arotiana Randrianasolo</p>
+    </div>
+  </div>
 
   <script>
-    // ES3 only: this must run on Android 2.x browsers. Works without it too.
+    // ES3 only: this must run on Android 2.x browsers. The page works without it.
     (function () {
-      var ua = navigator.userAgent || '';
-      var m = /Android (\\d+)(?:\\.(\\d+))?/.exec(ua);
-      if (!m) return;
-      var major = parseInt(m[1], 10), minor = parseInt(m[2] || '0', 10);
-      var you = document.getElementById('you');
-      if (you) you.innerHTML = 'Android ' + major + '.' + minor + ' no ananao. <small>Votre téléphone : Android ' + major + '.' + minor + '.</small>';
-      if (major < 7) {
-        location.hash = 'ancien';
-        var a = document.getElementById('apk-ancien');
-        if (a) a.className = 'here';
-        return;
+      var A = ${JSON.stringify(picks).replace(/</g, '\\u003c')};
+      var ua = navigator.userAgent || '', h = location.hash, t = /^#android-(\\d+)$/.exec(h);
+      // Preview from a computer: #android-5, #android-14, #android (version unknown), #iphone.
+      if (t) ua = 'Linux; Android ' + t[1] + '.0';
+      else if (h === '#android') ua = 'Opera Mini; Android';
+      else if (h === '#iphone') ua = 'iPhone';
+      var m = /Android (\\d+)(?:\\.(\\d+))?/.exec(ua), kind;
+      if (/iPhone|iPad|iPod/.test(ua)) kind = 'ios';
+      else if (m) kind = parseInt(m[1], 10) < 7 ? 'old' : 'new';
+      else if (/Android/.test(ua)) kind = 'unk';
+      else return;
+      var root = document.documentElement;
+      root.className += ' js phone ' + kind;
+      function el(id) { return document.getElementById(id); }
+      if (kind === 'old') {
+        var v = 'Android ' + m[1] + '.' + (m[2] || '0');
+        el('ver-mg').innerHTML = v;
+        el('ver-fr').innerHTML = v;
+        if (el('apk-ancien')) el('apk-ancien').className = 'here';
       }
-      // navigator.platform says the processor most phone browsers run on;
-      // armv8l is a 64-bit chip running 32-bit Android, which needs armv7.
-      var p = (navigator.platform || '').toLowerCase(), abi = 'universal';
-      if (p.indexOf('aarch64') >= 0 || p.indexOf('arm64') >= 0) abi = 'arm64-v8a';
-      else if (p.indexOf('arm') >= 0) abi = 'armeabi-v7a';
-      else if (p.indexOf('x86_64') >= 0) abi = 'x86_64';
-      else if (p.indexOf('i686') >= 0 || p.indexOf('x86') >= 0) abi = 'x86';
-      var row = document.getElementById('apk-' + abi);
-      if (row) row.className = 'here';
+      if (kind === 'new') {
+        // navigator.platform names the processor most phone browsers run on;
+        // armv8l is a 64-bit chip running 32-bit Android, which needs armv7.
+        var p = (navigator.platform || '').toLowerCase(), abi = 'universal';
+        if (p.indexOf('aarch64') >= 0 || p.indexOf('arm64') >= 0) abi = 'arm64-v8a';
+        else if (p.indexOf('arm') >= 0) abi = 'armeabi-v7a';
+        else if (p.indexOf('x86_64') >= 0) abi = 'x86_64';
+        else if (p.indexOf('i686') >= 0 || p.indexOf('x86') >= 0) abi = 'x86';
+        if (!A[abi]) abi = 'universal';
+        if (A[abi] && el('go-new')) {
+          el('go-new').href = A[abi].u;
+          el('sz-new').innerHTML = A[abi].z;
+          el('apk-' + abi).className = 'here';
+        }
+      }
+      var links = document.getElementsByTagName('a');
+      for (var i = 0; i < links.length; i++) {
+        if (links[i].className === 'all-btn') links[i].onclick = function () { root.className += ' all'; };
+      }
     })();
   </script>
 </body>
@@ -229,6 +459,14 @@ const main = () => {
   if (apks.length && !apks.some(a => a.abi === 'universal')) {
     throw new Error(`${SUMS_PATH} has no universal APK for ${version}`);
   }
+  const sizeOf = name => {
+    const file = path.join(path.dirname(SUMS_PATH), name);
+    return fs.existsSync(file) ? fs.statSync(file).size : 0;
+  };
+  apks.forEach(a => {
+    a.size = sizeOf(a.name);
+  });
+  if (ancien) ancien.size = sizeOf(ancien.name);
   const certSha256 = process.env.SIGNING_CERT_SHA256 || '';
 
   fs.mkdirSync(OUT_DIR, {recursive: true});

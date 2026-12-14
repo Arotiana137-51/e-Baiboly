@@ -69,4 +69,33 @@ describe('buildDownloadPage', () => {
     expect(() => new (require('vm').Script)(script)).not.toThrow();
     expect(html).toContain('id="apk-universal"');
   });
+
+  it('shows each phone only the file it needs, and a computer every file', () => {
+    const html = renderPage({version: '1.4.6', apks: parseSums(sums, '1.4.6'), certSha256: ''});
+    const script = /<script>([\s\S]*)<\/script>/.exec(html)?.[1] ?? '';
+    const run = (userAgent: string, platform = '', hash = '') => {
+      const els: Record<string, {className: string; innerHTML: string; href: string}> = {};
+      const root = {className: ''};
+      const document = {
+        documentElement: root,
+        getElementById: (id: string) =>
+          html.includes(`id="${id}"`) ? (els[id] = els[id] || {className: '', innerHTML: '', href: ''}) : null,
+        getElementsByTagName: () => [],
+      };
+      require('vm').runInNewContext(script, {navigator: {userAgent, platform}, location: {hash}, document});
+      return {kind: root.className.trim(), els};
+    };
+
+    expect(run('Mozilla/5.0 (Windows NT 10.0; Win64; x64)').kind).toBe('');
+    const recent = run('Mozilla/5.0 (Linux; Android 10; K) Chrome/131.0', 'Linux aarch64');
+    expect(recent.kind).toBe('js phone new');
+    expect(recent.els['go-new'].href).toMatch(/e-Baiboly-1\.4\.6-arm64\.apk$/);
+    expect(recent.els['apk-arm64-v8a'].className).toBe('here');
+    const old = run('Mozilla/5.0 (Linux; U; Android 4.4.2; fr-fr; SM-G530H) AppleWebKit/534.30');
+    expect(old.kind).toBe('js phone old');
+    expect(old.els['ver-mg'].innerHTML).toBe('Android 4.4');
+    expect(run('Opera/9.80 (Android; Opera Mini/36.2.2254/119.132; U; mg) Presto/2.12').kind).toBe('js phone unk');
+    expect(run('Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)').kind).toBe('js phone ios');
+    expect(run('Mozilla/5.0 (Windows NT 10.0)', 'Win32', '#android-5').kind).toBe('js phone old');
+  });
 });
