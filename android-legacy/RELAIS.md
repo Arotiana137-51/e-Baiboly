@@ -32,8 +32,62 @@ fichier est le témoin qu'on se passe.
 
 ## État du relais
 
-- **Dernière main :** session locale (VS Code), 10 décembre 2026.
-- **Dernier commit de travail :** le commit « lot 16b » (voir `git log`).
+### Passation du 14 décembre 2026 (le mainteneur change de modèle)
+
+- **Dernière main :** session locale (VS Code), 14 décembre 2026, fin d'après-midi.
+- **Derniers commits :** cette branche `13251ce` puis ce relais ; `main` `7e853f2`
+  (page de téléchargement seulement). Rien en cours, rien de non poussé.
+- **Prochain pas exact : le libellé du widget.** Dans l'appli RN, à la taille par
+  défaut du widget (4×2), le libellé du bas d'un jour de programme « Teny ho anao »
+  s'affiche « 'ENY HO ANA… » : coupé, et la première lettre rognée. Élargi sur
+  toute la largeur, il s'affiche en entier : « TENY HO ANAO · 1/21 ».
+  - Reproduire : émulateur `ancien_api34` (l'APK du site 1.4.5 y est), menu ›
+    Widget (« Teny ho anao ») › Hanohy › « Kivy » › Manaraka › cocher « Kivy sy
+    reraka am-po » › Manaraka… › « Eny » pour mettre le widget › Add to home screen.
+  - Code : `android/app/src/main/res/layout/widget_daily_verse.xml`, TextView
+    `widget_label` (largeur 0dp poids 1, `gravity="end"`, `ellipsize="end"`,
+    `letterSpacing="0.08"`, `textAllCaps`), rempli par
+    `DailyVerseWidgetProvider.kt` (`feed.label`, ligne ~263) ; le texte vient de
+    `planLabel` dans `src/services/widget/dailyVerseWidget.ts`.
+  - Piste, **non vérifiée** : `gravity="end"` + `ellipsize="end"` + `letterSpacing`
+    décale le texte et rogne son début. À essayer : `gravity` start, ou un libellé
+    plus court quand la place manque, puis vérifier aux tailles 2×2, 4×2, 5×2.
+  - L'appli pour téléphones anciens a le même réglage
+    (`android-legacy/app/src/main/res/layout/` widget, `gravity="right"`,
+    `letterSpacing` ignoré avant Android 5) : corriger pareil pour la parité.
+  - **Question au mainteneur avant de coder :** sur quelle branche va la
+    correction de l'appli RN (celle-ci, ou une branche partie de `main` /
+    `release/1.4.5`) ? Ne jamais toucher la copie de travail d'App_Playstore.
+- **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
+  - Générée par `scripts/buildDownloadPage.js` (tests :
+    `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
+    `gh release download v1.4.5 -D dist/site -p "*.apk" -p SHA256SUMS.txt`, puis
+    `SIGNING_CERT_SHA256=BF:A9:9C:2F:A2:AE:5B:95:47:27:E8:D7:37:7E:81:5E:67:C3:7A:15:5C:C6:02:63:40:A9:BF:28:8C:9E:99:C6 yarn build:download-page`,
+    puis effacer `dist/site`. `latest.json` doit rester identique.
+  - Images gardées dans git : `e-baiboly.png`, `telefaona(-kely).jpg`,
+    `teny(-kely).jpg`, `partage.jpg` (aperçu Facebook/WhatsApp). Les téléphones :
+    `scripts/renderSitePhones.py` (recette des captures, mode démo d'Android, en tête).
+  - Mise en ligne : un worktree détaché sur `origin/main` hors du dépôt
+    (`C:\Users\Arotiana\ebm`), copier seulement les fichiers de `docs/download/`,
+    commit, `git push origin HEAD:main`, puis retirer le worktree. Le mainteneur a
+    donné son accord pour la page ; chaque push sur `main` relance le build iOS.
+  - Choix du mainteneur : aucune mention d'IA sur la page ; rien qui fasse « fait
+    par une IA » ; polices Google Fonts (Literata pour les titres, Atkinson
+    Hyperlegible pour le texte, chargées seulement si `document.fonts` existe, pour
+    épargner 245 Ko de TTF aux vieux navigateurs) ; « Teny ho anao » est ce qui
+    distingue e-Baiboly et doit rester en avant ; le widget suit ce que la personne vit.
+  - Détection : Chrome récent renvoie toujours « Linux armv81 » ⇒ APK universel.
+    `#android-5`, `#android-14`, `#android`, `#iphone` simulent un téléphone sur ordinateur.
+  - Malagasy **à relire** par le mainteneur : section « Teny ho anao » (phrase
+    d'intro, 3 étapes, phrase de confidentialité), « Ao anatiny » (Teny ho anao,
+    Widget, Loko manokana…), fiche sécurité, carte de téléchargement.
+- **Ailleurs :** un aperçu privé de la page existe encore sur claude.ai (à
+  supprimer si le mainteneur le demande). Émulateurs arrêtés, mode démo désactivé.
+
+### Historique
+
+- **Dernière main avant celle-ci :** session locale (VS Code), 10 décembre 2026.
+- **Dernier commit de travail d'alors :** le commit « lot 16b » (voir `git log`).
 - **Fini :** lots 1 à 10 : 10a références croisées, 10b dictionnaire (logique
   identique au RN, `DictionaryParityTest`), 10c références cliquables dans le
   texte du lecteur ; 11a, Fanekem-pinoana (`MiscActivity`) ; 11b-1, la logique
@@ -118,4 +172,4 @@ fichier est le témoin qu'on se passe.
   supposition (`Widget.build`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique.
-- **Main donnée à :** la prochaine session, après les réponses du mainteneur.
+- **Main donnée à :** la prochaine session (nouveau modèle), le 14 décembre 2026 : commencer par la question de branche ci-dessus, puis le libellé du widget.
