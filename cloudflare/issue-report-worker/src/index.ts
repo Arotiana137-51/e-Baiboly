@@ -74,6 +74,27 @@ const siteFile = async (file: string): Promise<Response> => {
   });
 };
 
+// GET /apk/v<version>/e-Baiboly-<version>-finday-taloha.apk: the app for old
+// phones downloads its update here. Their browsers refuse GitHub's certificates
+// and Android 4.1 to 4.4 share no cipher with it; the app trusts this server.
+const RELEASES_URL = 'https://github.com/arotiana137-51/e-Baiboly/releases/download/';
+const OLD_PHONES_APK = /^\/apk\/(v(\d+\.\d+\.\d+))\/(e-Baiboly-\2-finday-taloha\.apk)$/;
+
+const oldPhonesApk = async (tag: string, name: string): Promise<Response> => {
+  const res = await fetch(RELEASES_URL + tag + '/' + name, {
+    cf: { cacheTtl: 86400, cacheEverything: true },
+  } as RequestInit);
+  if (res.status === 404) return json({ ok: false, error: 'not_found' }, { status: 404 });
+  if (!res.ok) return json({ ok: false, error: 'site_unavailable' }, { status: 502 });
+  const headers = new Headers({
+    'content-type': 'application/vnd.android.package-archive',
+    'cache-control': 'public, max-age=86400',
+  });
+  const length = res.headers.get('content-length');
+  if (length) headers.set('content-length', length);
+  return new Response(res.body, { headers });
+};
+
 export class RateLimiter {
   private state: DurableObjectState;
 
@@ -125,6 +146,11 @@ export default {
     const file = request.method === 'GET' ? SITE_FILE.exec(url.pathname)?.[1] : undefined;
     if (file) {
       return siteFile(file);
+    }
+
+    const apk = request.method === 'GET' ? OLD_PHONES_APK.exec(url.pathname) : null;
+    if (apk) {
+      return oldPhonesApk(apk[1], apk[3]);
     }
 
     if (url.pathname !== '/report') {

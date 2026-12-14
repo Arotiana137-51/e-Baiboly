@@ -12,6 +12,8 @@ import java.net.Socket;
 import java.net.URL;
 import java.security.GeneralSecurityException;
 import java.security.KeyStore;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
 import java.security.cert.Certificate;
 import java.security.cert.CertificateException;
 import java.security.cert.CertificateFactory;
@@ -47,6 +49,19 @@ final class Net {
         return (Build.VERSION.SDK_INT < 21 ? SERVER + "/site/" : SITE + "/") + file;
     }
 
+    private static final java.util.regex.Pattern RELEASE = java.util.regex.Pattern.compile(
+            "^https://github\\.com/arotiana137-51/e-Baiboly/releases/download/"
+                    + "(v\\d+\\.\\d+\\.\\d+)/(e-Baiboly-\\d+\\.\\d+\\.\\d+-finday-taloha\\.apk)$");
+
+    /**
+     * A release's APK for old phones, through the report server (GET /apk/...):
+     * their browsers and Android 4.1 to 4.4 can't use GitHub. Null for any other link.
+     */
+    static String apk(String url) {
+        java.util.regex.Matcher m = RELEASE.matcher(url == null ? "" : url);
+        return m.matches() ? SERVER + "/apk/" + m.group(1) + "/" + m.group(2) : null;
+    }
+
     static boolean available() {
         return Build.VERSION.SDK_INT >= 16;
     }
@@ -62,13 +77,64 @@ final class Net {
         }
     }
 
-    /** GET, or POST of a JSON text when json is not null. */
-    static Answer request(String url, String json) throws IOException {
+    private static HttpURLConnection open(String url) throws IOException {
         if (!available()) throw new IOException("no network before Android 4.1");
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         if (c instanceof HttpsURLConnection && Build.VERSION.SDK_INT < 25) {
             ((HttpsURLConnection) c).setSSLSocketFactory(sockets());
         }
+        return c;
+    }
+
+    interface Progress {
+        void at(int percent);
+
+        boolean stopped();
+    }
+
+    /** GET a file into out, telling the percent read; its SHA-256 in hex. */
+    static String download(String url, OutputStream out, Progress progress) throws IOException {
+        HttpURLConnection c = open(url);
+        try {
+            c.setConnectTimeout(TIMEOUT_MS);
+            c.setReadTimeout(TIMEOUT_MS);
+            int status = c.getResponseCode();
+            if (status != 200) throw new IOException("HTTP " + status);
+            long total = c.getContentLength();
+            MessageDigest sha = MessageDigest.getInstance("SHA-256");
+            InputStream in = c.getInputStream();
+            try {
+                byte[] buf = new byte[16384];
+                long done = 0;
+                int told = -1;
+                for (int n; (n = in.read(buf)) > 0; ) {
+                    if (progress.stopped()) throw new IOException("stopped");
+                    out.write(buf, 0, n);
+                    sha.update(buf, 0, n);
+                    done += n;
+                    int percent = total > 0 ? (int) (done * 100 / total) : -1;
+                    if (percent != told) progress.at(told = percent);
+                }
+            } finally {
+                in.close();
+            }
+            return hex(sha.digest());
+        } catch (NoSuchAlgorithmException e) {
+            throw new IOException(e.toString());
+        } finally {
+            c.disconnect();
+        }
+    }
+
+    static String hex(byte[] bytes) {
+        StringBuilder s = new StringBuilder(bytes.length * 2);
+        for (byte b : bytes) s.append(Character.forDigit((b >> 4) & 15, 16)).append(Character.forDigit(b & 15, 16));
+        return s.toString();
+    }
+
+    /** GET, or POST of a JSON text when json is not null. */
+    static Answer request(String url, String json) throws IOException {
+        HttpURLConnection c = open(url);
         try {
             c.setConnectTimeout(TIMEOUT_MS);
             c.setReadTimeout(TIMEOUT_MS);
