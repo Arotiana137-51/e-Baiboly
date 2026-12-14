@@ -85,6 +85,13 @@ fichier est le témoin qu'on se passe.
   pas publiée. Vérifié en ligne : page, `latest.json` (aussi par le Worker), les 5 liens.
   Le workflow « Android site release » n'a pas servi (il n'existe pas sur `main`, et les
   secrets `ANDROID_KEYSTORE_*` manquent) : build fait sur ce PC.
+- **Nouvelle page de téléchargement en ligne (14 déc., accord du mainteneur) :** `main`
+  e351645 (page + 4 images, `latest.json` inchangé), même contenu ici (b9a0bb0). Vraies
+  captures de l'appli (mode démo d'Android pour la barre d'état), chiffres tirés des
+  bases, détection du téléphone. Chrome récent renvoie toujours « Linux armv81 » : le
+  bouton propose alors l'APK universel (l'ancien script donnait l'armv7, qui ne
+  s'installe pas sur un téléphone 64 bits seulement). Malgache des nouveaux textes à
+  relire par le mainteneur.
 - **Build du site sur ce PC, pièges :** depuis `App_AndroidLegacy`, un chemin du build
   natif de reanimated dépasse 260 caractères (« build.ninja still dirty after 100
   tries ») : construire depuis un worktree au chemin court (`C:\Users\Arotiana\ebw`).
