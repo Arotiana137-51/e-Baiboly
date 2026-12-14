@@ -87,6 +87,7 @@ const buildLatest = ({version, versionCode, apks, ancien = null}) => ({
 const escapeHtml = s =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+const FONTS_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:wght@700&display=swap';
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.ebaiboly.app';
 const APP_STORE_URL = 'https://apps.apple.com/app/id6812651289';
 const PRIVACY_URL = 'https://arotiana137-51.github.io/ebaiboly-privacy-policy/privacy-policy.html';
@@ -104,6 +105,8 @@ const ICONS = {
   heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
   creed: '<path d="M12 3v18M7 8h10"/>',
+  widget: '<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>',
+  colour: '<circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="15.5" cy="10" r="1.2"/><path d="M12 21a3 3 0 0 1 0-6h2"/>',
 };
 
 // Malagasy wording to be checked by the owner. Feature names are the app's own.
@@ -114,6 +117,8 @@ const FEATURES = [
   ['heart', 'Ankafizina sy Naoty', 'Tehirizo ny andininy tianao ary soraty ny eritreritrao.', 'Gardez vos versets préférés et notez vos réflexions.'],
   ['sun', 'Sakafom-panahy', 'Andinin\'tsoratra masina iray isa-maraina amin\'ny 7 ora.', 'Un verset chaque matin à 7 h.'],
   ['creed', 'Fanekem-pinoana', 'Apostolika, Nikeana, araka ny Soratra Masina, sy ny an\'ireo vavolombelona.', 'Les confessions de foi apostolique, de Nicée et les autres.'],
+  ['widget', 'Widget', 'Andinin-teny miova isan\'andro eo amin\'ny écran d\'accueil, na tsy sokafanao aza ny e-Baiboly.', 'Un verset qui change chaque jour sur l\'écran d\'accueil, sans ouvrir l\'app.'],
+  ['colour', 'Loko manokana', 'Safidio ny loko tianao ampiasaina ato anatin\'ny e-Baiboly.', 'Choisissez la couleur de l\'app.'],
 ];
 
 // Counted in the bundled databases (Books, Verses, Hymns, Dictionary).
@@ -138,7 +143,8 @@ const NEVER = [
 const CSS = `
     html{-webkit-text-size-adjust:100%}
     *{-webkit-box-sizing:border-box;box-sizing:border-box}
-    body{margin:0;background:#FBF3E6;color:#2B2116;font:17px/1.55 Roboto,"Segoe UI",Helvetica,Arial,sans-serif}
+    body{margin:0;background:#FBF3E6;color:#2B2116;font:17px/1.55 "Atkinson Hyperlegible",Roboto,"Segoe UI",Helvetica,Arial,sans-serif}
+    h1,h2,.brand,.fig b,.verse p,.never h3,.share b{font-family:Literata,Georgia,"Times New Roman",serif}
     a{color:#007991}
     a:focus{outline:3px solid #FFD60A;outline-offset:2px}
     small{font-size:15px;color:#6B5A44}
@@ -148,8 +154,8 @@ const CSS = `
     .top{padding:18px 0 0}
     .brand{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
     .brand img{vertical-align:middle;margin-right:10px;-webkit-border-radius:10px;border-radius:10px}
-    h1{font-size:38px;line-height:1.05;margin:30px 0 0;letter-spacing:-.5px}
-    h1 small{display:block;color:#BFE0E8;font-size:18px;font-weight:400;margin-top:10px;letter-spacing:0}
+    h1{font-size:38px;line-height:1.08;margin:30px 0 0}
+    h1 small{display:block;color:#BFE0E8;font:400 18px/1.4 "Atkinson Hyperlegible",Roboto,Arial,sans-serif;margin-top:10px}
     .lead{color:#E3F1F4;margin:18px 0 0;max-width:34em}
     .lead small{color:#BFE0E8}
     .card{background:#FBF3E6;color:#2B2116;-webkit-border-radius:20px;border-radius:20px;padding:20px;margin-top:26px;max-width:520px;-webkit-box-shadow:0 18px 40px rgba(0,0,0,.28);box-shadow:0 18px 40px rgba(0,0,0,.28)}
@@ -171,13 +177,13 @@ const CSS = `
     .shot{max-width:410px;margin:34px auto 0}
     .shot div{padding-top:122%;background:url(telefaona-kely.jpg) 0 0 no-repeat;-webkit-background-size:100% auto;background-size:100% auto}
     .band{padding:56px 0}
-    h2{font-size:30px;line-height:1.1;margin:0 0 26px;color:#004E64;letter-spacing:-.3px}
-    h2 small{display:block;font-size:17px;font-weight:400;margin-top:8px;letter-spacing:0}
+    h2{font-size:30px;line-height:1.12;margin:0 0 26px;color:#004E64}
+    h2 small{display:block;font:400 17px/1.4 "Atkinson Hyperlegible",Roboto,Arial,sans-serif;margin-top:8px}
     h3{font-size:20px;line-height:1.25;margin:0 0 6px}
     h3 small{display:block;font-size:15px;font-weight:400}
     .figs{padding:34px 0 26px;background:#F2E6D5}
     .fig{display:inline-block;vertical-align:top;width:49%;margin:0 0 16px}
-    .fig b{display:block;font-size:34px;line-height:1.1;color:#004E64;letter-spacing:-.5px}
+    .fig b{display:block;font-size:34px;line-height:1.1;color:#004E64}
     .fig span{display:block;font-weight:700}
     .fig small{font-size:14px}
     .feat{display:block;margin:0 0 26px;padding-left:46px;position:relative}
@@ -185,7 +191,7 @@ const CSS = `
     .feat b{display:block;font-size:19px}
     .verse{background:#007991;color:#fff;text-align:center;padding:54px 0}
     .verse p{font-size:26px;line-height:1.3;font-weight:700;max-width:24em;margin:0 auto}
-    .verse small{display:block;color:#D6EEF3;font-size:16px;font-weight:400;margin-top:14px}
+    .verse small{display:block;color:#D6EEF3;font:400 16px "Atkinson Hyperlegible",Roboto,Arial,sans-serif;margin-top:14px}
     .col{margin-bottom:34px}
     .scroll{overflow-x:auto}
     table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 14px}
@@ -208,7 +214,7 @@ const CSS = `
     .fact b{display:block;color:#004E64;font-size:14px}
     .never{background:#004E64;color:#fff;-webkit-border-radius:20px;border-radius:20px;padding:24px}
     .never h3{color:#fff;margin-bottom:14px}
-    .never h3 small{color:#BFE0E8}
+    .never h3 small{color:#BFE0E8;font-family:"Atkinson Hyperlegible",Roboto,Arial,sans-serif}
     .never ul{list-style:none;margin:0;padding:0}
     .never li{position:relative;padding:9px 0 9px 40px;border-top:1px solid rgba(255,255,255,.15)}
     .never li small{color:#BFE0E8}
@@ -239,11 +245,11 @@ const CSS = `
       .card{padding:26px}
       .fig{width:24%}
       .fig b{font-size:44px}
-      .feat{display:inline-block;vertical-align:top;width:48%;margin-right:2%}
+      .feat{display:inline-block;vertical-align:top;width:47%;margin-right:2%}
       .verse p{font-size:34px}
     }
-    @media (min-width:1000px){
-      .feat{width:31%}
+    @media (min-width:1100px){
+      .feat{width:22.5%}
     }
     @supports (display:grid){
       @media (min-width:880px){
@@ -340,6 +346,17 @@ ${rows}
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script>
+    // Old phone browsers would get the fonts as large TTF files: they keep their own.
+    if (document.fonts) {
+      var f = document.createElement('link');
+      f.rel = 'stylesheet';
+      f.href = '${FONTS_URL}';
+      document.getElementsByTagName('head')[0].appendChild(f);
+    }
+  </script>
   <style>${CSS}
   </style>
 </head>

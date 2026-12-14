@@ -63,16 +63,19 @@ describe('buildDownloadPage', () => {
       ancien: {name: 'e-Baiboly-1.4.6-finday-taloha.apk', sha256: HASH},
       certSha256: '',
     });
-    const script = /<script>([\s\S]*)<\/script>/.exec(html)?.[1] ?? '';
-    expect(script).not.toMatch(/\blet\b|\bconst\b|`|=>/);
-    // Compiles it without running it.
-    expect(() => new (require('vm').Script)(script)).not.toThrow();
+    const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
+    expect(scripts.length).toBe(2);
+    scripts.forEach(script => {
+      expect(script).not.toMatch(/\blet\b|\bconst\b|`|=>/);
+      // Compiles it without running it.
+      expect(() => new (require('vm').Script)(script)).not.toThrow();
+    });
     expect(html).toContain('id="apk-universal"');
   });
 
   it('shows each phone only the file it needs, and a computer every file', () => {
     const html = renderPage({version: '1.4.6', apks: parseSums(sums, '1.4.6'), certSha256: ''});
-    const script = /<script>([\s\S]*)<\/script>/.exec(html)?.[1] ?? '';
+    const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].pop()?.[1] ?? '';
     const run = (userAgent: string, platform = '', hash = '') => {
       const els: Record<string, {className: string; innerHTML: string; href: string; style: {display?: string}}> = {};
       const root = {className: ''};
