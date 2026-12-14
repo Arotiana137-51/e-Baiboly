@@ -72,8 +72,11 @@ fichier est le témoin qu'on se passe.
 - **Navigateur des vieux téléphones (11 déc.) :** Android 4.4 refuse les certificats de
   github.io, GitHub et du Worker. Choix du mainteneur (14 déc.) : la mise à jour se
   télécharge dans l'appli (lot 17b, `Updates.download`, `Net.apk`), par la nouvelle route
-  `GET /apk/...` du Worker, **à déployer** (même commande que le 10 déc.). Le même code
-  du Worker doit aller sur `feature/report-worker-site-route`.
+  `GET /apk/...` du Worker, déployée par le mainteneur le 14 déc. (version 3cabca18 ;
+  pour revenir en arrière : version 9d16bba7). Vérifié en ligne : un APK absent de
+  GitHub donne 404, un autre nom est refusé, `/site` répond toujours. Pas encore de
+  vrai téléchargement : aucune version ne contient l'APK pour téléphones anciens.
+  Le même code du Worker est sur `feature/report-worker-site-route` (d1b3149).
 - **Prochain pas exact :** relecture du malgache de confidentialité et de la page de
   téléchargement par le mainteneur, validation de l'aspect sur cette page, puis la suite du lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.
