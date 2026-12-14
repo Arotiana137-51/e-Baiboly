@@ -45,9 +45,12 @@ fichier est le témoin qu'on se passe.
   debug) et appli RN (APK du site reconstruit et signé, installé par-dessus la 1.4.5) :
   « 'ENY HO ANA… » devient « TENY HO ANAO … ». Les APK publiés (v1.4.5) n'ont pas encore
   la correction : elle partira avec la prochaine version, du site comme du Play Store.
-- **Question au mainteneur :** à la taille 4×2, le compteur « · 1/21 » ne tient pas et
-  disparaît derrière « … ». Le montrer quand même (libellé plus court, par exemple
-  « 1/21 » seul ou « TENY HO ANAO 1/21 », ou texte plus petit) est un choix de texte : à lui.
+- **Compteur du widget (choix du mainteneur, 14 déc.) :** un jour de parcours, le libellé
+  est « 1/21 andro » au lieu de « Teny ho anao · 1/21 » (`planLabel` du RN, `Widget.java`),
+  pour tenir en 4×2. « Teny ho anao » reste pour un parcours sans durée. Vu à l'écran sur
+  l'appli pour téléphones anciens (« 1/21 ANDRO ») ; côté RN, test `dailyVerseWidget` à jour.
+  La capture `teny.jpg` de la page montre encore l'ancien libellé : à refaire après la
+  prochaine version.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
@@ -162,4 +165,4 @@ fichier est le témoin qu'on se passe.
   supposition (`Widget.build`).
 - **Questions pour le mainteneur :** « Adika » pour copier ; format de date
   de l'historique.
-- **Main donnée à :** la prochaine session. Le libellé du widget est fait ; restent la question du compteur « 1/21 » et la relecture du malgache.
+- **Main donnée à :** la prochaine session. Le libellé du widget et son compteur sont faits ; reste la relecture du malgache, puis une prochaine version.

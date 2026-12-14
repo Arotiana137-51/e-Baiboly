@@ -127,7 +127,7 @@
                 android:textColor="#99FFFFFF"
                 android:textSize="9sp" />
 
-            <!-- The mode: "Fampaherezana", or a plan's "Teny ho anao · 5/21".
+            <!-- The mode: "Fampaherezana", or a plan's "5/21 andro".
                  No letterSpacing here (as in the RN widget): with ellipsize, Android then
                  measures the line short, and aligned right it cuts the first letter. -->
             <TextView

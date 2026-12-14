@@ -78,11 +78,12 @@ const CHECK_IN_CARD = {
 export const CALENDAR_LABEL = 'Fampaherezana';
 
 // A plan day's label, `shown` being the plan verses shown up to that day, so
-// the person knows the verse is from their plan. Never the situation's name,
+// the person knows the verse is from their plan: "5/21 andro", short enough
+// for the 4×2 widget (the maintainer's wording). Never the situation's name,
 // for the same reason as the check-in card. Placeholder MG copy — user-owned.
 const planLabel = (id: ActiveSituation['id'], shown: number): string => {
   const days = situationById(id)?.days;
-  return days ? `Teny ho anao · ${Math.min(shown, days)}/${days}` : 'Teny ho anao';
+  return days ? `${Math.min(shown, days)}/${days} andro` : 'Teny ho anao';
 };
 
 export const verseDeepLink = (v: {bookId: number; bookName: string; chapter: number; verse: number}) =>

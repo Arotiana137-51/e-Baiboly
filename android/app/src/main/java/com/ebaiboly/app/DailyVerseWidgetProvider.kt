@@ -126,7 +126,7 @@ class DailyVerseWidgetProvider : AppWidgetProvider() {
         val look: Look,
         // Night version of `look`; null when the widget ignores dark mode.
         val night: Look?,
-        // The day's mode ("Fampaherezana", a plan's "Teny ho anao · 5/21").
+        // The day's mode ("Fampaherezana", a plan's "5/21 andro").
         val label: String,
         val translation: String,
         val dateLabel: String,

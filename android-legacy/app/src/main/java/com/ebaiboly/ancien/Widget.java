@@ -133,8 +133,9 @@ public class Widget extends AppWidgetProvider {
                 Integer n = plans.planPositions(situations, today - 1, s.since).get(planned.situationId);
                 int shown = (n == null ? 0 : n.intValue()) + 1;
                 LifeSituations.Situation plan = plans.byId(planned.situationId);
-                d.label = plan != null && plan.days > 0 ? "Teny ho anao · " + Math.min(shown, plan.days) + "/"
-                        + plan.days : "Teny ho anao";
+                // "5/21 andro", as the RN widget: short enough for the 4×2 size.
+                d.label = plan != null && plan.days > 0 ? Math.min(shown, plan.days) + "/" + plan.days + " andro"
+                        : "Teny ho anao";
             }
             d.favorite = true;
             for (int v = ref.v; v <= (ref.to > 0 ? ref.to : ref.v); v++) {

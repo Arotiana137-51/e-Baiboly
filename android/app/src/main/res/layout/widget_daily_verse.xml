@@ -131,7 +131,7 @@
                 android:textColor="#99FFFFFF"
                 android:textSize="9sp" />
 
-            <!-- The mode: "Fampaherezana", or a plan's "Teny ho anao · 5/21".
+            <!-- The mode: "Fampaherezana", or a plan's "5/21 andro".
                  No letterSpacing here: with ellipsize, Android then measures the line short, and
                  aligned to the end it overflows on the left and cuts the first letter. -->
             <TextView

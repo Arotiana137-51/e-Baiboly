@@ -78,8 +78,8 @@ test('a calendar day shows Fampaherezana, a plan day its progress, a check-in da
 
   await saveTenyHoAnao(addSituation(EMPTY_STATE, 'grief'));
   await syncDailyVerseWidget();
-  expect(feed().days[day(0)].label).toBe('Teny ho anao · 1/21');
-  expect(feed().days[day(1)].label).toBe('Teny ho anao · 2/21');
+  expect(feed().days[day(0)].label).toBe('1/21 andro');
+  expect(feed().days[day(1)].label).toBe('2/21 andro');
   expect(feed().days[day(7)]).toMatchObject({label: '', ref: 'Teny ho anao'});
   expect(feed().days[day(7)].key).toBeUndefined();
 });
