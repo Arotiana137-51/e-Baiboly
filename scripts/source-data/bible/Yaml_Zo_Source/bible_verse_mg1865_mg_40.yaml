@@ -557,7 +557,7 @@ mg1865::mg_40::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny devoly nitondra Azy nankany amin''ny tanàna masina ka nampitoetra Azy teo an-tampon ny tempoly,'
+  verse_text: 'Ary ny devoly nitondra Azy nankany amin''ny tanàna masina ka nampitoetra Azy teo an-tampon''ny tempoly,'
 mg1865::mg_40::4::6:
   verse_version: mg1865
   verse_book: mg_40
@@ -1749,7 +1749,7 @@ mg1865::mg_40::8::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: 'Ny teny nataon''i Jesoa tamin''ny lehilahy roa izay nikasa hanaraka Azy.'
-  verse_text: 'Ary Jesoa, nony nahita ny vahoaka betsaka manodidina Ary, dia nanome teny hiala ho eny am-pita.'
+  verse_text: 'Ary Jesoa, nony nahita ny vahoaka betsaka manodidina Azy, dia nanome teny hiala ho eny am-pita.'
 mg1865::mg_40::8::19:
   verse_version: mg1865
   verse_book: mg_40
@@ -2669,7 +2669,7 @@ mg1865::mg_40::11::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tonga ny Zanak''olona mihinana sy misotro kosa, ka hoy ny olona: Indro, olona fatra-pitia hanina sy mpisotro divay, sakaizan''ny mpamory hetra sy ny mpanota. Fa ny fahendrena dia hamarinin ny asany*. [*Na: (ny zanany)]'
+  verse_text: 'Tonga ny Zanak''olona mihinana sy misotro kosa, ka hoy ny olona: Indro, olona fatra-pitia hanina sy mpisotro divay, sakaizan''ny mpamory hetra sy ny mpanota. Fa ny fahendrena dia hamarinin''ny asany*. [*Na: (ny zanany)]'
 mg1865::mg_40::11::20:
   verse_version: mg1865
   verse_book: mg_40
@@ -4317,7 +4317,7 @@ mg1865::mg_40::16::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia fantany fa tsy nasainy hitandrina izy, fandrao azo''ny masirasira fanaovana mofo, fa andrao azon''ny fampianaran''ny Fariseo sy ny Sadoseo.'
+  verse_text: 'Dia fantany fa tsy nasainy hitandrina izy, fandrao azon''ny masirasira fanaovana mofo, fa andrao azon''ny fampianaran''ny Fariseo sy ny Sadoseo.'
 mg1865::mg_40::16::13:
   verse_version: mg1865
   verse_book: mg_40

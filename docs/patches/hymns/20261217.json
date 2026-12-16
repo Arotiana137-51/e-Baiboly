@@ -1,0 +1,23 @@
+{
+  "version": 20261217,
+  "appliesTo": "hymns",
+  "hymns": [],
+  "hymnVerses": [
+    {
+      "hymn_id": "ff_73",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Midira eo amin'ny vavahadiny amin'ny fisaorana,\nAry eo an-tokotaniny amin'ny fiderana;\nMisaora Azy, mankalazà ny anarany.",
+      "text_plain": "midira eo amin ny vavahadiny amin ny fisaorana ary eo an tokotaniny amin ny fiderana misaora azy mankalaza ny anarany",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_26",
+      "verse_number": 3,
+      "heading": null,
+      "text": "- « Mifalia izao ry olona rehetra !\nFa miherina ny taona\nFiderana ny Mpamonjy\nMihobia sy manaova antso hoe :\nTsofy tsara ny mozika ry zareo, \nEny, samia mihoby Azy, \nFa tratry ny Noely indray » -",
+      "text_plain": "mifalia izao ry olona rehetra fa miherina ny taona fiderana ny mpamonjy mihobia sy manaova antso hoe tsofy tsara ny mozika ry zareo eny samia mihoby azy fa tratry ny noely indray",
+      "is_chorus": 0
+    }
+  ]
+}

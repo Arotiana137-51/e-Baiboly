@@ -3861,7 +3861,7 @@ mg1865::mg_3::16::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny vantotr''ombilahy natao fanatitra noho ny ota sy ny osilahy natao fanatitra noho ny ota, izay efa nampidirina tao amin''ny fitoerana masina ny ràny hatao fanavotana, dia ho entina mivoaka ho eny ivelan''ny amin''ny afo ny hodiny sy ny henany ary ny toby; ary hodorana tain-drorohany.'
+  verse_text: 'Ary ny vantotr''ombilahy natao fanatitra noho ny ota sy ny osilahy natao fanatitra noho ny ota, izay efa nampidirina tao amin''ny fitoerana masina ny ràny hatao fanavotana, dia ho entina mivoaka ho eny ivelan''ny toby; ary hodorana amin''ny afo ny hodiny sy ny henany ary ny tain-drorohany.'
 mg1865::mg_3::16::28:
   verse_version: mg1865
   verse_book: mg_3
@@ -4029,7 +4029,7 @@ mg1865::mg_3::17::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa ny amin''ny amin''ny nofo rehetra, dia ny ràny no ainy; koa izany no nilazako tamin''ny Zanak''Isiraely hoe: Aza mihinana ny ran''ny nofo; fa ny ràny no ain''ny nofo rehetra, ka izay rehetra mihinana azy dia haringana.'
+  verse_text: 'fa ny amin''ny nofo rehetra, dia ny ràny no ainy; koa izany no nilazako tamin''ny Zanak''Isiraely hoe: Aza mihinana ny ran''ny nofo; fa ny ràny no ain''ny nofo rehetra, ka izay rehetra mihinana azy dia haringana.'
 mg1865::mg_3::17::15:
   verse_version: mg1865
   verse_book: mg_3
@@ -5525,7 +5525,7 @@ mg1865::mg_3::23::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitenena amin''ny Zanak''Isiraely hoe: Amin''ny andro fahadimy ambin''ny folo amin''izany volana fahafolo izany no hiantombohan''ny andro firavoravoana fitoerana amin''ny trano rantsan-kazo hafitoana ho an''i Jehovah.'
+  verse_text: 'Mitenena amin''ny Zanak''Isiraely hoe: Amin''ny andro fahadimy ambin''ny folo amin''izany volana fahafito izany no hiantombohan''ny andro firavoravoana fitoerana amin''ny trano rantsan-kazo hafitoana ho an''i Jehovah.'
 mg1865::mg_3::23::35:
   verse_version: mg1865
   verse_book: mg_3
@@ -5693,7 +5693,7 @@ mg1865::mg_3::24::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niteny ratsy ny Anarana ilay zanaky ny vehivavy Isiraelita ka nanozona dia nentina tany amin''i Mosesy izy (Sebomita no anaran-dreniny, zanakavavin''i Dibry avy tamin''ny firenen''i Dana izy);'
+  verse_text: 'Ary niteny ratsy ny Anarana ilay zanaky ny vehivavy Isiraelita ka nanozona dia nentina tany amin''i Mosesy izy (Selomita no anaran-dreniny, zanakavavin''i Dibry avy tamin''ny firenen''i Dana izy);'
 mg1865::mg_3::24::12:
   verse_version: mg1865
   verse_book: mg_3
@@ -6205,7 +6205,7 @@ mg1865::mg_3::25::52:
   verse_number: 52
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Any raha vitsy kosa ny taona sisa mandra-pahatongan''ny taona Jobily, dia hanisa izany aminy izy, ka ara-kevitry ny taona ihany no handoavany ny vola avony.'
+  verse_text: 'Ary raha vitsy kosa ny taona sisa mandra-pahatongan''ny taona Jobily, dia hanisa izany aminy izy, ka ara-kevitry ny taona ihany no handoavany ny vola avony.'
 mg1865::mg_3::25::53:
   verse_version: mg1865
   verse_book: mg_3
@@ -6277,7 +6277,7 @@ mg1865::mg_3::26::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Any homeko fiadanana eo amin''ny tany ianareo ka handry fahizay, ary tsy hisy hanaitaitra, fa hofongorako ny biby masiaka amin''ny tany, ary tsy hotetezin-tsabatra ny taninareo.'
+  verse_text: 'Ary homeko fiadanana eo amin''ny tany ianareo ka handry fahizay, ary tsy hisy hanaitaitra, fa hofongorako ny biby masiaka amin''ny tany, ary tsy hotetezin-tsabatra ny taninareo.'
 mg1865::mg_3::26::7:
   verse_version: mg1865
   verse_book: mg_3
@@ -6301,7 +6301,7 @@ mg1865::mg_3::26::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Any hijery anareo Aho ka hahamaro ny taranakareo sy hampitombo anareo, ary hanorina ny fanekeko aminareo Aho.'
+  verse_text: 'Ary hijery anareo Aho ka hahamaro ny taranakareo sy hampitombo anareo, ary hanorina ny fanekeko aminareo Aho.'
 mg1865::mg_3::26::10:
   verse_version: mg1865
   verse_book: mg_3
@@ -6389,7 +6389,7 @@ mg1865::mg_3::26::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa tsy hahavoka-javatra ny taninareo, any tsy hamoa ny hazo amin''ny tany.'
+  verse_text: 'fa tsy hahavoka-javatra ny taninareo, ary tsy hamoa ny hazo amin''ny tany.'
 mg1865::mg_3::26::21:
   verse_version: mg1865
   verse_book: mg_3
@@ -6493,7 +6493,7 @@ mg1865::mg_3::26::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ianareo dia haeliko any amin''ny jentilisa, ary hanatsoaka sabatra ho enti-manenjika anareo Aho; ary ny taninareo ho lao, any ny tanànanareo ho rava.'
+  verse_text: 'Ary ianareo dia haeliko any amin''ny jentilisa, ary hanatsoaka sabatra ho enti-manenjika anareo Aho; ary ny taninareo ho lao, ary ny tanànanareo ho rava.'
 mg1865::mg_3::26::34:
   verse_version: mg1865
   verse_book: mg_3
@@ -6557,7 +6557,7 @@ mg1865::mg_3::26::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary Izaho kosa namely azy ka nitondra azy ho any amin''ny tanin''ny fahavalony, raha hietry amin''izany ny fony tsy voafora, any hanonitra ny amin''ny helony izy,'
+  verse_text: 'ary Izaho kosa namely azy ka nitondra azy ho any amin''ny tanin''ny fahavalony, raha hietry amin''izany ny fony tsy voafora, ary hanonitra ny amin''ny helony izy,'
 mg1865::mg_3::26::42:
   verse_version: mg1865
   verse_book: mg_3
@@ -6597,7 +6597,7 @@ mg1865::mg_3::26::46:
   verse_number: 46
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ireo no didy sy fitsipika ary lalàna izay nataon''i Jehovah ho aminy sy amin''ny Zanak Isiraely, teo an-tendrombohitra Sinay ka nampilazainy an''i Mosesy.'
+  verse_text: 'Ireo no didy sy fitsipika ary lalàna izay nataon''i Jehovah ho aminy sy amin''ny Zanak''Isiraely, teo an-tendrombohitra Sinay ka nampilazainy an''i Mosesy.'
 mg1865::mg_3::27::1:
   verse_version: mg1865
   verse_book: mg_3
@@ -6725,7 +6725,7 @@ mg1865::mg_3::27::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha misy olona manamasina ho an''Jehovah ny sasany amin''ny zara-taniny, dia hotombananao izy araka ny voan-javatra famafy eo; ny voam-bary hordea iray homera hotombananao sekely volafotsy dimam-polo.'
+  verse_text: 'Ary raha misy olona manamasina ho an''i Jehovah ny sasany amin''ny zara-taniny, dia hotombananao izy araka ny voan-javatra famafy eo; ny voam-bary hordea iray homera hotombananao sekely volafotsy dimam-polo.'
 mg1865::mg_3::27::17:
   verse_version: mg1865
   verse_book: mg_3
