@@ -58,8 +58,12 @@ fichier est le témoin qu'on se passe.
   bases 20261216, correctifs OTA `docs/patches/*/20261216.json`), sauf FF 73:2
   « mankalaza » et Fifohazana 26:3 « samie », laissés au mainteneur. Restent ~911 constats
   « à décider » (choix malgaches du mainteneur, à présenter par lots) et 650 unités de la
-  Bible jamais lues (tranches b01–b26, b42–b44, et 13 à finir). Les correctifs OTA ne sont
-  servis qu'une fois sur `main` : jamais sans l'accord du mainteneur.
+  Bible jamais lues (tranches b01–b26, b42–b44, et 13 à finir). Correctifs OTA 20261216
+  publiés le 16 déc. avec l'accord du mainteneur (`main` 02c8dad, les 4 fichiers de
+  `docs/patches` seulement), servis par Pages et par le Worker ; vérifié sur émulateur :
+  l'appli pour téléphones anciens passe de 20261204 à 20261216 au lancement (Jeremia 50:19
+  « Efraima »). Les bases de `main` (assets) restent en 20261204 : les applis se mettent à
+  jour par les correctifs.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
