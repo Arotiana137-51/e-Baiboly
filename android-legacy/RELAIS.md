@@ -64,6 +64,10 @@ fichier est le témoin qu'on se passe.
   l'appli pour téléphones anciens passe de 20261204 à 20261216 au lancement (Jeremia 50:19
   « Efraima »). Les bases de `main` (assets) restent en 20261204 : les applis se mettent à
   jour par les correctifs.
+  Lot 2 (16 déc., choix du mainteneur un par un) : les 41 constats Bible « confiance haute »
+  + FF 73:2 + Fifohazana 26:3 (`8781da5`, bases et correctifs 20261217, sur la branche ;
+  à publier sur `main` avec son accord). Lev 17:14 : doublon retiré (option a).
+  Lot suivant proposé : Bible « slip » et « meaning » de confiance moyenne.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
