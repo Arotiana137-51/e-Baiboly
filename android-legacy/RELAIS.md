@@ -68,6 +68,12 @@ fichier est le témoin qu'on se passe.
   + FF 73:2 + Fifohazana 26:3 (`8781da5`, bases et correctifs 20261217, sur la branche ;
   à publier sur `main` avec son accord). Lev 17:14 : doublon retiré (option a).
   Lot suivant proposé : Bible « slip » et « meaning » de confiance moyenne.
+  Correctifs 20261217 publiés sur `main` (ed9d9e8) avec l'accord du mainteneur.
+  Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
+  `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
+  mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du
+  vendredi se crée depuis le compte arotiana4612@gmail.com. Le jour : `git pull` dans
+  `text-check`, puis `scripts/merge.js`, puis des portions au mainteneur.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
