@@ -72,7 +72,7 @@ fichier est le témoin qu'on se passe.
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du
-  vendredi se crée depuis le compte arotiana4612@gmail.com. Le jour : `git pull` dans
+  vendredi tourne sur le compte arotiana4612@gmail.com (trig_01CrV8ra8y9EKbsDb5TZK2iF, vendredi 23 h). Le jour : `git pull` dans
   `text-check`, puis `scripts/merge.js`, puis des portions au mainteneur.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
