@@ -43,7 +43,9 @@ function hashSources(filePaths) {
     // file. Use a NUL separator that can't occur in paths/content.
     hash.update(path.basename(p));
     hash.update('\0');
-    hash.update(fs.readFileSync(p));
+    // CRLF read as LF: a Windows checkout (core.autocrlf) has the same text in
+    // other bytes, and must not look like a content change.
+    hash.update(Buffer.from(fs.readFileSync(p, 'latin1').replace(/\r\n/g, '\n'), 'latin1'));
     hash.update('\0');
   }
   return hash.digest('hex');

@@ -142,9 +142,10 @@ fichier est le témoin qu'on se passe.
 - **Build du site sur ce PC, pièges :** depuis `App_AndroidLegacy`, un chemin du build
   natif de reanimated dépasse 260 caractères (« build.ninja still dirty after 100
   tries ») : construire depuis un worktree au chemin court (`C:\Users\Arotiana\ebw`).
-  `subst` ne suffit pas (Node résout le vrai chemin). Ne pas lancer `yarn build:database`
-  ici : il refait une base de la Bible différente (version 20261214) ; les bases suivies
-  par git sont celles du Play Store.
+  `subst` ne suffit pas (Node résout le vrai chemin). `yarn build:database` marche ici
+  depuis le 16 déc. : l'empreinte des sources ignore CRLF/LF (`autoVersion.hashSources`),
+  et refait des bases identiques à celles du dépôt. (Le « 15 Mo » du 14 déc. était une
+  lecture faite pendant l'écriture du fichier.)
 - **Prochain pas exact :** relecture du malgache de confidentialité et de la page de
   téléchargement par le mainteneur, validation de l'aspect sur cette page, puis la suite du lot 17 (signature, page de téléchargement, clé `ancien`
   de `latest.json`), jamais sans son accord.
