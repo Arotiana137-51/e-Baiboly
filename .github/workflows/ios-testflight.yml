@@ -6,10 +6,10 @@ on:
 
 jobs:
   testflight:
-    # macos-latest is required, not macos-15: since 2026-04-28 App Store Connect
-    # rejects anything not built with Xcode 26 / the iOS 26 SDK, and the macos-15
-    # image still defaults to Xcode 16.4.
-    runs-on: macos-latest
+    # xcode-27 is required, not macos-latest: from April 2027 App Store Connect
+    # rejects anything not built with the iOS 27 SDK (ITMS-90725), and macos-latest
+    # still defaults to Xcode 26.
+    runs-on: xcode-27
 
     steps:
       - name: Checkout repository
