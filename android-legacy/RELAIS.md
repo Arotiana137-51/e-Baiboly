@@ -51,6 +51,15 @@ fichier est le témoin qu'on se passe.
   l'appli pour téléphones anciens (« 1/21 ANDRO ») ; côté RN, test `dailyVerseWidget` à jour.
   La capture `teny.jpg` de la page montre encore l'ancien libellé : à refaire après la
   prochaine version.
+- **Correction des fautes (Bible et cantiques), 16 déc. :** pipeline de relecture dans
+  `C:\Users\Arotiana\Documents\e-Baiboly\text-check` (hors git ; consignes dans
+  `tools/BRIEF.md`). `node scripts/merge.js <dépôt> <text-check>` confronte les constats au
+  texte actuel (« gone » = déjà corrigé). Appliqués : les 197 constats nets (`5432129`,
+  bases 20261216, correctifs OTA `docs/patches/*/20261216.json`), sauf FF 73:2
+  « mankalaza » et Fifohazana 26:3 « samie », laissés au mainteneur. Restent ~911 constats
+  « à décider » (choix malgaches du mainteneur, à présenter par lots) et 650 unités de la
+  Bible jamais lues (tranches b01–b26, b42–b44, et 13 à finir). Les correctifs OTA ne sont
+  servis qu'une fois sur `main` : jamais sans l'accord du mainteneur.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
