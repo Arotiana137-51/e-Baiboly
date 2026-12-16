@@ -1653,7 +1653,7 @@ mg1865::mg_43::5::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy mandray laza avy amin''olona'
+  verse_text: 'Tsy mandray laza avy amin''olona.'
 mg1865::mg_43::5::42:
   verse_version: mg1865
   verse_book: mg_43
@@ -2773,7 +2773,7 @@ mg1865::mg_43::8::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nitraka Jesoa, dia hoy Izy taminy; Ravehivavy, aiza ireny? Tsy nisy nanameloka anao va?'
+  verse_text: 'Ary rehefa nitraka Jesoa, dia hoy Izy taminy: Ravehivavy, aiza ireny? Tsy nisy nanameloka anao va?'
 mg1865::mg_43::8::11:
   verse_version: mg1865
   verse_book: mg_43
@@ -2877,7 +2877,7 @@ mg1865::mg_43::8::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy Izy taminy; Ianareo avy aty ambany; Izaho avy any ambony; ianareo avy amin''izao tontolo izao; Izaho tsy mba avy amin''izao tontolo izao;'
+  verse_text: 'Fa hoy Izy taminy: Ianareo avy aty ambany; Izaho avy any ambony; ianareo avy amin''izao tontolo izao; Izaho tsy mba avy amin''izao tontolo izao;'
 mg1865::mg_43::8::24:
   verse_version: mg1865
   verse_book: mg_43
@@ -3365,7 +3365,7 @@ mg1865::mg_43::9::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izy namaly hoe. Tsy fantatro na mpanota Izy, na tsia; zavatra iray loha ihany no fantatro: jamba aho teo aloha, fa mahiratra aho izao.'
+  verse_text: 'Fa izy namaly hoe: Tsy fantatro na mpanota Izy, na tsia; zavatra iray loha ihany no fantatro: jamba aho teo aloha, fa mahiratra aho izao.'
 mg1865::mg_43::9::26:
   verse_version: mg1865
   verse_book: mg_43
@@ -6413,7 +6413,7 @@ mg1865::mg_43::19::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary noho izany ny lohan''ny mpisorona tamin''ny Jiosy dia nanao tamin''i Pilato hoe; Aza soratana hoe: Mpanjakan''ny Jiosy; fa izao: Izy no nilaza hoe: Mpanjakan''ny Jiosy Aho.'
+  verse_text: 'Ary noho izany ny lohan''ny mpisorona tamin''ny Jiosy dia nanao tamin''i Pilato hoe: Aza soratana hoe: Mpanjakan''ny Jiosy; fa izao: Izy no nilaza hoe: Mpanjakan''ny Jiosy Aho.'
 mg1865::mg_43::19::22:
   verse_version: mg1865
   verse_book: mg_43
@@ -6757,7 +6757,7 @@ mg1865::mg_43::20::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nilaza izany Izy, dia nanisy fofonaina, ka hoy Izy taminy; Raiso ny Fanahy Masina;'
+  verse_text: 'Ary rehefa nilaza izany Izy, dia nanisy fofonaina, ka hoy Izy taminy: Raiso ny Fanahy Masina;'
 mg1865::mg_43::20::23:
   verse_version: mg1865
   verse_book: mg_43

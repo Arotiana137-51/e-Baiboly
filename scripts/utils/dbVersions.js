@@ -3,6 +3,6 @@
 // `yarn bump:db-version` — never edit either by hand.
 
 module.exports = {
-  BIBLE_DB_VERSION: 20261204,
-  HYMNS_DB_VERSION: 20261204,
+  BIBLE_DB_VERSION: 20261216,
+  HYMNS_DB_VERSION: 20261216,
 };

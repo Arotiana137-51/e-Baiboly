@@ -5901,7 +5901,7 @@ mg1865::mg_18::31::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tàhiny aho nahita olona efa ho faty noho ny tsy fananan-damba. Na malahelo tsy manan-kitafy,'
+  verse_text: 'Raha tàhiny aho nahita olona efa ho faty noho ny tsy fananan-damba, na malahelo tsy manan-kitafy,'
 mg1865::mg_18::31::20:
   verse_version: mg1865
   verse_book: mg_18
@@ -6061,7 +6061,7 @@ mg1865::mg_18::31::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tàhiny aho nihinana ny vokatra, nefa tsy nandoa ny vidiny. Na nanao izay hahafaty ny ain''ny tompony:'
+  verse_text: 'Raha tàhiny aho nihinana ny vokatra, nefa tsy nandoa ny vidiny, na nanao izay hahafaty ny ain''ny tompony:'
 mg1865::mg_18::31::40:
   verse_version: mg1865
   verse_book: mg_18
@@ -7493,7 +7493,7 @@ mg1865::mg_18::38::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mba horaisiny ny sisin''ny tany. Ka hakopakopany hiala ny ratsy fanahy?'
+  verse_text: 'Mba horaisiny ny sisin''ny tany, ka hakopakopany hiala ny ratsy fanahy?'
 mg1865::mg_18::38::14:
   verse_version: mg1865
   verse_book: mg_18
@@ -7837,7 +7837,7 @@ mg1865::mg_18::39::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tsy ahiny izay ho voaporitry ny tongotra ireo. Na ho voahitsaky ny bibi-dia.'
+  verse_text: 'Ary tsy ahiny izay ho voaporitry ny tongotra ireo, na ho voahitsaky ny bibi-dia.'
 mg1865::mg_18::39::16:
   verse_version: mg1865
   verse_book: mg_18

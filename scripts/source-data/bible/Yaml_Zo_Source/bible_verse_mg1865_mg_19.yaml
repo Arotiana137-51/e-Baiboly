@@ -4157,7 +4157,7 @@ mg1865::mg_19::37::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny mpanao ratsy hofongoro-na; Ary izay miandry an''i Jehovah no handova ny tany.'
+  verse_text: 'Fa ny mpanao ratsy hofongorana; Ary izay miandry an''i Jehovah no handova ny tany.'
 mg1865::mg_19::37::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -4389,7 +4389,7 @@ mg1865::mg_19::37::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny mpanota haringana avokoa; Ny hihafaran''ny ratsy fanahy ho fongotra.'
+  verse_text: 'Fa ny mpanota haringana avokoa; Ny hiafaran''ny ratsy fanahy ho fongotra.'
 mg1865::mg_19::37::39:
   verse_version: mg1865
   verse_book: mg_19
@@ -7629,7 +7629,7 @@ mg1865::mg_19::66::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Isorana anie Andriamanitra, izay tsy nandà ny fivavako, na nanaisotra ny famindram-pony tamiko.'
+  verse_text: 'Isaorana anie Andriamanitra, izay tsy nandà ny fivavako, na nanaisotra ny famindram-pony tamiko.'
 mg1865::mg_19::67::1:
   verse_version: mg1865
   verse_book: mg_19
@@ -7661,7 +7661,7 @@ mg1865::mg_19::67::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hifaly sy hihoby ny firenentsamy hafa, Satria mitsara marina ny firenena Ianao; ny firenen-tsamy hafa ambonin''ny tany dia entinao; [Sela.]'
+  verse_text: 'Hifaly sy hihoby ny firenen-tsamy hafa, Satria mitsara marina ny firenena Ianao; ny firenen-tsamy hafa ambonin''ny tany dia entinao; [Sela.]'
 mg1865::mg_19::67::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -10221,7 +10221,7 @@ mg1865::mg_19::80::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ry Jehovah, Andriamanitry ny maro o, ampodio izahay; ampamirapirato ny tavanao, ary aoka hovonjena Izahay.'
+  verse_text: 'Ry Jehovah, Andriamanitry ny maro o, ampodio izahay; ampamirapirato ny tavanao, ary aoka hovonjena izahay.'
 mg1865::mg_19::81::1:
   verse_version: mg1865
   verse_book: mg_19
@@ -11421,7 +11421,7 @@ mg1865::mg_19::89::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay rehetra mandalo eny an-dàlana dia manimba azy; Efa fandà-tsan''ny mpiray monina aminy izy.'
+  verse_text: 'Izay rehetra mandalo eny an-dàlana dia manimba azy; Efa fandatsan''ny mpiray monina aminy izy.'
 mg1865::mg_19::89::42:
   verse_version: mg1865
   verse_book: mg_19
@@ -11941,7 +11941,7 @@ mg1865::mg_19::94::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fitarainana amin''Andriamanitra noho ny fampahoriana ataon''ny lozabe'
-  verse_text: 'Jehovah, Andriamanitra Mpamaly ny natao, o, Andriamanitra, Mpamaly ny natao, o, mamirapirata.'
+  verse_text: 'Jehovah, Andriamanitra Mpamaly ny natao, o, Andriamanitra, Mpamaly ny natao, o, mamirapiratra.'
 mg1865::mg_19::94::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -12525,7 +12525,7 @@ mg1865::mg_19::99::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mosesy sy Arona tamin''ny mpisorony, Ary Samoela tamin''izay mpiantso ny anarany, Niantso an''i Jehovah ireo, ary namaly: azy Izy.'
+  verse_text: 'Mosesy sy Arona tamin''ny mpisorony, Ary Samoela tamin''izay mpiantso ny anarany, Niantso an''i Jehovah ireo, ary namaly azy Izy.'
 mg1865::mg_19::99::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -13373,7 +13373,7 @@ mg1865::mg_19::105::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsarovy ny asa mahagaga natao-ny Dia ny fahagagany sy ny fitsaran''ny vavany,'
+  verse_text: 'Tsarovy ny asa mahagaga nataony, Dia ny fahagagany sy ny fitsaran''ny vavany,'
 mg1865::mg_19::105::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -14045,7 +14045,7 @@ mg1865::mg_19::106::44:
   verse_number: 44
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanefa nijery ny fahoriany ihany Izy. Raha nandre ny fitarainany;'
+  verse_text: 'Kanefa nijery ny fahoriany ihany Izy, Raha nandre ny fitarainany;'
 mg1865::mg_19::106::45:
   verse_version: mg1865
   verse_book: mg_19
@@ -14085,7 +14085,7 @@ mg1865::mg_19::107::1:
   verse_number: 1
   verse_date_revised: '2022-11-01T15:22:50+0000'
   verse_title: 'BOKY FAHADIMY, Fiantsoana ny olona efa nahita soa tamin''Andriamanitra mba hisaotra Azy'
-  verse_text: 'Miderà an''i Jehovah, fa tsara Izy. Fa mandrakizay ny famindram-pony.'
+  verse_text: 'Miderà an''i Jehovah, fa tsara Izy, Fa mandrakizay ny famindram-pony.'
 mg1865::mg_19::107::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -14093,7 +14093,7 @@ mg1865::mg_19::107::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka hanao izany ny navotan''i Jehovah, Dia izay navotany ho afa-ka tamin''ny tanan''ny fahavalo*, [*Na: fahoriana]'
+  verse_text: 'Aoka hanao izany ny navotan''i Jehovah, Dia izay navotany ho afaka tamin''ny tanan''ny fahavalo*, [*Na: fahoriana]'
 mg1865::mg_19::107::3:
   verse_version: mg1865
   verse_book: mg_19
@@ -14365,7 +14365,7 @@ mg1865::mg_19::107::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amponeniny eo izay noana, Mba hanamboatra tanana honenana;'
+  verse_text: 'Ary amponeniny eo izay noana, Mba hanamboatra tanàna honenana;'
 mg1865::mg_19::107::37:
   verse_version: mg1865
   verse_book: mg_19
@@ -18293,7 +18293,7 @@ mg1865::mg_19::137::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa ho nataontsika ahoana no fihira ny fihiran''i Jehovah Tany an-tany nivahiniana?'
+  verse_text: 'Nefa ho nataontsika ahoana no hihira ny fihiran''i Jehovah Tany an-tany nivahiniana?'
 mg1865::mg_19::137::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -19277,7 +19277,7 @@ mg1865::mg_19::146::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehovah mampahiratra ny jamba Jehovah mampitraka ny mitanondrika; Jehovah tia ny marina;'
+  verse_text: 'Jehovah mampahiratra ny jamba; Jehovah mampitraka ny mitanondrika; Jehovah tia ny marina;'
 mg1865::mg_19::146::9:
   verse_version: mg1865
   verse_book: mg_19
@@ -19429,7 +19429,7 @@ mg1865::mg_19::147::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mandatsaka ny havandrany ta-haka ny sombintsombin-javatra Izy; Iza no maharitra ny hatsiakany?'
+  verse_text: 'Mandatsaka ny havandrany tahaka ny sombintsombin-javatra Izy; Iza no maharitra ny hatsiakany?'
 mg1865::mg_19::147::18:
   verse_version: mg1865
   verse_book: mg_19
