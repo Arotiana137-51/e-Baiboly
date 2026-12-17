@@ -813,7 +813,7 @@ mg1865::mg_20::4::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha mandeha ianao, dia tsy ho ety ny lalanao; Ary raha mihazakazaka ianao, dia tsy ho tafintohina.'
+  verse_text: 'Raha mandeha ianao, dia tsy ho tery ny lalanao; Ary raha mihazakazaka ianao, dia tsy ho tafintohina.'
 mg1865::mg_20::4::13:
   verse_version: mg1865
   verse_book: mg_20
@@ -1933,7 +1933,7 @@ mg1865::mg_20::9::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay kely saina, dia aoka izy hankaty; Ary amin''izany tsy ampy saina dia hoy izy:'
+  verse_text: 'Izay kely saina, dia aoka izy hankaty; Ary amin''izay tsy ampy saina dia hoy izy:'
 mg1865::mg_20::9::5:
   verse_version: mg1865
   verse_book: mg_20

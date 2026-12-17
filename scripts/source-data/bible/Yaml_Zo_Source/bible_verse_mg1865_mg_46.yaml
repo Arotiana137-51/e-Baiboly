@@ -76,7 +76,7 @@ mg1865::mg_46::1::10:
   verse_chapter: 1
   verse_number: 10
   verse_date_revised: null
-  verse_title: 'Anatra noho ny fifampiandanian''ny fiangonana tao Korinto, sy filazana ny amin''ny nitorian''Paoly ny filazantsara'
+  verse_title: 'Anatra noho ny fifampiandanian''ny fiangonana tao Korinto, sy filazana ny amin''ny nitorian''i Paoly ny filazantsara'
   verse_text: 'Ary mananatra anareo aho, ry rahalahy, amin''ny anaran''i Jesoa Kristy Tompontsika, mba hiray teny ianareo rehetra, ka tsy hisy fisarahana eo aminareo, fa mba ho tafakambana tsara ianareo hiray saina sy hevitra.'
 mg1865::mg_46::1::11:
   verse_version: mg1865
@@ -2165,7 +2165,7 @@ mg1865::mg_46::11::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha misy olona noana, aoka izy hihinana no an-tranony, mba tsy hiangonanareo ho fahamelohana. Ary ny zavatra sisa dia halahatro, rehefa tonga aho.'
+  verse_text: 'Ary raha misy olona noana, aoka izy hihinana ao an-tranony, mba tsy hiangonanareo ho fahamelohana. Ary ny zavatra sisa dia halahatro, rehefa tonga aho.'
 mg1865::mg_46::12::1:
   verse_version: mg1865
   verse_book: mg_46

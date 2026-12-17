@@ -72,6 +72,11 @@ fichier est le témoin qu'on se passe.
   Bible (bases et correctif 20261218, sur la branche ; à publier sur `main` avec son
   accord). Salamo 36:1 et Ohabolana 1:7-8 : titres remis à leur place à la main.
   Isaia 51:6 corrigé (option b), Asa 14:3 point final seulement (option a).
+  Lot 4 (17 déc., portion p002, acceptée en bloc) : 36 corrections Bible (bases et
+  correctif 20261219, sur la branche ; 20261218 et 20261219 à publier ensemble sur `main`
+  avec son accord). En plus : Joba 12:25 « mazava » (même faute qu'Isaia 5:20, manquée
+  par les lecteurs). Ses choix : Ohabolana 4:12 « tery », Isaia 32:1 « hanapaka »,
+  Isaia 37:20 « ry » retiré.
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du
