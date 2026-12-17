@@ -67,8 +67,11 @@ fichier est le témoin qu'on se passe.
   Lot 2 (16 déc., choix du mainteneur un par un) : les 41 constats Bible « confiance haute »
   + FF 73:2 + Fifohazana 26:3 (`8781da5`, bases et correctifs 20261217, sur la branche ;
   à publier sur `main` avec son accord). Lev 17:14 : doublon retiré (option a).
-  Lot suivant proposé : Bible « slip » et « meaning » de confiance moyenne.
   Correctifs 20261217 publiés sur `main` (ed9d9e8) avec l'accord du mainteneur.
+  Lot 3 (17 déc., portion `text-check/portions/p001`, acceptée en bloc) : 27 corrections
+  Bible (bases et correctif 20261218, sur la branche ; à publier sur `main` avec son
+  accord). Salamo 36:1 et Ohabolana 1:7-8 : titres remis à leur place à la main.
+  Isaia 51:6 corrigé (option b), Asa 14:3 point final seulement (option a).
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du

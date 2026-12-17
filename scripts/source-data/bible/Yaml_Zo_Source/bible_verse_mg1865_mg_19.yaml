@@ -3733,7 +3733,7 @@ mg1865::mg_19::34::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Akaikin''izay manana fo mangorakoraka Jehovah, ary mamonjy izay torororo fanahy.'
+  verse_text: 'Akaikin''izay manana fo mangorakoraka Jehovah, ary mamonjy izay torotoro fanahy.'
 mg1865::mg_19::34::19:
   verse_version: mg1865
   verse_book: mg_19
@@ -3996,8 +3996,8 @@ mg1865::mg_19::36::1:
   verse_chapter: 36
   verse_number: 1
   verse_date_revised: null
-  verse_title: 'Ny maharatsy ny miala amin''Andriamanitra, ary ny mahatsara ny mihavana aminy. Ho an''ny mpiventy hira. Nataon''i Davida.'
-  verse_text: ', mpanompon''i Jehovah. Ny ota milaza ato am-poko ny amin''ny ratsy fanahy hoe*: tsy misy fahatahorana an''Andriamanitra ao aminy. [*Na: Misy filazana ny ao am-pon''ny ratsy fanahy manao hoe:]'
+  verse_title: 'Ny maharatsy ny miala amin''Andriamanitra, ary ny mahatsara ny mihavana aminy. Ho an''ny mpiventy hira. Nataon''i Davida, mpanompon''i Jehovah.'
+  verse_text: 'Ny ota milaza ato am-poko ny amin''ny ratsy fanahy hoe*: tsy misy fahatahorana an''Andriamanitra ao aminy. [*Na: Misy filazana ny ao am-pon''ny ratsy fanahy manao hoe:]'
 mg1865::mg_19::36::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -4189,7 +4189,7 @@ mg1865::mg_19::37::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tompo mihomehy azy, satria hitany fa ho tonga ny androny.'
+  verse_text: 'Ny Tompo mihomehy azy, satria hitany fa ho tonga ny androny.'
 mg1865::mg_19::37::14:
   verse_version: mg1865
   verse_book: mg_19
@@ -5293,7 +5293,7 @@ mg1865::mg_19::45::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mitaingena handroso soa aman-tsara amin''ny voninahitrao, noho ny teny marina ny fahalemem-panahim-pahamamarinana; ary hampianatra anao zava-mahatsiravina ny tananao ankavanana.'
+  verse_text: 'Ary mitaingena handroso soa aman-tsara amin''ny voninahitrao, noho ny teny marina ny fahalemem-panahim-pahamarinana; ary hampianatra anao zava-mahatsiravina ny tananao ankavanana.'
 mg1865::mg_19::45::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -5789,7 +5789,7 @@ mg1865::mg_19::49::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Andriamanitra kosa hamonjy ny aiko amin''ny herin''ny fiainan-tsy hita, 3 satria handray ahy Izy*. [*Na: Rehefa azony aho] [Sela.]'
+  verse_text: 'Fa Andriamanitra kosa hamonjy ny aiko amin''ny herin''ny fiainan-tsy hita, satria handray ahy Izy*. [*Na: Rehefa azony aho] [Sela.]'
 mg1865::mg_19::49::16:
   verse_version: mg1865
   verse_book: mg_19
@@ -7261,7 +7261,7 @@ mg1865::mg_19::63::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mifikitra amiko ny fanahiko; manohana ahy ny tananao ankavanana.'
+  verse_text: 'Mifikitra aminao ny fanahiko; manohana ahy ny tananao ankavanana.'
 mg1865::mg_19::63::9:
   verse_version: mg1865
   verse_book: mg_19
@@ -12237,7 +12237,7 @@ mg1865::mg_19::96::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa lehibe Jehovah ka mendrika hoderaina indrindra, Sady mahatahotra, fa ambonin''ny Andriamanitra rehetra.'
+  verse_text: 'Fa lehibe Jehovah ka mendrika hoderaina indrindra, Sady mahatahotra, fa ambonin''ny andriamanitra rehetra.'
 mg1865::mg_19::96::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -18797,7 +18797,7 @@ mg1865::mg_19::142::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha reraka ato anatiko ny fanahiko, dia fantatro ny alehako; Eo amin''ny lalana izorako No nanafenany fandrika hamandrihany ahy.'
+  verse_text: 'Raha reraka ato anatiko ny fanahiko, dia fantatrao ny alehako; Eo amin''ny lalana izorako No nanafenany fandrika hamandrihany ahy.'
 mg1865::mg_19::142::4:
   verse_version: mg1865
   verse_book: mg_19
