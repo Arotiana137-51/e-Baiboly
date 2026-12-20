@@ -77,6 +77,12 @@ fichier est le témoin qu'on se passe.
   avec son accord). En plus : Joba 12:25 « mazava » (même faute qu'Isaia 5:20, manquée
   par les lecteurs). Ses choix : Ohabolana 4:12 « tery », Isaia 32:1 « hanapaka »,
   Isaia 37:20 « ry » retiré.
+  Lot 5 (20 déc., portion p003, acceptée en bloc) : 37 corrections Bible, surtout de la
+  ponctuation, plus Joba 17:8 « mpihatsaravelatsihy » (bases et correctif 20261220).
+  Publication des correctifs 20261218, 20261219 et 20261220 sur `main` approuvée le 20 déc.
+  À voir : le changement Jesosy/Jesoa (`src/utils/jesusName.ts`) ignore la casse, si bien que
+  « JESOA AVY ANY NAZARETA » (Jaona 19:19) s'affiche « Jesoa AVY… » ; de même dans 6 titres
+  et strophes de cantiques.
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du

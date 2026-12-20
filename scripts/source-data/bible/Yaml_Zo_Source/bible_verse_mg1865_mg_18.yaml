@@ -3189,7 +3189,7 @@ mg1865::mg_18::17::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ankona noho izany ny olona mahitsy, ary ny tsy manan-tsiny mihendratra mahita ny mpihatsaravela-tsihy.40'
+  verse_text: 'Ankona noho izany ny olona mahitsy, ary ny tsy manan-tsiny mihendratra mahita ny mpihatsaravelatsihy.40'
 mg1865::mg_18::17::9:
   verse_version: mg1865
   verse_book: mg_18
@@ -5517,7 +5517,7 @@ mg1865::mg_18::30::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Eny, mampaninona ahy ny herin''ny tanan''ireo. Izay efa very fahatanjahana?'
+  verse_text: 'Eny, mampaninona ahy ny herin''ny tanan''ireo, Izay efa very fahatanjahana?'
 mg1865::mg_18::30::3:
   verse_version: mg1865
   verse_book: mg_18
@@ -5733,7 +5733,7 @@ mg1865::mg_18::30::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rahalahin''ny amboadia* aho Ary naman''ny ostritsa. [*Na: jakala]'
+  verse_text: 'Rahalahin''ny amboadia* aho; Ary naman''ny ostritsa. [*Na: jakala]'
 mg1865::mg_18::30::30:
   verse_version: mg1865
   verse_book: mg_18
@@ -5765,7 +5765,7 @@ mg1865::mg_18::31::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha izany, dia inona no anjara avy amin''Andriamanitra any ambony. Sy lova avy amin''ny Tsitoha any amin''ny avo?'
+  verse_text: 'Fa raha izany, dia inona no anjara avy amin''Andriamanitra any ambony, Sy lova avy amin''ny Tsitoha any amin''ny avo?'
 mg1865::mg_18::31::3:
   verse_version: mg1865
   verse_book: mg_18
@@ -6637,7 +6637,7 @@ mg1865::mg_18::34::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha manam-pahalalana ianao, dia mandrenesa izao, ka mihainoa ny teniko'
+  verse_text: 'Raha manam-pahalalana ianao, dia mandrenesa izao, ka mihainoa ny teniko.'
 mg1865::mg_18::34::17:
   verse_version: mg1865
   verse_book: mg_18
@@ -6997,7 +6997,7 @@ mg1865::mg_18::36::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha voafatotra amin''ny gadra izy sy voafehy amin''ny tadin''ny fahoriana.'
+  verse_text: 'Ary raha voafatotra amin''ny gadra izy sy voafehy amin''ny tadin''ny fahoriana,'
 mg1865::mg_18::36::9:
   verse_version: mg1865
   verse_book: mg_18
@@ -7021,7 +7021,7 @@ mg1865::mg_18::36::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha mihaino ka manaiky Azy izy, dia lany amin''ny fiadanana ny androny, ary ny taonany amin''ny fahafinaretana'
+  verse_text: 'Raha mihaino ka manaiky Azy izy, dia lany amin''ny fiadanana ny androny, ary ny taonany amin''ny fahafinaretana.'
 mg1865::mg_18::36::12:
   verse_version: mg1865
   verse_book: mg_18
@@ -7853,7 +7853,7 @@ mg1865::mg_18::39::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa efa nampanadinoin''Andriamanitra ny fahendrena izy, ary Tsy nomeny anjara fahalalana.'
+  verse_text: 'Fa efa nampanadinoin''Andriamanitra ny fahendrena izy, ary tsy nomeny anjara fahalalana.'
 mg1865::mg_18::39::18:
   verse_version: mg1865
   verse_book: mg_18
@@ -8093,7 +8093,7 @@ mg1865::mg_18::40::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Henjaniny ny rambony ho tahaka ny hazo sedera; Mifaniditriditra ny ozatra amin''ny feny'
+  verse_text: 'Henjaniny ny rambony ho tahaka ny hazo sedera; Mifaniditriditra ny ozatra amin''ny feny.'
 mg1865::mg_18::40::18:
   verse_version: mg1865
   verse_book: mg_18
@@ -8133,7 +8133,7 @@ mg1865::mg_18::40::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Manalokaloka azy ny hazo lota; Ary ny hazomalahelo eny amoron''ny ony no manodidina azy'
+  verse_text: 'Manalokaloka azy ny hazo lota; Ary ny hazomalahelo eny amoron''ny ony no manodidina azy.'
 mg1865::mg_18::40::23:
   verse_version: mg1865
   verse_book: mg_18
@@ -8421,7 +8421,7 @@ mg1865::mg_18::41::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny avo rehetra jereny avokoa; Mpanjakan''ny bibi-dia rehetra izy'
+  verse_text: 'Ny avo rehetra jereny avokoa; Mpanjakan''ny bibi-dia rehetra izy.'
 mg1865::mg_18::42::1:
   verse_version: mg1865
   verse_book: mg_18
@@ -8469,7 +8469,7 @@ mg1865::mg_18::42::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa dia miaiky sy mibebaka Eto amin''ny vovoka sy ny lavenona aho.'
+  verse_text: 'Koa dia miaiky sy mibebaka eto amin''ny vovoka sy ny lavenona aho.'
 mg1865::mg_18::42::7:
   verse_version: mg1865
   verse_book: mg_18

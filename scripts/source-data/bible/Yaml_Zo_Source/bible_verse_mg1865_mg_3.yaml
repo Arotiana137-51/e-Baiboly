@@ -3093,7 +3093,7 @@ mg1865::mg_3::14::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha malahelo kosa izy, ka tsy tratry ny ananany izany, dia hitondra zanak''ondry iray hatao fanati-panonerana hahevaheva izy, hanaovana fanavotana ho azy, ary koba tsara toto iray ampahafolon''ny efaha voaharo diloilo hatao fanatitra hohanina sy diloilo iray loga'
+  verse_text: 'Fa raha malahelo kosa izy, ka tsy tratry ny ananany izany, dia hitondra zanak''ondry iray hatao fanati-panonerana hahevaheva izy, hanaovana fanavotana ho azy, ary koba tsara toto iray ampahafolon''ny efaha voaharo diloilo hatao fanatitra hohanina sy diloilo iray loga;'
 mg1865::mg_3::14::22:
   verse_version: mg1865
   verse_book: mg_3
@@ -4741,7 +4741,7 @@ mg1865::mg_3::20::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha misy lehilahy mandry amin''ny vadin''ny rahalahin-drainy, dia efa nandry tamin''izay nandrian''ny rahalahin-drainy izy ho meloka izy roroa ka ho faty momba.'
+  verse_text: 'Ary raha misy lehilahy mandry amin''ny vadin''ny rahalahin-drainy, dia efa nandry tamin''izay nandrian''ny rahalahin-drainy izy; ho meloka izy roroa ka ho faty momba.'
 mg1865::mg_3::20::21:
   verse_version: mg1865
   verse_book: mg_3
@@ -5053,7 +5053,7 @@ mg1865::mg_3::22::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay maty ho azy, na izay noviravirain-biby, dia tsy hohaniny, mba tsy hahaloto azy: Izaho no Jehovah.'
+  verse_text: 'Izay maty ho azy, na izay noviraviraim-biby, dia tsy hohaniny, mba tsy hahaloto azy: Izaho no Jehovah.'
 mg1865::mg_3::22::9:
   verse_version: mg1865
   verse_book: mg_3
@@ -5133,7 +5133,7 @@ mg1865::mg_3::22::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitenena amin''i Arona sy ny zanany ary ny zanak''Isiraely rehetra hoe: Na iza na iza amin''ny taranak''Isiraely, na amin''ny vahiny eo amin''ny Isiraely, no manatitra ny fanatiny ho fanatitra hanalany voady na ho fanati-tsitrapony, izay hateriny ho an''i Jehovah ho fanatitra dorana,'
+  verse_text: 'Mitenena amin''i Arona sy ny zanany ary ny Zanak''Isiraely rehetra hoe: Na iza na iza amin''ny taranak''Isiraely, na amin''ny vahiny eo amin''ny Isiraely, no manatitra ny fanatiny ho fanatitra hanalany voady na ho fanati-tsitrapony, izay hateriny ho an''i Jehovah ho fanatitra dorana,'
 mg1865::mg_3::22::19:
   verse_version: mg1865
   verse_book: mg_3
@@ -5725,7 +5725,7 @@ mg1865::mg_3::24::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mitenena amin''ny Zanak''Isiraely hoe: Na iza na iza no mamingavinga an''Andriamaniny dia ho meloka,'
+  verse_text: 'Ary mitenena amin''ny Zanak''Isiraely hoe: Na iza na iza no mamingavinga an''Andriamaniny dia ho meloka.'
 mg1865::mg_3::24::16:
   verse_version: mg1865
   verse_book: mg_3
@@ -6157,7 +6157,7 @@ mg1865::mg_3::25::46:
   verse_number: 46
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hataonareo lovan''ny zanakareo mandimby anareo izany ho fananana holovany ka hampanompoinareo mandrakizay fa ny Zanak''Isiraely rahalahinareo dia aza mba ampanompoina fatratra.'
+  verse_text: 'Ary hataonareo lovan''ny zanakareo mandimby anareo izany ho fananana holovany ka hampanompoinareo mandrakizay; fa ny Zanak''Isiraely rahalahinareo dia aza mba ampanompoina fatratra.'
 mg1865::mg_3::25::47:
   verse_version: mg1865
   verse_book: mg_3
@@ -6333,7 +6333,7 @@ mg1865::mg_3::26::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izaho no Jehovah Andriamanitrareo, Izay nitondra anareo nivoaka avy tany amin''ny tany Egypta, mba tsy ho andevony ianareo; ary nanapaka ny zioga izay teo aminareo Aho ka nampandeha anareo mijoro,'
+  verse_text: 'Izaho no Jehovah Andriamanitrareo, Izay nitondra anareo nivoaka avy tany amin''ny tany Egypta, mba tsy ho andevony ianareo; ary nanapaka ny zioga izay teo aminareo Aho ka nampandeha anareo mijoro.'
 mg1865::mg_3::26::14:
   verse_version: mg1865
   verse_book: mg_3
