@@ -79,7 +79,7 @@ fichier est le témoin qu'on se passe.
   Isaia 37:20 « ry » retiré.
   Lot 5 (20 déc., portion p003, acceptée en bloc) : 37 corrections Bible, surtout de la
   ponctuation, plus Joba 17:8 « mpihatsaravelatsihy » (bases et correctif 20261220).
-  Publication des correctifs 20261218, 20261219 et 20261220 sur `main` approuvée le 20 déc.
+  Correctifs 20261218, 20261219 et 20261220 publiés sur `main` (18991c2) le 20 déc., avec son accord.
   À voir : le changement Jesosy/Jesoa (`src/utils/jesusName.ts`) ignore la casse, si bien que
   « JESOA AVY ANY NAZARETA » (Jaona 19:19) s'affiche « Jesoa AVY… » ; de même dans 6 titres
   et strophes de cantiques.
