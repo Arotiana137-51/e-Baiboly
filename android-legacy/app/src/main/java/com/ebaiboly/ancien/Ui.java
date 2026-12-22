@@ -84,14 +84,25 @@ final class Ui {
                 android.view.ViewGroup.LayoutParams.FILL_PARENT, android.view.ViewGroup.LayoutParams.FILL_PARENT));
     }
 
-    /** jesusName.ts: Jesosy or Jesoa, as the user chose, as a whole word in any casing. */
+    /** jesusName.ts: Jesosy or Jesoa, as the user chose, as a whole word in any casing,
+     *  keeping the text's capitals (JESOSY stays JESOSY or becomes JESOA). */
     private static final java.util.regex.Pattern JESUS =
             java.util.regex.Pattern.compile("(?<![A-Za-z0-9_])(Jesosy|Jesoa)(?![A-Za-z0-9_])",
                     java.util.regex.Pattern.CASE_INSENSITIVE);
 
     static String jesusName(String text, boolean jesoa) {
         if (text == null) return null;
-        return JESUS.matcher(text).replaceAll(jesoa ? "Jesoa" : "Jesosy");
+        String name = jesoa ? "Jesoa" : "Jesosy";
+        java.util.regex.Matcher m = JESUS.matcher(text);
+        StringBuffer out = new StringBuffer();
+        while (m.find()) {
+            String g = m.group();
+            String r = g.equals(g.toUpperCase(java.util.Locale.ENGLISH)) ? name.toUpperCase(java.util.Locale.ENGLISH)
+                    : g.equals(g.toLowerCase(java.util.Locale.ENGLISH)) ? name.toLowerCase(java.util.Locale.ENGLISH) : name;
+            m.appendReplacement(out, r);
+        }
+        m.appendTail(out);
+        return out.toString();
     }
 
     /** Width or height of the screen in dp. */

@@ -869,8 +869,8 @@ DAILY	2032-12-28	19.119.114
 DAILY	2032-12-29	19.119.165
 DAILY	2032-12-30	23.5.20
 DAILY	2032-12-31	19.23.1
-TEXT	19.23.1	jesosy	Salamo 23:1	Salamo nataon'i Davida. Jehovah no Mpiandry ahy, tsy hanan-java-mahory aho,
-TEXT	19.23.1	jesoa	Salamo 23:1	Salamo nataon'i Davida. Jehovah no Mpiandry ahy, tsy hanan-java-mahory aho,
+TEXT	19.23.1	jesosy	Salamo 23:1	Salamo nataon'i Davida. Jehovah no Mpiandry ahy, tsy hanan-java-mahory aho.
+TEXT	19.23.1	jesoa	Salamo 23:1	Salamo nataon'i Davida. Jehovah no Mpiandry ahy, tsy hanan-java-mahory aho.
 TEXT	19.23.4	jesosy	Salamo 23:4	Eny, na dia mandeha mamaky ny lohasaha aloky ny fahafatesana aza aho, dia tsy hatahotra ny loza aho, fa Ianao no amiko; ny tsorakazonao sy ny tehinao, ireo no mahafa-tahotra ahy.
 TEXT	19.23.4	jesoa	Salamo 23:4	Eny, na dia mandeha mamaky ny lohasaha aloky ny fahafatesana aza aho, dia tsy hatahotra ny loza aho, fa Ianao no amiko; ny tsorakazonao sy ny tehinao, ireo no mahafa-tahotra ahy.
 TEXT	19.23.6	jesosy	Salamo 23:6	Eny tokoa, fahasoavana sy famindram-po no hanaraka ahy amin'ny andro rehetra hiainako, dia hitoetra ao an-tranon'i Jehovah andro lava aho.
@@ -1019,8 +1019,8 @@ TEXT	40.14.27	jesosy	Matio 14:27	Ary Jesosy niteny taminy niaraka tamin'izay hoe
 TEXT	40.14.27	jesoa	Matio 14:27	Ary Jesoa niteny taminy niaraka tamin'izay hoe: Matokia, fa Izaho ihany, aza matahotra.
 TEXT	41.1.15	jesosy	Marka 1:15	Ka nanao hoe: Efa tonga ny fotoana, ka efa akaiky ny fanjakan'Andriamanitra; mibebaha ianareo ka minoa ny filazantsara.
 TEXT	41.1.15	jesoa	Marka 1:15	Ka nanao hoe: Efa tonga ny fotoana, ka efa akaiky ny fanjakan'Andriamanitra; mibebaha ianareo ka minoa ny filazantsara.
-TEXT	42.11.9	jesosy	Lioka 11:9	Ary hoy izaho aminareo: Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dondony, dia hovohana ianareo.
-TEXT	42.11.9	jesoa	Lioka 11:9	Ary hoy izaho aminareo: Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dondony, dia hovohana ianareo.
+TEXT	42.11.9	jesosy	Lioka 11:9	Ary hoy Izaho aminareo: Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dondony, dia hovohana ianareo.
+TEXT	42.11.9	jesoa	Lioka 11:9	Ary hoy Izaho aminareo: Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dondony, dia hovohana ianareo.
 TEXT	43.10.10	jesosy	Jaona 10:10	Ny mpangalatra tsy avy raha tsy hangalatra sy hamono ary handringana; Izaho avy mba hananany fiainana, sady hananany be dia be.
 TEXT	43.10.10	jesoa	Jaona 10:10	Ny mpangalatra tsy avy raha tsy hangalatra sy hamono ary handringana; Izaho avy mba hananany fiainana, sady hananany be dia be.
 TEXT	45.8.38-39	jesosy	Romana 8:38-39	Fa matoky aho fa na fahafatesana, na fiainana, na anjely, na ireo fanapahana, na zavatra ankehitriny, na zavatra ho avy, na hery, na ny ambony, na ny ambany, na inona na inona amin'izao zavatra ary rehetra izao, dia tsy hahasaraka antsika amin'ny fitiavan'Andriamanitra izay ao amin'i Kristy Jesosy Tompontsika.
@@ -1039,8 +1039,8 @@ TEXT	66.1.8	jesosy	Apokalypsy 1:8	Izaho no Alfa sy Omega, hoy ny Tompo Andriaman
 TEXT	66.1.8	jesoa	Apokalypsy 1:8	Izaho no Alfa sy Omega, hoy ny Tompo Andriamanitra, Ilay ankehitriny sy taloha ary ho avy, dia ny Tsitoha.
 TEXT	19.119.11	jesosy	Salamo 119:11	Ato am-poko no iraketako ny teninao, Mba tsy hanotako aminao.
 TEXT	19.119.11	jesoa	Salamo 119:11	Ato am-poko no iraketako ny teninao, Mba tsy hanotako aminao.
-TEXT	19.34.18	jesosy	Salamo 34:18	Akaikin'izay manana fo mangorakoraka Jehovah, ary mamonjy izay torororo fanahy.
-TEXT	19.34.18	jesoa	Salamo 34:18	Akaikin'izay manana fo mangorakoraka Jehovah, ary mamonjy izay torororo fanahy.
+TEXT	19.34.18	jesosy	Salamo 34:18	Akaikin'izay manana fo mangorakoraka Jehovah, ary mamonjy izay torotoro fanahy.
+TEXT	19.34.18	jesoa	Salamo 34:18	Akaikin'izay manana fo mangorakoraka Jehovah, ary mamonjy izay torotoro fanahy.
 TEXT	19.34.4	jesosy	Salamo 34:4	Mitady an'i Jehovah aho, dia mamaly ahy Izy ka manafaka ahy amin'ny tahotro rehetra.
 TEXT	19.34.4	jesoa	Salamo 34:4	Mitady an'i Jehovah aho, dia mamaly ahy Izy ka manafaka ahy amin'ny tahotro rehetra.
 TEXT	19.34.19	jesosy	Salamo 34:19	Maro ny fahorian'ny marina; nefa Jehovah manafaka azy amin'izany rehetra izany.
@@ -1281,8 +1281,8 @@ TEXT	38.1.3	jesosy	Zakaria 1:3	Koa lazao aminy hoe: Izao no lazain'i Jehovah, To
 TEXT	38.1.3	jesoa	Zakaria 1:3	Koa lazao aminy hoe: Izao no lazain'i Jehovah, Tompon'ny maro: Miverena Amiko ianareo, hoy Jehovah, Tompon'ny maro, dia mba hiverina ho aminareo kosa Aho, hoy Jehovah, Tompon'ny maro.
 TEXT	45.8.18	jesosy	Romana 8:18	Fa ataoko fa ny fahoriana amin'izao andro ankehitriny izao dia tsy tokony hoharina amin'ny voninahitra izay haseho amintsika.
 TEXT	45.8.18	jesoa	Romana 8:18	Fa ataoko fa ny fahoriana amin'izao andro ankehitriny izao dia tsy tokony hoharina amin'ny voninahitra izay haseho amintsika.
-TEXT	47.1.3-4	jesosy	2 Korintiana 1:3-4	Isaorana anie Andriamanitra, Rain'i Jesosy Kristy Tompontsika, Rain'ny famindram-po sady Andriamanitry ny fampiononana rehetra, Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, anin'ny fampiononana izay ampiononan'Andriamanitra anay.
-TEXT	47.1.3-4	jesoa	2 Korintiana 1:3-4	Isaorana anie Andriamanitra, Rain'i Jesoa Kristy Tompontsika, Rain'ny famindram-po sady Andriamanitry ny fampiononana rehetra, Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, anin'ny fampiononana izay ampiononan'Andriamanitra anay.
+TEXT	47.1.3-4	jesosy	2 Korintiana 1:3-4	Isaorana anie Andriamanitra, Rain'i Jesosy Kristy Tompontsika, Rain'ny famindram-po sady Andriamanitry ny fampiononana rehetra, Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, amin'ny fampiononana izay ampiononan'Andriamanitra anay.
+TEXT	47.1.3-4	jesoa	2 Korintiana 1:3-4	Isaorana anie Andriamanitra, Rain'i Jesoa Kristy Tompontsika, Rain'ny famindram-po sady Andriamanitry ny fampiononana rehetra, Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, amin'ny fampiononana izay ampiononan'Andriamanitra anay.
 TEXT	48.6.9	jesosy	Galatiana 6:9	Ary aza mba ketraka amin'ny fanaovan-tsoa isika; fa amin'ny fotoan'andro no hijinjantsika, raha tsy reraka isika.
 TEXT	48.6.9	jesoa	Galatiana 6:9	Ary aza mba ketraka amin'ny fanaovan-tsoa isika; fa amin'ny fotoan'andro no hijinjantsika, raha tsy reraka isika.
 TEXT	55.1.12	jesosy	2 Timoty 1:12	Ary noho izany koa no iaretako izao zavatra izao, ka tsy menatra aho, satria fantatro Izay inoako, ary matoky aho fa Izy dia mahatahiry ilay zavatra natolotro Azy mandra-pihavin'izay andro izay.
@@ -1429,8 +1429,8 @@ TEXT	19.62.8	jesosy	Salamo 62:8	Matokia Azy mandrakariva ianareo, ry olona; loar
 TEXT	19.62.8	jesoa	Salamo 62:8	Matokia Azy mandrakariva ianareo, ry olona; loary eo anatrehany ny fonareo; Andriamanitra no aro ho antsika. [Sela.]
 TEXT	59.4.10	jesosy	Jakoba 4:10	Manetre tena eo anatrehan'ny Tompo, dia hanandratra anareo Izy.
 TEXT	59.4.10	jesoa	Jakoba 4:10	Manetre tena eo anatrehan'ny Tompo, dia hanandratra anareo Izy.
-TEXT	23.58.11	jesosy	Isaia 58:11	Ary Jehovah hitari-dalana anao mandrakariva sady hahavoky ny fanahinao ao amin'ny tany karankaina aza sy hampahatanjaka ny taolanao; dia ho tahaka ny saha vonton-drano ianao sy ho tahaka ny loharanao miboiboika izay tsy mety ritra.
-TEXT	23.58.11	jesoa	Isaia 58:11	Ary Jehovah hitari-dalana anao mandrakariva sady hahavoky ny fanahinao ao amin'ny tany karankaina aza sy hampahatanjaka ny taolanao; dia ho tahaka ny saha vonton-drano ianao sy ho tahaka ny loharanao miboiboika izay tsy mety ritra.
+TEXT	23.58.11	jesosy	Isaia 58:11	Ary Jehovah hitari-dalana anao mandrakariva sady hahavoky ny fanahinao ao amin'ny tany karankaina aza sy hampahatanjaka ny taolanao; dia ho tahaka ny saha vonton-drano ianao sy ho tahaka ny loharano miboiboika izay tsy mety ritra.
+TEXT	23.58.11	jesoa	Isaia 58:11	Ary Jehovah hitari-dalana anao mandrakariva sady hahavoky ny fanahinao ao amin'ny tany karankaina aza sy hampahatanjaka ny taolanao; dia ho tahaka ny saha vonton-drano ianao sy ho tahaka ny loharano miboiboika izay tsy mety ritra.
 TEXT	24.30.17	jesosy	Jeremia 30:17	Fa hotanterahiko ny fanasitranana anao, eny, hositraniko ny faharatranao, hoy Jehovah, noho ny nanaovany anao hoe: Ilay noroahina, sy hoe: Ziona tsy misy mpitady ity.
 TEXT	24.30.17	jesoa	Jeremia 30:17	Fa hotanterahiko ny fanasitranana anao, eny, hositraniko ny faharatranao, hoy Jehovah, noho ny nanaovany anao hoe: Ilay noroahina, sy hoe: Ziona tsy misy mpitady ity.
 TEXT	1.50.20	jesosy	Genesisy 50:20	Ianareo no nisaina hanisy ratsy ahy; fa Andriamanitra kosa nisaina izany ho soa, hanao tahaka ny amin'izao anio izao, hamelona olona betsaka.
@@ -1553,8 +1553,8 @@ TEXT	19.94.19	jesosy	Salamo 94:19	Raha be ny ahiahy ato anatiko Dia mampifaly ny
 TEXT	19.94.19	jesoa	Salamo 94:19	Raha be ny ahiahy ato anatiko Dia mampifaly ny fanahiko ny fampiononanao.
 TEXT	19.100.5	jesosy	Salamo 100:5	Fa tsara Jehovah; Mandrakizay ny famindram-pony, Ary mihatra amin'ny taranaka fara mandimby ny fahamarinany.
 TEXT	19.100.5	jesoa	Salamo 100:5	Fa tsara Jehovah; Mandrakizay ny famindram-pony, Ary mihatra amin'ny taranaka fara mandimby ny fahamarinany.
-TEXT	19.107.1	jesosy	Salamo 107:1	Miderà an'i Jehovah, fa tsara Izy. Fa mandrakizay ny famindram-pony.
-TEXT	19.107.1	jesoa	Salamo 107:1	Miderà an'i Jehovah, fa tsara Izy. Fa mandrakizay ny famindram-pony.
+TEXT	19.107.1	jesosy	Salamo 107:1	Miderà an'i Jehovah, fa tsara Izy, Fa mandrakizay ny famindram-pony.
+TEXT	19.107.1	jesoa	Salamo 107:1	Miderà an'i Jehovah, fa tsara Izy, Fa mandrakizay ny famindram-pony.
 TEXT	23.26.4	jesosy	Isaia 26:4	Matokia an'i Jehovah mandrakizay, fa Jehovah Tompo no Vatolampy mandrakizay.
 TEXT	23.26.4	jesoa	Isaia 26:4	Matokia an'i Jehovah mandrakizay, fa Jehovah Tompo no Vatolampy mandrakizay.
 TEXT	9.12.24	jesosy	1 Samoela 12:24	Kanefa matahora an'i Jehovah ianareo, ka manompoa Azy marina amin'ny fonareo rehetra; fa eritrereto izao zavatra lehibe nataony ho anareo izao.
@@ -1597,8 +1597,8 @@ TEXT	19.119.114	jesosy	Salamo 119:114	Fiereko sy ampingako Ianao; Ny teninao no 
 TEXT	19.119.114	jesoa	Salamo 119:114	Fiereko sy ampingako Ianao; Ny teninao no andrasako.
 TEXT	19.119.165	jesosy	Salamo 119:165	Be fiadanana izay tia ny lalànao, Ary tsy misy mahatafintohina azy.
 TEXT	19.119.165	jesoa	Salamo 119:165	Be fiadanana izay tia ny lalànao, Ary tsy misy mahatafintohina azy.
-TEXT	23.5.20	jesosy	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary na tsara ho ratsy! Izay manao ny maizina ho mavaza ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
-TEXT	23.5.20	jesoa	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary na tsara ho ratsy! Izay manao ny maizina ho mavaza ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
+TEXT	23.5.20	jesosy	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary na tsara ho ratsy! Izay manao ny maizina ho mazava ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
+TEXT	23.5.20	jesoa	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary na tsara ho ratsy! Izay manao ny maizina ho mazava ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
 TEXT	40.21.9	jesosy	Matio 21:9	Ary ny vahoaka izay nialoha Azy sy izay nanaraka dia niantso hoe: Hosana ho an'ny Zanak'i Davida! Isaorana anie Izay avy amin'ny anaran'i Jehovah! Hosana any amin'ny avo indrindra.
 TEXT	40.21.9	jesoa	Matio 21:9	Ary ny vahoaka izay nialoha Azy sy izay nanaraka dia niantso hoe: Hosana ho an'ny Zanak'i Davida! Isaorana anie Izay avy amin'ny anaran'i Jehovah! Hosana any amin'ny avo indrindra.
 TEXT	43.12.24	jesosy	Jaona 12:24	Lazaiko aminareo marina dia marina tokoa: Raha tsy latsaka ao amin'ny tany ny voambary ka maty, dia mitoetra foana izy; fa raha maty kosa izy, dia hahavokatra be.
@@ -2013,16 +2013,16 @@ TEXT	19.139.13	jesosy	Salamo 139:13	Fa Ianao no nahary ny voako; Namolavola ahy 
 TEXT	19.139.13	jesoa	Salamo 139:13	Fa Ianao no nahary ny voako; Namolavola ahy tao an-kibon-dreniko Ianao.
 TEXT	19.139.16	jesosy	Salamo 139:16	Ny masonao efa nahita ahy na dia fony tsy mbola ary fady aza aho; Voasoratra teo amin'ny bokinao avokoa ny andro voatendry, Fony tsy mbola nisy na dia iray akory aza.
 TEXT	19.139.16	jesoa	Salamo 139:16	Ny masonao efa nahita ahy na dia fony tsy mbola ary fady aza aho; Voasoratra teo amin'ny bokinao avokoa ny andro voatendry, Fony tsy mbola nisy na dia iray akory aza.
-TEXT	47.1.4	jesosy	2 Korintiana 1:4	Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, anin'ny fampiononana izay ampiononan'Andriamanitra anay.
-TEXT	47.1.4	jesoa	2 Korintiana 1:4	Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, anin'ny fampiononana izay ampiononan'Andriamanitra anay.
+TEXT	47.1.4	jesosy	2 Korintiana 1:4	Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, amin'ny fampiononana izay ampiononan'Andriamanitra anay.
+TEXT	47.1.4	jesoa	2 Korintiana 1:4	Izay mampionona anay amin'ny fahorianay rehetra mba hahaizanay mampionona izay rehetra mitondra fahoriana kosa, amin'ny fampiononana izay ampiononan'Andriamanitra anay.
 TEXT	10.12.23	jesosy	2 Samoela 12:23	Kanjo maty izy izao, ka nahoana aho no hifady hanina intsony? Mahay mampiverina azy va aho? Izaho no hankany aminy, fa izy tsy hiverina ety amiko intsony.
 TEXT	10.12.23	jesoa	2 Samoela 12:23	Kanjo maty izy izao, ka nahoana aho no hifady hanina intsony? Mahay mampiverina azy va aho? Izaho no hankany aminy, fa izy tsy hiverina ety amiko intsony.
 TEXT	43.16.22	jesosy	Jaona 16:22	Ary ianareo dia manana alahelo ankehitriny; fa hahita anareo indray Aho, dia ho faly ny fonareo, ary tsy misy olona manaisotra ny fifalianareo aminareo.
 TEXT	43.16.22	jesoa	Jaona 16:22	Ary ianareo dia manana alahelo ankehitriny; fa hahita anareo indray Aho, dia ho faly ny fonareo, ary tsy misy olona manaisotra ny fifalianareo aminareo.
 TEXT	23.25.8	jesosy	Isaia 25:8	Hofoanany tsy hisy mandrakizay ny fahafatesana; Ary Jehovah Tompo hamafa ny ranomaso amin'ny tava rehetra sady hanafa-tondromaso ny olony eny amin'ny tany rehetra, fa Jehovah no efa niteny.
 TEXT	23.25.8	jesoa	Isaia 25:8	Hofoanany tsy hisy mandrakizay ny fahafatesana; Ary Jehovah Tompo hamafa ny ranomaso amin'ny tava rehetra sady hanafa-tondromaso ny olony eny amin'ny tany rehetra, fa Jehovah no efa niteny.
-TEXT	19.137.4	jesosy	Salamo 137:4	Nefa ho nataontsika ahoana no fihira ny fihiran'i Jehovah Tany an-tany nivahiniana?
-TEXT	19.137.4	jesoa	Salamo 137:4	Nefa ho nataontsika ahoana no fihira ny fihiran'i Jehovah Tany an-tany nivahiniana?
+TEXT	19.137.4	jesosy	Salamo 137:4	Nefa ho nataontsika ahoana no hihira ny fihiran'i Jehovah Tany an-tany nivahiniana?
+TEXT	19.137.4	jesoa	Salamo 137:4	Nefa ho nataontsika ahoana no hihira ny fihiran'i Jehovah Tany an-tany nivahiniana?
 TEXT	19.121.3	jesosy	Salamo 121:3	Tsy mba havelany hangozohozo anie ny tongotrao; Tsy ho rendrehana anie ny Mpiaro anao.
 TEXT	19.121.3	jesoa	Salamo 121:3	Tsy mba havelany hangozohozo anie ny tongotrao; Tsy ho rendrehana anie ny Mpiaro anao.
 TEXT	20.3.6	jesosy	Ohabolana 3:6	Maneke Azy amin'ny alehanao rehetra, Fa Izy handamina ny lalanao,
@@ -2117,8 +2117,8 @@ TEXT	19.22.9	jesosy	Salamo 22:9	Fa Ianao no nampivoaka ahy avy tao an-kibo; namp
 TEXT	19.22.9	jesoa	Salamo 22:9	Fa Ianao no nampivoaka ahy avy tao an-kibo; nampandry ahy fahizay ianao, fony aho mbola nampinonoin'ny reniko;
 TEXT	19.22.10	jesosy	Salamo 22:10	Nankinina taminao hatrany am-bohoka aho; hatrany an-kibon-dreniko dia Andriamanitro Ianao.
 TEXT	19.22.10	jesoa	Salamo 22:10	Nankinina taminao hatrany am-bohoka aho; hatrany an-kibon-dreniko dia Andriamanitro Ianao.
-TEXT	19.71.6	jesosy	Salamo 71:6	Ianao no nanankinana ahy hatrany am-bohoka; ianao namoaka ahy avy tany an-kibon-dreniko; ianao no deraiko mandrakariva.
-TEXT	19.71.6	jesoa	Salamo 71:6	Ianao no nanankinana ahy hatrany am-bohoka; ianao namoaka ahy avy tany an-kibon-dreniko; ianao no deraiko mandrakariva.
+TEXT	19.71.6	jesosy	Salamo 71:6	Ianao no nanankinana ahy hatrany am-bohoka; Ianao namoaka ahy avy tany an-kibon-dreniko; Ianao no deraiko mandrakariva.
+TEXT	19.71.6	jesoa	Salamo 71:6	Ianao no nanankinana ahy hatrany am-bohoka; Ianao namoaka ahy avy tany an-kibon-dreniko; Ianao no deraiko mandrakariva.
 TEXT	20.31.25	jesosy	Ohabolana 31:25	Hery sy voninahitra no fitafiany, Ary ny andro ho avy dia ihomehezany.
 TEXT	20.31.25	jesoa	Ohabolana 31:25	Hery sy voninahitra no fitafiany, Ary ny andro ho avy dia ihomehezany.
 TEXT	25.3.49-50	jesosy	Fitomaniana 3:49-50	Ny masoko mandrotsa-dranomaso ka tsy mijanona, eny, tsy misy fiatoana, Ambara-pitazan'i Jehovah ka ho tsinjony any an-danitra.
@@ -2181,8 +2181,8 @@ TEXT	19.149.4	jesosy	Salamo 149:4	Fa sitrak'i Jehovah ny olony; Ravahany famonje
 TEXT	19.149.4	jesoa	Salamo 149:4	Fa sitrak'i Jehovah ny olony; Ravahany famonjena ny mpandefitra.
 TEXT	19.116.1-2	jesosy	Salamo 116:1-2	Izaho tia an'i Jehovah, satria efa nandre Ny feon'ny fifonako Izy. Satria efa nanongilana ny sofiny tamiko Izy, Dia hiantso aho, raha mbola velona koa.
 TEXT	19.116.1-2	jesoa	Salamo 116:1-2	Izaho tia an'i Jehovah, satria efa nandre Ny feon'ny fifonako Izy. Satria efa nanongilana ny sofiny tamiko Izy, Dia hiantso aho, raha mbola velona koa.
-TEXT	19.66.19-20	jesosy	Salamo 66:19-20	Kanefa efa nihaino tokoa Andriamanitra; efa nihaino ny feon'ny fivavako Izy. Isorana anie Andriamanitra, izay tsy nandà ny fivavako, na nanaisotra ny famindram-pony tamiko.
-TEXT	19.66.19-20	jesoa	Salamo 66:19-20	Kanefa efa nihaino tokoa Andriamanitra; efa nihaino ny feon'ny fivavako Izy. Isorana anie Andriamanitra, izay tsy nandà ny fivavako, na nanaisotra ny famindram-pony tamiko.
+TEXT	19.66.19-20	jesosy	Salamo 66:19-20	Kanefa efa nihaino tokoa Andriamanitra; efa nihaino ny feon'ny fivavako Izy. Isaorana anie Andriamanitra, izay tsy nandà ny fivavako, na nanaisotra ny famindram-pony tamiko.
+TEXT	19.66.19-20	jesoa	Salamo 66:19-20	Kanefa efa nihaino tokoa Andriamanitra; efa nihaino ny feon'ny fivavako Izy. Isaorana anie Andriamanitra, izay tsy nandà ny fivavako, na nanaisotra ny famindram-pony tamiko.
 TEXT	19.118.21	jesosy	Salamo 118:21	Hidera Anao aho, fa efa namaly ahy Ianao Ka efa famonjena ahy.
 TEXT	19.118.21	jesoa	Salamo 118:21	Hidera Anao aho, fa efa namaly ahy Ianao Ka efa famonjena ahy.
 TEXT	19.138.3	jesosy	Salamo 138:3	Tamin'ny andro nitarainako dia namaly ahy Ianao; Nomenao fahasahiana aho ka nisy hery ny fanahiko.

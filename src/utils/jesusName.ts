@@ -13,7 +13,17 @@ export const transformJesusName = (text: string, variant: JesusNameVariant) => {
   // Use ASCII word boundaries; this should work for Malagasy text around these words.
   const regex = /\b(Jesosy|Jesoa)\b/gi;
   const replacement = variant === 'jesoa' ? 'Jesoa' : 'Jesosy';
-  return text.replace(regex, replacement);
+  // Keep the text's casing: "JESOSY AVY ANY NAZARETA" (Jaona 19:19) and the
+  // capitalised hymn titles stay in capitals.
+  return text.replace(regex, match => {
+    if (match === match.toUpperCase()) {
+      return replacement.toUpperCase();
+    }
+    if (match === match.toLowerCase()) {
+      return replacement.toLowerCase();
+    }
+    return replacement;
+  });
 };
 
 // For code outside React (widget feed, notifications); same default as the provider.
