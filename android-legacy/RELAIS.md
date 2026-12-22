@@ -86,8 +86,9 @@ fichier est le témoin qu'on se passe.
   `scripts/*Fixtures.mjs`), sinon DailyVerses, Dictionary et SearchParity échouent.
   Lot 6 (22 déc., nets du 2e lot, liste `text-check/portions/nets-002.md`, accepté en bloc) :
   336 corrections (Genèse à II Tantara, FFPM 505:3), bases et correctifs 20261222. Écartés :
-  I Tantara 6:63 et 12:8 (« an'efitra » est la forme du texte) ; Fifohazana 274:7 « deha re
-  mba hody » attend le mainteneur.
+  I Tantara 6:63 et 12:8 (« an'efitra » est la forme du texte). Correctifs 20261222 publiés
+  sur `main` (e729dc4) avec son accord. `text-check/scripts/merge.js` classe maintenant
+  « fait » une addition déjà appliquée (« X » → « X. »).
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du
