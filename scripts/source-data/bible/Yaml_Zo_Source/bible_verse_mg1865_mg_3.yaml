@@ -621,7 +621,7 @@ mg1865::mg_3::4::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary misy mampahafantatra azy ny fahotany izay nataony, dia hitondra osivavy tsy misy kilema ho fanatiny izy noho''ny fahotany izay nataony.'
+  verse_text: 'ary misy mampahafantatra azy ny fahotany izay nataony, dia hitondra osivavy tsy misy kilema ho fanatiny izy noho ny fahotany izay nataony.'
 mg1865::mg_3::4::29:
   verse_version: mg1865
   verse_book: mg_3
@@ -909,7 +909,7 @@ mg1865::mg_3::6::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Any hiakanjoan''ny mpisorona ny akanjony rongony fotsy, ary ny kalisaoniny rongony fotsy dia hataony manolo-koditra, dia handraoka ny lavenona avy amin''ny fanatitra dorana izay nolevonin''ny afo teo ambonin''ny alitara izy ka hametraka azy eo anilan''ny alitara.'
+  verse_text: 'Ary hiakanjoan''ny mpisorona ny akanjony rongony fotsy, ary ny kalisaoniny rongony fotsy dia hataony manolo-koditra, dia handraoka ny lavenona avy amin''ny fanatitra dorana izay nolevonin''ny afo teo ambonin''ny alitara izy ka hametraka azy eo anilan''ny alitara.'
 mg1865::mg_3::6::4:
   verse_version: mg1865
   verse_book: mg_3
@@ -2709,7 +2709,7 @@ mg1865::mg_3::13::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha zahan''ny mpisorona ny aretina amin''ny andro fahafito, ka hitany fa tsy nanitatra ny aretina, aty tsy misy volo tomamotamo eo, ary tsy lalina noho ny hoditra no fijeriny azy,'
+  verse_text: 'Ary raha zahan''ny mpisorona ny aretina amin''ny andro fahafito, ka hitany fa tsy nanitatra ny aretina, ary tsy misy volo tomamotamo eo, ary tsy lalina noho ny hoditra no fijeriny azy,'
 mg1865::mg_3::13::33:
   verse_version: mg1865
   verse_book: mg_3
@@ -2885,7 +2885,7 @@ mg1865::mg_3::13::54:
   verse_number: 54
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hasain''mpisorona hosasana izay misy izany, ary hatokana toerana hafitoana indray izy;'
+  verse_text: 'dia hasain''ny mpisorona hosasana izay misy izany, ary hatokana toerana hafitoana indray izy;'
 mg1865::mg_3::13::55:
   verse_version: mg1865
   verse_book: mg_3

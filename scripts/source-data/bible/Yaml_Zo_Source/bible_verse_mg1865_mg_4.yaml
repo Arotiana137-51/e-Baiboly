@@ -509,7 +509,7 @@ mg1865::mg_4::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny fanevan''ny tobin''i Robena no ho eo amin''ny lafiny atsimo, araka ny antokony; ary ny lohan''ny taranak''i Robena dia Elizora, zanak''Sedeora;'
+  verse_text: 'Ary ny fanevan''ny tobin''i Robena no ho eo amin''ny lafiny atsimo, araka ny antokony; ary ny lohan''ny taranak''i Robena dia Elizora, zanak''i Sedeora;'
 mg1865::mg_4::2::11:
   verse_version: mg1865
   verse_book: mg_4
@@ -1693,7 +1693,7 @@ mg1865::mg_4::5::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hampisotroiny an-dravehivavy ny ranom-pangidiana mitondra ozona; aty ny rano izay mitondra ozona dia hiditra ao anatiny ho zava-mangidy.'
+  verse_text: 'dia hampisotroiny an-dravehivavy ny ranom-pangidiana mitondra ozona; ary ny rano izay mitondra ozona dia hiditra ao anatiny ho zava-mangidy.'
 mg1865::mg_4::5::25:
   verse_version: mg1865
   verse_book: mg_4
@@ -2493,7 +2493,7 @@ mg1865::mg_4::7::66:
   verse_number: 66
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny andro fahafolo Ahiezera, zanak''i Amisaday, lohan''ny taranak''i Dana, no nanatitra.'
+  verse_text: 'Ary tamin''ny andro fahafolo dia Ahiezera, zanak''i Amisaday, lohan''ny taranak''i Dana, no nanatitra.'
 mg1865::mg_4::7::67:
   verse_version: mg1865
   verse_book: mg_4
@@ -2613,7 +2613,7 @@ mg1865::mg_4::7::81:
   verse_number: 81
   verse_date_revised: null
   verse_title: null
-  verse_text: 'vantotr''ombilahy iray, ondrilahy iray, zanak''ondry iray izay iray taona, ho fanatitra odorana;'
+  verse_text: 'vantotr''ombilahy iray, ondrilahy iray, zanak''ondry iray izay iray taona, ho fanatitra dorana;'
 mg1865::mg_4::7::82:
   verse_version: mg1865
   verse_book: mg_4
@@ -3261,7 +3261,7 @@ mg1865::mg_4::10::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Abidana, zanak''i Gideony, no mpifehy ny firenena taranak''i Benjamina.'
+  verse_text: 'Ary Abidana, zanak''i Gideony, no mpifehy ny antokon''ny firenena taranak''i Benjamina.'
 mg1865::mg_4::10::25:
   verse_version: mg1865
   verse_book: mg_4
@@ -4797,7 +4797,7 @@ mg1865::mg_4::16::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia napanakekeny Azy ianao sy ny rahalahinao taranak''i Levy rehetra miaraka aminao, ary mitady ho mpisorona koa va ianareo?'
+  verse_text: 'Dia nampanakekeny Azy ianao sy ny rahalahinao taranak''i Levy rehetra miaraka aminao, ary mitady ho mpisorona koa va ianareo?'
 mg1865::mg_4::16::11:
   verse_version: mg1865
   verse_book: mg_4
@@ -4957,7 +4957,7 @@ mg1865::mg_4::16::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha hanao zavatra vaovao kosa Jehovah, ka hisokatra ny tany ary hitelina azy mbamin''izay azy rehetra, ka ho latsaka velona any amin''ny fiainan-tsy hita''izy, dia ho fantatrareo fa efa nandà an''i Jehovah ireo lehilahy ireo.'
+  verse_text: 'Fa raha hanao zavatra vaovao kosa Jehovah, ka hisokatra ny tany ary hitelina azy mbamin''izay azy rehetra, ka ho latsaka velona any amin''ny fiainan-tsy hita izy, dia ho fantatrareo fa efa nandà an''i Jehovah ireo lehilahy ireo.'
 mg1865::mg_4::16::31:
   verse_version: mg1865
   verse_book: mg_4
@@ -6077,7 +6077,7 @@ mg1865::mg_4::21::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny Isiraely namely azy tamin''ny lelan-tsabatra ka nahazo ny taniny hatrany Amona ka hatrany Jaboka, dia hatramin''ny taranak''i Amona; fa mafy ny faritanin''ny taranak''i Amona.'
+  verse_text: 'Ary ny Isiraely namely azy tamin''ny lelan-tsabatra ka nahazo ny taniny hatrany Arnona ka hatrany Jaboka, dia hatramin''ny taranak''i Amona; fa mafy ny faritanin''ny taranak''i Amona.'
 mg1865::mg_4::21::25:
   verse_version: mg1865
   verse_book: mg_4
@@ -7853,7 +7853,7 @@ mg1865::mg_4::28::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amin''ny andro Sabata kosa dia izao no atero: zanak''ondry roa izay iray taona''sady tsy misy kilema, ary koba tsara toto roa ampahafolon''ny efaha voaharo diloilo ho fanatitra hohanina ary ny fanatitra aidina momba azy.'
+  verse_text: 'Ary amin''ny andro Sabata kosa dia izao no atero: zanak''ondry roa izay iray taona sady tsy misy kilema, ary koba tsara toto roa ampahafolon''ny efaha voaharo diloilo ho fanatitra hohanina ary ny fanatitra aidina momba azy.'
 mg1865::mg_4::28::10:
   verse_version: mg1865
   verse_book: mg_4
