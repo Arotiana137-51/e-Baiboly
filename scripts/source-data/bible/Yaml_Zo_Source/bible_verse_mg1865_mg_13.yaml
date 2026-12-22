@@ -325,7 +325,7 @@ mg1865::mg_13::1::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny zanakalahin''i Ana dia Disona. Ary ny zanakalahin''i Disona dia Hamrana sy Esbana sa Jitrana ary Kerana.'
+  verse_text: 'Ary ny zanakalahin''i Ana dia Disona. Ary ny zanakalahin''i Disona dia Hamrana sy Esbana sy Jitrana ary Kerana.'
 mg1865::mg_13::1::42:
   verse_version: mg1865
   verse_book: mg_13
@@ -973,7 +973,7 @@ mg1865::mg_13::3::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ahaza no zanakalahin''i Jotama, Hezekia no zanakalahin''i Ahaza, Manase no zanakalahin''i Hezetia,'
+  verse_text: 'Ahaza no zanakalahin''i Jotama, Hezekia no zanakalahin''i Ahaza, Manase no zanakalahin''i Hezekia,'
 mg1865::mg_13::3::14:
   verse_version: mg1865
   verse_book: mg_13
@@ -2309,7 +2309,7 @@ mg1865::mg_13::7::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zanakalahin''i Benjamina dia Bela sa Bakera ary Jediaela; telo izy.'
+  verse_text: 'Ny zanakalahin''i Benjamina dia Bela sy Bakera ary Jediaela; telo izy.'
 mg1865::mg_13::7::7:
   verse_version: mg1865
   verse_book: mg_13
@@ -2389,7 +2389,7 @@ mg1865::mg_13::7::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Imaka, vadin''i Makira, niteraka zaza, ahy, ka Paresy no nataony anarany; ary Saresy no anaran''ny rahalahiny; ary ny anaran''ny zananilahy dia Olama sy Rakema.'
+  verse_text: 'Ary Imaka, vadin''i Makira, niteraka zazalahy, ka Paresy no nataony anarany; ary Saresy no anaran''ny rahalahiny; ary ny anaran''ny zananilahy dia Olama sy Rakema.'
 mg1865::mg_13::7::17:
   verse_version: mg1865
   verse_book: mg_13
@@ -4141,7 +4141,7 @@ mg1865::mg_13::13::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nirehitra tamin''i Oza ny fahatezeran''i Jehovah, ka namely azy Izy noho ny naninjirany ny tanany tamin''ny fiara, dia maty teo anatrehan''Andriamanitra izy.'
+  verse_text: 'Dia nirehitra tamin''i Oza ny fahatezeran''i Jehovah, ka namely azy Izy noho ny naninjitrany ny tanany tamin''ny fiara, dia maty teo anatrehan''Andriamanitra izy.'
 mg1865::mg_13::13::11:
   verse_version: mg1865
   verse_book: mg_13
@@ -4837,7 +4837,7 @@ mg1865::mg_13::16::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Asafa sy ny rahalahiny dia navelan''i Davida teo anoloan''ny fiaran''ny faneken''Jehovah hanao fanompoam-pivavahana ao mandrakariva araka ny raharaha tokony hatao isan''andro,'
+  verse_text: 'Ary Asafa sy ny rahalahiny dia navelan''i Davida teo anoloan''ny fiaran''ny faneken''i Jehovah hanao fanompoam-pivavahana ao mandrakariva araka ny raharaha tokony hatao isan''andro,'
 mg1865::mg_13::16::38:
   verse_version: mg1865
   verse_book: mg_13
@@ -4893,7 +4893,7 @@ mg1865::mg_13::17::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanirian''i Davida hanao tempoly, sy ny toky nomen''Andriamanitra azy ny amin''ny haharetan''ny fanjakany'
-  verse_text: 'Ary Davida, raha nipetraka tao an-tranony, dia nanao tamin''i Natana mpaminany hoe: Akory izato izaho mitoetra amin''ny trano sedera, nefa ny fiaran''ny neken''i Jehovah kosa mitoetra ao anaty lay!'
+  verse_text: 'Ary Davida, raha nipetraka tao an-tranony, dia nanao tamin''i Natana mpaminany hoe: Akory izato izaho mitoetra amin''ny trano sedera, nefa ny fiaran''ny faneken''i Jehovah kosa mitoetra ao anaty lay!'
 mg1865::mg_13::17::2:
   verse_version: mg1865
   verse_book: mg_13
@@ -6005,7 +6005,7 @@ mg1865::mg_13::23::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zanakalahin''i Oziela, dia Mita no lahimatoa, ary Jisia no faralahy.'
+  verse_text: 'Ny zanakalahin''i Oziela, dia Mika no lahimatoa, ary Jisia no faralahy.'
 mg1865::mg_13::23::21:
   verse_version: mg1865
   verse_book: mg_13
@@ -6981,7 +6981,7 @@ mg1865::mg_13::27::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: 'Ny lohan''ny firenena roa ambin''ny folo'
-  verse_text: 'Ary izao no lohan ny firenen''Isiraely: Tamin''ny Robenita dia Eliezera, zanakalahin''i Zikry; tamin''ny Simeonita dia Sefatia, zanakalahin''i Maka;'
+  verse_text: 'Ary izao no lohan''ny firenen''Isiraely: Tamin''ny Robenita dia Eliezera, zanakalahin''i Zikry; tamin''ny Simeonita dia Sefatia, zanakalahin''i Maka;'
 mg1865::mg_13::27::17:
   verse_version: mg1865
   verse_book: mg_13
@@ -7149,7 +7149,7 @@ mg1865::mg_13::28::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa kosa Jehovah, Andriamanitra ny Isiraely efa nifidy ahy tamin''ny ankohonan''ny raiko rehetra ho mpanjakan''ny Isiraely mandrakizay; fa Joda no nofidiny ho mpanjaka, ary tamin''ny taranak''i Joda indray dia ny ankohonan''ny raiko no nofidiny; ary tamin''ny ankohonan''ny raiko dia izaho kosa no nankasitrahany ka nataony mpanjaka amin''ny Isiraely rehetra.'
+  verse_text: 'Nefa kosa Jehovah, Andriamanitry ny Isiraely efa nifidy ahy tamin''ny ankohonan''ny raiko rehetra ho mpanjakan''ny Isiraely mandrakizay; fa Joda no nofidiny ho mpanjaka, ary tamin''ny taranak''i Joda indray dia ny ankohonan''ny raiko no nofidiny; ary tamin''ny ankohonan''ny raiko dia izaho kosa no nankasitrahany ka nataony mpanjaka amin''ny Isiraely rehetra.'
 mg1865::mg_13::28::5:
   verse_version: mg1865
   verse_book: mg_13

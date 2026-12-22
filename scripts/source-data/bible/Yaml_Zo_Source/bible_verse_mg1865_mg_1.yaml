@@ -181,7 +181,7 @@ mg1865::mg_1::1::23:
   verse_number: 23
   verse_date_revised: '2022-12-30T06:28:36+0000'
   verse_title: null
-  verse_text: 'Dia nisy ny hariva, ary nisy maraina, andro fahadimy izany.'
+  verse_text: 'Dia nisy hariva, ary nisy maraina, andro fahadimy izany.'
 mg1865::mg_1::1::24:
   verse_version: mg1865
   verse_book: mg_1
@@ -4557,7 +4557,7 @@ mg1865::mg_1::22::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary Kaseda sy Hazo sy Pildasy sy Jidiafa ary Betoela.'
+  verse_text: 'ary Kaseda sy Hazo sy Pildasy sy Jidlafa ary Betoela.'
 mg1865::mg_1::22::23:
   verse_version: mg1865
   verse_book: mg_1
@@ -6701,7 +6701,7 @@ mg1865::mg_1::30::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanan''anaka indray Bila, ankizivavin-Rahely, ka niteraka zazalahy faharoany tamin''i Jakoba.'
+  verse_text: 'Dia nanan''anaka indray Bila, ankizivavin-dRahely, ka niteraka zazalahy faharoany tamin''i Jakoba.'
 mg1865::mg_1::30::8:
   verse_version: mg1865
   verse_book: mg_1
@@ -7253,7 +7253,7 @@ mg1865::mg_1::31::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Labana niditra tao an-dain''i Jakoba sy tao an-dain''i Lea ary tao an-dain''ny ankiziny roa vavy, fa tsy nahita. Dia niala tao an-dain''i Lea izy ka niditra tao an-dain-Rahely.'
+  verse_text: 'Ary Labana niditra tao an-dain''i Jakoba sy tao an-dain''i Lea ary tao an-dain''ny ankiziny roa vavy, fa tsy nahita. Dia niala tao an-dain''i Lea izy ka niditra tao an-dain-dRahely.'
 mg1865::mg_1::31::34:
   verse_version: mg1865
   verse_book: mg_1
@@ -9845,7 +9845,7 @@ mg1865::mg_1::41::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary aoka izy ireo hanangona ny hanina rehetra amin''ireo taona tsara ho avy ireo ka hamory vary be amin''ny anaran''i Farao ho fihinana any amin''ny tanana maro, ka aoka hitahiry izany izy.'
+  verse_text: 'Ary aoka izy ireo hanangona ny hanina rehetra amin''ireo taona tsara ho avy ireo ka hamory vary be amin''ny anaran''i Farao ho fihinana any amin''ny tanàna maro, ka aoka hitahiry izany izy.'
 mg1865::mg_1::41::36:
   verse_version: mg1865
   verse_book: mg_1
@@ -12133,7 +12133,7 @@ mg1865::mg_1::50::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tonga teo Goren''atada izy, izay ao an-dafin''i Jordana, dia nanao fisaonana lehibe sy mafy indrindra teo izy; dia nisaona an-drainy hafitoana Josefa.'
+  verse_text: 'Ary rehefa tonga teo Goren-atada izy, izay ao an-dafin''i Jordana, dia nanao fisaonana lehibe sy mafy indrindra teo izy; dia nisaona an-drainy hafitoana Josefa.'
 mg1865::mg_1::50::11:
   verse_version: mg1865
   verse_book: mg_1

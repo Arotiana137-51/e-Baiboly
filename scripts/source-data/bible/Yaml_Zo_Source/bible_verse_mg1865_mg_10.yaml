@@ -717,7 +717,7 @@ mg1865::mg_10::3::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''i Joaba sy ny olona rehetra izay teo aminy: Triaro ny fitafianareo, ary misikìna lamba fisaonana*, ka aoka hisaona eo anolohan''i Abnera ianareo. Ary Davida mpanjaka nanaraka ny tranovorona. [*Hebreo: lamba malailay]'
+  verse_text: 'Ary hoy Davida tamin''i Joaba sy ny olona rehetra izay teo aminy: Triaro ny fitafianareo, ary misikìna lamba fisaonana*, ka aoka hisaona eo anoloan''i Abnera ianareo. Ary Davida mpanjaka nanaraka ny tranovorona. [*Hebreo: lamba malailay]'
 mg1865::mg_10::3::32:
   verse_version: mg1865
   verse_book: mg_10
@@ -1109,7 +1109,7 @@ mg1865::mg_10::6::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia nentiny niala tao an-tranon''i Abinadaba teo ankavoana niaraka tamin''ny fiaran''Andriamanitra izany; ary Ahio nandeha teo alohan''ny fiara.'
+  verse_text: 'Ary dia nentiny niala tao an-tranon''i Abinadaba teo an-kavoana niaraka tamin''ny fiaran''Andriamanitra izany; ary Ahio nandeha teo alohan''ny fiara.'
 mg1865::mg_10::6::5:
   verse_version: mg1865
   verse_book: mg_10
@@ -1909,7 +1909,7 @@ mg1865::mg_10::11::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony harivariva, dia niala tao ampandriany Davida ka nitsangantsangana teo an-tampon''ny lapa; ary raha teo izy dia nahatazana vehivavy mandro; ary ravehivavy dia tsara tarehy maha-te-hijery.'
+  verse_text: 'Ary nony harivariva, dia niala tao am-pandriany Davida ka nitsangantsangana teo an-tampon''ny lapa; ary raha teo izy dia nahatazana vehivavy mandro; ary ravehivavy dia tsara tarehy maha-te-hijery.'
 mg1865::mg_10::11::3:
   verse_version: mg1865
   verse_book: mg_10
@@ -4037,7 +4037,7 @@ mg1865::mg_10::19::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Simey, zanak''i Gera, Benjamita avy any Bahorima, dia nidodododo nidina araka tamin''ny lehilahy amin''ny Joda hitsena an''i Davida mpanjaka.'
+  verse_text: 'Ary Simey, zanak''i Gera, Benjamita avy any Bahorima, dia nidodododo nidina niaraka tamin''ny lehilahy amin''ny Joda hitsena an''i Davida mpanjaka.'
 mg1865::mg_10::19::18:
   verse_version: mg1865
   verse_book: mg_10
@@ -4045,7 +4045,7 @@ mg1865::mg_10::19::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy benjamita arivo lahy koa nanaraka azy, ary Ziba, mpanompon''ny taranak''i Saoly, mbamin''ny zananilahy dimy ambin''ny folo sy mpanompony roa-polo lahy izay nanaraka azy; ary dia nita an''i Jordana teo alohan''ny mpanjaka izy ireo.'
+  verse_text: 'Ary nisy Benjamita arivo lahy koa nanaraka azy, ary Ziba, mpanompon''ny taranak''i Saoly, mbamin''ny zananilahy dimy ambin''ny folo sy mpanompony roa-polo lahy izay nanaraka azy; ary dia nita an''i Jordana teo alohan''ny mpanjaka izy ireo.'
 mg1865::mg_10::19::19:
   verse_version: mg1865
   verse_book: mg_10
@@ -4301,7 +4301,7 @@ mg1865::mg_10::20::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''i Abisay: Ankehitriny izao dia Seba, zanak''i Bikry no ahitantsika loza mihoatra noho Absaloma; koa ento ny mpanomponao ny tomponao, ka enjeho izy, fandrao mahazo tanàna mimanda ka tsy ho azontsika.'
+  verse_text: 'Ary hoy Davida tamin''i Abisay: Ankehitriny izao dia Seba, zanak''i Bikry no ahitantsika loza mihoatra noho Absaloma; koa ento ny mpanompon''ny tomponao, ka enjeho izy, fandrao mahazo tanàna mimanda ka tsy ho azontsika.'
 mg1865::mg_10::20::7:
   verse_version: mg1865
   verse_book: mg_10
@@ -5037,7 +5037,7 @@ mg1865::mg_10::22::50:
   verse_number: 50
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa Izany no hiderako Anao eny amin''ny firenen-tsamy hafa, Jehovah ô, sy hankalazako ny anaranao.'
+  verse_text: 'Koa izany no hiderako Anao eny amin''ny firenen-tsamy hafa, Jehovah ô, sy hankalazako ny anaranao.'
 mg1865::mg_10::22::51:
   verse_version: mg1865
   verse_book: mg_10
@@ -5109,7 +5109,7 @@ mg1865::mg_10::23::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: 'Ny anaran''ny lehilahy maherin''i Davida'
-  verse_text: 'Ary izao no anaran''ny lehilahy maherin''i Davida: Joseba-basebeta Takemonita no lehiben''ny mpanafika malaza; izy ilay Edino Eznita izay namely ny valon-jato lahy ka nahafaty azy tamin''ny ady indray mandeha monja.'
+  verse_text: 'Ary izao no anaran''ny lehilahy maherin''i Davida: Joseba-basebeta Takemonita no lehiben''ny mpanafika malaza; izy ilay Adino Eznita izay namely ny valon-jato lahy ka nahafaty azy tamin''ny ady indray mandeha monja.'
 mg1865::mg_10::23::9:
   verse_version: mg1865
   verse_book: mg_10
@@ -5293,7 +5293,7 @@ mg1865::mg_10::23::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Abi-albona Arbatita, Azmaveta Psaromita,'
+  verse_text: 'Abi-albona Arbatita, Azmaveta Baharomita,'
 mg1865::mg_10::23::32:
   verse_version: mg1865
   verse_book: mg_10
@@ -5381,7 +5381,7 @@ mg1865::mg_10::24::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy Joaba amin''ny mpanjaka: Jehovah Andriamanitrao anie hampitombo ny vahoaka ho injato toy izao, na firy na firy izy, ka ho hitan''ny mason''ny mpanjaka tompoko izany; fa ahoana no itiavan''ny mpanjaka tompoko hanao izany zavatra izany?'
+  verse_text: 'Fa hoy Joaba tamin''ny mpanjaka: Jehovah Andriamanitrao anie hampitombo ny vahoaka ho injato toy izao, na firy na firy izy, ka ho hitan''ny mason''ny mpanjaka tompoko izany; fa ahoana no itiavan''ny mpanjaka tompoko hanao izany zavatra izany?'
 mg1865::mg_10::24::4:
   verse_version: mg1865
   verse_book: mg_10

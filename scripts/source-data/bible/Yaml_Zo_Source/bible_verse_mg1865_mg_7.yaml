@@ -141,7 +141,7 @@ mg1865::mg_7::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia afak''i Joda Gaza sy ny sisin-taniny an Askelona sy ny sisin-taniny ary Ekrona sy ny sisin-taniny.'
+  verse_text: 'Dia afak''i Joda Gaza sy ny sisin-taniny sy Askelona sy ny sisin-taniny ary Ekrona sy ny sisin-taniny.'
 mg1865::mg_7::1::19:
   verse_version: mg1865
   verse_book: mg_7
@@ -1357,7 +1357,7 @@ mg1865::mg_7::6::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''izany alina izany dia hoy Jehovah taminy: Alao ny ombilain-drainao, dia* ilay ombilahy faharoa, izay efa fito taona, ka ravao ny alitaran''i Bala, izay an''ny rainao, ary kapao ny Aseraha** eo anilany; [*Na: sy] [**Anaran''andriamani-tsy izy, na ny sariny]'
+  verse_text: 'Ary tamin''izany alina izany dia hoy Jehovah taminy: Alao ny ombilahin-drainao, dia* ilay ombilahy faharoa, izay efa fito taona, ka ravao ny alitaran''i Bala, izay an''ny rainao, ary kapao ny Aseraha** eo anilany; [*Na: sy] [**Anaran''andriamani-tsy izy, na ny sariny]'
 mg1865::mg_7::6::26:
   verse_version: mg1865
   verse_book: mg_7
@@ -1413,7 +1413,7 @@ mg1865::mg_7::6::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''izany andro izany ny anaran''ny Gideona dia nataony hoe Jerobala*, fa hoy izy: Aoka Bala no hifandahatra aminy, satria noravany ny alitarany. [*Jerobala = Aoka Bala no handahatra]'
+  verse_text: 'Ary tamin''izany andro izany ny anaran''i Gideona dia nataony hoe Jerobala*, fa hoy izy: Aoka Bala no hifandahatra aminy, satria noravany ny alitarany. [*Jerobala = Aoka Bala no handahatra]'
 mg1865::mg_7::6::33:
   verse_version: mg1865
   verse_book: mg_7
@@ -1485,7 +1485,7 @@ mg1865::mg_7::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifoha maraina koa Jerobala (Gideona izany) sy ny vahoaka rehetra teo aminy ka nitoby teo akaikin''ny loharano Haroda*; ary ny tobin''ny Midiana kosa teo avarany, teo an-dohasaha anilan''ny havoana More. [*Haroda = Fangovitana; izahao Mpitsara 7:3]'
+  verse_text: 'Dia nifoha maraina koa Jerobala (Gideona izany) sy ny vahoaka rehetra teo aminy ka nitoby teo akaikin''ny loharano Haroda*; ary ny tobin''ny Midiana kosa teo avaratra, teo an-dohasaha anilan''ny havoana More. [*Haroda = Fangovitana; izahao Mpitsara 7:3]'
 mg1865::mg_7::7::2:
   verse_version: mg1865
   verse_book: mg_7
@@ -1765,7 +1765,7 @@ mg1865::mg_7::8::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Gideona niakatra tamin''ny lalan''ny mpitoetra an-day, atsinanan''i Noha sy Jogbeha, ka dia namely ny toby, raha mbola ilay tsy nanampo iny ny olona.'
+  verse_text: 'Ary Gideona niakatra tamin''ny lalan''ny mpitoetra an-day, atsinanan''i Noba sy Jogbeha, ka dia namely ny toby, raha mbola ilay tsy nanampo iny ny olona.'
 mg1865::mg_7::8::12:
   verse_version: mg1865
   verse_book: mg_7
@@ -2237,7 +2237,7 @@ mg1865::mg_7::9::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivoaka Gala, zanak''i Ebeda, ka nijanona teo anoloan''ny vavahadin''ny tanàna; dia niroatra avy tao ampanotrehana Abimeleka sy ny vahoaka teo aminy.'
+  verse_text: 'Dia nivoaka Gala, zanak''i Ebeda, ka nijanona teo anoloan''ny vavahadin''ny tanàna; dia niroatra avy tao am-panotrehana Abimeleka sy ny vahoaka teo aminy.'
 mg1865::mg_7::9::36:
   verse_version: mg1865
   verse_book: mg_7
@@ -2749,7 +2749,7 @@ mg1865::mg_7::11::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Moa tsy hotananao izay tany omen''i Kemosy andriamanitrao anao va? aty izay tany rehetra omen''i Jehovah Andriamanitray anay dia mba hotananay kosa.'
+  verse_text: 'Moa tsy hotananao izay tany omen''i Kemosy andriamanitrao anao va? ary izay tany rehetra omen''i Jehovah Andriamanitray anay dia mba hotananay kosa.'
 mg1865::mg_7::11::25:
   verse_version: mg1865
   verse_book: mg_7
@@ -3373,7 +3373,7 @@ mg1865::mg_7::15::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa hoy izy: Nataoko fa halanao mihitsy izy, ka dia nomeko ho an''ny namanao; moa tsy tsara tarehy noho izy va ny zandriny? Masina ianao, aoka izy halainao ho solony.'
+  verse_text: 'fa hoy izy: Nataoko fa halanao mihitsy izy, ka dia nomeko ho an''ny namanao; moa tsy tsara tarehy noho izy va ny zandriny? Masïna ianao, aoka izy halainao ho solony.'
 mg1865::mg_7::15::3:
   verse_version: mg1865
   verse_book: mg_7
@@ -3661,7 +3661,7 @@ mg1865::mg_7::16::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa hitan''i Delila fa efa nambarany azy ny tao am-pony rehetra, dia naniraka izy nampaka ireo andrianan''ny Filistina nanao hoe: Miakara amin''izao indray mandeha izao, fa efa nambarany ahy ny tao ampony rehetra. Ary ireo andrianan''ny Filistina niakatra ho any aminy nitondra ny vola teny an-tanany.'
+  verse_text: 'Ary rehefa hitan''i Delila fa efa nambarany azy ny tao am-pony rehetra, dia naniraka izy nampaka ireo andrianan''ny Filistina nanao hoe: Miakara amin''izao indray mandeha izao, fa efa nambarany ahy ny tao am-pony rehetra. Ary ireo andrianan''ny Filistina niakatra ho any aminy nitondra ny vola teny an-tanany.'
 mg1865::mg_7::16::19:
   verse_version: mg1865
   verse_book: mg_7
@@ -3981,7 +3981,7 @@ mg1865::mg_7::18::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niteny izy dimy lahy, izay nandeha hisafo ny tany Laisy, ka nanao tamin''ny rahalahiny hoe: Fantatrareo va fa ato amin''ireto trano ireto misy efoda sy terafima ary sarin-javatra voasokitra sy sarin-javatra anidina? koa hevero izay hataonareo.'
+  verse_text: 'Ary niteny izy dimy lahy, izay nandeha hisafo ny tany Laisy, ka nanao tamin''ny rahalahiny hoe: Fantatrareo va fa ato amin''ireto trano ireto misy efoda sy terafima ary sarin-javatra voasokitra sy sarin-javatra an-idina? koa hevero izay hataonareo.'
 mg1865::mg_7::18::15:
   verse_version: mg1865
   verse_book: mg_7
@@ -4717,7 +4717,7 @@ mg1865::mg_7::20::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivily sy sisa ka nandositra nankany an''efitra ho any amin''ny harambato any Rimona; ary ny voatsimpona teny an-dàlana dia dimy arivo lahy, ary mbola nenjehiny mafy ihany hatrany Gidoma izy ka nahafatesany roa arivo lahy.'
+  verse_text: 'Dia nivily ny sisa ka nandositra nankany an''efitra ho any amin''ny harambato any Rimona; ary ny voatsimpona teny an-dàlana dia dimy arivo lahy, ary mbola nenjehiny mafy ihany hatrany Gidoma izy ka nahafatesany roa arivo lahy.'
 mg1865::mg_7::20::46:
   verse_version: mg1865
   verse_book: mg_7
