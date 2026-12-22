@@ -89,6 +89,12 @@ fichier est le témoin qu'on se passe.
   I Tantara 6:63 et 12:8 (« an'efitra » est la forme du texte). Correctifs 20261222 publiés
   sur `main` (e729dc4) avec son accord. `text-check/scripts/merge.js` classe maintenant
   « fait » une addition déjà appliquée (« X » → « X. »).
+  Lot 7 (22 déc., portion p004, acceptée) : 36 corrections de sens (tanana/tanàna,
+  lalana/lalàna, Jeho, Seira, Kartana, Jatniela, II Tantara 21:9 « mpanapaka »), Genesisy 6:20
+  fragment doublé retiré, note de Jesorona remise en Deoteronomia 32:15 (base et correctif
+  20261223, sur la branche, pas encore publiés). En attente du texte imprimé : Mpitsara 11:27,
+  Genesisy 41:56 et Nomery 7:86 ont perdu une fin de phrase ; bible.com MG1865 a les mêmes
+  trous (même saisie).
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du
