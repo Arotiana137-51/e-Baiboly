@@ -725,7 +725,7 @@ mg1865::mg_9::4::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa ren''ny Filistina ny hoby, dia hoy izy; Inona re izany hoby mafy any an-tobin''ny Hebreo izany? Ary fantany fa tonga ao an-toby ny fiaran''i Jehovah.'
+  verse_text: 'Ary rehefa ren''ny Filistina ny hoby, dia hoy izy: Inona re izany hoby mafy any an-tobin''ny Hebreo izany? Ary fantany fa tonga ao an-toby ny fiaran''i Jehovah.'
 mg1865::mg_9::4::7:
   verse_version: mg1865
   verse_book: mg_9
@@ -885,7 +885,7 @@ mg1865::mg_9::5::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony ampitson''iny indray dia nifoha maraina koa ny olona, ka indro Dagona potraka niankohoka indray tamin''ny tany teo anoloan''ny fiaran''i Jehovah, ary tapaka teo amin''ny tokonam-baravarana ny lohan''i Dagona sy ny felatanany roa; fa ny tenabeny ihany no sisa'
+  verse_text: 'Ary nony ampitson''iny indray dia nifoha maraina koa ny olona, ka indro Dagona potraka niankohoka indray tamin''ny tany teo anoloan''ny fiaran''i Jehovah, ary tapaka teo amin''ny tokonam-baravarana ny lohan''i Dagona sy ny felatanany roa; fa ny tenabeny ihany no sisa.'
 mg1865::mg_9::5::5:
   verse_version: mg1865
   verse_book: mg_9
@@ -893,7 +893,7 @@ mg1865::mg_9::5::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'izany no tsy anitsahan''ny mpisoron''i Dagona, na izay miditra ao an-tranony, ny tokonam-baravaran''i Dagona ao Asdoda mandraka androany).'
+  verse_text: '(Izany no tsy anitsahan''ny mpisoron''i Dagona, na izay miditra ao an-tranony, ny tokonam-baravaran''i Dagona ao Asdoda mandraka androany).'
 mg1865::mg_9::5::6:
   verse_version: mg1865
   verse_book: mg_9
@@ -1613,7 +1613,7 @@ mg1865::mg_9::9::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Samoela tamin''ny mpanao nahandro: Ento ilay anjara nomeko anao, izay efa nolazaiko taminao hoe. Tehirizo ity.'
+  verse_text: 'Ary hoy Samoela tamin''ny mpanao nahandro: Ento ilay anjara nomeko anao, izay efa nolazaiko taminao hoe: Tehirizo ity.'
 mg1865::mg_9::9::24:
   verse_version: mg1865
   verse_book: mg_9
@@ -2133,7 +2133,7 @@ mg1865::mg_9::12::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ny vahoaka rehetra tamin''i Samoela: Mangataha amin''i Jehovah Andriamanitrao ho an''ny mpanomponao, Fandrao maty izahay! fa efa nanao izao ratsy Izao izahay ho fanampin''ny fahotanay rehetra, satria nangataka mpanjaka ho anay.'
+  verse_text: 'Dia hoy ny vahoaka rehetra tamin''i Samoela: Mangataha amin''i Jehovah Andriamanitrao ho an''ny mpanomponao, Fandrao maty izahay! fa efa nanao izao ratsy izao izahay ho fanampin''ny fahotanay rehetra, satria nangataka mpanjaka ho anay.'
 mg1865::mg_9::12::20:
   verse_version: mg1865
   verse_book: mg_9
@@ -2205,7 +2205,7 @@ mg1865::mg_9::13::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jonatana namely ny miaramilan''ny Filistina, izay tany Geba, ary ren''ny Filistina izany. Ary Saoly nampitsoka anjomara teny amin''ny tany rehetra ka nanao hoe Aoka handre ny Hebreo.'
+  verse_text: 'Ary Jonatana namely ny miaramilan''ny Filistina, izay tany Geba, ary ren''ny Filistina izany. Ary Saoly nampitsoka anjomara teny amin''ny tany rehetra ka nanao hoe: Aoka handre ny Hebreo.'
 mg1865::mg_9::13::4:
   verse_version: mg1865
   verse_book: mg_9
@@ -2333,7 +2333,7 @@ mg1865::mg_9::13::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary teny amin''ny tanin''ny Isiraely rehetra tsy nisy mpanefy; fa hoy ny Fifistina: Andrao manefy sabatra na lefona ny Hebreo.'
+  verse_text: 'Ary teny amin''ny tanin''ny Isiraely rehetra tsy nisy mpanefy; fa hoy ny Filistina: Andrao manefy sabatra na lefona ny Hebreo.'
 mg1865::mg_9::13::20:
   verse_version: mg1865
   verse_book: mg_9
@@ -2349,7 +2349,7 @@ mg1865::mg_9::13::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa nanana tsofa ihany izy handranitany ny fihadian-tany sy ny fiasïna sy ny telorantsana sy ny famaky ary handranitany ny fanindronan-omby.'
+  verse_text: 'Nefa nanana tsofa ihany izy handranitany ny fihadian-tany sy ny fiasana sy ny telorantsana sy ny famaky ary handranitany ny fanindronan-omby.'
 mg1865::mg_9::13::22:
   verse_version: mg1865
   verse_book: mg_9
@@ -2365,7 +2365,7 @@ mg1865::mg_9::13::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny avy tao amin''ny miaramilan''ny Filistina nivoaka ho ao amin''ny hadilanana mankany. Mikmasy.'
+  verse_text: 'Ary ny avy tao amin''ny miaramilan''ny Filistina nivoaka ho ao amin''ny hadilanana mankany Mikmasy.'
 mg1865::mg_9::14::1:
   verse_version: mg1865
   verse_book: mg_9
@@ -2701,7 +2701,7 @@ mg1865::mg_9::14::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Saoly; Manaova filokana ny amiko sy Jonatana zanako. Ary Jonatana no notanany.'
+  verse_text: 'Ary hoy Saoly: Manaova filokana ny amiko sy Jonatana zanako. Ary Jonatana no notanany.'
 mg1865::mg_9::14::43:
   verse_version: mg1865
   verse_book: mg_9
@@ -2749,7 +2749,7 @@ mg1865::mg_9::14::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary namory miaramila izy, dia namely ny Amalekita ka namonjy ny Isiraely tamin''ny tanan''izay namaboazy.'
+  verse_text: 'Ary namory miaramila izy, dia namely ny Amalekita ka namonjy ny Isiraely tamin''ny tanan''izay namabo azy.'
 mg1865::mg_9::14::49:
   verse_version: mg1865
   verse_book: mg_9
@@ -2949,7 +2949,7 @@ mg1865::mg_9::15::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa nangalan''ny olona ondry aman''osy sy omby ny babo, dia izay soa avy tamin''ny zavatra haringana,1 mba hovonoina hatao fanatitra ho an''i Jehovah Andriamanitrao ao Gilgala.'
+  verse_text: 'Nefa nangalan''ny olona ondry aman''osy sy omby ny babo, dia izay soa avy tamin''ny zavatra haringana, mba hovonoina hatao fanatitra ho an''i Jehovah Andriamanitrao ao Gilgala.'
 mg1865::mg_9::15::22:
   verse_version: mg1865
   verse_book: mg_9
@@ -3277,7 +3277,7 @@ mg1865::mg_9::17::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy lehilahy iray mpihantsy ady nivoaka avy teny amin''ny tobin''ny Filistina, Goliata avy any Gata no anarany; enina hakiho sy irain-jehy no halavany'
+  verse_text: 'Ary nisy lehilahy iray mpihantsy ady nivoaka avy teny amin''ny tobin''ny Filistina, Goliata avy any Gata no anarany; enina hakiho sy irain-jehy no halavany.'
 mg1865::mg_9::17::5:
   verse_version: mg1865
   verse_book: mg_9
@@ -3541,7 +3541,7 @@ mg1865::mg_9::17::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy koa Davida; Jehovah, Izay namonjy ahy tamin''ny tanan''ny liona sy ny bera, Izy no hamonjy ahy amin''ny tanan''io Filistina io. Dia hoy Saoly tamin''i Davida; Mandehana, ary homba anao anie Jehovah.'
+  verse_text: 'Ary hoy koa Davida: Jehovah, Izay namonjy ahy tamin''ny tanan''ny liona sy ny bera, Izy no hamonjy ahy amin''ny tanan''io Filistina io. Dia hoy Saoly tamin''i Davida: Mandehana, ary homba anao anie Jehovah.'
 mg1865::mg_9::17::38:
   verse_version: mg1865
   verse_book: mg_9
@@ -3925,7 +3925,7 @@ mg1865::mg_9::18::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia niainga Davida, ary nandeha izy sy ny olony ka nahafaty Filistina roan-jato, lahy ary Davida nitondra ny mariky ny fahafatesany* ka nanisa azy teo anatrehan''ny mpanjaka mba hahavinanton''ny mpanjaka azy. Dia nomen''i Saoly ho vadin''i Davida Mikala zananivavy. [*Hebreo: saron-tsotsoka]'
+  verse_text: 'dia niainga Davida, ary nandeha izy sy ny olony ka nahafaty Filistina roan-jato lahy, ary Davida nitondra ny mariky ny fahafatesany* ka nanisa azy teo anatrehan''ny mpanjaka mba hahavinanton''ny mpanjaka azy. Dia nomen''i Saoly ho vadin''i Davida Mikala zananivavy. [*Hebreo: saron-tsotsoka]'
 mg1865::mg_9::18::28:
   verse_version: mg1865
   verse_book: mg_9
@@ -4005,7 +4005,7 @@ mg1865::mg_9::19::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jonatana niantso an''i Davida ka nanambara izany rehetra Izany taminy, dia nitondra an''i Davida ho eo amin''i Saoly, ka dia nitoetra teo anatrehany tahaka ny teo aloha ihany indray izy.'
+  verse_text: 'Ary Jonatana niantso an''i Davida ka nanambara izany rehetra izany taminy, dia nitondra an''i Davida ho eo amin''i Saoly, ka dia nitoetra teo anatrehany tahaka ny teo aloha ihany indray izy.'
 mg1865::mg_9::19::8:
   verse_version: mg1865
   verse_book: mg_9
@@ -4885,7 +4885,7 @@ mg1865::mg_9::23::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Davida: Ny mponina ety Keila hanolotra ahy sy ny oloko ho eo an-tanan''i Saoly va? Ary hoy Jehovah Hanolotra anao izy.'
+  verse_text: 'Dia hoy Davida: Ny mponina ety Keila hanolotra ahy sy ny oloko ho eo an-tanan''i Saoly va? Ary hoy Jehovah: Hanolotra anao izy.'
 mg1865::mg_9::23::13:
   verse_version: mg1865
   verse_book: mg_9
@@ -5269,7 +5269,7 @@ mg1865::mg_9::25::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tonga ny zatovon''i Davida, dia niteny tamin''i Nabala tamin''ny anaran''i Davida araka izany teny rehetra Izany izy, ka dia nipetraka.'
+  verse_text: 'Ary rehefa tonga ny zatovon''i Davida, dia niteny tamin''i Nabala tamin''ny anaran''i Davida araka izany teny rehetra izany izy, ka dia nipetraka.'
 mg1865::mg_9::25::10:
   verse_version: mg1865
   verse_book: mg_9
@@ -5413,7 +5413,7 @@ mg1865::mg_9::25::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izao saotra nentin''ny ankizivavinao aminao izao, tompoko, dia aoka homena ny zatovo manaraka ny Tompoko.'
+  verse_text: 'Ary izao saotra nentin''ny ankizivavinao aminao izao, tompoko, dia aoka homena ny zatovo manaraka ny tompoko.'
 mg1865::mg_9::25::28:
   verse_version: mg1865
   verse_book: mg_9
@@ -5677,7 +5677,7 @@ mg1865::mg_9::26::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy mety izany nataonao izany. Raha velona koa Jehovah, dia tokony ho faty ianareo, satria tsy miambina ny tomponareo, ilay voahosotr''i Jehovah Ary izahao ange, fa aiza moa ny lefon''ny mpanjaka sy ny tavoara fitondran-drano teo anilan''ny lohany?'
+  verse_text: 'Tsy mety izany nataonao izany. Raha velona koa Jehovah, dia tokony ho faty ianareo, satria tsy miambina ny tomponareo, ilay voahosotr''i Jehovah. Ary izahao ange, fa aiza moa ny lefon''ny mpanjaka sy ny tavoara fitondran-drano teo anilan''ny lohany?'
 mg1865::mg_9::26::17:
   verse_version: mg1865
   verse_book: mg_9
@@ -6413,7 +6413,7 @@ mg1865::mg_9::31::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Saoly tamin''ny mpitondra ny fiadiany: Tsoahy ny sabatrao, ka tsatohy miboroaka aho, fandrao avy irery tsy mifora irery ka hotsatohiny miboroaka aho, dia hataony ho fihomehezana. Nefa tsy nety ny mpitondra ny fiadany, fa natahotra loatra izy. Dia nalain''i Saoly ny sabatra ka nianjerany.'
+  verse_text: 'Ary hoy Saoly tamin''ny mpitondra ny fiadiany: Tsoahy ny sabatrao, ka tsatohy miboroaka aho, fandrao avy irery tsy mifora irery ka hotsatohiny miboroaka aho, dia hataony ho fihomehezana. Nefa tsy nety ny mpitondra ny fiadiany, fa natahotra loatra izy. Dia nalain''i Saoly ny sabatra ka nianjerany.'
 mg1865::mg_9::31::5:
   verse_version: mg1865
   verse_book: mg_9

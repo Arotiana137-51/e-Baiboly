@@ -1,10 +1,10 @@
 {
   "bible": {
-    "hash": "c834e2f4c74ca0223beccfa53c70771144e931a6786e522291647a82c8bca03f",
-    "version": 20261220
+    "hash": "d33e8883a0533c52e8bb7779365b1c1085fddab0c936bdf1feba8859bc2852bc",
+    "version": 20261222
   },
   "hymns": {
-    "hash": "712c21348a5dd57c93e448b23332480d4bbf40a7f0d73d780dcfb2856b47975e",
-    "version": 20261217
+    "hash": "876aa85f274e9f954fc77b404bd7fb7e8a8ce68a48a3c0b3936d0accac101d70",
+    "version": 20261222
   }
 }

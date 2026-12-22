@@ -80,9 +80,14 @@ fichier est le témoin qu'on se passe.
   Lot 5 (20 déc., portion p003, acceptée en bloc) : 37 corrections Bible, surtout de la
   ponctuation, plus Joba 17:8 « mpihatsaravelatsihy » (bases et correctif 20261220).
   Correctifs 20261218, 20261219 et 20261220 publiés sur `main` (18991c2) le 20 déc., avec son accord.
-  À voir : le changement Jesosy/Jesoa (`src/utils/jesusName.ts`) ignore la casse, si bien que
-  « JESOA AVY ANY NAZARETA » (Jaona 19:19) s'affiche « Jesoa AVY… » ; de même dans 6 titres
-  et strophes de cantiques.
+  Le changement Jesosy/Jesoa garde maintenant les majuscules du texte (7b81398, dans les deux
+  applis ; arrive avec la prochaine version, pas par correctif). Les fixtures de parité de
+  l'appli Ancien se régénèrent après chaque lot de corrections de texte (scripts
+  `scripts/*Fixtures.mjs`), sinon DailyVerses, Dictionary et SearchParity échouent.
+  Lot 6 (22 déc., nets du 2e lot, liste `text-check/portions/nets-002.md`, accepté en bloc) :
+  336 corrections (Genèse à II Tantara, FFPM 505:3), bases et correctifs 20261222. Écartés :
+  I Tantara 6:63 et 12:8 (« an'efitra » est la forme du texte) ; Fifohazana 274:7 « deha re
+  mba hody » attend le mainteneur.
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du

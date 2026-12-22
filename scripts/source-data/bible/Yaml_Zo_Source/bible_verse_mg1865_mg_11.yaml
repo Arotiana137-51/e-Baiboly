@@ -45,7 +45,7 @@ mg1865::mg_11::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny rainy tsy mbola niteny mafy azy atory hatrizay niainany nanao hoe: Nahoana ianao no manao toy izao? sady lehilahy tsara tarehy tokoa izy; ary izy no natera-dreniny nanarakaraka an''i Absaloma.'
+  verse_text: 'Ary ny rainy tsy mbola niteny mafy azy akory hatrizay niainany nanao hoe: Nahoana ianao no manao toy izao? sady lehilahy tsara tarehy tokoa izy; ary izy no natera-dreniny nanarakaraka an''i Absaloma.'
 mg1865::mg_11::1::7:
   verse_version: mg1865
   verse_book: mg_11
@@ -221,7 +221,7 @@ mg1865::mg_11::1::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary namaly Davida mpanjaka ka nanao hoe: Antsoy hankaty amiko Batseba. Dia niditra nankeo anatrehan''ny mpanjaka izy ka nitsangana teo anatrehany'
+  verse_text: 'Ary namaly Davida mpanjaka ka nanao hoe: Antsoy hankaty amiko Batseba. Dia niditra nankeo anatrehan''ny mpanjaka izy ka nitsangana teo anatrehany.'
 mg1865::mg_11::1::29:
   verse_version: mg1865
   verse_book: mg_11
@@ -285,7 +285,7 @@ mg1865::mg_11::1::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Benaja, zanak''i Joiada, namaly ny mpanjaka hoe: Amena! Hiteny tahaka izany koa anie Jehovah, Andriamanitry ny mpanjaka tompoko.'
+  verse_text: 'Ary Benaia, zanak''i Joiada, namaly ny mpanjaka hoe: Amena! Hiteny tahaka izany koa anie Jehovah, Andriamanitry ny mpanjaka tompoko.'
 mg1865::mg_11::1::37:
   verse_version: mg1865
   verse_book: mg_11
@@ -301,7 +301,7 @@ mg1865::mg_11::1::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nidina Zadoka mpisorona sy Natana mpaminany sy Renaia, zanak''i Joiada, ary ny miaramila mpiambina andriana*, dia nampitaingina an''i Solomona ny ampondravavin''i Davida mpanjaka izy, ka dia nitondra azy nankany Gihona. [*Hebreo: Keretita sy Peletita]'
+  verse_text: 'Dia nidina Zadoka mpisorona sy Natana mpaminany sy Benaia, zanak''i Joiada, ary ny miaramila mpiambina andriana*, dia nampitaingina an''i Solomona ny ampondravavin''i Davida mpanjaka izy, ka dia nitondra azy nankany Gihona. [*Hebreo: Keretita sy Peletita]'
 mg1865::mg_11::1::39:
   verse_version: mg1865
   verse_book: mg_11
@@ -517,7 +517,7 @@ mg1865::mg_11::2::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: 'Ny nataon''i Solomona hampiorina tsara ny fanjakany'
-  verse_text: 'Ary Solomona nipetraka teo amin''ny seza fiandrianan''i Davida rainy; ary ny fanjakany dia niorina tsara'
+  verse_text: 'Ary Solomona nipetraka teo amin''ny seza fiandrianan''i Davida rainy; ary ny fanjakany dia niorina tsara.'
 mg1865::mg_11::2::13:
   verse_version: mg1865
   verse_book: mg_11
@@ -557,7 +557,7 @@ mg1865::mg_11::2::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy izy: Masïna ianao, mitenena amin''i Solomona mpanjaka (fa tsy handà anao izy). mba homeny ho vadiko Abisaga Sonemita.'
+  verse_text: 'Dia hoy izy: Masïna ianao, mitenena amin''i Solomona mpanjaka (fa tsy handà anao izy), mba homeny ho vadiko Abisaga Sonemita.'
 mg1865::mg_11::2::18:
   verse_version: mg1865
   verse_book: mg_11
@@ -677,7 +677,7 @@ mg1865::mg_11::2::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hatsingerin''i Jehovah ho amin''ny lohany ihany ny ràny, satria izy namely olona roa lahy izay marina sady tsara noho izy ka namono azy tamin''ny sabatra, dia Abnera, zanak''i Nera, komandin''ny miaramilan''ny Isiraely sy Amasa, zanak''i Jatera, komandin''ny miaramilan''ny Joda, nefa Davida raiko tsy nahalala izany akory'
+  verse_text: 'Dia hatsingerin''i Jehovah ho amin''ny lohany ihany ny ràny, satria izy namely olona roa lahy izay marina sady tsara noho izy ka namono azy tamin''ny sabatra, dia Abnera, zanak''i Nera, komandin''ny miaramilan''ny Isiraely sy Amasa, zanak''i Jatera, komandin''ny miaramilan''ny Joda, nefa Davida raiko tsy nahalala izany akory.'
 mg1865::mg_11::2::33:
   verse_version: mg1865
   verse_book: mg_11
@@ -701,7 +701,7 @@ mg1865::mg_11::2::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Benaia, zanak''i Joiada, no notendren''ny mpanjaka ho solony ho komandin''ny miaramila; ary Zadota mpisorona no notendren''ny mpanjaka ho solon''i Abiatara.'
+  verse_text: 'Ary Benaia, zanak''i Joiada, no notendren''ny mpanjaka ho solony ho komandin''ny miaramila; ary Zadoka mpisorona no notendren''ny mpanjaka ho solon''i Abiatara.'
 mg1865::mg_11::2::36:
   verse_version: mg1865
   verse_book: mg_11
@@ -1229,7 +1229,7 @@ mg1865::mg_11::5::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ireo olona voatendry ireo dia niadidy ny zavatra rehetra nilain''i Solomona mpanjaka sy izay rehetra nentina teo amin''ny: latabatr''i Solomona mpanjaka; izy rehetra samy niadidy ny amin''ny iray volany avy, ka tsy navelany ho nisy tsy ampy na inona na inona.'
+  verse_text: 'Ary ireo olona voatendry ireo dia niadidy ny zavatra rehetra nilain''i Solomona mpanjaka sy izay rehetra nentina teo amin''ny latabatr''i Solomona mpanjaka; izy rehetra samy niadidy ny amin''ny iray volany avy, ka tsy navelany ho nisy tsy ampy na inona na inona.'
 mg1865::mg_11::5::8:
   verse_version: mg1865
   verse_book: mg_11
@@ -1453,7 +1453,7 @@ mg1865::mg_11::6::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lavarangana fidirana teo anoloan''ny ati-trano lehibe, dia roa-polo hakiho ny lavany mifanerana amin''ny sakan''ny trano, ary folo akiho ny habeny teo anoloan''ny trano ihany.'
+  verse_text: 'Ary ny lavarangana fidirana teo anoloan''ny ati-trano lehibe, dia roa-polo hakiho ny lavany mifanerana amin''ny sakan''ny trano, ary folo hakiho ny habeny teo anoloan''ny trano ihany.'
 mg1865::mg_11::6::4:
   verse_version: mg1865
   verse_book: mg_11
@@ -1525,7 +1525,7 @@ mg1865::mg_11::6::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny amin''ity trano ataonao, ity raha handeha araka ny lalako ianao sy hanaraka ny fitsipiko ary hitandrina ny didiko rehetra ka hanaraka azy, dia hotanterahiko aminao ny teniko, izay nolazaiko tamin''i Davida rainao;'
+  verse_text: 'Ny amin''ity trano ataonao ity, raha handeha araka ny lalako ianao sy hanaraka ny fitsipiko ary hitandrina ny didiko rehetra ka hanaraka azy, dia hotanterahiko aminao ny teniko, izay nolazaiko tamin''i Davida rainao;'
 mg1865::mg_11::6::13:
   verse_version: mg1865
   verse_book: mg_11
@@ -1677,7 +1677,7 @@ mg1865::mg_11::6::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny varavarana mankao amin''ny efitra anatiny dia nasiany lela-varavarana hazo oliva kopa-droa, ary ny tolany sy ny momba azy dia ampahadimin''ny sakan-trano. [*palma]'
+  verse_text: 'Ary ny varavarana mankao amin''ny efitra anatiny dia nasiany lela-varavarana hazo oliva kopa-droa, ary ny tolany sy ny momba azy dia ampahadimin''ny sakan-trano.'
 mg1865::mg_11::6::32:
   verse_version: mg1865
   verse_book: mg_11
@@ -1685,7 +1685,7 @@ mg1865::mg_11::6::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny lela-varavarana hazo oliva kopa-droa dia nosoratany nasiany sarin''ny kerobima sy hazo rofia* ary voninkazo mivelatra, ary, nopetahany volamena manify ny kerobima: sy ny hazo rofia. [*palma]'
+  verse_text: 'Ny lela-varavarana hazo oliva kopa-droa dia nosoratany nasiany sarin''ny kerobima sy hazo rofia* ary voninkazo mivelatra, ary, nopetahany volamena manify ny kerobima sy ny hazo rofia. [*palma]'
 mg1865::mg_11::6::33:
   verse_version: mg1865
   verse_book: mg_11
@@ -1725,7 +1725,7 @@ mg1865::mg_11::6::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''ny volana Ziva tamin''ny taona fahefatra, no; nanaovany ny fanorenan''ny tranon''i Jehovah.'
+  verse_text: 'Tamin''ny volana Ziva tamin''ny taona fahefatra, no nanaovany ny fanorenan''ny tranon''i Jehovah.'
 mg1865::mg_11::6::38:
   verse_version: mg1865
   verse_book: mg_11
@@ -2325,7 +2325,7 @@ mg1865::mg_11::8::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nanao hoe. Ry Jehovah, Andriamanitry ny Isiraely o, tsy misy Andriamanitra tahaka Anao na amin''ny lanitra ambony na amin''ny tany ambany, Izay mitandrina ny fanekenao sy ny famindram-ponao ho an''ny mpanomponao izay mandeha eo anatrehanao amin''ny fony rehetra,'
+  verse_text: 'ary nanao hoe: Ry Jehovah, Andriamanitry ny Isiraely o, tsy misy Andriamanitra tahaka Anao na amin''ny lanitra ambony na amin''ny tany ambany, Izay mitandrina ny fanekenao sy ny famindram-ponao ho an''ny mpanomponao izay mandeha eo anatrehanao amin''ny fony rehetra,'
 mg1865::mg_11::8::24:
   verse_version: mg1865
   verse_book: mg_11
@@ -2461,7 +2461,7 @@ mg1865::mg_11::8::40:
   verse_number: 40
   verse_date_revised: null
   verse_title: null
-  verse_text: 'mba hatahorany Anao amin''Izay andro rehetra hiainany ety amin''ny tany nomenao ny razanay.'
+  verse_text: 'mba hatahorany Anao amin''izay andro rehetra hiainany ety amin''ny tany nomenao ny razanay.'
 mg1865::mg_11::8::41:
   verse_version: mg1865
   verse_book: mg_11
@@ -2509,7 +2509,7 @@ mg1865::mg_11::8::46:
   verse_number: 46
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha manota aminao izy (fa tsy misy olombelona tsy manota), ka tezitra aminy Ianao ary manolotra azy eo anoloan''ny fahavalony, ka dia ho entin''ny mpamabo ho babo any amin''ny tanin''ny fahavalo izy, na ho lavitra na ho akaiky.'
+  verse_text: 'Raha manota aminao izy (fa tsy misy olombelona tsy manota), ka tezitra aminy Ianao ary manolotra azy eo anoloan''ny fahavalony, ka dia ho entin''ny mpamabo ho babo any amin''ny tanin''ny fahavalo izy, na ho lavitra na ho akaiky,'
 mg1865::mg_11::8::47:
   verse_version: mg1865
   verse_book: mg_11
@@ -2573,7 +2573,7 @@ mg1865::mg_11::8::54:
   verse_number: 54
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa vita izany vavaka sy fifonana vehetra nataon''i Solomona tamin''i Jehovah: any, dia nitsangana niala teo amin''ny alitaran''i Jehovah izay efa nandohalehan''ny lohaliny sy efa namelarany ny tanany ho amin''ny lanitra izy.'
+  verse_text: 'Ary rehefa vita izany vavaka sy fifonana rehetra nataon''i Solomona tamin''i Jehovah: any, dia nitsangana niala teo amin''ny alitaran''i Jehovah izay efa nandohalehan''ny lohaliny sy efa namelarany ny tanany ho amin''ny lanitra izy.'
 mg1865::mg_11::8::55:
   verse_version: mg1865
   verse_book: mg_11
@@ -2645,7 +2645,7 @@ mg1865::mg_11::8::63:
   verse_number: 63
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Solomona namono zavatra hatao fanati-pihavanana, Izay nateriny ho an''i Jehovah, dia omby roa arivo amby roa alina sy ondry aman''osy roa alina amby iray hetsy. Toy izany no nitokanan''ny mpanjaka sy ny Zanak''Isiraely rehetra ny tranon''i Jehovah.'
+  verse_text: 'Ary Solomona namono zavatra hatao fanati-pihavanana, izay nateriny ho an''i Jehovah, dia omby roa arivo amby roa alina sy ondry aman''osy roa alina amby iray hetsy. Toy izany no nitokanan''ny mpanjaka sy ny Zanak''Isiraely rehetra ny tranon''i Jehovah.'
 mg1865::mg_11::8::64:
   verse_version: mg1865
   verse_book: mg_11
@@ -2957,7 +2957,7 @@ mg1865::mg_11::10::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Sambatra lahy ny olonao, ary sambatra ireto tandapanao ireto, izay mijanona eto anatrehanao mandrakariva ka mandre ny fahendrenao'
+  verse_text: 'Sambatra lahy ny olonao, ary sambatra ireto tandapanao ireto, izay mijanona eto anatrehanao mandrakariva ka mandre ny fahendrenao.'
 mg1865::mg_11::10::9:
   verse_version: mg1865
   verse_book: mg_11
@@ -3013,7 +3013,7 @@ mg1865::mg_11::10::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'afa-tsy izay azony tamin''ny mpandrantosy ny tamin''ny varotry ny mpivarotra ary tamin''ny mpanjakan''ny firenena samy hafa rehetra sy tamin''ny mpanapaka ny tany.'
+  verse_text: 'afa-tsy izay azony tamin''ny mpandranto sy ny tamin''ny varotry ny mpivarotra ary tamin''ny mpanjakan''ny firenena samy hafa rehetra sy tamin''ny mpanapaka ny tany.'
 mg1865::mg_11::10::16:
   verse_version: mg1865
   verse_book: mg_11
@@ -3333,7 +3333,7 @@ mg1865::mg_11::11::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jerobeama, zanak''i Nebata, Efraimita avy any Zareda, mpanompon''i Solomona (Zeroa no anaran-dreniny, vehivavy mpitondratena), dia nanainga tanàna hikomy tamin''ny mpanjaka.'
+  verse_text: 'Ary Jeroboama, zanak''i Nebata, Efraimita avy any Zareda, mpanompon''i Solomona (Zeroa no anaran-dreniny, vehivavy mpitondratena), dia nanainga tanàna hikomy tamin''ny mpanjaka.'
 mg1865::mg_11::11::27:
   verse_version: mg1865
   verse_book: mg_11
@@ -3357,7 +3357,7 @@ mg1865::mg_11::11::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''izany andro izany, raha nivoa: ka avy tany Jerosalema Jeroboama, dia nahita azy teny an-dàlana Ahia Silonita mpaminany; ary Ahia nitafy lamba vaovao, ary izy roa lahy ihany no tany an-tsaha.'
+  verse_text: 'Ary tamin''izany andro izany, raha nivoaka avy tany Jerosalema Jeroboama, dia nahita azy teny an-dàlana Ahia Silonita mpaminany; ary Ahia nitafy lamba vaovao, ary izy roa lahy ihany no tany an-tsaha.'
 mg1865::mg_11::11::30:
   verse_version: mg1865
   verse_book: mg_11
@@ -3365,7 +3365,7 @@ mg1865::mg_11::11::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia noraisin''i Ahia ny lamba vaovao-izay notafiny, ka notriatriariny ho roa ambin''ny folo.'
+  verse_text: 'Dia noraisin''i Ahia ny lamba vaovao izay notafiny, ka notriatriariny ho roa ambin''ny folo.'
 mg1865::mg_11::11::31:
   verse_version: mg1865
   verse_book: mg_11
@@ -3381,7 +3381,7 @@ mg1865::mg_11::11::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: '(nefa ny firenena iray dia i mbola havela ho azy ihany noho ny amin''i Davida mpamompoko sy Jerosalema, tanàna izay nofidiko tamin''ny firenen''Isiraely),'
+  verse_text: '(nefa ny firenena iray dia i mbola havela ho azy ihany noho ny amin''i Davida mpanompoko sy Jerosalema, tanàna izay nofidiko tamin''ny firenen''Isiraely),'
 mg1865::mg_11::11::33:
   verse_version: mg1865
   verse_book: mg_11
@@ -3476,7 +3476,7 @@ mg1865::mg_11::12::1:
   verse_chapter: 12
   verse_number: 1
   verse_date_revised: null
-  verse_title: 'Ny niodinan''ny firenena folo, sy ny niandohan''ny fanjahan''Isiraely'
+  verse_title: 'Ny niodinan''ny firenena folo, sy ny niandohan''ny fanjakan''Isiraely'
   verse_text: 'Ary Rehoboama nankany Sekema, fa tany no efa nalehan''ny Isiraely rehetra hampanjaka azy.'
 mg1865::mg_11::12::2:
   verse_version: mg1865
@@ -3541,7 +3541,7 @@ mg1865::mg_11::12::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao taminy hoe: Ahoana kosa no mba hevitra omenareo havalintsika ny vahoaka izay efa niteny tamiko hoe: Hamaivano ny zioga izay nataon-drainao taminay'
+  verse_text: 'ka nanao taminy hoe: Ahoana kosa no mba hevitra omenareo havalintsika ny vahoaka izay efa niteny tamiko hoe: Hamaivano ny zioga izay nataon-drainao taminay?'
 mg1865::mg_11::12::10:
   verse_version: mg1865
   verse_book: mg_11
@@ -3669,7 +3669,7 @@ mg1865::mg_11::12::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: 'Ny nanaovan''i Jeroboama ireo sarin''ombilahy kely volamena tao Betela sy Dana'
-  verse_text: 'Ary Jeroboama dia nanamboatra an''i Sekema any amin''ny tany havoan''i Efraima ka nonina tao; ary raha avy tao izy, dia nanamboatra an''i Pehoela koa.'
+  verse_text: 'Ary Jeroboama dia nanamboatra an''i Sekema any amin''ny tany havoan''i Efraima ka nonina tao; ary raha avy tao izy, dia nanamboatra an''i Penoela koa.'
 mg1865::mg_11::12::26:
   verse_version: mg1865
   verse_book: mg_11
@@ -3693,7 +3693,7 @@ mg1865::mg_11::12::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nihevitra ny mpanjaka ka nanao ombilahy kely volamena roa; ary hoy izy tamin''ny olona: "Aoka izay ny fiakaranareo any Jerosalema! Ry Isiraely o" indreo ny andriamanitrao, izay nitondra anao nivoaka avy tany amin''ny tany Egypta.'
+  verse_text: 'Dia nihevitra ny mpanjaka ka nanao ombilahy kely volamena roa; ary hoy izy tamin''ny olona: Aoka izay ny fiakaranareo any Jerosalema! Ry Isiraely o, indreo ny andriamanitrao, izay nitondra anao nivoaka avy tany amin''ny tany Egypta.'
 mg1865::mg_11::12::29:
   verse_version: mg1865
   verse_book: mg_11
@@ -3709,7 +3709,7 @@ mg1865::mg_11::12::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izany zavatra izany dia tonga fahotana; fa ny olona dia nandeha hivavaha teo anatrehan''ny anankiray amin''ireo hatrany Dana.'
+  verse_text: 'Ary izany zavatra izany dia tonga fahotana; fa ny olona dia nandeha hivavaka teo anatrehan''ny anankiray amin''ireo hatrany Dana.'
 mg1865::mg_11::12::31:
   verse_version: mg1865
   verse_book: mg_11
@@ -3773,7 +3773,7 @@ mg1865::mg_11::13::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nitresaka koa ny alitara, ka nikorotsaka ny lavenona teo amboniny, araka ny fahagagana Izay nasehon''ilay lehilahin''Andriamanitra noho ny tenin''i Jehovah.'
+  verse_text: 'Dia nitresaka koa ny alitara, ka nikorotsaka ny lavenona teo amboniny, araka ny fahagagana izay nasehon''ilay lehilahin''Andriamanitra noho ny tenin''i Jehovah.'
 mg1865::mg_11::13::6:
   verse_version: mg1865
   verse_book: mg_11
@@ -4213,7 +4213,7 @@ mg1865::mg_11::14::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nobaboiny ny rakitry ny tranon''i Jehovah sy ny rakitry ny tranon''ny mpanjaka ka lasany avokoa; ary nobaboiny koa ny ampinga volamena rehetra nataon''i Solomona'
+  verse_text: 'dia nobaboiny ny rakitry ny tranon''i Jehovah sy ny rakitry ny tranon''ny mpanjaka ka lasany avokoa; ary nobaboiny koa ny ampinga volamena rehetra nataon''i Solomona.'
 mg1865::mg_11::14::27:
   verse_version: mg1865
   verse_book: mg_11
@@ -4221,7 +4221,7 @@ mg1865::mg_11::14::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Rehoboama mpanjaka nanao ampinga varahina ho solon''ireny ka nanolotra azy teo an-tanan''ny lehiben''ny mpiambina, izay niambina ny varavaran''ny tranon''ny mpanjaka'
+  verse_text: 'Ary Rehoboama mpanjaka nanao ampinga varahina ho solon''ireny ka nanolotra azy teo an-tanan''ny lehiben''ny mpiambina, izay niambina ny varavaran''ny tranon''ny mpanjaka.'
 mg1865::mg_11::14::28:
   verse_version: mg1865
   verse_book: mg_11
@@ -4309,7 +4309,7 @@ mg1865::mg_11::15::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny tantaran''i Abia sisa mbamin''izay rehetra nataony, tsy voasoratra ao amin''ny bokin''ny tantaran''ny mpanjakan''ny Joda va izany? Ary niady Abia sy Jeroboama'
+  verse_text: 'Ary ny tantaran''i Abia sisa mbamin''izay rehetra nataony, tsy voasoratra ao amin''ny bokin''ny tantaran''ny mpanjakan''ny Joda va izany? Ary niady Abia sy Jeroboama.'
 mg1865::mg_11::15::8:
   verse_version: mg1865
   verse_book: mg_11
@@ -4452,7 +4452,7 @@ mg1865::mg_11::15::25:
   verse_chapter: 15
   verse_number: 25
   verse_date_revised: null
-  verse_title: 'Ny nanjahan''i Nadaba sy Basa sy Elaha sy Zimry ary Omry tamin''ny Isiraely'
+  verse_title: 'Ny nanjakan''i Nadaba sy Basa sy Elaha sy Zimry ary Omry tamin''ny Isiraely'
   verse_text: 'Ary Nadaba, zanak''i Jeroboama, vao nanjaka tamin''ny Isiraely tamin''ny taona faharoa nanjakan''i Asa, mpanjakan''ny Joda; ary nanjaka roa taona tamin''ny Isiraely izy.'
 mg1865::mg_11::15::26:
   verse_version: mg1865
@@ -4756,8 +4756,8 @@ mg1865::mg_11::16::29:
   verse_chapter: 16
   verse_number: 29
   verse_date_revised: null
-  verse_title: 'Ny niantombohan''ny nanjahan''i Ahaba tamin''ny Isiraely'
-  verse_text: 'Ary Ahaba, zanak''i Omry, vao nanjaka tamin''ny Isiraely tamin''ny taona fahavalo amby telo-polo nanjakan''i Asa, mpanjakan''ny Joda, ary nanjaka tamin''ny Isiraely tao Samaria roa amby roa-polo Taona izy.'
+  verse_title: 'Ny niantombohan''ny nanjakan''i Ahaba tamin''ny Isiraely'
+  verse_text: 'Ary Ahaba, zanak''i Omry, vao nanjaka tamin''ny Isiraely tamin''ny taona fahavalo amby telo-polo nanjakan''i Asa, mpanjakan''ny Joda, ary nanjaka tamin''ny Isiraely tao Samaria roa amby roa-polo taona izy.'
 mg1865::mg_11::16::30:
   verse_version: mg1865
   verse_book: mg_11
@@ -4996,7 +4996,7 @@ mg1865::mg_11::18::1:
   verse_chapter: 18
   verse_number: 1
   verse_date_revised: null
-  verse_title: 'Ny nihaonan''i Elia tamin''i Ahaba. sy ny nandreseny ny mpaminanin''i Bala'
+  verse_title: 'Ny nihaonan''i Elia tamin''i Ahaba sy ny nandreseny ny mpaminanin''i Bala'
   verse_text: 'Ary nony afaka andro maro, dia tonga tamin''i Elia ny tenin''i Jehovah tamin''ny taona fahatelo nanao hoe: Mandehana hiseho amin''i Ahaba, fa handatsaka ranonorana amin''ny tany Aho.'
 mg1865::mg_11::18::2:
   verse_version: mg1865
@@ -5277,7 +5277,7 @@ mg1865::mg_11::18::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tamin''ny fotoan''ny fanatitra hariva dia nanatona Elia mpaminany ka nanao hoe: Jehovah ô. Andriamanitr''i Abrahama sy Isaka ary Isiraely, aoka ho fantatra anio fa Ianao no Andriamanitra amin''ny Isiraely, ary izaho no mpanomponao, ary araka ny teninao no efa nanaovako izao zavatra izao.'
+  verse_text: 'Ary nony tamin''ny fotoan''ny fanatitra hariva dia nanatona Elia mpaminany ka nanao hoe: Jehovah ô, Andriamanitr''i Abrahama sy Isaka ary Isiraely, aoka ho fantatra anio fa Ianao no Andriamanitra amin''ny Isiraely, ary izaho no mpanomponao, ary araka ny teninao no efa nanaovako izao zavatra izao.'
 mg1865::mg_11::18::37:
   verse_version: mg1865
   verse_book: mg_11
@@ -5397,7 +5397,7 @@ mg1865::mg_11::19::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nandry natory teo ambanin''ny anjavidy* anankiray izy, indro, nisy anjely nanohina azy ka nanao taminy hoe. Miarena, ka homàna. [*Hebreo: rotema; zava-maniry mifanahatahaka amin''ny kifafam-bohitra]'
+  verse_text: 'Ary raha nandry natory teo ambanin''ny anjavidy* anankiray izy, indro, nisy anjely nanohina azy ka nanao taminy hoe: Miarena, ka homàna. [*Hebreo: rotema; zava-maniry mifanahatahaka amin''ny kifafam-bohitra]'
 mg1865::mg_11::19::6:
   verse_version: mg1865
   verse_book: mg_11
@@ -5533,7 +5533,7 @@ mg1865::mg_11::20::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nandresen''i Ahaba indroa an''i Beni-hadada, mpanjakan''i Syria'
-  verse_text: 'Ary Beni-hadada, mpanjakan''i Syria, namory ny miaramilany rehetra, koa mpanjaka roa amby telo-polo mbamin''ny soavaly sy ny kalesy no niaraka taminy; dia niakatra izy ka nanao fahirano an''i Samada ary namely azy.'
+  verse_text: 'Ary Beni-hadada, mpanjakan''i Syria, namory ny miaramilany rehetra, koa mpanjaka roa amby telo-polo mbamin''ny soavaly sy ny kalesy no niaraka taminy; dia niakatra izy ka nanao fahirano an''i Samaria ary namely azy.'
 mg1865::mg_11::20::2:
   verse_version: mg1865
   verse_book: mg_11
@@ -5789,7 +5789,7 @@ mg1865::mg_11::20::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nataon''ireo olona ireo fa zara ho azy izany*, dia namonjy nanantitra ny teniny izy ka nanao hoe: Rahalahinao hoe Beni-adada. Dia hoy izy: Mandehana, alao izy. Ary Beni-hadada nankany aminy, dia nasainy niakatra ho eo amin''ny kalesiny. [*Hebreo: nanao sikidy]'
+  verse_text: 'Ary nataon''ireo olona ireo fa zara ho azy izany*, dia namonjy nanantitra ny teniny izy ka nanao hoe: Rahalahinao hoe Beni-hadada. Dia hoy izy: Mandehana, alao izy. Ary Beni-hadada nankany aminy, dia nasainy niakatra ho eo amin''ny kalesiny. [*Hebreo: nanao sikidy]'
 mg1865::mg_11::20::34:
   verse_version: mg1865
   verse_book: mg_11
@@ -5876,8 +5876,8 @@ mg1865::mg_11::21::1:
   verse_chapter: 21
   verse_number: 1
   verse_date_revised: null
-  verse_title: 'Ny namonoana an''i Nabota. sy ny nahazoan''i Ahaba ny tanim-boalobony ary ny loza voalaza Anjo an''i Ahaba'
-  verse_text: 'Ary rehefa afaka izany zavatra izany, Nabota Jezirelita nanana tanim-boaloboka tao Jezirela, takaikin''ny lapan''i Ahaba, mpanjakan''i Samaria.'
+  verse_title: 'Ny namonoana an''i Nabota, sy ny nahazoan''i Ahaba ny tanim-boalobony ary ny loza voalaza Anjo an''i Ahaba'
+  verse_text: 'Ary rehefa afaka izany zavatra izany, Nabota Jezirelita nanana tanim-boaloboka tao Jezirela, akaikin''ny lapan''i Ahaba, mpanjakan''i Samaria.'
 mg1865::mg_11::21::2:
   verse_version: mg1865
   verse_book: mg_11
@@ -6021,7 +6021,7 @@ mg1865::mg_11::21::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa mitenena aminy hoe: Izao no Jazain''i Jehovah: Efa namono va ianao ka efa naka ho anao koa? Ary ianao dia hiteny aminy hoe: Izao no lazain''i Jehovah: Ao amin''ny tany izay nilelafan''ny alika ny ran''i Nabota no hilelafan''ny alika ny rànao, dia ny rànao tokoa.'
+  verse_text: 'Koa mitenena aminy hoe: Izao no lazain''i Jehovah: Efa namono va ianao ka efa naka ho anao koa? Ary ianao dia hiteny aminy hoe: Izao no lazain''i Jehovah: Ao amin''ny tany izay nilelafan''ny alika ny ran''i Nabota no hilelafan''ny alika ny rànao, dia ny rànao tokoa.'
 mg1865::mg_11::21::20:
   verse_version: mg1865
   verse_book: mg_11
@@ -6077,7 +6077,7 @@ mg1865::mg_11::21::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy nanao vetaveta loatra tamin''ny 1 nanarahany ny sampy, dia tahaka izay rehetra nataon''ny Amorita, izay noroahin''i Jehovah teo anoloan''ny Zanak''Isiraely.'
+  verse_text: 'Ary izy nanao vetaveta loatra tamin''ny nanarahany ny sampy, dia tahaka izay rehetra nataon''ny Amorita, izay noroahin''i Jehovah teo anoloan''ny Zanak''Isiraely.'
 mg1865::mg_11::21::27:
   verse_version: mg1865
   verse_book: mg_11
@@ -6133,7 +6133,7 @@ mg1865::mg_11::22::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy koa izy tamin''i Josafata: Mba hiaraka amiko hiady an''i Ramota-gileada va ianao? Dia hoy Josafata tamin''ny mpanjakan''ny Isiraely. Eny, fa tahaka ny tenanao ihany aho, ka ny oloko dia olonao, ary ny soavaliko dia soavalinao.'
+  verse_text: 'Ary hoy koa izy tamin''i Josafata: Mba hiaraka amiko hiady an''i Ramota-gileada va ianao? Dia hoy Josafata tamin''ny mpanjakan''ny Isiraely: Eny, fa tahaka ny tenanao ihany aho, ka ny oloko dia olonao, ary ny soavaliko dia soavalinao.'
 mg1865::mg_11::22::5:
   verse_version: mg1865
   verse_book: mg_11
@@ -6229,7 +6229,7 @@ mg1865::mg_11::22::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny mpanjaka taminy: Impiry no hampianianako anao mba tsy hilaza na inona na inona amiko amin''ny anaran''i Jehovah afa-tsy izay marina ihany'
+  verse_text: 'Ary hoy ny mpanjaka taminy: Impiry no hampianianako anao mba tsy hilaza na inona na inona amiko amin''ny anaran''i Jehovah afa-tsy izay marina ihany?'
 mg1865::mg_11::22::17:
   verse_version: mg1865
   verse_book: mg_11
@@ -6237,7 +6237,7 @@ mg1865::mg_11::22::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Mikaia Hitako fa indreny ny Isiraely rehetra niely teny an-tendrombohitra toy ny ondry tsy misy mpiandry, ary hoy Jehovah: Ireto efa tsy manan-tompo, aoka izy samy hody soa aman-tsara any an-tranony avy.'
+  verse_text: 'Dia hoy Mikaia: Hitako fa indreny ny Isiraely rehetra niely teny an-tendrombohitra toy ny ondry tsy misy mpiandry, ary hoy Jehovah: Ireto efa tsy manan-tompo, aoka izy samy hody soa aman-tsara any an-tranony avy.'
 mg1865::mg_11::22::18:
   verse_version: mg1865
   verse_book: mg_11

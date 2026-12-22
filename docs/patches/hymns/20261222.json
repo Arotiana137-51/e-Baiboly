@@ -1,0 +1,15 @@
+{
+  "version": 20261222,
+  "appliesTo": "hymns",
+  "hymns": [],
+  "hymnVerses": [
+    {
+      "hymn_id": "ffpm_505",
+      "verse_number": 3,
+      "heading": null,
+      "text": "““Mpivahiny ! mba lazao :\nAiza no hodianao ?”\n“Ao an-danitra madio\nNo aleha ankehitrio.”\n“Mpivahiny ! mba lazao :\nIza no handray anao ?”\n“Jeso, Ilay Mpanjaka soa,\nTompo, Havako tokoa.”",
+      "text_plain": "mpivahiny mba lazao aiza no hodianao ao an danitra madio no aleha ankehitrio mpivahiny mba lazao iza no handray anao jeso ilay mpanjaka soa tompo havako tokoa",
+      "is_chorus": 0
+    }
+  ]
+}

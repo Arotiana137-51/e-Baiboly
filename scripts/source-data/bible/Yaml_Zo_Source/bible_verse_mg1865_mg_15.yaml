@@ -621,7 +621,7 @@ mg1865::mg_15::2::67:
   verse_number: 67
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ny ramevany dia dimy amby telo -polo amby efa-jato; ny borikiny dia roa-polo amby fiton-jato sy enina arivo.'
+  verse_text: 'ny ramevany dia dimy amby telo-polo amby efa-jato; ny borikiny dia roa-polo amby fiton-jato sy enina arivo.'
 mg1865::mg_15::2::68:
   verse_version: mg1865
   verse_book: mg_15
@@ -1261,7 +1261,7 @@ mg1865::mg_15::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nandehanan''ny Jiosy maro koa izay nentin''i Ezra avy tany Babylona'
-  verse_text: 'Ary rehefa afaka izany, tamin''ny nanjakan''i Artaksersesy, mpanjakan''i Persia, dia niakatra Ezra, zanak''i Seraia, zanak''i Azaria, zanak''i Hilklay'
+  verse_text: 'Ary rehefa afaka izany, tamin''ny nanjakan''i Artaksersesy, mpanjakan''i Persia, dia niakatra Ezra, zanak''i Seraia, zanak''i Azaria, zanak''i Hilkia,'
 mg1865::mg_15::7::2:
   verse_version: mg1865
   verse_book: mg_15
@@ -1501,7 +1501,7 @@ mg1865::mg_15::8::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Zakaria, avy tamin''ny taranak''i Sekania (avy tamin''ny zanak''i Parosy), mbamin''ny namany dimam-Polo amby zato lahy voasoratra araka ny firazanany;'
+  verse_text: 'Zakaria, avy tamin''ny taranak''i Sekania (avy tamin''ny zanak''i Parosy), mbamin''ny namany dimam-polo amby zato lahy voasoratra araka ny firazanany;'
 mg1865::mg_15::8::4:
   verse_version: mg1865
   verse_book: mg_15
@@ -2021,7 +2021,7 @@ mg1865::mg_15::10::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tonga ny andro voalohany tamin''ny volana voalohany dia vitany ny raharaha ny amin''ny lehilahy rehetra Izay efa naka vehivavy hafa firenena ho vadiny.'
+  verse_text: 'Ary nony tonga ny andro voalohany tamin''ny volana voalohany dia vitany ny raharaha ny amin''ny lehilahy rehetra izay efa naka vehivavy hafa firenena ho vadiny.'
 mg1865::mg_15::10::18:
   verse_version: mg1865
   verse_book: mg_15

@@ -21,7 +21,7 @@ mg1865::mg_12::1::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Ilay Anjelin''i Jehovah niteny tamin''i Elia Tisbira hoe: Miaingà, miakara hihaona amin''ny iraky ny mpanjakan''i Samaria, ka manaova aminy hoe: Izao no lazain''i Jehovah: Moa ataonareo fa tsy misy Andriamanitra eo amin''ny Isiraely va, no mandeha hanontany amin''i Bala-zeboba, andriamanitr''i Ekrona, ianareo?'
+  verse_text: 'Ary Ilay Anjelin''i Jehovah niteny tamin''i Elia Tisbita hoe: Miaingà, miakara hihaona amin''ny iraky ny mpanjakan''i Samaria, ka manaova aminy hoe: Izao no lazain''i Jehovah: Moa ataonareo fa tsy misy Andriamanitra eo amin''ny Isiraely va, no mandeha hanontany amin''i Bala-zeboba, andriamanitr''i Ekrona, ianareo?'
 mg1865::mg_12::1::4:
   verse_version: mg1865
   verse_book: mg_12
@@ -565,7 +565,7 @@ mg1865::mg_12::4::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nampitomboan''i Elisa ny diloilon''ilay vehivavy maty vady'
-  verse_text: 'Ary nisy vehivavy anankiray, vadin''ny zanaky ny mpaminany, nitaraina tamin''i Elisa hoe: Maty ny vadiko mpanomponao; ary ianao mahalala fa natahotra an''i Jehovah ny mpanomponao; nefa tonga ny tompo-trosa haka ny zanako mirahalahy ho andevony'
+  verse_text: 'Ary nisy vehivavy anankiray, vadin''ny zanaky ny mpaminany, nitaraina tamin''i Elisa hoe: Maty ny vadiko mpanomponao; ary ianao mahalala fa natahotra an''i Jehovah ny mpanomponao; nefa tonga ny tompo-trosa haka ny zanako mirahalahy ho andevony.'
 mg1865::mg_12::4::2:
   verse_version: mg1865
   verse_book: mg_12
@@ -629,7 +629,7 @@ mg1865::mg_12::4::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ravehivavy tamin''ny lahy; Indro, fantatro fa masina sady lehilahin''Andriamanitra ilay mpandalo eto amintsika mandrakariva.'
+  verse_text: 'Ary hoy ravehivavy tamin''ny lahy: Indro, fantatro fa masina sady lehilahin''Andriamanitra ilay mpandalo eto amintsika mandrakariva.'
 mg1865::mg_12::4::10:
   verse_version: mg1865
   verse_book: mg_12
@@ -765,7 +765,7 @@ mg1865::mg_12::4::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'masïna ianao, mihazakazaha hitsena azy, ka ataovy aminy hoe: Tsara ihany va ianao: Tsara ihany va ny vadinao? Tsara ihany va ny zazalahy? Ary hoy ny famaliny: Tsara ihany.'
+  verse_text: 'masïna ianao, mihazakazaha hitsena azy, ka ataovy aminy hoe: Tsara ihany va ianao? Tsara ihany va ny vadinao? Tsara ihany va ny zazalahy? Ary hoy ny famaliny: Tsara ihany.'
 mg1865::mg_12::4::27:
   verse_version: mg1865
   verse_book: mg_12
@@ -1029,7 +1029,7 @@ mg1865::mg_12::5::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niverina nankao amin''ny lehilahin''Andriamanitra izy mbamin''ny izay rehetra nanaraka azy, dia tonga tao ary nitsangana teo anatrehany ka nanao hoe: Indro, fantatro fa tsy misy Andriamanitra amin''ny tany rehetra, afa-tsy ato amin''ny Isiraely ihany koa masìna ianao, raiso ny saotra aterin''ny mpanomponao.'
+  verse_text: 'Ary niverina nankao amin''ny lehilahin''Andriamanitra izy mbamin''ny izay rehetra nanaraka azy, dia tonga tao ary nitsangana teo anatrehany ka nanao hoe: Indro, fantatro fa tsy misy Andriamanitra amin''ny tany rehetra, afa-tsy ato amin''ny Isiraely ihany; koa masìna ianao, raiso ny saotra aterin''ny mpanomponao.'
 mg1865::mg_12::5::16:
   verse_version: mg1865
   verse_book: mg_12
@@ -1077,7 +1077,7 @@ mg1865::mg_12::5::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka dia lasa Gehazy nanaraka an''i Namàna Ary nony tazan''i Namàna avy mihazakazaka manaraka azy izy, dia niala faingana tamin''ny kalesy hitsena azy izy ka nanao hoe: Tsara ihany va?'
+  verse_text: 'Ka dia lasa Gehazy nanaraka an''i Namàna. Ary nony tazan''i Namàna avy mihazakazaka manaraka azy izy, dia niala faingana tamin''ny kalesy hitsena azy izy ka nanao hoe: Tsara ihany va?'
 mg1865::mg_12::5::22:
   verse_version: mg1865
   verse_book: mg_12
@@ -1901,7 +1901,7 @@ mg1865::mg_12::9::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa Jorama mpanjaka efa niverina hotsaboina tao Jezirela amin''ny feriny tamin''ny nahavoazan''ny Syriana azy, fony izy niady tamin''i Hazaela, mpanjakan''i Syria), ka dia hoy Jeho; Raha izany ary no sitrakareo, aza avela hisy hiala eto an-tanàna handeha hilaza izany any Jezirela.'
+  verse_text: 'Nefa Jorama mpanjaka efa niverina hotsaboina tao Jezirela amin''ny feriny tamin''ny nahavoazan''ny Syriana azy, fony izy niady tamin''i Hazaela, mpanjakan''i Syria), ka dia hoy Jeho: Raha izany ary no sitrakareo, aza avela hisy hiala eto an-tanàna handeha hilaza izany any Jezirela.'
 mg1865::mg_12::9::16:
   verse_version: mg1865
   verse_book: mg_12
@@ -2045,7 +2045,7 @@ mg1865::mg_12::9::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Izy: Azerao io vehivavy io. Dia nazerany izy; ka nisy nipitipitika tamin''ny rindrin-trano sy ny soavaly ny ràny; ka dia nohitsahin''i Jeho izy.'
+  verse_text: 'Ary hoy izy: Azerao io vehivavy io. Dia nazerany izy; ka nisy nipitipitika tamin''ny rindrin-trano sy ny soavaly ny ràny; ka dia nohitsahin''i Jeho izy.'
 mg1865::mg_12::9::34:
   verse_version: mg1865
   verse_book: mg_12
@@ -2117,7 +2117,7 @@ mg1865::mg_12::10::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lehiben''ny tandapa sy ny mpanapaka ny tanana ary ny loholona koa sy ireo mpitaiza naniraka tany amin''i Jeho nanao hoe: Mpanomponao izahay, koa izay rehetra andidianao anay dia hataonay; tsy hanangana andriana izahay, fa izay sitraky ny fonao ihany no ataovy.'
+  verse_text: 'Ary ny lehiben''ny tandapa sy ny mpanapaka ny tanàna ary ny loholona koa sy ireo mpitaiza naniraka tany amin''i Jeho nanao hoe: Mpanomponao izahay, koa izay rehetra andidianao anay dia hataonay; tsy hanangana andriana izahay, fa izay sitraky ny fonao ihany no ataovy.'
 mg1865::mg_12::10::6:
   verse_version: mg1865
   verse_book: mg_12
@@ -2269,7 +2269,7 @@ mg1865::mg_12::10::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony niditra hanatitra fanatitra dorana sy fanatitra hafa alatsa-drà izy, Jeho kosa dia nametraka valo-polo lahy teo ala-trano ka nanao hoe; Raha misy afa-mandositra ny olona izay nentiko ho eto an-tananareo, izay mamela azy handeha, dia ny ainy no hisolo ny ainy.'
+  verse_text: 'Ary nony niditra hanatitra fanatitra dorana sy fanatitra hafa alatsa-drà izy, Jeho kosa dia nametraka valo-polo lahy teo ala-trano ka nanao hoe: Raha misy afa-mandositra ny olona izay nentiko ho eto an-tananareo, izay mamela azy handeha, dia ny ainy no hisolo ny ainy.'
 mg1865::mg_12::10::25:
   verse_version: mg1865
   verse_book: mg_12
@@ -2525,7 +2525,7 @@ mg1865::mg_12::11::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifaly ny vahoaka rehetra, ary nandry fahizay ny tanàna Ary Atalia novonoiny tamin''ny sabatra tao an-tranon''ny mpanjaka.'
+  verse_text: 'Dia nifaly ny vahoaka rehetra, ary nandry fahizay ny tanàna. Ary Atalia novonoiny tamin''ny sabatra tao an-tranon''ny mpanjaka.'
 mg1865::mg_12::12::1:
   verse_version: mg1865
   verse_book: mg_12
@@ -3037,7 +3037,7 @@ mg1865::mg_12::14::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny andro niainan''i Amazia, zanak''i Joasy, mpanjakan''ny Joda, taorian''ny nahafatesan''i Joasy, zanak''i Joahada, mpanjakan''ny Isiraely, dia dimy ambin''ny folo taona.'
+  verse_text: 'Ary ny andro niainan''i Amazia, zanak''i Joasy, mpanjakan''ny Joda, taorian''ny nahafatesan''i Joasy, zanak''i Joahaza, mpanjakan''ny Isiraely, dia dimy ambin''ny folo taona.'
 mg1865::mg_12::14::18:
   verse_version: mg1865
   verse_book: mg_12
@@ -3205,7 +3205,7 @@ mg1865::mg_12::15::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao izay ratsy eo imason''i Jehovah tahaka ny nataon''ny razany izy, fa tsy niala tamin''ny fahotan''i Jeroboama, zanak''i Nebata, Izay nampanotany ny Isiraely.'
+  verse_text: 'Ary nanao izay ratsy eo imason''i Jehovah tahaka ny nataon''ny razany izy, fa tsy niala tamin''ny fahotan''i Jeroboama, zanak''i Nebata, izay nampanotany ny Isiraely.'
 mg1865::mg_12::15::10:
   verse_version: mg1865
   verse_book: mg_12
@@ -3373,7 +3373,7 @@ mg1865::mg_12::15::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Hosea, zanak''i Elaha, nikomy tamin''i Peta, Zanak''i Remalia, dia namely azy ho faty ka nanjaka nandimby azy tamin''ny taona faharoa-polo nanjakan''i Jotama, zanak''i Ozia.'
+  verse_text: 'Ary Hosea, zanak''i Elaha, nikomy tamin''i Peka, zanak''i Remalia, dia namely azy ho faty ka nanjaka nandimby azy tamin''ny taona faharoa-polo nanjakan''i Jotama, zanak''i Ozia.'
 mg1865::mg_12::15::31:
   verse_version: mg1865
   verse_book: mg_12
@@ -3421,7 +3421,7 @@ mg1865::mg_12::15::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny tantaran''i Jotama sisa mbamin''Izay rehetra nataony, tsy efa voasoratra ao amin''ny bokin''ny tantaran''ny mpanjakan''ny Joda va izany?'
+  verse_text: 'Ary ny tantaran''i Jotama sisa mbamin''izay rehetra nataony, tsy efa voasoratra ao amin''ny bokin''ny tantaran''ny mpanjakan''ny Joda va izany?'
 mg1865::mg_12::15::37:
   verse_version: mg1865
   verse_book: mg_12
@@ -3429,7 +3429,7 @@ mg1865::mg_12::15::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''izany andro Izany no vao nampandehanan''i Jehovah an''i Rezina, mpanjakan''i Syria, sy Peka, zanak''i Remalia, hanafika an''i Joda.'
+  verse_text: 'Tamin''izany andro izany no vao nampandehanan''i Jehovah an''i Rezina, mpanjakan''i Syria, sy Peka, zanak''i Remalia, hanafika an''i Joda.'
 mg1865::mg_12::15::38:
   verse_version: mg1865
   verse_book: mg_12
@@ -3557,7 +3557,7 @@ mg1865::mg_12::16::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Ahaza mpanjaka nandidy an''i Oria mpisorona hoe: Eo ambonin''ny alitara lehibe no andoroy ny fanatitra dorana maraina sy ny fanatitra hohanina hariva sy ny fanatitra dorana mbamin''ny fanatitra hohanina izay ho an''ny mpanjaka, ary ny fanatitra dorana mbamin''ny fanatitra hohanina sy ny fanatitra aidina izay ho an''ny vahoaka rehetra ary ny rà rehetra avy amin''ny fanatitra dorana sy ny fanatitra alatsa-drà hafa dia hatopinao aminy; ary ny amin''ny alitara varahina dia mbola hataoko fanontanian-javatra'
+  verse_text: 'Ary Ahaza mpanjaka nandidy an''i Oria mpisorona hoe: Eo ambonin''ny alitara lehibe no andoroy ny fanatitra dorana maraina sy ny fanatitra hohanina hariva sy ny fanatitra dorana mbamin''ny fanatitra hohanina izay ho an''ny mpanjaka, ary ny fanatitra dorana mbamin''ny fanatitra hohanina sy ny fanatitra aidina izay ho an''ny vahoaka rehetra ary ny rà rehetra avy amin''ny fanatitra dorana sy ny fanatitra alatsa-drà hafa dia hatopinao aminy; ary ny amin''ny alitara varahina dia mbola hataoko fanontanian-javatra.'
 mg1865::mg_12::16::16:
   verse_version: mg1865
   verse_book: mg_12
@@ -3605,7 +3605,7 @@ mg1865::mg_12::17::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanjakan''i Hosea, sy ny naharavan''ny fanjakan''ny Isiraely, ary ny fototry ny nahatonga izany'
-  verse_text: 'Tamin''ny taona faharoa ambin''ny folo nanjakan''i Ahaza, mpanjakan''ny Joda, no vao nanjakan''i Hosea, zanak''i Elaha, tamin''ny Isiraely tao Samaria; ary nanjaka Sivy taona izy.'
+  verse_text: 'Tamin''ny taona faharoa ambin''ny folo nanjakan''i Ahaza, mpanjakan''ny Joda, no vao nanjakan''i Hosea, zanak''i Elaha, tamin''ny Isiraely tao Samaria; ary nanjaka sivy taona izy.'
 mg1865::mg_12::17::2:
   verse_version: mg1865
   verse_book: mg_12
@@ -3877,7 +3877,7 @@ mg1865::mg_12::17::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Sady nanaovany fanekena sy nodidiany hoe: Aza matahotra izay andriamani-kafa, na miankohoka eo anatrehany, na manompo azy, na namono zavatra hatao fanaritra ho azy;'
+  verse_text: 'Sady nanaovany fanekena sy nodidiany hoe: Aza matahotra izay andriamani-kafa, na miankohoka eo anatrehany, na manompo azy, na namono zavatra hatao fanatitra ho azy;'
 mg1865::mg_12::17::36:
   verse_version: mg1865
   verse_book: mg_12
@@ -3965,7 +3965,7 @@ mg1865::mg_12::18::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehovah, Andriamanitry ny Isiraely, no nitokiany, ka dia tsy nisy tahaka azy tamin''izay rehetra mpanjakan''ny Joda, na ny teo aoriany, na ny teo alohany'
+  verse_text: 'Jehovah, Andriamanitry ny Isiraely, no nitokiany, ka dia tsy nisy tahaka azy tamin''izay rehetra mpanjakan''ny Joda, na ny teo aoriany, na ny teo alohany.'
 mg1865::mg_12::18::6:
   verse_version: mg1865
   verse_book: mg_12
@@ -4237,7 +4237,7 @@ mg1865::mg_12::19::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy naniraka an''i Eliatima, lehiben''ny tao an-dapa, sy Sebna mpanoratra ary ny lohan''ny mpisorona samy nitafy lamba fisaonana hankany amin''Isaia mpaminany, zanak''i Amoza.'
+  verse_text: 'Ary izy naniraka an''i Eliakima, lehiben''ny tao an-dapa, sy Sebna mpanoratra ary ny lohan''ny mpisorona samy nitafy lamba fisaonana hankany amin''Isaia mpaminany, zanak''i Amoza.'
 mg1865::mg_12::19::3:
   verse_version: mg1865
   verse_book: mg_12
@@ -4685,7 +4685,7 @@ mg1865::mg_12::20::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Hezekia lasa nodimandry any amin''ny razany; ary Manase zanany no nanjaka nandimby azy'
+  verse_text: 'Ary Hezekia lasa nodimandry any amin''ny razany; ary Manase zanany no nanjaka nandimby azy.'
 mg1865::mg_12::21::1:
   verse_version: mg1865
   verse_book: mg_12
@@ -4837,7 +4837,7 @@ mg1865::mg_12::21::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Roa amby roa-polo taona Amona, fony izy vao nanjaka, ary roa taona no nanjakany tany Jerosalema, Ary ny anaran-dreniny dia Mesolemeta, zanakavavin''i Haroza, avy any Jotba.'
+  verse_text: 'Roa amby roa-polo taona Amona, fony izy vao nanjaka, ary roa taona no nanjakany tany Jerosalema. Ary ny anaran-dreniny dia Mesolemeta, zanakavavin''i Haroza, avy any Jotba.'
 mg1865::mg_12::21::20:
   verse_version: mg1865
   verse_book: mg_12
@@ -5013,7 +5013,7 @@ mg1865::mg_12::22::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ravehivavy taminy Izao no lazain''i Jehovah, Andriamanitry ny Isiraely: Lazao amin''ny lehilahy izay naniraka anareo ho aty amiko hoe:'
+  verse_text: 'Ary hoy ravehivavy taminy: Izao no lazain''i Jehovah, Andriamanitry ny Isiraely: Lazao amin''ny lehilahy izay naniraka anareo ho aty amiko hoe:'
 mg1865::mg_12::22::16:
   verse_version: mg1865
   verse_book: mg_12
@@ -5437,7 +5437,7 @@ mg1865::mg_12::24::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia tonga koa Nebokadnezera, mpanjakan''i Babylona, hamely ny tanàna, raha mbola nanao fahirano azy ny mpanompony.'
+  verse_text: 'Dia tonga koa Nebokadnezara, mpanjakan''i Babylona, hamely ny tanàna, raha mbola nanao fahirano azy ny mpanompony.'
 mg1865::mg_12::24::12:
   verse_version: mg1865
   verse_book: mg_12
@@ -5597,7 +5597,7 @@ mg1865::mg_12::25::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izay olona sisa tao an-tanana sy izay efa nandositra nanatona ny mpanjakan''i Babylona ary ny vahoaka betsaka sisa dia nentin''i Neborazadana, lehiben''ny mpiambina, ho babo avokoa.'
+  verse_text: 'Ary izay olona sisa tao an-tanana sy izay efa nandositra nanatona ny mpanjakan''i Babylona ary ny vahoaka betsaka sisa dia nentin''i Nebozaradana, lehiben''ny mpiambina, ho babo avokoa.'
 mg1865::mg_12::25::12:
   verse_version: mg1865
   verse_book: mg_12
@@ -5653,7 +5653,7 @@ mg1865::mg_12::25::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lehiben''ny mpiambina nisambotra an''i Seraia mpisoronabe sy zefania, mpisorona manarakaraka, ary mpiandry varavarana koa telo lahy;'
+  verse_text: 'Ary ny lehiben''ny mpiambina nisambotra an''i Seraia mpisoronabe sy Zefania, mpisorona manarakaraka, ary mpiandry varavarana koa telo lahy;'
 mg1865::mg_12::25::19:
   verse_version: mg1865
   verse_book: mg_12
