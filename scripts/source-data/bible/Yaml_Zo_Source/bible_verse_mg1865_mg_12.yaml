@@ -357,7 +357,7 @@ mg1865::mg_12::3::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao izay ratsy eo imason''i Jehovah koa izy, nefa kosa tsy dia tahaka an-drainy, na tahaka an-dreniny; fa nanaisotra ilay tsangam-baton''i Bala izay nataon''drainy izy;'
+  verse_text: 'Ary nanao izay ratsy eo imason''i Jehovah koa izy, nefa kosa tsy dia tahaka an-drainy, na tahaka an-dreniny; fa nanaisotra ilay tsangam-baton''i Bala izay nataon-drainy izy;'
 mg1865::mg_12::3::3:
   verse_version: mg1865
   verse_book: mg_12
@@ -1188,7 +1188,7 @@ mg1865::mg_12::6::8:
   verse_chapter: 6
   verse_number: 8
   verse_date_revised: null
-  verse_title: 'Ny nataon''i Elisa hamonjena ny Isiraely tamin''izy niadian''ny Syriana'
+  verse_title: 'Ny nataon''i Elisa hamonjena ny Isiraely tamin''ny niadian''ny Syriana'
   verse_text: 'Ary ny mpanjakan''i Syria niady tamin''ny Isiraely ka nilaza tamin''ny mpanompony hoe: Any Ananona no hitobiako.'
 mg1865::mg_12::6::9:
   verse_version: mg1865
@@ -1621,7 +1621,7 @@ mg1865::mg_12::8::9:
   verse_number: 9
   verse_date_revised: '2022-12-11T07:12:54+0000'
   verse_title: null
-  verse_text: 'Dia lasa Hazaela nitsena azy sady nitondra fanomezana tamin''izay zava-tsoa rehetra any Damaskôsy, dia entana entin-drameva efa-polo; ary tonga izy ka nitsangana teo anatrehany ary nanao hoe: Beni-hadada zanakao, mpanjakan''i Syria, no naniraka ahy ho aty aminao hanontany hoe: Ho sitrana ihany va aho amin''izao aretiko izao?'
+  verse_text: 'Dia lasa Hazaela nitsena azy sady nitondra fanomezana tamin''izay zava-tsoa rehetra any Damaskosy, dia entana entin-drameva efa-polo; ary tonga izy ka nitsangana teo anatrehany ary nanao hoe: Beni-hadada zanakao, mpanjakan''i Syria, no naniraka ahy ho aty aminao hanontany hoe: Ho sitrana ihany va aho amin''izao aretiko izao?'
 mg1865::mg_12::8::10:
   verse_version: mg1865
   verse_book: mg_12
@@ -1877,7 +1877,7 @@ mg1865::mg_12::9::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy ireo: Lainga foana izany; fa ambarao aminay. Dia hoy izy: Izao ka izao no nolazainy tamiko: Izao ny lazain''i Jehovah: Efa nanosotra anao ho mpanjakan''ny Isiraely Aho.'
+  verse_text: 'Fa hoy ireo: Lainga foana izany; fa ambarao aminay. Dia hoy izy: Izao ka izao no nolazainy tamiko: Izao no lazain''i Jehovah: Efa nanosotra anao ho mpanjakan''ny Isiraely Aho.'
 mg1865::mg_12::9::13:
   verse_version: mg1865
   verse_book: mg_12
@@ -2565,7 +2565,7 @@ mg1865::mg_12::12::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Joasy tamin''ny mpisorona: Ny vola amin''ny zava-masina rehetra izay nampidirina tao an-tranon''i Jehovah, dia ny volan''ny olona voaisa sy ny vola rehetra izay azo tamin''ny tomban''olona ary ny vola rehetra Izay nentin''ny isan-olona an-tsitrapo ho ao an-tranon''i Jehovah,'
+  verse_text: 'Ary hoy Joasy tamin''ny mpisorona: Ny vola amin''ny zava-masina rehetra izay nampidirina tao an-tranon''i Jehovah, dia ny volan''ny olona voaisa sy ny vola rehetra izay azo tamin''ny tomban''olona ary ny vola rehetra izay nentin''ny isan-olona an-tsitrapo ho ao an-tranon''i Jehovah,'
 mg1865::mg_12::12::6:
   verse_version: mg1865
   verse_book: mg_12
@@ -3077,7 +3077,7 @@ mg1865::mg_12::14::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izy no hanamboatra an''i Elota ka nampody azy ho an''ny Joda, rehefa lasa nodi-mandry any amin''ny razany ny mpanjaka.'
+  verse_text: 'Izy no nanamboatra an''i Elota ka nampody azy ho an''ny Joda, rehefa lasa nodi-mandry any amin''ny razany ny mpanjaka.'
 mg1865::mg_12::14::23:
   verse_version: mg1865
   verse_book: mg_12
@@ -3333,7 +3333,7 @@ mg1865::mg_12::15::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Peka, zanak''i Remalia, lefiny, dia nikomy taminy ka namely an''i Pekahia mbamin''i Argoba sy Aria teo Samaria, tao amin''ny trano-avo amin''ny lapa, ary teo amin''Peka nisy olona dimam-polo lahy tamin''ny taranak''i Gileada; koa namono azy izy, dia nanjaka nandimby azy.'
+  verse_text: 'Ary Peka, zanak''i Remalia, lefiny, dia nikomy taminy ka namely an''i Pekahia mbamin''i Argoba sy Aria teo Samaria, tao amin''ny trano-avo amin''ny lapa, ary teo amin''i Peka nisy olona dimam-polo lahy tamin''ny taranak''i Gileada; koa namono azy izy, dia nanjaka nandimby azy.'
 mg1865::mg_12::15::26:
   verse_version: mg1865
   verse_book: mg_12
@@ -3573,7 +3573,7 @@ mg1865::mg_12::16::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nesorin''i Ahaza mpanjaka ny kibon ny fitoeran-tavin-drano; ary nesoriny ny tavin-drano, ary ilay tavin-drano lehibe* dia nampidininy niala tamin''ireo omby varahina: izay teo ambaniny ka nataony teo ambony lampivato. [*Hebreo: ranomasina]'
+  verse_text: 'Ary nesorin''i Ahaza mpanjaka ny kibon''ny fitoeran-tavin-drano; ary nesoriny ny tavin-drano, ary ilay tavin-drano lehibe* dia nampidininy niala tamin''ireo omby varahina: izay teo ambaniny ka nataony teo ambony lampivato. [*Hebreo: ranomasina]'
 mg1865::mg_12::16::18:
   verse_version: mg1865
   verse_book: mg_12
@@ -3581,7 +3581,7 @@ mg1865::mg_12::16::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny Fialofana tamin''ny Sabata, izay natao teo akaikin''ny trano, sy ny fidirana ivelany izay an''ny mpanjaka, dia nafindrany ho ao an-tranon''i Jehovah noho ny tahony ny mpanjakan''i Asyria.'
+  verse_text: 'Ary ny fialofana tamin''ny Sabata, izay natao teo akaikin''ny trano, sy ny fidirana ivelany izay an''ny mpanjaka, dia nafindrany ho ao an-tranon''i Jehovah noho ny tahony ny mpanjakan''i Asyria.'
 mg1865::mg_12::16::19:
   verse_version: mg1865
   verse_book: mg_12
@@ -4613,7 +4613,7 @@ mg1865::mg_12::20::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''izany andro izany no nampitondran''i Berodaka baladana, zanak''i Baladana, mpanjakan''i Babylona, taratasy sy fanomezana ho an''i Hezekia; fa efa reny fa narary izy.'
+  verse_text: 'Tamin''izany andro izany no nampitondran''i Berodaka-baladana, zanak''i Baladana, mpanjakan''i Babylona, taratasy sy fanomezana ho an''i Hezekia; fa efa reny fa narary izy.'
 mg1865::mg_12::20::13:
   verse_version: mg1865
   verse_book: mg_12
@@ -5157,7 +5157,7 @@ mg1865::mg_12::23::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nolotoin''ny mpanjaka ireo fitoerana avo izay teo anoloan''i Jerosalema, teo amin''ny ankavanan''ny tendrombohitra nahitan-doza, dia ireo nataon''i Solomona, mpanjakan''ny Isiraely, ho an''i Astarta, fa havetavetan''ny Sidoniana, sy ho an''i Kemosy, fahavetavetan''i Moaba, ary ho an''i Milkoma, fahavetavetan''ny taranak''i Amona.'
+  verse_text: 'Ary nolotoin''ny mpanjaka ireo fitoerana avo izay teo anoloan''i Jerosalema, teo amin''ny ankavanan''ny tendrombohitra nahitan-doza, dia ireo nataon''i Solomona, mpanjakan''ny Isiraely, ho an''i Astarta, fahavetavetan''ny Sidoniana, sy ho an''i Kemosy, fahavetavetan''i Moaba, ary ho an''i Milkoma, fahavetavetan''ny taranak''i Amona.'
 mg1865::mg_12::23::14:
   verse_version: mg1865
   verse_book: mg_12
@@ -5205,7 +5205,7 @@ mg1865::mg_12::23::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny trano rehetra tamin''ny fitoerana avo, izay teny amin''ny tanànan''i Samaria, izay nataon''ireo mpanjakan''ny Isiraely ka nahatonga fahatezerana, dia noravan''i Josia koa ka nataony araka izay rehetra efa navony tany Betela.'
+  verse_text: 'Ary ny trano rehetra tamin''ny fitoerana avo, izay teny amin''ny tanànan''i Samaria, izay nataon''ireo mpanjakan''ny Isiraely ka nahatonga fahatezerana, dia noravan''i Josia koa ka nataony araka izay rehetra efa nataony tany Betela.'
 mg1865::mg_12::23::20:
   verse_version: mg1865
   verse_book: mg_12

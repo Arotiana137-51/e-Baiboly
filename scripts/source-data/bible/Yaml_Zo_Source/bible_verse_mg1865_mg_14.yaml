@@ -1220,7 +1220,7 @@ mg1865::mg_14::8::1:
   verse_chapter: 8
   verse_number: 1
   verse_date_revised: '2022-10-24T04:41:24+0000'
-  verse_title: 'Ny amin''ny trano nataon''i Solomona sy ny nandaminay ny amin''ny fanatitra hatao ao amin''ny tempoly'
+  verse_title: 'Ny amin''ny trano nataon''i Solomona sy ny nandaminany ny amin''ny fanatitra hatao ao amin''ny tempoly'
   verse_text: 'Ary nony afaka ny roa-polo taona nanaovan''i Solomona ny tranon''i Jehovah sy ny lapan''ny tenany,'
 mg1865::mg_14::8::2:
   verse_version: mg1865
@@ -3149,7 +3149,7 @@ mg1865::mg_14::20::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nandehanan''ny Moabita sy ny namany hiady tamin''ny Joda, ary ny vavaka nataon''i Josafata, sy ny namonjen''Andriamanitra azy'
-  verse_text: 'Ary nony afaka izany, dia avy hiady tamin''i Josafata ny taranak''i Moaba sy ny taranak''i Amona mbamin''ny any ankoatry ny Amonita*. [*Na: mbamin''ny Meonita; izahao II Tantara 36:7]'
+  verse_text: 'Ary nony afaka izany, dia avy hiady tamin''i Josafata ny taranak''i Moaba sy ny taranak''i Amona mbamin''ny any ankoatry ny Amonita*. [*Na: mbamin''ny Meonita; izahao II Tantara 26:7]'
 mg1865::mg_14::20::2:
   verse_version: mg1865
   verse_book: mg_14
@@ -3669,14 +3669,14 @@ mg1865::mg_14::22::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nitady an''i Ahazia koa izy; koa nisy nahita azy, raha mbola niery tany Samaria izy, dia nitondra azy ho any amin''i Jeho, ary namono azy ny olona ka nandevina azy; fa hoy ireo: Zanak''i Josafata, ilay nitady an''i Jehovah tamin''ny fony rehetra, ity. [*Ny nanjakan''i Atalia, sy ny namonoana azy, ary ny nampanjakana an''i Joasy handimby azy] Ka dia tsy nahatana ny fanjakana ny terak''i Ahazia.'
+  verse_text: 'Ary nitady an''i Ahazia koa izy; koa nisy nahita azy, raha mbola niery tany Samaria izy, dia nitondra azy ho any amin''i Jeho, ary namono azy ny olona ka nandevina azy; fa hoy ireo: Zanak''i Josafata, ilay nitady an''i Jehovah tamin''ny fony rehetra, ity. Ka dia tsy nahatana ny fanjakana ny terak''i Ahazia.'
 mg1865::mg_14::22::10:
   verse_version: mg1865
   verse_book: mg_14
   verse_chapter: 22
   verse_number: 10
   verse_date_revised: null
-  verse_title: null
+  verse_title: 'Ny nanjakan''i Atalia, sy ny namonoana azy, ary ny nampanjakana an''i Joasy handimby azy'
   verse_text: 'Ary nony hitan''i Atalia, renin''i Ahazia, fa maty ny zanany, dia nitsangana izy ka nandringana ny zanak''andriana rehetra tamin''ny taranak''i Joda.'
 mg1865::mg_14::22::11:
   verse_version: mg1865
@@ -3869,7 +3869,7 @@ mg1865::mg_14::24::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanjakan''i Joasy, sy ny nanamboarana ny rafitry ny tempoly'
-  verse_text: 'Fito taona no niainan''i Joasy, fony izy vao nanjaka, efa efa-polo taona no nanjakany tany Jerosalema. Ary ny anaran-dreniny dia Zibia, avy any Beri-sheba.'
+  verse_text: 'Fito taona no niainan''i Joasy, fony izy vao nanjaka, ary efa-polo taona no nanjakany tany Jerosalema. Ary ny anaran-dreniny dia Zibia, avy any Beri-sheba.'
 mg1865::mg_14::24::2:
   verse_version: mg1865
   verse_book: mg_14
@@ -4261,7 +4261,7 @@ mg1865::mg_14::25::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Amazia, mpanjakan''i Joda, zanak''i Joasy, zanak''i Joahaza, dia nosamborin''i Joasy, mpanjakan''ny Isiraely, tany Beti-semesy ka nentiny nankany Jerosalema; ary nandravan''i Joasy efa-jato hakiho ny mandan''i Jerosalema hatramin''ny vavahadin''i Efraima ka hatramin''ny vavahady an-jorony.'
+  verse_text: 'Ary Amazia, mpanjakan''ny Joda, zanak''i Joasy, zanak''i Joahaza, dia nosamborin''i Joasy, mpanjakan''ny Isiraely, tany Beti-semesy ka nentiny nankany Jerosalema; ary nandravan''i Joasy efa-jato hakiho ny mandan''i Jerosalema hatramin''ny vavahadin''i Efraima ka hatramin''ny vavahady an-jorony.'
 mg1865::mg_14::25::24:
   verse_version: mg1865
   verse_book: mg_14
@@ -6557,7 +6557,7 @@ mg1865::mg_14::36::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'hanatanterahana ny tenin''i Jehovah nampilazaina an''i Jeremia, mandra-panonitry ny tany ny Sabatany; fa tamin''ny andro rehetra izay nahafoanany dia natsahatra ny tany mba hanonitra* ny Sabatany mandra-pahatapitry ny fito-polo taona. [*Izaho Levitikosy 26:34]'
+  verse_text: 'hanatanterahana ny tenin''i Jehovah nampilazaina an''i Jeremia, mandra-panonitry ny tany ny Sabatany; fa tamin''ny andro rehetra izay nahafoanany dia natsahatra ny tany mba hanonitra* ny Sabatany mandra-pahatapitry ny fito-polo taona. [*Izahao Levitikosy 26:34]'
 mg1865::mg_14::36::22:
   verse_version: mg1865
   verse_book: mg_14

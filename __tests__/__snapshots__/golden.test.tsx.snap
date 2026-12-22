@@ -13,7 +13,7 @@ exports[`search: 30 fixed queries results per query 1`] = `
   },
   "Andriamanitra": {
     "bibleBooks": "46:88 19:284 45:131 62:41 43:68 5:265 4:24 2:90 24:37 1:178 11:47 3:37 14:98 18:121 56:13 28:16 42:111 53:12 40:48 54:29 50:19 51:21 15:51 44:154 23:64 48:29 47:63 9:70 13:73 58:67 52:30 26:20 6:40 7:38 41:41 66:74 12:49 10:41 21:36 60:34 59:13 64:2 38:4 20:6 25:1 55:17 27:45 32:11 49:31 61:12 57:1 16:38 30:5 65:3 33:5 39:7 29:8 34:2 35:1 63:2 36:2 8:1",
-    "bibleSha": "2d34758dec1f71a3",
+    "bibleSha": "2001913818c8a4e4",
     "hymnCount": 207,
     "hymnSha": "11616a6b1591b3b8",
     "hymnTop": "ffpm348:1 fifo370:1 ffpm195:1 ffpm21:1 ffpm25:2 ffpm347:1 fifo1:4 fifo182:2",
@@ -54,7 +54,7 @@ exports[`search: 30 fixed queries results per query 1`] = `
     "hymnSha": "c018f226fa55f13f",
     "hymnTop": "fifo110:2 fifo155:2 fifo55:1 fifo265:1 fifo131:2 ff87:1 ff66:1",
     "topBookVerses": "7:1:1 7:1:16 7:1:28 7:2:4 7:2:6",
-    "topBookVersesSha": "99cef6878943a2f8",
+    "topBookVersesSha": "6a5fca23451e3949",
   },
   "Jehovah": {
     "bibleBooks": "19:655 2:344 24:624 28:42 23:402 5:440 30:72 10:130 4:353 7:136 37:24 11:214 34:10 38:103 13:144 9:243 36:27 1:144 18:23 12:228 41:6 6:170 3:280 14:308 26:402 32:21 39:39 15:28 8:15 25:32 29:27 33:36 35:11 42:13 27:6 20:87 16:17 45:9 47:3 46:4 31:6 40:12 44:10 58:11 43:3 65:2 22:1",
@@ -238,7 +238,7 @@ exports[`search: 30 fixed queries results per query 1`] = `
   },
   "mpiandry": {
     "bibleBooks": "43:17 26:9 1:12 38:9 13:17 24:22 19:3 42:5 58:1 60:2 40:6 16:11 14:8 18:1 44:5 12:5 15:5 21:2 2:2 41:6 4:2 49:1 23:8 22:4 36:1 30:3 3:1 33:1 9:2 10:3 66:1 11:1 65:1",
-    "bibleSha": "74d97d7f43bb9ea0",
+    "bibleSha": "7997c38081e05386",
     "hymnCount": 38,
     "hymnSha": "2e63601d0bcf244a",
     "hymnTop": "ffpm613:1 ffpm268:1 ffpm475:1 ffpm624:6 ffpm548:1 ffpm529:1 ff19:2 ff67:1",
@@ -304,18 +304,18 @@ Eny tokoa, fahasoavana sy famindram-po no hanaraka ahy amin'ny andro rehetra hia
 
 exports[`verse text as the reader shows it every chapter, per book, both spellings of Jesus: per-book hash 1`] = `
 {
-  "1": "dfea230a01ba43a9",
-  "10": "430ca21836f77280",
-  "11": "dc424f7509dac11e",
-  "12": "9ce86d20ce54ec2a",
-  "13": "7abeb2fe74823e10",
-  "14": "58d30dc21122ba7c",
-  "15": "24f2e936cc4a4030",
-  "16": "22ffc74d8790a855",
+  "1": "b4fd115064ef2a1e",
+  "10": "69a6c1b79cbf694d",
+  "11": "c647e4634523b357",
+  "12": "e0a9a70fea92df6c",
+  "13": "21805111418ed6ae",
+  "14": "89fc06fdbbd0f85a",
+  "15": "d7be4cb894418736",
+  "16": "f34e4380d011e905",
   "17": "c983cf283f2f8469",
   "18": "a9638e6022168827",
   "19": "e4fb0848cf3ae391",
-  "2": "d52500e33db3d1c4",
+  "2": "7619cf0949719914",
   "20": "ebe131de2e2e9970",
   "21": "edb54611e3477c10",
   "22": "5f0e86104db4770e",
@@ -359,7 +359,7 @@ exports[`verse text as the reader shows it every chapter, per book, both spellin
   "57": "3ca9442844000406",
   "58": "9aa027b73498b485",
   "59": "34f54683dd4c0fb4",
-  "6": "c010db79ba8bf06f",
+  "6": "bc5abf864c0962d9",
   "60": "2aae9de77cfd3855",
   "61": "8eb18f0284b0c235",
   "62": "d939d33bc2648f6d",
@@ -367,9 +367,9 @@ exports[`verse text as the reader shows it every chapter, per book, both spellin
   "64": "33a9fab8302cdb39",
   "65": "98c9d560813e23f7",
   "66": "e81f3c6257c285c8",
-  "7": "f27007d9df5c157a",
+  "7": "f00b5a3738a7dd59",
   "8": "7fc8c6924a83f5c1",
-  "9": "56a360f43fbb646c",
+  "9": "b58862aecee48962",
 }
 `;
 
