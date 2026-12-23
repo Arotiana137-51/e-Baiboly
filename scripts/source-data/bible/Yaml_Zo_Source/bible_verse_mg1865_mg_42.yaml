@@ -5,7 +5,7 @@ mg1865::mg_42::1::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: Fitarihan-teny
-  verse_text: 'Satria maro no efa nanoratra nandahatra tantara ny amin''ny zavatra izay efa tanteraka* tamintsika tokoa [*Na: inoana tokoa amintsika]'
+  verse_text: 'Satria maro no efa nanoratra nandahatra tantara ny amin''ny zavatra izay efa tanteraka* tamintsika tokoa, [*Na: inoana tokoa amintsika]'
 mg1865::mg_42::1::2:
   verse_version: mg1865
   verse_book: mg_42
@@ -1805,7 +1805,7 @@ mg1865::mg_42::5::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: 'Ny nahasitranan''i Jesoa ilay boka.'
-  verse_text: 'Ary raha tao an-tanàna anankiray Jesoa, indro, nisy lehilahy heniky ny habokana: ary nony nahita Azy io, dia niankohoka ka nitaraina taminy hoe: Tompoko, raha mety Ianao, dia mahay manadio ahy.'
+  verse_text: 'Ary raha tao an-tanàna anankiray Jesoa, indro, nisy lehilahy heniky ny habokana; ary nony nahita Azy io, dia niankohoka ka nitaraina taminy hoe: Tompoko, raha mety Ianao, dia mahay manadio ahy.'
 mg1865::mg_42::5::13:
   verse_version: mg1865
   verse_book: mg_42
@@ -2221,7 +2221,7 @@ mg1865::mg_42::6::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozanareo izay voky ankehitriny! fa mbola ho noana ianareo. Lozanareo izay mihomehy ankehitriny fa mbola ho ory sy hitomany ianareo.'
+  verse_text: 'Lozanareo izay voky ankehitriny! fa mbola ho noana ianareo. Lozanareo izay mihomehy ankehitriny! fa mbola ho ory sy hitomany ianareo.'
 mg1865::mg_42::6::26:
   verse_version: mg1865
   verse_book: mg_42
@@ -7069,7 +7069,7 @@ mg1865::mg_42::19::46:
   verse_number: 46
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao taminy hoe: Efa voasoratra hoe: Ny tranoko dia trano fivavahana (Isaia 56:7) fa ianareo kosa nanao azy ho zohy fieren''ny jiolahy (Jeremia 7:11).'
+  verse_text: 'ka nanao taminy hoe: Efa voasoratra hoe: Ny tranoko dia trano fivavahana (Isaia 56:7); fa ianareo kosa nanao azy ho zohy fieren''ny jiolahy (Jeremia 7:11).'
 mg1865::mg_42::19::47:
   verse_version: mg1865
   verse_book: mg_42
@@ -8509,7 +8509,7 @@ mg1865::mg_42::23::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony? Tsy hitako izay helony tokony hahafaty Azy koa hofaizako Izy, dia halefako.'
+  verse_text: 'Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony? Tsy hitako izay helony tokony hahafaty Azy, koa hofaizako Izy, dia halefako.'
 mg1865::mg_42::23::23:
   verse_version: mg1865
   verse_book: mg_42

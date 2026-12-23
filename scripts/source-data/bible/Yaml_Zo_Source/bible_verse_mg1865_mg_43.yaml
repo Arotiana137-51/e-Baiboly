@@ -333,7 +333,7 @@ mg1865::mg_43::1::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nitondra azy ho any amin''i Jesoa izy. Ary nony nijery azy Jesoa, dia hoy Izy: Ianao no Simona, zanak''i Jaona; ianao hatao hoe Kefasy (izay atao hoe, raha adika, Petera*) [*Petera = vato]'
+  verse_text: 'Dia nitondra azy ho any amin''i Jesoa izy. Ary nony nijery azy Jesoa, dia hoy Izy: Ianao no Simona, zanak''i Jaona; ianao hatao hoe Kefasy (izay atao hoe, raha adika, Petera*). [*Petera = vato]'
 mg1865::mg_43::1::43:
   verse_version: mg1865
   verse_book: mg_43
@@ -1557,7 +1557,7 @@ mg1865::mg_43::5::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hivoaka izy: izay nanao tsara dia ho any amin''ny fitsanganana ho fiainana fa izay nanao ratsy kosa dia ho any amin''ny fitsanganana ho fahamelohana*. [*Grika: ho fitsarana]'
+  verse_text: 'dia hivoaka izy: izay nanao tsara dia ho any amin''ny fitsanganana ho fiainana; fa izay nanao ratsy kosa dia ho any amin''ny fitsanganana ho fahamelohana*. [*Grika: ho fitsarana]'
 mg1865::mg_43::5::30:
   verse_version: mg1865
   verse_book: mg_43
@@ -2733,7 +2733,7 @@ mg1865::mg_43::8::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ao amin''ny lalàna Mosesy dia nandidy antsika fa hotoraham-bato izay vehivavy manao toy izany (Deoteronomia 22:22-24) fa ahoana kosa hoy Ianao?'
+  verse_text: 'Ary ao amin''ny lalàna Mosesy dia nandidy antsika fa hotoraham-bato izay vehivavy manao toy izany (Deoteronomia 22:22-24); fa ahoana kosa hoy Ianao?'
 mg1865::mg_43::8::6:
   verse_version: mg1865
   verse_book: mg_43

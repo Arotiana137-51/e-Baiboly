@@ -509,7 +509,7 @@ mg1865::mg_23::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozan''ny ratsy fanahy! hiharan''ny ratsy izy, Satria ny valin''ny nataon''ny tanany ihany no hanody azy.'
+  verse_text: 'Lozan''ny ratsy fanahy! Hiharan''ny ratsy izy, Satria ny valin''ny nataon''ny tanany ihany no hanody azy.'
 mg1865::mg_23::3::12:
   verse_version: mg1865
   verse_book: mg_23
@@ -653,7 +653,7 @@ mg1865::mg_23::4::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izay sisa any Ziona sy izay mbola mitoetra any Jerosalema dia hatao hoe masina. Dia izay rehetra voasoratra ho isan''ny velona any Jerosalema.'
+  verse_text: 'Ary izay sisa any Ziona sy izay mbola mitoetra any Jerosalema dia hatao hoe masina, dia izay rehetra voasoratra ho isan''ny velona any Jerosalema.'
 mg1865::mg_23::4::4:
   verse_version: mg1865
   verse_book: mg_23
@@ -4509,7 +4509,7 @@ mg1865::mg_23::30::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny hanjo ny Isiraely noho ny nanaovany fihavanana tamin''i Egypta, sy ny mbola hamindrana fo aminy'
-  verse_text: 'Lozan''ny zaza maditra, izay maka saina, nefa tsy avy amiko, hoy Jehovah, ary manao fanekena*, nefa tsy avy amin''ny Fanahiko, mba hanampy ota amin''ny ota, [*Hebreo: mandrary harato] [**Hebreo: fialokalofanareo]'
+  verse_text: 'Lozan''ny zaza maditra, izay maka saina, nefa tsy avy amiko, hoy Jehovah, ary manao fanekena*, nefa tsy avy amin''ny Fanahiko, mba hanampy ota amin''ny ota, [*Hebreo: mandrary harato]'
 mg1865::mg_23::30::2:
   verse_version: mg1865
   verse_book: mg_23
@@ -4525,7 +4525,7 @@ mg1865::mg_23::30::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanjo ho tonga henatra ho azy* ny fiarovana mafin''i Farao, ary ho fanalam-baraka azy* ny fialokalofany** ao amin''ny alokalok''i Egypta. [*Hebreo: anareo]'
+  verse_text: 'Kanjo ho tonga henatra ho azy* ny fiarovana mafin''i Farao, ary ho fanalam-baraka azy* ny fialokalofany** ao amin''ny alokalok''i Egypta. [*Hebreo: anareo] [**Hebreo: fialokalofanareo]'
 mg1865::mg_23::30::4:
   verse_version: mg1865
   verse_book: mg_23
@@ -8093,7 +8093,7 @@ mg1865::mg_23::50::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehovah Tompo nanome Ahy ny lelan''ny efa mahay*, mba hahaizako manao teny hampahatanjaka izay reraka; ampandrenesiny isa-maraina isa-maraina, eny, ampandrenesiny ny sofiko hihaino tahaka ny efa mahay* [*Hebreo: efa nampianarina]'
+  verse_text: 'Jehovah Tompo nanome Ahy ny lelan''ny efa mahay*, mba hahaizako manao teny hampahatanjaka izay reraka; ampandrenesiny isa-maraina isa-maraina, eny, ampandrenesiny ny sofiko hihaino tahaka ny efa mahay*. [*Hebreo: efa nampianarina]'
 mg1865::mg_23::50::5:
   verse_version: mg1865
   verse_book: mg_23
@@ -8885,7 +8885,7 @@ mg1865::mg_23::56::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Avia, ianareo, hoy ireny fa haka divay aho, ary aoka hiboboka toaka isika; ary rahampitso dia ho tahaka ny anio ihany, eny, hanoatra lavitra aza'
+  verse_text: 'Avia, ianareo, hoy ireny fa haka divay aho, ary aoka hiboboka toaka isika; ary rahampitso dia ho tahaka ny anio ihany, eny, hanoatra lavitra aza.'
 mg1865::mg_23::57::1:
   verse_version: mg1865
   verse_book: mg_23
@@ -9117,7 +9117,7 @@ mg1865::mg_23::58::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha izany, dia hiposaka tahaka ny fahazavan''ny maraina ny fahazavanao, ary ho tonga faingana ny fahasitrananao; ny fahamarinanao ho loha-lalanao, ary ny voninahitr''i Jehovah ho vodi-lalanao'
+  verse_text: 'Fa raha izany, dia hiposaka tahaka ny fahazavan''ny maraina ny fahazavanao, ary ho tonga faingana ny fahasitrananao; ny fahamarinanao ho loha-lalanao, ary ny voninahitr''i Jehovah ho vodi-lalanao.'
 mg1865::mg_23::58::9:
   verse_version: mg1865
   verse_book: mg_23

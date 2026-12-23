@@ -469,7 +469,7 @@ mg1865::mg_49::3::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary noho izany no andohalehako amin''ny Ray'
+  verse_text: 'Ary noho izany no andohalehako amin''ny Ray,'
 mg1865::mg_49::3::15:
   verse_version: mg1865
   verse_book: mg_49
@@ -845,7 +845,7 @@ mg1865::mg_49::5::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa maizina ianareo fahiny, fa efa mazava ao amin''ny Tompo kosa ankehitriny; mandehana tahaka ny zanaky ny mazava'
+  verse_text: 'Fa maizina ianareo fahiny, fa efa mazava ao amin''ny Tompo kosa ankehitriny; mandehana tahaka ny zanaky ny mazava,'
 mg1865::mg_49::5::9:
   verse_version: mg1865
   verse_book: mg_49

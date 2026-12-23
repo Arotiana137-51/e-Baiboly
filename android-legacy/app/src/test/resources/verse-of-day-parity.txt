@@ -1255,8 +1255,8 @@ TEXT	19.118.24	jesosy	Salamo 118:24	Ity no andro nataon'i Jehovah; Hifaly sy ho 
 TEXT	19.118.24	jesoa	Salamo 118:24	Ity no andro nataon'i Jehovah; Hifaly sy ho ravoravo amin'izao isika.
 TEXT	19.118.6	jesosy	Salamo 118:6	Jehovah no miandany amiko, ka tsy hatahotra aho. Inona no azon'ny olona atao amiko?
 TEXT	19.118.6	jesoa	Salamo 118:6	Jehovah no miandany amiko, ka tsy hatahotra aho. Inona no azon'ny olona atao amiko?
-TEXT	19.118.14	jesosy	Salamo 118:14	Jehovah no heriko sy fiderako. Fa efa famonjena ahy Izy.
-TEXT	19.118.14	jesoa	Salamo 118:14	Jehovah no heriko sy fiderako. Fa efa famonjena ahy Izy.
+TEXT	19.118.14	jesosy	Salamo 118:14	Jehovah no heriko sy fiderako, Fa efa famonjena ahy Izy.
+TEXT	19.118.14	jesoa	Salamo 118:14	Jehovah no heriko sy fiderako, Fa efa famonjena ahy Izy.
 TEXT	42.9.23	jesosy	Lioka 9:23	Ary hoy koa Jesosy tamin'izy rehetra: Raha misy ta-hanaraka Ahy, aoka izy handà ny tenany, dia hitondra ny hazo fijaliany isan'andro ka hanaraka Ahy.
 TEXT	42.9.23	jesoa	Lioka 9:23	Ary hoy koa Jesoa tamin'izy rehetra: Raha misy ta-hanaraka Ahy, aoka izy handà ny tenany, dia hitondra ny hazo fijaliany isan'andro ka hanaraka Ahy.
 TEXT	23.49.15	jesosy	Isaia 49:15	Mety manadino ny zanany minono va ny vehivavy ka tsy hamindra fo amin'ny zanaka naloaky ny kibony? Eny, mety manadino ihany izy, Fa Izaho kosa tsy mba manadino anao.
@@ -2113,8 +2113,8 @@ TEXT	23.46.3	jesosy	Isaia 46:3	Mihainoa Ahy, ry taranak'i Jakoba sy izay sisa re
 TEXT	23.46.3	jesoa	Isaia 46:3	Mihainoa Ahy, ry taranak'i Jakoba sy izay sisa rehetra amin'ny taranak'Isiraely, izay nobabena hatrany an-kibo sy nentina hatrany am-bohoka:
 TEXT	23.44.2	jesosy	Isaia 44:2	Izao no lazain'i Jehovah Izay nahary anao sy namorona anao hatrany am-bohoka sady mamonjy anao: Aza matahotra, ry Jakoba mpanompoko, Ary ianao, ry Jesorona, izay nofidiko;
 TEXT	23.44.2	jesoa	Isaia 44:2	Izao no lazain'i Jehovah Izay nahary anao sy namorona anao hatrany am-bohoka sady mamonjy anao: Aza matahotra, ry Jakoba mpanompoko, Ary ianao, ry Jesorona, izay nofidiko;
-TEXT	19.22.9	jesosy	Salamo 22:9	Fa Ianao no nampivoaka ahy avy tao an-kibo; nampandry ahy fahizay ianao, fony aho mbola nampinonoin'ny reniko;
-TEXT	19.22.9	jesoa	Salamo 22:9	Fa Ianao no nampivoaka ahy avy tao an-kibo; nampandry ahy fahizay ianao, fony aho mbola nampinonoin'ny reniko;
+TEXT	19.22.9	jesosy	Salamo 22:9	Fa Ianao no nampivoaka ahy avy tao an-kibo; nampandry ahy fahizay Ianao, fony aho mbola nampinonoin'ny reniko;
+TEXT	19.22.9	jesoa	Salamo 22:9	Fa Ianao no nampivoaka ahy avy tao an-kibo; nampandry ahy fahizay Ianao, fony aho mbola nampinonoin'ny reniko;
 TEXT	19.22.10	jesosy	Salamo 22:10	Nankinina taminao hatrany am-bohoka aho; hatrany an-kibon-dreniko dia Andriamanitro Ianao.
 TEXT	19.22.10	jesoa	Salamo 22:10	Nankinina taminao hatrany am-bohoka aho; hatrany an-kibon-dreniko dia Andriamanitro Ianao.
 TEXT	19.71.6	jesosy	Salamo 71:6	Ianao no nanankinana ahy hatrany am-bohoka; Ianao namoaka ahy avy tany an-kibon-dreniko; Ianao no deraiko mandrakariva.

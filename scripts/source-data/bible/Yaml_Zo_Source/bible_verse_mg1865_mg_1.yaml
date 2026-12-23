@@ -1612,7 +1612,7 @@ mg1865::mg_1::8::18:
   verse_chapter: 8
   verse_number: 18
   verse_date_revised: null
-  verse_title: 'Ny nataon''izy telo mirahalahy, zanak''i Noa, sy ny teny naminanian-drainy azy'
+  verse_title: null
   verse_text: 'Dia nivoaka Noa mbamin''ny vadiny aman-janany ary ny vinantonivavy niaraka taminy;'
 mg1865::mg_1::8::19:
   verse_version: mg1865
@@ -1788,7 +1788,7 @@ mg1865::mg_1::9::18:
   verse_chapter: 9
   verse_number: 18
   verse_date_revised: null
-  verse_title: null
+  verse_title: 'Ny nataon''izy telo mirahalahy, zanak''i Noa, sy ny teny naminanian-drainy azy'
   verse_text: 'Ary ny zanakalahin''i Noa izay nivoaka avy tamin''ny sambo-fiara dia Sema sy Hama ary Jafeta; ary i Hama no rain''i Kanana.'
 mg1865::mg_1::9::19:
   verse_version: mg1865
@@ -2845,7 +2845,7 @@ mg1865::mg_1::14::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nitso-drano azy Izy ka nanao hoe: Hotahin''Andriamanitra Avo Indrindra anie Abrama, dia Andriamanitra Izay nahary ny lanitra sy ny tany;'
+  verse_text: 'Dia nitso-drano azy izy ka nanao hoe: Hotahin''Andriamanitra Avo Indrindra anie Abrama, dia Andriamanitra Izay nahary ny lanitra sy ny tany;'
 mg1865::mg_1::14::20:
   verse_version: mg1865
   verse_book: mg_1

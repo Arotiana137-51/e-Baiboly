@@ -893,7 +893,7 @@ mg1865::mg_66::6::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary hoy izy tamin''ny tendrombohitra sy ny vatolampy; Mianjerà aminay, ka afeno izahay amin''ny tavan''ilay mipetraka eo ambonin''ny seza fiandrianana sy amin''ny fahatezeran''ny Zanak''ondry;'
+  verse_text: 'ary hoy izy tamin''ny tendrombohitra sy ny vatolampy: Mianjerà aminay, ka afeno izahay amin''ny tavan''ilay mipetraka eo ambonin''ny seza fiandrianana sy amin''ny fahatezeran''ny Zanak''ondry;'
 mg1865::mg_66::6::17:
   verse_version: mg1865
   verse_book: mg_66
@@ -1357,7 +1357,7 @@ mg1865::mg_66::10::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nianiana tamin''izay velona mandrakizay mandrakizay, dia Ilay nahary ny lanitra sy ny ao aminy ary ny tany sy ny ao aminy ary ny ranomasina sy ny ao aminy fa tsy hisy andro* intsony; [*Na: tsy ho ela]'
+  verse_text: 'ary nianiana tamin''izay velona mandrakizay mandrakizay, dia Ilay nahary ny lanitra sy ny ao aminy ary ny tany sy ny ao aminy ary ny ranomasina sy ny ao aminy, fa tsy hisy andro* intsony; [*Na: tsy ho ela]'
 mg1865::mg_66::10::7:
   verse_version: mg1865
   verse_book: mg_66
@@ -2613,7 +2613,7 @@ mg1865::mg_66::19::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka isika hifaly sy ho ravoravo ka hanome voninahitra Azy; fa tonga ny fampakaram-badin''ny Zanak''ondry. Ka efa niomana ny vadiny.'
+  verse_text: 'Aoka isika hifaly sy ho ravoravo ka hanome voninahitra Azy; fa tonga ny fampakaram-badin''ny Zanak''ondry, ka efa niomana ny vadiny.'
 mg1865::mg_66::19::8:
   verse_version: mg1865
   verse_book: mg_66
