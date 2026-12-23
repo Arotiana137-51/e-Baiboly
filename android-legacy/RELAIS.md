@@ -95,6 +95,14 @@ fichier est le témoin qu'on se passe.
   20261223, sur la branche, pas encore publiés). En attente du texte imprimé : Mpitsara 11:27,
   Genesisy 41:56 et Nomery 7:86 ont perdu une fin de phrase ; bible.com MG1865 a les mêmes
   trous (même saisie).
+  Lots 8 à 13 (22-23 déc., portions p005 à p014) : le mainteneur a dit « fais ce qui est juste,
+  ne demande plus pour cette session ». Les corrections sûres sont appliquées et publiées
+  (correctifs 20261223 à 20261228 sur `main`), les vrais choix sont laissés dans les portions
+  (« À toi de choisir ») sans être appliqués. Décisions prises : les 7 « n'Jehovah » unifiés en
+  « n'i Jehovah » ; les 9 notes « herema » de Josoa renvoient à Levitikosy 27:28 ; « irery tsy
+  mifora irery » → « ireny … ireny » (I Samoela 31:4, I Tantara 10:4) ; « an'efitra » et
+  « zanakaolahy » gardés ; majuscule de début de vers gardée en poésie. Outils (scratchpad de la
+  session) : pwrite.py, cycle.sh (construction + tests), publish.sh (correctifs seuls sur `main`).
   Lecture de nuit dans le cloud (16 déc.) : `text-check` est aussi le dépôt privé
   `Arotiana137-51/e-baiboly-text-check` (consignes : `CLOUD.md`). Tâche planifiée du
   mercredi 23 h (compte arotiana@tottup.com, trig_01KgKPX8WHvQP9TgDRS815cd) ; celle du
