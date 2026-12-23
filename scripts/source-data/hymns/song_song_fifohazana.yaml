@@ -552,25 +552,25 @@ fifohazana::16:
     {- « Nisy anjely nihira teo, 
     'Zay nihira nanao hoe :
     Haleloia
-    Haleloia no ansandratray, 
+    Haleloia no asandratray, 
     Asandratray ho mandrakizay » -}
     
     {- « Andeha isika ry zareo
     Hitady fonenana tsara e!
     Haleloia
-    Haleloia no ansandratray, 
+    Haleloia no asandratray, 
     Asandratray ho mandrakizay » -}
     
     {- « Tsy vola, tsy harena be
     No aterinay aminao, fa
     Haleloia
-    Haleloia no ansandratray, 
+    Haleloia no asandratray, 
     Asandratray ho mandrakizay » -}
     
     {Andeha isika ry zareo
     Hitady fonenana tsara e !
     Haleloia
-    Haleloia no ansandratray, 
+    Haleloia no asandratray, 
     Asandratray ho mandrakizay.}
   song_chapter: fifohazana::II-1
   song_date_revised: null
@@ -620,11 +620,11 @@ fifohazana::17:
 fifohazana::18:
   song_book: fifohazana
   song_number: 18
-  song_name: '18. Iza moa izao mhira tsara izao?'
+  song_name: '18. Iza moa izao mihira tsara izao?'
   song_author: null
   song_comment: null
   song_text: |-
-    {- « Iza moa izao mhira tsara izao?
+    {- « Iza moa izao mihira tsara izao?
     Ary ny feony manako eran'ny lanitra, 
     Toy ny feon'ny mozika
     Ary ny feon'ny anjomara
@@ -1019,7 +1019,7 @@ fifohazana::27:
     Hobio ry mananan'aina
     Jeso Mpanjaka soa, 
     Ilay mendrika hoderaina, 
-    Fa tonga aty toko.
+    Fa tonga aty tokoa.
     Jereo ny tranon'omby, 
     Kintana iray iry, 
     Anjely no mihoby
@@ -1142,11 +1142,11 @@ fifohazana::30:
     
     {- « Ny anjely ao an-danitra
     Miara-paly amintsika, 
-    Ka mhira sy mihoby hoe
+    Ka mihira sy mihoby hoe
     Haleloia ! Haleloia » -}
     
     {- « Hosana
-    No ansandratray
+    No asandratray
     Ho an'Ilay tia anay » -}
     
     {- « Ny anjely ao an-danitra
@@ -1155,7 +1155,7 @@ fifohazana::30:
     Haleloia ! Haleloia » -}
     
     {- « Hosana
-    No ansandratray
+    No asandratray
     Ho an'Ilay tia anay » -}
   song_chapter: fifohazana::II-1
   song_date_revised: null
@@ -1216,7 +1216,7 @@ fifohazana::32:
     Tamin'ny mpiandry ondry
     Tany an-tsaha, ka nanao hoe :
     Teraka ho anareo
-    Ao an-tànana'i Davida
+    Ao an-tanànan'i Davida
     Ny Mpamonjy » -}
     
     {- « Ary mandehana ka mba haingàna
@@ -1313,7 +1313,7 @@ fifohazana::34:
     Ka mifalia, ry mino.}
     
     {Indro ny tenin'ny anjely milaza ny soa !
-    Teraka Jeso Mpamnjy antsika toko :
+    Teraka Jeso Mpamonjy antsika tokoa :
     O ! Mba derao
     Tonga ny andro vaovao
     Andron'ny Filazantsara.}
@@ -1543,7 +1543,7 @@ fifohazana::40:
     Nitambesatra taminy, 
     Ny helok'izao tontolo izao;
     Nivesatra ny fahotana, 
-    Nampagetaheta ny Tompo.
+    Nampangetaheta ny Tompo.
     Izy Irery no nitondra ny valin'ny ota » -}
     
     {- « Indrisy ! Indrisy !
@@ -1952,7 +1952,7 @@ fifohazana::49:
     Ny fahoriana nentinao, 
     Ry Zanak'Andriamanitra ô!
     Fa ny rànao latsaka
-    No mampisento anay anay;
+    No mampisento anay;
     Fa ny ainao 'zay niala
     no mampangoraka anay.
     Endre! mampieritreritra anay
@@ -2544,7 +2544,7 @@ fifohazana::62:
     {- « Ry Ranao ry Zanak'Ondry soa
     No manafaka ahy izao :
     Avy izahay izao, 
-    Ianao Izay mandrika handray
+    Ianao Izay mendrika handray
     Haleloia » -}
     
     {Avy izahay izao, 
@@ -2556,7 +2556,7 @@ fifohazana::62:
     {- « Ry Ranao ry Zanak'Ondry soa
     No manafaka ahy izao :
     Avy izahay izao, 
-    Ianao Izay mandrika handray
+    Ianao Izay mendrika handray
     Haleloia » -}
   song_chapter: fifohazana::II-5
   song_date_revised: null
@@ -3148,7 +3148,7 @@ fifohazana::77:
     {7.
     Dia ho be ny famindrampony
     Aminao noho ny fahotanao
-    Dia ho be ny famindrampoy
+    Dia ho be ny famindrampony
     Aminao izao.}
   song_chapter: fifohazana::IV-1
   song_date_revised: null
@@ -3420,7 +3420,7 @@ fifohazana::84:
     {4.
     Filemona, Hebreo, Jakoba, 
     Petera, isa, roa, 
-    Jona, isa, roa, telo, 
+    Jaona, isa, roa, telo, 
     Joda, Apokalypsy koa.
     [FIV.]}
     
@@ -4528,7 +4528,7 @@ fifohazana::109:
     Eo am-pitsarana
     A! izay 'ray ory e!
     Izy handray anay raha miala ety e!
-    Ka hisolo va vanay raha miditra
+    Ka hisolo vava anay raha miditra
     Eo am-pitsarana » -}
     
     {O! raha mino Azy ny fonao
@@ -5680,7 +5680,7 @@ fifohazana::136:
     Ka moa tia Ahy ve hianao ry tanora?
     Raha izany, mamalia tokoa izao.}
     
-    {{Vovon-kanaraka Anao ry Jeso Tompo;
+    {{Vonon-kanaraka Anao ry Jeso Tompo;
     Vonon-kanaraka Anao tokoa izahay, 
     Nefa tohano izao ny herinao tokoa
     Hahatanteraka izao ny adidinay.}}
@@ -5693,7 +5693,7 @@ fifohazana::136:
     [FIV.]}
     
     {3.
-    Ry Kitana ô! tariho izahay ho tonga, 
+    Ry Kintana ô! tariho izahay ho tonga, 
     Ka asehoy ny tara-pahazavana;
     Tantanonao ny dianay mba ho tontosa
     Eo amin'ny toerana izay ipetrahanao
@@ -7330,7 +7330,7 @@ fifohazana::176:
     Manohitra ahy »}
     
     {- « O! matahora fa aza ny maso
-    No apitrpitra;
+    No apitrapitra;
     Eny, ho'aho, izay mitomany
     Amin'ny ranomaso;
     Ranomaso tsy misy mpamoaka!
@@ -8204,7 +8204,7 @@ fifohazana::198:
     Ny olonao, Jehovah,
     Jehovah Tompo ô!
     Fa mandray soa isan'andro;
-    Isan'andro, inska'alina}
+    Isan'andro, isan'alina}
     
     {- « Ny orana be mamonto tany,
     Hafanàna mapaniry zava-maniry
@@ -8669,7 +8669,7 @@ fifohazana::210:
     {1.
     Ry zanak'Andriamanitra ô!
     Aza manahy na mivadi-po;
-    Na dia mafy y zava-manjo, 
+    Na dia mafy ny zava-manjo, 
     Andriamanitra momba anao.}
     
     {{Inona no mampanahy anao?
@@ -8873,7 +8873,7 @@ fifohazana::215:
     Ka sahia miteny hoe :
     To'zao! To 'zao »
     Tsy eto va
-    O nialany aina?
+    No nialany aina?
     Tsy eto va
     No tapaka ny kofehy?
     Tsy eto va
@@ -9861,7 +9861,7 @@ fifohazana::237:
     {- Miainga ankehitriny!
     Aza mba mangatak'andro
     Fa mihelina ka lasa
-    'zao fiainatsikaa izao :
+    'zao fiainantsika izao :
     Miasà re, milofosa koa, 
     Aza ela loatra hianao}
     
@@ -9974,7 +9974,7 @@ fifohazana::240:
     'Ndreto izahay ry Tompo
     Ho fanirakirakao :
     Hianao e! no nifidy
-    Y mpiasa hirakao.
+    Ny mpiasa hirakao.
     Manomeza hery be
     Ny mpiasa voafidinao
     - « Manampia! manampia!
@@ -10272,7 +10272,7 @@ fifohazana::248:
     Meteza fa izy hanambina ny asanao!}}
     
     {2.
-    Miandr dia miandry antsika izy izao, 
+    Miandry dia miandry antsika izy izao, 
     Hamonjy ireo asa tsy mpanao, 
     Ka isan'ny vonona va hianao
     Hamadika bainga, hamboatra ny lao
@@ -10664,7 +10664,7 @@ fifohazana::257:
     Ao ampitan'ilay lohasaha iray, 
     Alo-pahafatesana koa, 
     Moa mba tsinjonao va ilay tanàna iray, 
-    'Zay mamiratra toa vaotsoa}
+    'Zay mamiratra toa vatosoa}
     
     {{Ny masoandrony tsy mba milentika koa, 
     'Zay rehetra mby ao voadio avokoa, 
@@ -11067,7 +11067,7 @@ fifohazana::266:
     Manetsika anay eto koa.}
     
     {- « Mitaona ny fanahinay
-    Hidera ani Jehovah Ray
+    Hidera an'i Jehovah Ray
     Mitaona ny fanahinay
     Hidera an'i Jehovah Ray, 
     Miara midera ny Ray.}
@@ -11087,9 +11087,9 @@ fifohazana::266:
     Misantatra izany eto koa. »}
     
     {- « Akaro ny feo hifandray
-    Hidera ani Jehovah Ray
+    Hidera an'i Jehovah Ray
     Akaro ny feo hifandray
-    Hidera ani Jehovah Ray, 
+    Hidera an'i Jehovah Ray, 
     Miara-midera ny Ray.}
   song_chapter: fifohazana::XIV
   song_date_revised: null
@@ -11880,7 +11880,7 @@ fifohazana::285:
     Izao andro anio izao, 
     Tsy hay hadinoina
     Ry mpifoha ô!
-    Nanomezan'ny Tompo ny fahaleovatena
+    Nanomezan'ny Tompo ny fahaleovantena
     Hatao tsangam-bato anio izao.}
     
     {{« mifalia ry mpifoha ô!
@@ -12172,7 +12172,7 @@ fifohazana::292:
   song_text: |-
     {1.
     - « arahaba ry havan-drehetra izay vory eto ankehitriny, 
-    Tsy mba sampona fa tafahaona velona'aina, ka dia arahabaina:
+    Tsy mba sampona fa tafahaona velon'aina, ka dia arahabaina:
     Arahaba, arahaba mba hiara-mifaly » -}
     
     {2.
@@ -13278,7 +13278,7 @@ fifohazana::322:
     Endrey 'ty fitiavan-dehibe}
     
     {2.
-    Jeso 'lay tia tokoa no miantsoa anao
+    Jeso 'lay tia tokoa no miantso anao
     Milaza hoe: « Ny ota avelanao »
     Ny làlanao hazava, ny aizina hisava
     Jeso 'lay tia tokoa no miantso anao.}
