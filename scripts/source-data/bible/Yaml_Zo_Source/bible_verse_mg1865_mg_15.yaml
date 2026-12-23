@@ -61,7 +61,7 @@ mg1865::mg_15::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Mitredata, mpitahiry ny haren''ny fanjakana, dia nasain''i Kyrosy, mpanjakan''i Persia; namoaka ireny, ka nisainy sady natolony an''i Sesbazara, lehiben''ny firenen''i Joda.'
+  verse_text: 'Ary Mitredata, mpitahiry ny haren''ny fanjakana, dia nasain''i Kyrosy, mpanjakan''i Persia, namoaka ireny, ka nisainy sady natolony an''i Sesbazara, lehiben''ny firenen''i Joda.'
 mg1865::mg_15::1::9:
   verse_version: mg1865
   verse_book: mg_15
@@ -413,7 +413,7 @@ mg1865::mg_15::2::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpihira koa dia izao; Ny taranak''i Asafa dia valo amby roa-polo amby zato.'
+  verse_text: 'Ary ny mpihira koa dia izao: Ny taranak''i Asafa dia valo amby roa-polo amby zato.'
 mg1865::mg_15::2::42:
   verse_version: mg1865
   verse_book: mg_15
@@ -973,7 +973,7 @@ mg1865::mg_15::5::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izao koa no nataonay* taminy Iza avy no anaran''izay lehilahy manao io trano io? [*Na: (nataony)]'
+  verse_text: 'Ary izao koa no nataonay* taminy: Iza avy no anaran''izay lehilahy manao io trano io? [*Na: (nataony)]'
 mg1865::mg_15::5::5:
   verse_version: mg1865
   verse_book: mg_15
@@ -1237,7 +1237,7 @@ mg1865::mg_15::6::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa ny mpisorona sy ny Levita samy efa nanadio ny tenany rahateo, dia nadio izy rehetra ka namono ny Paska ho an''izay rehetra efa nody avy tamin''ny fahababoana sy ho an''ny mpisorona rahalahiny ary ho an''ny tenany,'
+  verse_text: 'fa ny mpisorona sy ny Levita samy efa nanadio ny tenany rahateo, dia nadio izy rehetra ka namono ny Paska ho an''izay rehetra efa nody avy tamin''ny fahababoana sy ho an''ny mpisorona rahalahiny ary ho an''ny tenany.'
 mg1865::mg_15::6::21:
   verse_version: mg1865
   verse_book: mg_15
@@ -2237,4 +2237,4 @@ mg1865::mg_15::10::44:
   verse_number: 44
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ireny rehetra ireny no samy efa naka vehivavy hafa firenena ho vadiny avokoa, sady efa niteraka ny vehivavy sasany tamin''ireny'
+  verse_text: 'Ireny rehetra ireny no samy efa naka vehivavy hafa firenena ho vadiny avokoa, sady efa niteraka ny vehivavy sasany tamin''ireny.'

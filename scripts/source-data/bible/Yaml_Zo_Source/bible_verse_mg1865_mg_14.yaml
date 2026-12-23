@@ -445,7 +445,7 @@ mg1865::mg_14::4::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny tavin-drano dia nipetraka tambonin''ny sarin''omby roa ambin''ny folo: ny telo nanatrika ny avaratra ny telo nanatrika ny andrefana, ny telo nanatrika ny atsimo, ary ny telo nanatrika ny atsinanana; ny tavin-drano lehibe* dia teo amboniny, ary niady vody izy rehetra. [*Hebreo: ranomasina]'
+  verse_text: 'Ary ny tavin-drano dia nipetraka tambonin''ny sarin''omby roa ambin''ny folo: ny telo nanatrika ny avaratra, ny telo nanatrika ny andrefana, ny telo nanatrika ny atsimo, ary ny telo nanatrika ny atsinanana; ny tavin-drano lehibe* dia teo amboniny, ary niady vody izy rehetra. [*Hebreo: ranomasina]'
 mg1865::mg_14::4::5:
   verse_version: mg1865
   verse_book: mg_14
@@ -533,7 +533,7 @@ mg1865::mg_14::4::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny tavin-drano lehibe* iray sy ny sarin''omby roa ambin''ny folo; ambaniny. [*Hebreo: ranomasina]'
+  verse_text: 'ary ny tavin-drano lehibe* iray sy ny sarin''omby roa ambin''ny folo ambaniny. [*Hebreo: ranomasina]'
 mg1865::mg_14::4::16:
   verse_version: mg1865
   verse_book: mg_14
@@ -1685,7 +1685,7 @@ mg1865::mg_14::10::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ireo tovolahy indray nihira taminy nanao taminy hoe: Izao no lazao amin''ny vahoaka izay niteny taminao hoe: Rainao nampitondra zioga mavesatra anay; fa inty kosa mby aminao, ka mba hamaivano aminay izany, izao no lazao aminy. Ny ankihikeliko dia lehibe noho ny valahan''ny raiko;'
+  verse_text: 'Ary ireo tovolahy indray nihira taminy nanao taminy hoe: Izao no lazao amin''ny vahoaka izay niteny taminao hoe: Rainao nampitondra zioga mavesatra anay; fa inty kosa mby aminao, ka mba hamaivano aminay izany, izao no lazao aminy: Ny ankihikeliko dia lehibe noho ny valahan''ny raiko;'
 mg1865::mg_14::10::11:
   verse_version: mg1865
   verse_book: mg_14
@@ -2333,7 +2333,7 @@ mg1865::mg_14::14::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Asa nitaraina tamin''i Jehovah Andriamaniny ka nanao hoe: Jehovah ô, tsy misy afa-tsy Ianao no mahavonjy ny tsy manan-kery, raha iadian''ny maro izy*, ka vonjeo izahay, Jehovah Andriamanitray o, fa Ianao no iankinanay, ary ny anaranao no andehananay hiady amin''ireto olona ireto. Jehovah ô. Ianao no Andriamanitray; aza avela hisy olona haharesy Anao. [*Na: Jehovah ô, mora foana aminao ny hamonjy na ny mahery na izay tsy manan-kery]'
+  verse_text: 'Ary Asa nitaraina tamin''i Jehovah Andriamaniny ka nanao hoe: Jehovah ô, tsy misy afa-tsy Ianao no mahavonjy ny tsy manan-kery, raha iadian''ny maro izy*, ka vonjeo izahay, Jehovah Andriamanitray o, fa Ianao no iankinanay, ary ny anaranao no andehananay hiady amin''ireto olona ireto. Jehovah ô, Ianao no Andriamanitray; aza avela hisy olona haharesy Anao. [*Na: Jehovah ô, mora foana aminao ny hamonjy na ny mahery na izay tsy manan-kery]'
 mg1865::mg_14::14::11:
   verse_version: mg1865
   verse_book: mg_14
@@ -2813,7 +2813,7 @@ mg1865::mg_14::18::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Josafata tamin''ny mpanjakan''ny Isiraely; Masïna ianao, anontanio aloha ny tenin''i Jehovah.'
+  verse_text: 'Ary hoy Josafata tamin''ny mpanjakan''ny Isiraely: Masïna ianao, anontanio aloha ny tenin''i Jehovah.'
 mg1865::mg_14::18::5:
   verse_version: mg1865
   verse_book: mg_14
@@ -3221,7 +3221,7 @@ mg1865::mg_14::20::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa indreo ny taranak''i Amona sy Moaba ary ny avy any an-tendrombohitra, Seïra, dia ilay tsy navelanao hotafihin''ny Isiraely, fony izy nivoaka avy tany amin''ny tany Egypta, ka nivily fa tsy nandringana azy;'
+  verse_text: 'Koa indreo ny taranak''i Amona sy Moaba ary ny avy any an-tendrombohitra Seïra, dia ilay tsy navelanao hotafihin''ny Isiraely, fony izy nivoaka avy tany amin''ny tany Egypta, ka nivily fa tsy nandringana azy;'
 mg1865::mg_14::20::11:
   verse_version: mg1865
   verse_book: mg_14

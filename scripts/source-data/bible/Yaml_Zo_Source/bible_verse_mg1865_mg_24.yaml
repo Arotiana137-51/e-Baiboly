@@ -1765,7 +1765,7 @@ mg1865::mg_24::8::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nahoana isika no mbola mipetra-poana? Mivoria ianareo, ka andeha isika hiditra any an-tanàna mimanda, ka dia ho faty ao; fa Jehovah Andriamanitra efa nanendry antsika ho faty ka nanome rano mangidy hosotrointsika Noho ny nanotantsika tamin''i Jehovah.'
+  verse_text: 'Nahoana isika no mbola mipetra-poana? Mivoria ianareo, ka andeha isika hiditra any an-tanàna mimanda, ka dia ho faty ao; fa Jehovah Andriamanitra efa nanendry antsika ho faty ka nanome rano mangidy hosotrointsika, noho ny nanotantsika tamin''i Jehovah.'
 mg1865::mg_24::8::15:
   verse_version: mg1865
   verse_book: mg_24
@@ -5653,7 +5653,7 @@ mg1865::mg_24::29::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary henjehiko amin''ny sabatra sy ny mosary ary ny areti-mandringana izy ka hatolotro ho mpanjenjena* any amin''ny fanjakana rehetra ambonin''ny tany, ho fanozonana sy figagana sy zavatra mampisitrisitra sy fandatsa ho an''ny firenena izay nandroahako, azy [*Na: ho fampangovitana]'
+  verse_text: 'Ary henjehiko amin''ny sabatra sy ny mosary ary ny areti-mandringana izy ka hatolotro ho mpanjenjena* any amin''ny fanjakana rehetra ambonin''ny tany, ho fanozonana sy figagana sy zavatra mampisitrisitra sy fandatsa ho an''ny firenena izay nandroahako azy [*Na: ho fampangovitana]'
 mg1865::mg_24::29::19:
   verse_version: mg1865
   verse_book: mg_24
@@ -5869,7 +5869,7 @@ mg1865::mg_24::30::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy misy handahatra ny teninao; Tsy manana plasitera fanasitranana hapetaka amin''ny ferinao ianao*. [*Na: Tsy misy mikarakara ny raharahanao hamoritana ny ferinao, Ary tsy, manana plasitera fanasitranana ianao]'
+  verse_text: 'Tsy misy handahatra ny teninao; Tsy manana plasitera fanasitranana hapetaka amin''ny ferinao ianao*. [*Na: Tsy misy mikarakara ny raharahanao hamoritana ny ferinao, Ary tsy manana plasitera fanasitranana ianao]'
 mg1865::mg_24::30::14:
   verse_version: mg1865
   verse_book: mg_24
@@ -6973,7 +6973,7 @@ mg1865::mg_24::34::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa izao no lazain''i Jehovah: Ianareo tsy nihaino Ahy ka tsy nety nitory fanafahana ho an''ny rahalahinareo sy ny namanareo avy; dia, indro, miantso fanafahana ho anareo kosa Aho, hoy Jehovah, nefa ho an''ny sabatra sy ny areti-mandringana ary ny mosary; ary hatolotro ho mpanjenjena any amin*''ny fanjakana rehetra amin''ny tany ianareo. [*Na: ho fampangovitana]'
+  verse_text: 'Koa izao no lazain''i Jehovah: Ianareo tsy nihaino Ahy ka tsy nety nitory fanafahana ho an''ny rahalahinareo sy ny namanareo avy; dia, indro, miantso fanafahana ho anareo kosa Aho, hoy Jehovah, nefa ho an''ny sabatra sy ny areti-mandringana ary ny mosary; ary hatolotro ho mpanjenjena* any amin''ny fanjakana rehetra amin''ny tany ianareo. [*Na: ho fampangovitana]'
 mg1865::mg_24::34::18:
   verse_version: mg1865
   verse_book: mg_24
@@ -10325,7 +10325,7 @@ mg1865::mg_24::51::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro mamely anao Aho, ry tendrombohitra ahitan-doza. Izay mandringana ny tany rehetra, hoy Jehovah; Ary hahinjitro ny tanako hamelezana anao, dia hakodiako hianjera amin''ny harambato ianao ka hataoko tendrombohitra mirehitra.'
+  verse_text: 'Indro mamely anao Aho, ry tendrombohitra ahitan-doza, Izay mandringana ny tany rehetra, hoy Jehovah; Ary hahinjitro ny tanako hamelezana anao, dia hakodiako hianjera amin''ny harambato ianao ka hataoko tendrombohitra mirehitra.'
 mg1865::mg_24::51::26:
   verse_version: mg1865
   verse_book: mg_24
@@ -10373,7 +10373,7 @@ mg1865::mg_24::51::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mifamoivoy be ihany ny iraka mpihazakazaka, ary mifamoivoy be ihany ny mpitondra teny, mba hanambara amin''ny mpanjakan''i Babylona Fa afaka ny tanànany manontolo.'
+  verse_text: 'Mifamoivoy be ihany ny iraka mpihazakazaka, ary mifamoivoy be ihany ny mpitondra teny, mba hanambara amin''ny mpanjakan''i Babylona, fa afaka ny tanànany manontolo.'
 mg1865::mg_24::51::32:
   verse_version: mg1865
   verse_book: mg_24
@@ -10573,7 +10573,7 @@ mg1865::mg_24::51::56:
   verse_number: 56
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tonga ao aminy, dia ao Babylona, ny mpandringana, ary voasambotra ny lehilahy maheriny; Tapatapaka avokoa ny tsipïkany Satria Jehovah dia Andriamanitry ny famaliana ka hamaly tokoa.'
+  verse_text: 'Fa tonga ao aminy, dia ao Babylona, ny mpandringana, ary voasambotra ny lehilahy maheriny; Tapatapaka avokoa ny tsipïkany; Satria Jehovah dia Andriamanitry ny famaliana ka hamaly tokoa.'
 mg1865::mg_24::51::57:
   verse_version: mg1865
   verse_book: mg_24

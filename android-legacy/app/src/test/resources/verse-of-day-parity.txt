@@ -911,8 +911,8 @@ TEXT	48.6.7	jesosy	Galatiana 6:7	Aza mety hofitahina ianareo; Andriamanitra tsy 
 TEXT	48.6.7	jesoa	Galatiana 6:7	Aza mety hofitahina ianareo; Andriamanitra tsy azo vazivazina, fa izay afafin'ny olona no hojinjany.
 TEXT	62.4.4	jesosy	1 Jaona 4:4	Anaka, ianareo dia avy amin'Andriamanitra ary efa naharesy ireny, satria lehibe Izay ao aminareo noho izay ao amin'izao tontolo izao.
 TEXT	62.4.4	jesoa	1 Jaona 4:4	Anaka, ianareo dia avy amin'Andriamanitra ary efa naharesy ireny, satria lehibe Izay ao aminareo noho izay ao amin'izao tontolo izao.
-TEXT	19.28.7	jesosy	Salamo 28:7	Jehovah no heriko sy ampingako; izy no nitokian'ny foko, ka voavonjy aho; dia mifaly ny foko, ka ny hirako no hiderako Azy.
-TEXT	19.28.7	jesoa	Salamo 28:7	Jehovah no heriko sy ampingako; izy no nitokian'ny foko, ka voavonjy aho; dia mifaly ny foko, ka ny hirako no hiderako Azy.
+TEXT	19.28.7	jesosy	Salamo 28:7	Jehovah no heriko sy ampingako; Izy no nitokian'ny foko, ka voavonjy aho; dia mifaly ny foko, ka ny hirako no hiderako Azy.
+TEXT	19.28.7	jesoa	Salamo 28:7	Jehovah no heriko sy ampingako; Izy no nitokian'ny foko, ka voavonjy aho; dia mifaly ny foko, ka ny hirako no hiderako Azy.
 TEXT	19.46.10	jesosy	Salamo 46:10	Mitsahara, ka aoka ho fantatrareo fa Izaho no Andriamanitra; hisandratra amin'ny firenen-tsamy hafa Aho, hisandratra amin'ny tany Aho.
 TEXT	19.46.10	jesoa	Salamo 46:10	Mitsahara, ka aoka ho fantatrareo fa Izaho no Andriamanitra; hisandratra amin'ny firenen-tsamy hafa Aho, hisandratra amin'ny tany Aho.
 TEXT	19.46.7	jesosy	Salamo 46:7	Jehovah, Tompon'ny maro, no momba antsika; Andriamanitr'i Jakoba no fiarovana avo ho antsika. [Sela.]
@@ -1721,8 +1721,8 @@ TEXT	45.6.12	jesosy	Romana 6:12	Koa aza avela ny ota hanjaka amin'ny tenanareo m
 TEXT	45.6.12	jesoa	Romana 6:12	Koa aza avela ny ota hanjaka amin'ny tenanareo mety maty hanarahanareo ny filany;
 TEXT	19.37.3	jesosy	Salamo 37:3	Matokia an'i Jehovah ianao, ka manaova soa, dia honina amin'ny tany ianao ka ho faly amin'ny fahamarinana.
 TEXT	19.37.3	jesoa	Salamo 37:3	Matokia an'i Jehovah ianao, ka manaova soa, dia honina amin'ny tany ianao ka ho faly amin'ny fahamarinana.
-TEXT	19.34.10	jesosy	Salamo 34:10	Na dia ny liona tanora aza tsy ampy hanina ka noana. Fa izay mitady an'i Jehovah kosa dia tsy ho orin-java-tsoa akory.
-TEXT	19.34.10	jesoa	Salamo 34:10	Na dia ny liona tanora aza tsy ampy hanina ka noana. Fa izay mitady an'i Jehovah kosa dia tsy ho orin-java-tsoa akory.
+TEXT	19.34.10	jesosy	Salamo 34:10	Na dia ny liona tanora aza tsy ampy hanina ka noana; Fa izay mitady an'i Jehovah kosa dia tsy ho orin-java-tsoa akory.
+TEXT	19.34.10	jesoa	Salamo 34:10	Na dia ny liona tanora aza tsy ampy hanina ka noana; Fa izay mitady an'i Jehovah kosa dia tsy ho orin-java-tsoa akory.
 TEXT	19.90.17	jesosy	Salamo 90:17	Ary aoka ho aminay ny fahasoavan'ny Tompo Andriamanitray; Ary ampitoero aminay ny asan'ny tananay; Eny, ny asan'ny tananay, ampitoero izy.
 TEXT	19.90.17	jesoa	Salamo 90:17	Ary aoka ho aminay ny fahasoavan'ny Tompo Andriamanitray; Ary ampitoero aminay ny asan'ny tananay; Eny, ny asan'ny tananay, ampitoero izy.
 TEXT	19.145.15-16	jesosy	Salamo 145:15-16	Ny mason'izao rehetra izao miandrandra Anao, Ary Ianao manome azy ny haniny amin'ny fotoany. Manokatra ny tananao Ianao Ka mahavoky soa ny zava-miaina rehetra.
@@ -1777,8 +1777,8 @@ TEXT	23.54.13	jesosy	Isaia 54:13	Ary ny zanakao rehetra dia ho samy efa nampiana
 TEXT	23.54.13	jesoa	Isaia 54:13	Ary ny zanakao rehetra dia ho samy efa nampianarin'i Jehovah, ka dia ho be ny fiadanan'ny zanakao.
 TEXT	23.44.3	jesosy	Isaia 44:3	Fa handatsaka rano amin'izay mangetaheta Aho, ary riaka ho amin'izay tany karankaina; Eny, handatsaka ny Fanahiko amin'ny taranakao Aho, ary ny fitahiako ho amin'ny terakao;
 TEXT	23.44.3	jesoa	Isaia 44:3	Fa handatsaka rano amin'izay mangetaheta Aho, ary riaka ho amin'izay tany karankaina; Eny, handatsaka ny Fanahiko amin'ny taranakao Aho, ary ny fitahiako ho amin'ny terakao;
-TEXT	19.103.17	jesosy	Salamo 103:17	Fa ny famindram-pon'i Jehovah dia hatramin'ny taloha indrindra ka ho mandrakizay amin'izay matahotra Azy Ary ny fahamarinany mihatra amin'ny taranaka.
-TEXT	19.103.17	jesoa	Salamo 103:17	Fa ny famindram-pon'i Jehovah dia hatramin'ny taloha indrindra ka ho mandrakizay amin'izay matahotra Azy Ary ny fahamarinany mihatra amin'ny taranaka.
+TEXT	19.103.17	jesosy	Salamo 103:17	Fa ny famindram-pon'i Jehovah dia hatramin'ny taloha indrindra ka ho mandrakizay amin'izay matahotra Azy, Ary ny fahamarinany mihatra amin'ny taranaka.
+TEXT	19.103.17	jesoa	Salamo 103:17	Fa ny famindram-pon'i Jehovah dia hatramin'ny taloha indrindra ka ho mandrakizay amin'izay matahotra Azy, Ary ny fahamarinany mihatra amin'ny taranaka.
 TEXT	24.31.17	jesosy	Jeremia 31:17	Ary misy fanantenana ho anao any amparany, hoy Jehovah; Fa ny zaza dia hiverina ho any amin'ny taniny indray.
 TEXT	24.31.17	jesoa	Jeremia 31:17	Ary misy fanantenana ho anao any amparany, hoy Jehovah; Fa ny zaza dia hiverina ho any amin'ny taniny indray.
 TEXT	23.40.11	jesosy	Isaia 40:11	Hiandry ny ondriny tahaka ny mpiandry ondry Izy; Ny sandriny no hanangonany ny zanak'ondry, ka hotrotroiny eo an-tratrany ireny, ary horoahiny miadana ny ampianahany.
