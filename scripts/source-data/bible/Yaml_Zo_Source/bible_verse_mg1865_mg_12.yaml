@@ -749,7 +749,7 @@ mg1865::mg_12::4::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ravehivavy dia nanisy lasely ny borikivavy, ka hoy izy tamin''ny zatovony: Ampandehano, izy ka mizora; aza miahotrahotra akory amin''ny fampandehananao azy, raha tsy ampijanoniko ianao.'
+  verse_text: 'Ary ravehivavy dia nanisy lasely ny borikivavy, ka hoy izy tamin''ny zatovony: Ampandehano izy, ka mizora; aza miahotrahotra akory amin''ny fampandehananao azy, raha tsy ampijanoniko ianao.'
 mg1865::mg_12::4::25:
   verse_version: mg1865
   verse_book: mg_12
@@ -1749,7 +1749,7 @@ mg1865::mg_12::8::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny taona faharoa ambin''ny folo nanjakan''i Jorama, zanak''i Ahaba, mpanjakan''ny Isiraely, no vao nanjakan''i Ahazia, zanak''i Jehorama, mpanjakan''ny Joda,'
+  verse_text: 'Ary tamin''ny taona faharoa ambin''ny folo nanjakan''i Jorama, zanak''i Ahaba, mpanjakan''ny Isiraely, no vao nanjakan''i Ahazia, zanak''i Jehorama, mpanjakan''ny Joda.'
 mg1865::mg_12::8::26:
   verse_version: mg1865
   verse_book: mg_12
@@ -2485,7 +2485,7 @@ mg1865::mg_12::11::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Joiada mpisorona nandidy ny kapiteny, mpifehy ny miaramila, ka nanao taminy hoe: Avoahy eny ivelan''ny laharana izy, ary izay manaraka azy dia vonoy amin''ny sabatra. Fa ny mpisorona efa nandrara hoe Aza vonoina ao an-tranon''i Jehovah izy.'
+  verse_text: 'Fa Joiada mpisorona nandidy ny kapiteny, mpifehy ny miaramila, ka nanao taminy hoe: Avoahy eny ivelan''ny laharana izy, ary izay manaraka azy dia vonoy amin''ny sabatra. Fa ny mpisorona efa nandrara hoe: Aza vonoina ao an-tranon''i Jehovah izy.'
 mg1865::mg_12::11::16:
   verse_version: mg1865
   verse_book: mg_12
@@ -2533,7 +2533,7 @@ mg1865::mg_12::12::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanjakan''i Joasy tamin''ny Joda, sy ny nanamboarana ny rafitry ny tempoly'
-  verse_text: 'Fito taona Joasy fony izy vao nanjaka:'
+  verse_text: 'Fito taona Joasy fony izy vao nanjaka.'
 mg1865::mg_12::12::2:
   verse_version: mg1865
   verse_book: mg_12
@@ -3573,7 +3573,7 @@ mg1865::mg_12::16::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nesorin''i Ahaza mpanjaka ny kibon''ny fitoeran-tavin-drano; ary nesoriny ny tavin-drano, ary ilay tavin-drano lehibe* dia nampidininy niala tamin''ireo omby varahina: izay teo ambaniny ka nataony teo ambony lampivato. [*Hebreo: ranomasina]'
+  verse_text: 'Ary nesorin''i Ahaza mpanjaka ny kibon''ny fitoeran-tavin-drano; ary nesoriny ny tavin-drano, ary ilay tavin-drano lehibe* dia nampidininy niala tamin''ireo omby varahina izay teo ambaniny ka nataony teo ambony lampivato. [*Hebreo: ranomasina]'
 mg1865::mg_12::16::18:
   verse_version: mg1865
   verse_book: mg_12
@@ -3869,7 +3869,7 @@ mg1865::mg_12::17::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mandraka androany dia mbola manao araka ny fanaony teo ihany izy: tsy dia matahotra an''i Jehovah, ary tsy dia manao araka ny fomban-drazany, na araka ny lalàna sy ny didy izay nandidian''i Jehovah ny taranak''i Jakoba, izay nataony hoe Isiraely'
+  verse_text: 'Mandraka androany dia mbola manao araka ny fanaony teo ihany izy: tsy dia matahotra an''i Jehovah, ary tsy dia manao araka ny fomban-drazany, na araka ny lalàna sy ny didy izay nandidian''i Jehovah ny taranak''i Jakoba, izay nataony hoe Isiraely;'
 mg1865::mg_12::17::35:
   verse_version: mg1865
   verse_book: mg_12
@@ -4229,7 +4229,7 @@ mg1865::mg_12::19::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny namonjena an''i Jerosalema, sy ny nandringanana ny miaramilan''i Sankeriba, mbamin''ny nahafatesan''ny tenany'
-  verse_text: 'Ary raha nandre izany Hezekia mpanjaka, dia nandriatra ny fitafiany izy sady nitafy lamba fisaonana ka lasa niditra tao an-tranon''i Jehovah,'
+  verse_text: 'Ary raha nandre izany Hezekia mpanjaka, dia nandriatra ny fitafiany izy sady nitafy lamba fisaonana ka lasa niditra tao an-tranon''i Jehovah.'
 mg1865::mg_12::19::2:
   verse_version: mg1865
   verse_book: mg_12
@@ -4397,7 +4397,7 @@ mg1865::mg_12::19::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa iza no nohaikainao sy nompanao? Ary hanohitra an''iza no nanandratanao ny feonao sy nampiandrandranao ny masonao any ambony hanohitra ny Iray Masin''ny Isiraely.'
+  verse_text: 'Fa iza no nohaikainao sy nompanao? Ary hanohitra an''iza no nanandratanao ny feonao sy nampiandrandranao ny masonao any ambony? Hanohitra ny Iray Masin''ny Isiraely.'
 mg1865::mg_12::19::23:
   verse_version: mg1865
   verse_book: mg_12

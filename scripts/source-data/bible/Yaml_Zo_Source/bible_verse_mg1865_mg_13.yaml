@@ -957,7 +957,7 @@ mg1865::mg_13::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehorama no zanakalahin''i Josafata, Ahazia no zanakalahin''i Jehorama. Joasy no zanakalahin''i Ahazia,'
+  verse_text: 'Jehorama no zanakalahin''i Josafata, Ahazia no zanakalahin''i Jehorama, Joasy no zanakalahin''i Ahazia,'
 mg1865::mg_13::3::12:
   verse_version: mg1865
   verse_book: mg_13
@@ -2877,7 +2877,7 @@ mg1865::mg_13::8::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary Moza niteraka an''i Binea; Rafa no zanakalahin''i Binea, Elasa no zanakalahin''i Rafa, Azela no zanakalahin''i Elasa'
+  verse_text: 'ary Moza niteraka an''i Binea; Rafa no zanakalahin''i Binea, Elasa no zanakalahin''i Rafa, Azela no zanakalahin''i Elasa.'
 mg1865::mg_13::8::38:
   verse_version: mg1865
   verse_book: mg_13
@@ -3381,7 +3381,7 @@ mg1865::mg_13::11::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hatry ny fahiny ihany koa, fony Saoly mbola nanjaka aza, dia ianao ihany no mpitarika ny Isiraely nivoaka sy niditra; ary hoy Jehovah Andriamanitrao taminao; Ianao no ho mpiandry ny Isiraely oloko, ary ianao no ho mpanapaka azy.'
+  verse_text: 'Hatry ny fahiny ihany koa, fony Saoly mbola nanjaka aza, dia ianao ihany no mpitarika ny Isiraely nivoaka sy niditra; ary hoy Jehovah Andriamanitrao taminao: Ianao no ho mpiandry ny Isiraely oloko, ary ianao no ho mpanapaka azy.'
 mg1865::mg_13::11::3:
   verse_version: mg1865
   verse_book: mg_13
@@ -4069,7 +4069,7 @@ mg1865::mg_13::13::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny namindrana ny fiara niala tao Kiriata-jearima, sy ny nitoerany tao an-tranon''i Obed-edoma'
-  verse_text: 'Ary Davida naka saina tamin''ny mpifehy arivo sy ny mpifehy zato, dia ny mpifehy rehetra,'
+  verse_text: 'Ary Davida naka saina tamin''ny mpifehy arivo sy ny mpifehy zato, dia ny mpifehy rehetra.'
 mg1865::mg_13::13::2:
   verse_version: mg1865
   verse_book: mg_13
@@ -4661,7 +4661,7 @@ mg1865::mg_13::16::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsarovy mandrakizay ny fanekeny. Dia ilay teny voadidiny ho an''ny taranaka arivo mandimby,'
+  verse_text: 'Tsarovy mandrakizay ny fanekeny, Dia ilay teny voadidiny ho an''ny taranaka arivo mandimby,'
 mg1865::mg_13::16::16:
   verse_version: mg1865
   verse_book: mg_13
@@ -5517,7 +5517,7 @@ mg1865::mg_13::21::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''Andriamanitra; Efa nanota indrindra aho tamin''izao nataoko izao; koa ankehitriny, mifona aminao aho, esory ny heloky ny mpanomponao, fa efa nanao fahadalana lehibe tokoa aho.'
+  verse_text: 'Ary hoy Davida tamin''Andriamanitra: Efa nanota indrindra aho tamin''izao nataoko izao; koa ankehitriny, mifona aminao aho, esory ny heloky ny mpanomponao, fa efa nanao fahadalana lehibe tokoa aho.'
 mg1865::mg_13::21::9:
   verse_version: mg1865
   verse_book: mg_13
@@ -6261,7 +6261,7 @@ mg1865::mg_13::24::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny taranak''i Levy sisa dia izao; Tamin''ny taranak''i Amrama dia Sobaela; tamin''ny zanak''i Sobaela dia Jedala.'
+  verse_text: 'Ary tamin''ny taranak''i Levy sisa dia izao: Tamin''ny taranak''i Amrama dia Sobaela; tamin''ny zanak''i Sobaela dia Jedala.'
 mg1865::mg_13::24::21:
   verse_version: mg1865
   verse_book: mg_13

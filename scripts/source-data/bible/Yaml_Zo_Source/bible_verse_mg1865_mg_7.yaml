@@ -1125,7 +1125,7 @@ mg1865::mg_7::5::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Teo amin''ny tongo-dravehivavy no niondrehany nahalavoany niamparany, eny, teo amin''ny tongony no niondrehany nahalavoany teo amin''izay niondrehany no niamparan''ny fatiny.'
+  verse_text: 'Teo amin''ny tongo-dravehivavy no niondrehany nahalavoany niamparany, eny, teo amin''ny tongony no niondrehany nahalavoany; teo amin''izay niondrehany no niamparan''ny fatiny.'
 mg1865::mg_7::5::28:
   verse_version: mg1865
   verse_book: mg_7
@@ -1461,7 +1461,7 @@ mg1865::mg_7::6::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia nisy izany; fa nifoha, maraina koa izy, ka nofiazany ny volon''ondry, ary nisy ranon''ando eran''ny lovia.'
+  verse_text: 'Ary dia nisy izany; fa nifoha maraina koa izy, ka nofiazany ny volon''ondry, ary nisy ranon''ando eran''ny lovia.'
 mg1865::mg_7::6::39:
   verse_version: mg1865
   verse_book: mg_7
@@ -2013,7 +2013,7 @@ mg1865::mg_7::9::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy nilaza izany tamin''i Jotama, dia nandeha izy ka nitsangana teo an-tampon''ny tendrombohitra Gerizima, ary nanandratra ny feony ka niantso hoe: Mihainoa, ahy ianareo mponina ao Sekema mba hihainoan''Andriamanitra anareo kosa.'
+  verse_text: 'Ary nisy nilaza izany tamin''i Jotama, dia nandeha izy ka nitsangana teo an-tampon''ny tendrombohitra Gerizima, ary nanandratra ny feony ka niantso hoe: Mihainoa ahy, ianareo mponina ao Sekema mba hihainoan''Andriamanitra anareo kosa.'
 mg1865::mg_7::9::8:
   verse_version: mg1865
   verse_book: mg_7
@@ -2253,7 +2253,7 @@ mg1865::mg_7::9::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niteny indray Gala ka nanao hoe: Indreo, misy olona eo amin''ny havoana, ary, indreo misy, antokony hafa mandeha amin''ny lalana eo amin''ny hazo terebinta Meonenima*. [*Hebreo: mpanandro]'
+  verse_text: 'Dia niteny indray Gala ka nanao hoe: Indreo, misy olona eo amin''ny havoana, ary, indreo, misy antokony hafa mandeha amin''ny lalana eo amin''ny hazo terebinta Meonenima*. [*Hebreo: mpanandro]'
 mg1865::mg_7::9::38:
   verse_version: mg1865
   verse_book: mg_7
@@ -2293,7 +2293,7 @@ mg1865::mg_7::9::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony ampitson''iny dia nivoaka ho any an-tsaha ny olona; ary nolazaina tamin''i Abimeleka izany,'
+  verse_text: 'Ary nony ampitson''iny dia nivoaka ho any an-tsaha ny olona; ary nolazaina tamin''i Abimeleka izany.'
 mg1865::mg_7::9::43:
   verse_version: mg1865
   verse_book: mg_7
@@ -3341,7 +3341,7 @@ mg1865::mg_7::14::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tamin''ny andro fahafito, raha tsy mbola maty ny masoandro, dia hoy ny lehilahy tao an-tanàna tamin''i Samsona: Inona no mamy noho ny tantely; Ary inona no mahery noho ny liona? Ary hoy kosa izy taminy: Raha tsy nampiasa ny ombivavikeliko ianareo. Dia tsy ho nahalala ny fampanonona nataoko.'
+  verse_text: 'Ary nony tamin''ny andro fahafito, raha tsy mbola maty ny masoandro, dia hoy ny lehilahy tao an-tanàna tamin''i Samsona: Inona no mamy noho ny tantely; Ary inona no mahery noho ny liona? Ary hoy kosa izy taminy: Raha tsy nampiasa ny ombivavikeliko ianareo, dia tsy ho nahalala ny fampanonona nataoko.'
 mg1865::mg_7::14::19:
   verse_version: mg1865
   verse_book: mg_7
@@ -4541,7 +4541,7 @@ mg1865::mg_7::20::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niakatra ny Zanak''Isiraely ka nitomany teo anatrehan''i Jehovah mandra-paharivan''ny andro, dia nanontany tamin''i Jehovah hoe: Handroso indray va aho hiady amin''ny taranak''i Benjamina rahalahiko? Ary hoy Jehovah: Miakara hiady aminy.)'
+  verse_text: '(Ary niakatra ny Zanak''Isiraely ka nitomany teo anatrehan''i Jehovah mandra-paharivan''ny andro, dia nanontany tamin''i Jehovah hoe: Handroso indray va aho hiady amin''ny taranak''i Benjamina rahalahiko? Ary hoy Jehovah: Miakara hiady aminy.)'
 mg1865::mg_7::20::24:
   verse_version: mg1865
   verse_book: mg_7

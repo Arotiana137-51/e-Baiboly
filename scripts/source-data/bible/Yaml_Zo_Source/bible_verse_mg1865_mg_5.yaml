@@ -445,7 +445,7 @@ mg1865::mg_5::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny Emima nonina tany fahiny, dia firenena lehibe sy maro isa ary olona lava tahaka ny Anakita.'
+  verse_text: '(Ny Emima nonina tany fahiny, dia firenena lehibe sy maro isa ary olona lava tahaka ny Anakita.'
 mg1865::mg_5::2::11:
   verse_version: mg1865
   verse_book: mg_5
@@ -525,7 +525,7 @@ mg1865::mg_5::2::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany koa no natao ho tanin''ny Refaita; fa ny Refaita no nitoetra tao tany aloha ka nataon''ny Amonita hoe Zamzomita.'
+  verse_text: '(Izany koa no natao ho tanin''ny Refaita; fa ny Refaita no nitoetra tao tany aloha ka nataon''ny Amonita hoe Zamzomita.'
 mg1865::mg_5::2::21:
   verse_version: mg1865
   verse_book: mg_5
@@ -3061,7 +3061,7 @@ mg1865::mg_5::13::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha mitaona anao mangingina ny rahalahinao, zanaky ny reninao, na ny zanakaolahy, na ny zanakao-vavy, na ny vady andefimandrinao na ny sakaizanao izay toy ny ainao, ka manao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrao, na ny razanao),'
+  verse_text: 'Raha mitaona anao mangingina ny rahalahinao, zanaky ny reninao, na ny zanakaolahy, na ny zanakao-vavy, na ny vady andefimandrinao na ny sakaizanao izay toy ny ainao, ka manao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrao, na ny razanao,'
 mg1865::mg_5::13::8:
   verse_version: mg1865
   verse_book: mg_5
@@ -3117,7 +3117,7 @@ mg1865::mg_5::13::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nisy olona tena ratsy fanahy nivoaka avy teo aminao ka nitaona ny mponina ao an-tanànany nanao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrareo).'
+  verse_text: 'Nisy olona tena ratsy fanahy nivoaka avy teo aminao ka nitaona ny mponina ao an-tanànany nanao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrareo);'
 mg1865::mg_5::13::15:
   verse_version: mg1865
   verse_book: mg_5
@@ -3261,7 +3261,7 @@ mg1865::mg_5::14::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny papango sy ny voromahery sy ny papango mainty, samy araka ny karazany, avy'
+  verse_text: 'ary ny papango sy ny voromahery sy ny papango mainty, samy araka ny karazany avy,'
 mg1865::mg_5::14::14:
   verse_version: mg1865
   verse_book: mg_5
@@ -4597,7 +4597,7 @@ mg1865::mg_5::21::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia tsy havela hiloaka alina eo amin''ny hazo ny fatiny, fa tsy maintsy halevinao androtr''iny ihany izy (fa voaozon''Andriamanitra ny mihantona amin''ny hazo) koa aza lotoina ny taninao, izay omen''i Jehovah Andriamanitrao anao ho lovanao.'
+  verse_text: 'dia tsy havela hiloaka alina eo amin''ny hazo ny fatiny, fa tsy maintsy halevinao androtr''iny ihany izy (fa voaozon''Andriamanitra ny mihantona amin''ny hazo); koa aza lotoina ny taninao, izay omen''i Jehovah Andriamanitrao anao ho lovanao.'
 mg1865::mg_5::22::1:
   verse_version: mg1865
   verse_book: mg_5
@@ -7381,7 +7381,7 @@ mg1865::mg_5::33::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny amin''i LEVY dia hoy izy: Ny Tomimanao sy ny Orimanao dia amin''ny olonao masina. Izay nizahanao toetra tao Masa Sy nifamalianao tao amin''ny ranon''i Meriba,'
+  verse_text: 'Ary ny amin''i LEVY dia hoy izy: Ny Tomimanao sy ny Orimanao dia amin''ny olonao masina, Izay nizahanao toetra tao Masa Sy nifamalianao tao amin''ny ranon''i Meriba,'
 mg1865::mg_5::33::9:
   verse_version: mg1865
   verse_book: mg_5

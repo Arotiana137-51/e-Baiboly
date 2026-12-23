@@ -1485,7 +1485,7 @@ mg1865::mg_9::9::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Saoly tamin''ny zatovony: indro, raha mankany isika, inona moa no haterintsika ho an-dralehilahy? fa efa lany ny mofo rehetra tao amin''ny fitondrantsika, ary tsy misy zavatra haterintsika ho an''ny lehilahin''Andriamanitra; ka inona moa no aty amintsika?'
+  verse_text: 'Dia hoy Saoly tamin''ny zatovony: Indro, raha mankany isika, inona moa no haterintsika ho an-dralehilahy? fa efa lany ny mofo rehetra tao amin''ny fitondrantsika, ary tsy misy zavatra haterintsika ho an''ny lehilahin''Andriamanitra; ka inona moa no aty amintsika?'
 mg1865::mg_9::9::8:
   verse_version: mg1865
   verse_book: mg_9
@@ -1725,7 +1725,7 @@ mg1865::mg_9::10::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tonga tany Gibea, izy indro, ny mpaminany maro irai-dia nifanena taminy; dia nilatsaka tamin''i Saoly ny Fanahin''Andriamanitra, ka naminany teo aminy izy.'
+  verse_text: 'Ary rehefa tonga tany Gibea izy, indro, ny mpaminany maro irai-dia nifanena taminy; dia nilatsaka tamin''i Saoly ny Fanahin''Andriamanitra, ka naminany teo aminy izy.'
 mg1865::mg_9::10::11:
   verse_version: mg1865
   verse_book: mg_9
@@ -2133,7 +2133,7 @@ mg1865::mg_9::12::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ny vahoaka rehetra tamin''i Samoela: Mangataha amin''i Jehovah Andriamanitrao ho an''ny mpanomponao, Fandrao maty izahay! fa efa nanao izao ratsy izao izahay ho fanampin''ny fahotanay rehetra, satria nangataka mpanjaka ho anay.'
+  verse_text: 'Dia hoy ny vahoaka rehetra tamin''i Samoela: Mangataha amin''i Jehovah Andriamanitrao ho an''ny mpanomponao, fandrao maty izahay; fa efa nanao izao ratsy izao izahay ho fanampin''ny fahotanay rehetra, satria nangataka mpanjaka ho anay.'
 mg1865::mg_9::12::20:
   verse_version: mg1865
   verse_book: mg_9
@@ -2229,7 +2229,7 @@ mg1865::mg_9::13::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony hitan''ny lehilahy amin''ny Isiraely fa poritra izy (fa efa ory indrindra ny olona), dia niery tany an-johy sy tany amin''ny kirihitrala sy tany, amin''ny harambato sy tany amin''ny fierena ary tany amin''ny lavaka famorian-drano izy.'
+  verse_text: 'Ary nony hitan''ny lehilahy amin''ny Isiraely fa poritra izy (fa efa ory indrindra ny olona), dia niery tany an-johy sy tany amin''ny kirihitrala sy tany amin''ny harambato sy tany amin''ny fierena ary tany amin''ny lavaka famorian-drano izy.'
 mg1865::mg_9::13::7:
   verse_version: mg1865
   verse_book: mg_9
@@ -2309,7 +2309,7 @@ mg1865::mg_9::13::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: 'Ny nampahorian''ny Filistina ny Isiraely, sy ny nahasahian''i Jonatana namely azy'
-  verse_text: 'Ary raha mbola nitoetra tany Gibean''ny Benjamina Saoly sy Jonatana zanany sy ny vahoaka teo amin''izy roa lahy, ary ny Filistina kosa nitoby, tany Mikmasy.'
+  verse_text: 'Ary raha mbola nitoetra tany Gibean''ny Benjamina Saoly sy Jonatana zanany sy ny vahoaka teo amin''izy roa lahy, ary ny Filistina kosa nitoby tany Mikmasy;'
 mg1865::mg_9::13::17:
   verse_version: mg1865
   verse_book: mg_9
@@ -3437,7 +3437,7 @@ mg1865::mg_9::17::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny lehilahy rehetra amin''ny Isiraely, raha nahita io lehilahy io, dia nandositra azy, fa natahotra indrindra izy.'
+  verse_text: 'Ary ny lehilahy rehetra amin''ny Isiraely, raha nahita io lehilahy io, dia nandositra azy, fa natahotra indrindra izy.'
 mg1865::mg_9::17::25:
   verse_version: mg1865
   verse_book: mg_9
@@ -4085,7 +4085,7 @@ mg1865::mg_9::19::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Saoly tamin''i Mikala: Nahoana ianao no namitaka ahy toy izany ka nandefa ny fahavaloko, ary afa-nandositra izy? Fa hoy Mikala tamin''i Saoly: Hoy izy tamiko: Avelao aho handeha, fandrao hovonoiko'
+  verse_text: 'Dia hoy Saoly tamin''i Mikala: Nahoana ianao no namitaka ahy toy izany ka nandefa ny fahavaloko, ary afa-nandositra izy? Fa hoy Mikala tamin''i Saoly: Hoy izy tamiko: Avelao aho handeha, fandrao hovonoiko ianao.'
 mg1865::mg_9::19::18:
   verse_version: mg1865
   verse_book: mg_9
@@ -4381,7 +4381,7 @@ mg1865::mg_9::20::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nirehitra tamin''i Jonatana ny fahatezeran''i Saoly, ka hoy izy taminy: Ianao zanaky ny vehivavy maditra sy mpiodina, moa tsy fantatro va fa mifidy ny zanak''i Jese ianao ho henatrao sy ho henatry ny kibon*''ny reninao. [*Hebreo: fitanjahan'']'
+  verse_text: 'Dia nirehitra tamin''i Jonatana ny fahatezeran''i Saoly, ka hoy izy taminy: Ianao zanaky ny vehivavy maditra sy mpiodina, moa tsy fantatro va fa mifidy ny zanak''i Jese ianao ho henatrao sy ho henatry ny kibon*''ny reninao? [*Hebreo: fitanjahan'']'
 mg1865::mg_9::20::31:
   verse_version: mg1865
   verse_book: mg_9
@@ -5973,7 +5973,7 @@ mg1865::mg_9::28::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Samoela: Nahoana no manontany amiko ianao, nefa Jehovah efa mahafoy anao ka tonga fahavalonao.'
+  verse_text: 'Ary hoy Samoela: Nahoana no manontany amiko ianao, nefa Jehovah efa mahafoy anao ka tonga fahavalonao?'
 mg1865::mg_9::28::17:
   verse_version: mg1865
   verse_book: mg_9
