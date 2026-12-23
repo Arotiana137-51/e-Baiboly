@@ -2525,7 +2525,7 @@ mg1865::mg_46::14::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny fihoaran''ny fahaizana haminany noho ny fahaizana hanao fiteny tsy fantatra'
-  verse_text: 'Miezaha mitady ny fitiavana, nefa maniria fatratra ny zava-panahy koa, indrindra fa ny haminany'
+  verse_text: 'Miezaha mitady ny fitiavana, nefa maniria fatratra ny zava-panahy koa, indrindra fa ny haminany.'
 mg1865::mg_46::14::2:
   verse_version: mg1865
   verse_book: mg_46
@@ -2645,7 +2645,7 @@ mg1865::mg_46::14::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha misaotra am-panahy fotsiny ihany ianao, hataon''izay tsy mahay ahoana no hanao Amena, raha misaotra ianao? satria tsy mahalala izay lazainao izy.'
+  verse_text: 'Fa raha misaotra am-panahy fotsiny ihany ianao, hataon''izay tsy mahay ahoana no hanao Amena, raha misaotra ianao, satria tsy mahalala izay lazainao izy?'
 mg1865::mg_46::14::17:
   verse_version: mg1865
   verse_book: mg_46
@@ -3197,7 +3197,7 @@ mg1865::mg_46::15::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary araka izany koa no voasoratra hoe: Adama voalohan-dahy natao manan''aina (Genesisy 2:7) Adama farany natao fanahy mahavelona.'
+  verse_text: 'Ary araka izany koa no voasoratra hoe: Adama voalohan-dahy natao manan''aina (Genesisy 2:7); Adama farany natao fanahy mahavelona.'
 mg1865::mg_46::15::46:
   verse_version: mg1865
   verse_book: mg_46

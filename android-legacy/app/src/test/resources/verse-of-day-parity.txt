@@ -1113,8 +1113,8 @@ TEXT	45.8.37	jesosy	Romana 8:37	Kanefa amin'izany rehetra izany dia manoatra noh
 TEXT	45.8.37	jesoa	Romana 8:37	Kanefa amin'izany rehetra izany dia manoatra noho ny mpandresy isika amin'ny alalan'ilay tia antsika.
 TEXT	47.4.16	jesosy	2 Korintiana 4:16	Ary tsy ketraka izahay; fa na dia mihalevona aza ny toetray ivelany, dia havaozina isan'andro isan'andro kosa ny toetray anatiny.
 TEXT	47.4.16	jesoa	2 Korintiana 4:16	Ary tsy ketraka izahay; fa na dia mihalevona aza ny toetray ivelany, dia havaozina isan'andro isan'andro kosa ny toetray anatiny.
-TEXT	48.5.22-23	jesosy	Galatiana 5:22-23	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po fahamoram-panahy, fanaovan-tsoa, fahamarinana, fahalemem-panahy, fahononam-po; tsy misy lalàna manohitra izany.
-TEXT	48.5.22-23	jesoa	Galatiana 5:22-23	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po fahamoram-panahy, fanaovan-tsoa, fahamarinana, fahalemem-panahy, fahononam-po; tsy misy lalàna manohitra izany.
+TEXT	48.5.22-23	jesosy	Galatiana 5:22-23	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po, fahamoram-panahy, fanaovan-tsoa, fahamarinana, fahalemem-panahy, fahononam-po; tsy misy lalàna manohitra izany.
+TEXT	48.5.22-23	jesoa	Galatiana 5:22-23	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po, fahamoram-panahy, fanaovan-tsoa, fahamarinana, fahalemem-panahy, fahononam-po; tsy misy lalàna manohitra izany.
 TEXT	56.2.11	jesosy	Titosy 2:11	Fa efa miseho ny fahasoavan'Andriamanitra, izay famonjena ny olona rehetra,
 TEXT	56.2.11	jesoa	Titosy 2:11	Fa efa miseho ny fahasoavan'Andriamanitra, izay famonjena ny olona rehetra,
 TEXT	20.4.23	jesosy	Ohabolana 4:23	Tandremo ny fonao mihoatra noho izay rehetra tokony hotandremana; Fa avy ao aminy no ihavian'ny aina.
@@ -1225,8 +1225,8 @@ TEXT	2.33.14	jesosy	Eksodosy 33:14	Dia hoy Izy: Ny Tavako no handeha, dia hanome
 TEXT	2.33.14	jesoa	Eksodosy 33:14	Dia hoy Izy: Ny Tavako no handeha, dia hanome anao fitsaharana Aho.
 TEXT	20.23.18	jesosy	Ohabolana 23:18	Fa raha mbola hisy koa ny farany, Dia tsy ho foana ny fanantenanao.
 TEXT	20.23.18	jesoa	Ohabolana 23:18	Fa raha mbola hisy koa ny farany, Dia tsy ho foana ny fanantenanao.
-TEXT	62.4.7	jesosy	1 Jaona 4:7	Ry malala, aoka hifankatia isika; fa avy amin'Andriamanitra ny fitiavana, ary Izay rehetra tia no naterak'Andriamanitra sady mahalala an'Andriamanitra.
-TEXT	62.4.7	jesoa	1 Jaona 4:7	Ry malala, aoka hifankatia isika; fa avy amin'Andriamanitra ny fitiavana, ary Izay rehetra tia no naterak'Andriamanitra sady mahalala an'Andriamanitra.
+TEXT	62.4.7	jesosy	1 Jaona 4:7	Ry malala, aoka hifankatia isika; fa avy amin'Andriamanitra ny fitiavana, ary izay rehetra tia no naterak'Andriamanitra sady mahalala an'Andriamanitra.
+TEXT	62.4.7	jesoa	1 Jaona 4:7	Ry malala, aoka hifankatia isika; fa avy amin'Andriamanitra ny fitiavana, ary izay rehetra tia no naterak'Andriamanitra sady mahalala an'Andriamanitra.
 TEXT	51.3.5	jesosy	Kolosiana 3:5	Koa vonoy ny momba ny tenanareo izay ety an-tany, dia fijangajangana, fahalotoana, firehetam-po, fanirian-dratsy ary fieremana, dia fanompoan-tsampy izany;
 TEXT	51.3.5	jesoa	Kolosiana 3:5	Koa vonoy ny momba ny tenanareo izay ety an-tany, dia fijangajangana, fahalotoana, firehetam-po, fanirian-dratsy ary fieremana, dia fanompoan-tsampy izany;
 TEXT	41.11.24	jesosy	Marka 11:24	Koa lazaiko aminareo: Na inona na inona tononinareo amin'ny fivavahana sy angatahinareo, dia minoa fa efa nandray ianareo, dia ho azonareo izany.
@@ -1951,8 +1951,8 @@ TEXT	20.16.32	jesosy	Ohabolana 16:32	Tsara ny mahatsindry fo noho ny mahery, Ary
 TEXT	20.16.32	jesoa	Ohabolana 16:32	Tsara ny mahatsindry fo noho ny mahery, Ary izay mahazaka ny fanahiny noho izay mahafa-bohitra.
 TEXT	49.4.31	jesosy	Efesiana 4:31	Esory aminareo ny fo-lentika rehetra sy ny fahavinirana sy ny fahatezerana sy ny fitabatabana sy ny fitenenan-dratsy ary ny lolompo rehetra;
 TEXT	49.4.31	jesoa	Efesiana 4:31	Esory aminareo ny fo-lentika rehetra sy ny fahavinirana sy ny fahatezerana sy ny fitabatabana sy ny fitenenan-dratsy ary ny lolompo rehetra;
-TEXT	48.5.22	jesosy	Galatiana 5:22	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po fahamoram-panahy, fanaovan-tsoa, fahamarinana,
-TEXT	48.5.22	jesoa	Galatiana 5:22	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po fahamoram-panahy, fanaovan-tsoa, fahamarinana,
+TEXT	48.5.22	jesosy	Galatiana 5:22	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po, fahamoram-panahy, fanaovan-tsoa, fahamarinana,
+TEXT	48.5.22	jesoa	Galatiana 5:22	Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po, fahamoram-panahy, fanaovan-tsoa, fahamarinana,
 TEXT	19.44.15	jesosy	Salamo 44:15	Tsaroako mandrakariva ny fahafaham-boninahitro, ary efa manafotra ahy ny fangaihaizako,
 TEXT	19.44.15	jesoa	Salamo 44:15	Tsaroako mandrakariva ny fahafaham-boninahitro, ary efa manafotra ahy ny fangaihaizako,
 TEXT	19.69.19	jesosy	Salamo 69:19	Ianao no mahalala ny latsa mihatra amiko ary ny fahamenarako sy ny fahafaham-boninahitro; Eo anatrehanao ny mpandrafy ahy rehetra.

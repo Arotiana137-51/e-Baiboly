@@ -1749,7 +1749,7 @@ mg1865::mg_42::5::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Simona namaly ka nanao hoe: Tompoko, mandritra ny alina no efa nikelezanay aina, nefa tsy nahazo na inona na inona; kanefa noho ny teninao; dia halatsako ihany ny harato.'
+  verse_text: 'Fa Simona namaly ka nanao hoe: Tompoko, mandritra ny alina no efa nikelezanay aina, nefa tsy nahazo na inona na inona; kanefa noho ny teninao, dia halatsako ihany ny harato.'
 mg1865::mg_42::5::6:
   verse_version: mg1865
   verse_book: mg_42
@@ -4213,7 +4213,7 @@ mg1865::mg_42::11::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy ny sasany; Belzeboba, lohan''ny demonia, no amoahany ny demonia.'
+  verse_text: 'Fa hoy ny sasany: Belzeboba, lohan''ny demonia, no amoahany ny demonia.'
 mg1865::mg_42::11::16:
   verse_version: mg1865
   verse_book: mg_42
@@ -5053,7 +5053,7 @@ mg1865::mg_42::13::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka dia hoy izy tamin''ny mpamboatra ny tanim-boaloboka; Indro, efa telo taona izay aho no tonga nitady voa tamin''ity aviavy ity, fa tsy nahita; kapao io; nahoana io no manimba ny tany?'
+  verse_text: 'Ka dia hoy izy tamin''ny mpamboatra ny tanim-boaloboka: Indro, efa telo taona izay aho no tonga nitady voa tamin''ity aviavy ity, fa tsy nahita; kapao io; nahoana io no manimba ny tany?'
 mg1865::mg_42::13::8:
   verse_version: mg1865
   verse_book: mg_42
@@ -5181,7 +5181,7 @@ mg1865::mg_42::13::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ny anankiray taminy; Tompoko, moa vitsy va no hovonjena? Ary hoy Izy tamin''ny olona:'
+  verse_text: 'Dia hoy ny anankiray taminy: Tompoko, moa vitsy va no hovonjena? Ary hoy Izy tamin''ny olona:'
 mg1865::mg_42::13::24:
   verse_version: mg1865
   verse_book: mg_42
@@ -6093,7 +6093,7 @@ mg1865::mg_42::17::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha manota aminao impito indray andro izy, ary mivalo aminao impito kosa manao hoe; Mibebaka aho, dia mamelà ny helony.'
+  verse_text: 'Ary raha manota aminao impito indray andro izy, ary mivalo aminao impito kosa manao hoe: Mibebaka aho, dia mamelà ny helony.'
 mg1865::mg_42::17::5:
   verse_version: mg1865
   verse_book: mg_42
@@ -8509,7 +8509,7 @@ mg1865::mg_42::23::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony: tsy hitako izay helony tokony hahafaty Azy koa hofaizako Izy, dia halefako.'
+  verse_text: 'Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony? Tsy hitako izay helony tokony hahafaty Azy koa hofaizako Izy, dia halefako.'
 mg1865::mg_42::23::23:
   verse_version: mg1865
   verse_book: mg_42

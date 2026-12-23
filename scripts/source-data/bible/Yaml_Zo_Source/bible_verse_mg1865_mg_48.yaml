@@ -69,7 +69,7 @@ mg1865::mg_48::1::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Araka ny voalazanay fahiny no lazaiko indray ankehitriny: Raha misy olona mitory filazantsara hafa aminareo, afa-tsy izay efa noraisinareo, aoka ho voaozona* izy, [*Grika: anatema]'
+  verse_text: 'Araka ny voalazanay fahiny no lazaiko indray ankehitriny: Raha misy olona mitory filazantsara hafa aminareo, afa-tsy izay efa noraisinareo, aoka ho voaozona* izy. [*Grika: anatema]'
 mg1865::mg_48::1::10:
   verse_version: mg1865
   verse_book: mg_48
@@ -525,7 +525,7 @@ mg1865::mg_48::3::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka moa manohitra ny teny fikasan''Andriamanitra va ny lalàna? Sanatria izany! Fa raha nisy lalàna mahavelona nomena, dia avy tamin''ny lalàna tokoa ny fahamarinana'
+  verse_text: 'Ka moa manohitra ny teny fikasan''Andriamanitra va ny lalàna? Sanatria izany! Fa raha nisy lalàna mahavelona nomena, dia avy tamin''ny lalàna tokoa ny fahamarinana.'
 mg1865::mg_48::3::22:
   verse_version: mg1865
   verse_book: mg_48
@@ -1013,7 +1013,7 @@ mg1865::mg_48::5::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po fahamoram-panahy, fanaovan-tsoa, fahamarinana,'
+  verse_text: 'Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po, fahamoram-panahy, fanaovan-tsoa, fahamarinana,'
 mg1865::mg_48::5::23:
   verse_version: mg1865
   verse_book: mg_48

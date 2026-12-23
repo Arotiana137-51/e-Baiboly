@@ -725,7 +725,7 @@ mg1865::mg_5::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nalaintsika tamin''izany andro izany tamin''ny mpanjaka roan''ny Amorita ny tany izay any an-dafin''i Jordana, hatramin''ny lohasahan-driaka Arnona ka hatramin''ny tendrombohitra Hermona'
+  verse_text: 'Ary nalaintsika tamin''izany andro izany tamin''ny mpanjaka roan''ny Amorita ny tany izay any an-dafin''i Jordana, hatramin''ny lohasahan-driaka Arnona ka hatramin''ny tendrombohitra Hermona;'
 mg1865::mg_5::3::9:
   verse_version: mg1865
   verse_book: mg_5
@@ -3909,7 +3909,7 @@ mg1865::mg_5::17::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'mba tsy hiavonavonan''ny fony amin''ny rahalahiny, ary mba tsy hiviliany hiala amin''ny lalàna, na ho amin''ny ankavanana, na ho amin''ny ankavia, mba ho maro andro amin''ny fanjakany eo amin''ny Isiraely; izy sy ny taranany.'
+  verse_text: 'mba tsy hiavonavonan''ny fony amin''ny rahalahiny, ary mba tsy hiviliany hiala amin''ny lalàna, na ho amin''ny ankavanana, na ho amin''ny ankavia, mba ho maro andro amin''ny fanjakany eo amin''ny Isiraely, izy sy ny taranany.'
 mg1865::mg_5::18::1:
   verse_version: mg1865
   verse_book: mg_5
@@ -6173,7 +6173,7 @@ mg1865::mg_5::28::56:
   verse_number: 56
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny vehivavy malemilemy sy mihantahanta eo aminao, izay tsy mbola nanandrana nandia tany noho ny fihantahantany sy ny fahalemilemeny, dia ho ratsy fijery ny vadiny andefimandry sy ny zananilahy ary ny zananivavy'
+  verse_text: 'Ny vehivavy malemilemy sy mihantahanta eo aminao, izay tsy mbola nanandrana nandia tany noho ny fihantahantany sy ny fahalemilemeny, dia ho ratsy fijery ny vadiny andefimandry sy ny zananilahy ary ny zananivavy,'
 mg1865::mg_5::28::57:
   verse_version: mg1865
   verse_book: mg_5

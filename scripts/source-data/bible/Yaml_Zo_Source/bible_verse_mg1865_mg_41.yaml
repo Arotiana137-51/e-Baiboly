@@ -493,7 +493,7 @@ mg1865::mg_41::2::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nahare izany Jesoa, dia nanao taminy hoe: Tsy ny finaritra no mila mpanao fanafody, fa ny marary; tsy tonga hiantso ny marina Aho, fa ny mpanota'
+  verse_text: 'Ary raha nahare izany Jesoa, dia nanao taminy hoe: Tsy ny finaritra no mila mpanao fanafody, fa ny marary; tsy tonga hiantso ny marina Aho, fa ny mpanota.'
 mg1865::mg_41::2::18:
   verse_version: mg1865
   verse_book: mg_41
@@ -3141,7 +3141,7 @@ mg1865::mg_41::10::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izy taminy Mpampianatra o, izany rehetra izany efa notandremako hatry ny fony aho mbola kely.'
+  verse_text: 'Ary hoy izy taminy: Mpampianatra o, izany rehetra izany efa notandremako hatry ny fony aho mbola kely.'
 mg1865::mg_41::10::21:
   verse_version: mg1865
   verse_book: mg_41
@@ -3605,7 +3605,7 @@ mg1865::mg_41::11::26:
   verse_number: 26
   verse_date_revised: '2022-06-27T11:55:12+0000'
   verse_title: null
-  verse_text: '(Ampio hoe:) Fa raha ianareo tsy mamela heloka, ny Rainareo Izay any an-danitra kosa tsy hamela ny helokareo'
+  verse_text: '(Ampio hoe:) Fa raha ianareo tsy mamela heloka, ny Rainareo Izay any an-danitra kosa tsy hamela ny helokareo.'
 mg1865::mg_41::11::27:
   verse_version: mg1865
   verse_book: mg_41
