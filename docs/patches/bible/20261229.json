@@ -1,0 +1,631 @@
+{
+  "version": 20261229,
+  "appliesTo": "bible",
+  "verses": [
+    {
+      "book_id": 1,
+      "chapter": 5,
+      "verse_number": 10,
+      "text": "Ary ny andro niainan'i Enosy taorian'ny niterahany an'i Kenana dia dimy ambin'ny folo amby valon-jato taona; ary niteraka zazalahy sy zazavavy izy.",
+      "text_plain": "ary ny andro niainan i enosy taorian ny niterahany an i kenana dia dimy ambin ny folo amby valon jato taona ary niteraka zazalahy sy zazavavy izy",
+      "title": null
+    },
+    {
+      "book_id": 1,
+      "chapter": 7,
+      "verse_number": 14,
+      "text": "dia izy ireo sy ny bibi-dia rehetra, samy araka ny karazany avy, sy ny biby fiompy rehetra, samy araka ny karazany avy, ary ny biby rehetra izay mandady na mikisaka amin'ny tany, samy araka ny karazany avy, ary ny vorona rehetra, samy araka ny karazany avy, dia ny voronkely sy ny manana elatra rehetra.",
+      "text_plain": "dia izy ireo sy ny bibi dia rehetra samy araka ny karazany avy sy ny biby fiompy rehetra samy araka ny karazany avy ary ny biby rehetra izay mandady na mikisaka amin ny tany samy araka ny karazany avy ary ny vorona rehetra samy araka ny karazany avy dia ny voronkely sy ny manana elatra rehetra",
+      "title": null
+    },
+    {
+      "book_id": 1,
+      "chapter": 22,
+      "verse_number": 8,
+      "text": "Fa hoy Abrahama: Anaka, Andriamanitra no hahita izay ondry hatao fanatitra dorana; dia niara-nandeha izy mianaka.",
+      "text_plain": "fa hoy abrahama anaka andriamanitra no hahita izay ondry hatao fanatitra dorana dia niara nandeha izy mianaka",
+      "title": null
+    },
+    {
+      "book_id": 1,
+      "chapter": 27,
+      "verse_number": 27,
+      "text": "Dia nanatona izy ka nanoroka azy; ary Isaka nandre ny fofon'ny fitafiany, dia nitso-drano azy ka nanao hoe: E! ny fofon'ny zanako, dia tahaka ny fofon'ny saha izay notahin'i Jehovah.",
+      "text_plain": "dia nanatona izy ka nanoroka azy ary isaka nandre ny fofon ny fitafiany dia nitso drano azy ka nanao hoe e ny fofon ny zanako dia tahaka ny fofon ny saha izay notahin i jehovah",
+      "title": null
+    },
+    {
+      "book_id": 1,
+      "chapter": 40,
+      "verse_number": 18,
+      "text": "Dia namaly Josefa ka nanao hoe: Izao kosa no heviny: Ny karaba telo dia hateloana.",
+      "text_plain": "dia namaly josefa ka nanao hoe izao kosa no heviny ny karaba telo dia hateloana",
+      "title": null
+    },
+    {
+      "book_id": 1,
+      "chapter": 46,
+      "verse_number": 34,
+      "text": "dia izao no havalinareo: Miompy omby aman'ondry no raharaha fanaon'ny mpanomponao, hatry ny fony vao zaza ka ambaraka ankehitriny, dia izahay sy ny razanay koa; mba hahazoanareo monina ao amin'ny tany Gosena, satria fahavetavetana amin'ny Egyptiana ny mpiandry ondry rehetra.",
+      "text_plain": "dia izao no havalinareo miompy omby aman ondry no raharaha fanaon ny mpanomponao hatry ny fony vao zaza ka ambaraka ankehitriny dia izahay sy ny razanay koa mba hahazoanareo monina ao amin ny tany gosena satria fahavetavetana amin ny egyptiana ny mpiandry ondry rehetra",
+      "title": null
+    },
+    {
+      "book_id": 2,
+      "chapter": 12,
+      "verse_number": 24,
+      "text": "Ary hitandrina izany zavatra izany ianareo, ho lalàna ho anareo sy ho an'ny taranakareo mandrakizay.",
+      "text_plain": "ary hitandrina izany zavatra izany ianareo ho lalana ho anareo sy ho an ny taranakareo mandrakizay",
+      "title": null
+    },
+    {
+      "book_id": 2,
+      "chapter": 30,
+      "verse_number": 24,
+      "text": "sy kasia dimam-jato, araka ny sekely masina, ary diloilon'oliva eran'ny hina;",
+      "text_plain": "sy kasia dimam jato araka ny sekely masina ary diloilon oliva eran ny hina",
+      "title": null
+    },
+    {
+      "book_id": 3,
+      "chapter": 4,
+      "verse_number": 26,
+      "text": "ary ny saborany rehetra dia hodorany ho fofona eo ambonin'ny alitara, tahaka ny saboran'ny fanati-pihavanana; ary ny mpisorona hanao fanavotana ho azy noho ny fahotany, dia havela ny helony.",
+      "text_plain": "ary ny saborany rehetra dia hodorany ho fofona eo ambonin ny alitara tahaka ny saboran ny fanati pihavanana ary ny mpisorona hanao fanavotana ho azy noho ny fahotany dia havela ny helony",
+      "title": null
+    },
+    {
+      "book_id": 3,
+      "chapter": 20,
+      "verse_number": 16,
+      "text": "Ary raha misy vehivavy manatona handry amin'ny biby, dia hovonoina izy sy ny biby; hatao maty tokoa izy roroa; ny ràny dia ho aminy ihany.",
+      "text_plain": "ary raha misy vehivavy manatona handry amin ny biby dia hovonoina izy sy ny biby hatao maty tokoa izy roroa ny rany dia ho aminy ihany",
+      "title": null
+    },
+    {
+      "book_id": 3,
+      "chapter": 21,
+      "verse_number": 18,
+      "text": "Fa izay rehetra misy kilema dia tsy mahazo manakaiky hanao izany, na ny jamba, na ny mandringa, na ny petaka orona, na ny manana amby,",
+      "text_plain": "fa izay rehetra misy kilema dia tsy mahazo manakaiky hanao izany na ny jamba na ny mandringa na ny petaka orona na ny manana amby",
+      "title": null
+    },
+    {
+      "book_id": 3,
+      "chapter": 22,
+      "verse_number": 14,
+      "text": "Ary raha misy olona mihinana tsy nahy amin'ny zava-masina, dia honerany ny zava-masina ka homeny ny mpisorona sady hampiany ho tonga avy fahenina.",
+      "text_plain": "ary raha misy olona mihinana tsy nahy amin ny zava masina dia honerany ny zava masina ka homeny ny mpisorona sady hampiany ho tonga avy fahenina",
+      "title": null
+    },
+    {
+      "book_id": 3,
+      "chapter": 26,
+      "verse_number": 5,
+      "text": "Ary ny taom-pivelezanareo dia ho tratry ny taom-piotazam-boaloboka, ary ny taom-piotazam-boaloboka dia ho tratry ny taom-pamafazana, dia hihinana ianareo ka ho voky; ary handry fahizay eo amin'ny taninareo.",
+      "text_plain": "ary ny taom pivelezanareo dia ho tratry ny taom piotazam boaloboka ary ny taom piotazam boaloboka dia ho tratry ny taom pamafazana dia hihinana ianareo ka ho voky ary handry fahizay eo amin ny taninareo",
+      "title": null
+    },
+    {
+      "book_id": 3,
+      "chapter": 26,
+      "verse_number": 16,
+      "text": "Izaho kosa dia hanao izao aminareo: hanisy fampitahorana aminareo Aho, dia areti-mahasahozanina sy tazo mahamay, izay manimba ny maso sy mandany ny aina; ary hafafinareo foana ny voan-javatrareo, fa ny fahavalonareo no hihinana azy.",
+      "text_plain": "izaho kosa dia hanao izao aminareo hanisy fampitahorana aminareo aho dia areti mahasahozanina sy tazo mahamay izay manimba ny maso sy mandany ny aina ary hafafinareo foana ny voan javatrareo fa ny fahavalonareo no hihinana azy",
+      "title": null
+    },
+    {
+      "book_id": 4,
+      "chapter": 1,
+      "verse_number": 22,
+      "text": "Ary tamin'ny taranak'i Simeona araka ny fokony sy ny fianakaviany, dia izay rehetra voalamina, araka ny anarany tsirairay, dia ny lehilahy rehetra hatramin'ny roa-polo taona no ho miakatra, izay azo nalefa hanafika,",
+      "text_plain": "ary tamin ny taranak i simeona araka ny fokony sy ny fianakaviany dia izay rehetra voalamina araka ny anarany tsirairay dia ny lehilahy rehetra hatramin ny roa polo taona no ho miakatra izay azo nalefa hanafika",
+      "title": null
+    },
+    {
+      "book_id": 4,
+      "chapter": 1,
+      "verse_number": 40,
+      "text": "Ary tamin'ny taranak'i Asera araka ny fokony sy ny fianakaviany, ary araka ny anarany tsirairay, hatramin'ny roa-polo taona no ho miakatra, dia izay rehetra azo nalefa hanafika,",
+      "text_plain": "ary tamin ny taranak i asera araka ny fokony sy ny fianakaviany ary araka ny anarany tsirairay hatramin ny roa polo taona no ho miakatra dia izay rehetra azo nalefa hanafika",
+      "title": null
+    },
+    {
+      "book_id": 4,
+      "chapter": 24,
+      "verse_number": 3,
+      "text": "Dia nanao oha-teny izy ka nilaza hoe: Hoy Balama, zanak'i Beora, dia ny lehilahy izay voakimpy ny masony;",
+      "text_plain": "dia nanao oha teny izy ka nilaza hoe hoy balama zanak i beora dia ny lehilahy izay voakimpy ny masony",
+      "title": null
+    },
+    {
+      "book_id": 5,
+      "chapter": 3,
+      "verse_number": 8,
+      "text": "Ary nalaintsika tamin'izany andro izany tamin'ny mpanjaka roan'ny Amorita ny tany izay any an-dafin'i Jordana, hatramin'ny lohasahan-driaka Arnona ka hatramin'ny tendrombohitra Hermona;",
+      "text_plain": "ary nalaintsika tamin izany andro izany tamin ny mpanjaka roan ny amorita ny tany izay any an dafin i jordana hatramin ny lohasahan driaka arnona ka hatramin ny tendrombohitra hermona",
+      "title": null
+    },
+    {
+      "book_id": 5,
+      "chapter": 17,
+      "verse_number": 20,
+      "text": "mba tsy hiavonavonan'ny fony amin'ny rahalahiny, ary mba tsy hiviliany hiala amin'ny lalàna, na ho amin'ny ankavanana, na ho amin'ny ankavia, mba ho maro andro amin'ny fanjakany eo amin'ny Isiraely, izy sy ny taranany.",
+      "text_plain": "mba tsy hiavonavonan ny fony amin ny rahalahiny ary mba tsy hiviliany hiala amin ny lalana na ho amin ny ankavanana na ho amin ny ankavia mba ho maro andro amin ny fanjakany eo amin ny isiraely izy sy ny taranany",
+      "title": null
+    },
+    {
+      "book_id": 5,
+      "chapter": 28,
+      "verse_number": 56,
+      "text": "Ny vehivavy malemilemy sy mihantahanta eo aminao, izay tsy mbola nanandrana nandia tany noho ny fihantahantany sy ny fahalemilemeny, dia ho ratsy fijery ny vadiny andefimandry sy ny zananilahy ary ny zananivavy,",
+      "text_plain": "ny vehivavy malemilemy sy mihantahanta eo aminao izay tsy mbola nanandrana nandia tany noho ny fihantahantany sy ny fahalemilemeny dia ho ratsy fijery ny vadiny andefimandry sy ny zananilahy ary ny zananivavy",
+      "title": null
+    },
+    {
+      "book_id": 7,
+      "chapter": 15,
+      "verse_number": 11,
+      "text": "Dia nandeha ny lehilahy telo arivo amin'ny Joda nankany amin'ilay tsefatsefaky ny harambato mitresaka any Etama ka nanao tamin'i Samsona hoe: Tsy fantatrao va fa manapaka antsika ny Filistina? Inona izao nataonao taminay izao? Dia hoy izy taminy: Araka izay nataony tamiko no mba nataoko taminy.",
+      "text_plain": "dia nandeha ny lehilahy telo arivo amin ny joda nankany amin ilay tsefatsefaky ny harambato mitresaka any etama ka nanao tamin i samsona hoe tsy fantatrao va fa manapaka antsika ny filistina inona izao nataonao taminay izao dia hoy izy taminy araka izay nataony tamiko no mba nataoko taminy",
+      "title": null
+    },
+    {
+      "book_id": 9,
+      "chapter": 1,
+      "verse_number": 1,
+      "text": "Ary nisy lehilahy Efraimita anankiray tany Ramataima-zofima any amin'ny tany havoan'i Efraima, Elkana no anarany, zanak'i Jerohama, zanak'i Eliho, zanak'i Toho, zanak'i Zofa.",
+      "text_plain": "ary nisy lehilahy efraimita anankiray tany ramataima zofima any amin ny tany havoan i efraima elkana no anarany zanak i jerohama zanak i eliho zanak i toho zanak i zofa",
+      "title": "Ny nahaterahan'i Samoela, sy ny nanolorana azy ho an'i Jehovah"
+    },
+    {
+      "book_id": 9,
+      "chapter": 24,
+      "verse_number": 2,
+      "text": "Ary rehefa niverina avy nanenjika ny Filistina Saoly, dia nisy nanambara taminy hoe: Indro, Davida any an'efitr'i En-jedy.",
+      "text_plain": "ary rehefa niverina avy nanenjika ny filistina saoly dia nisy nanambara taminy hoe indro davida any an efitr i en jedy",
+      "title": null
+    },
+    {
+      "book_id": 9,
+      "chapter": 26,
+      "verse_number": 6,
+      "text": "Ary hoy Davida tamin'i Ahimeleka Hetita sy Abisay, zanak'i Zeroia, rahalahin'i Joaba: Iza no hidina hiaraka amiko ho any amin'i Saoly any an-toby? Dia hoy Abisay: Izaho hidina hiaraka aminao.",
+      "text_plain": "ary hoy davida tamin i ahimeleka hetita sy abisay zanak i zeroia rahalahin i joaba iza no hidina hiaraka amiko ho any amin i saoly any an toby dia hoy abisay izaho hidina hiaraka aminao",
+      "title": null
+    },
+    {
+      "book_id": 9,
+      "chapter": 27,
+      "verse_number": 1,
+      "text": "Ary Davida nanao anakampo hoe: Mbola ho fatin'ny tanan'i Saoly ihany aho indray androany; tsy misy mahasoa ahy afa-tsy ny mandositra haingana any amin'ny tanin'ny Filistina, dia hamoy ahy Saoly ka tsy hitady ahy eran'ny tanin'ny Isiraely intsony, dia ho afaka amin'ny tanany aho.",
+      "text_plain": "ary davida nanao anakampo hoe mbola ho fatin ny tanan i saoly ihany aho indray androany tsy misy mahasoa ahy afa tsy ny mandositra haingana any amin ny tanin ny filistina dia hamoy ahy saoly ka tsy hitady ahy eran ny tanin ny isiraely intsony dia ho afaka amin ny tanany aho",
+      "title": "Ny nitoeran'i Davida tany Ziklaga tany amin'ny Filistina"
+    },
+    {
+      "book_id": 10,
+      "chapter": 1,
+      "verse_number": 22,
+      "text": "Ny tsipïkan'i Jonatana tsy nihemotra, Raha tsy nahazo ny ran'ny maty sy ny tavin'ny mahery; ary ny sabatr'i Saoly tsy mba niverina foana.",
+      "text_plain": "ny tsipikan i jonatana tsy nihemotra raha tsy nahazo ny ran ny maty sy ny tavin ny mahery ary ny sabatr i saoly tsy mba niverina foana",
+      "title": null
+    },
+    {
+      "book_id": 10,
+      "chapter": 3,
+      "verse_number": 7,
+      "text": "(Ary Saoly nanana vaditsindrano, Rizpa no anarany, zanakavavin'i Aia.) Kanefa Isboseta niteny tamin'i Abnera hoe: Nahoana no nalainao ny vaditsindranon'ikaky?",
+      "text_plain": "ary saoly nanana vaditsindrano rizpa no anarany zanakavavin i aia kanefa isboseta niteny tamin i abnera hoe nahoana no nalainao ny vaditsindranon ikaky",
+      "title": null
+    },
+    {
+      "book_id": 10,
+      "chapter": 7,
+      "verse_number": 26,
+      "text": "Ary aoka hohalehibiazina mandrakizay ny anaranao ka hatao hoe: Jehovah, Tompon'ny maro, no Andriamanitry ny Isiraely; ka dia hampitoerina eo anatrehanao ny taranak'i Davida mpanomponao.",
+      "text_plain": "ary aoka hohalehibiazina mandrakizay ny anaranao ka hatao hoe jehovah tompon ny maro no andriamanitry ny isiraely ka dia hampitoerina eo anatrehanao ny taranak i davida mpanomponao",
+      "title": null
+    },
+    {
+      "book_id": 11,
+      "chapter": 7,
+      "verse_number": 43,
+      "text": "ary ny fitoeran-tavin-drano folo sy ny tavin-drano folo ho eo ambonin'ny fitoerany,",
+      "text_plain": "ary ny fitoeran tavin drano folo sy ny tavin drano folo ho eo ambonin ny fitoerany",
+      "title": null
+    },
+    {
+      "book_id": 11,
+      "chapter": 8,
+      "verse_number": 22,
+      "text": "Ary Solomona nitsangana teo anoloan'ny alitaran'i Jehovah teo anatrehan'ny fiangonana, dia ny Isiraely rehetra, ka namelatra ny tanany nanandrify ny lanitra,",
+      "text_plain": "ary solomona nitsangana teo anoloan ny alitaran i jehovah teo anatrehan ny fiangonana dia ny isiraely rehetra ka namelatra ny tanany nanandrify ny lanitra",
+      "title": null
+    },
+    {
+      "book_id": 11,
+      "chapter": 8,
+      "verse_number": 38,
+      "text": "izay vavaka rehetra sy fifonana rehetra ataon'olona, na ny Isiraely olonao rehetra, izay samy mahalala ny fahorian'ny fony avy, ka mamelatra ny tanany manatrika ity trano ity izy,",
+      "text_plain": "izay vavaka rehetra sy fifonana rehetra ataon olona na ny isiraely olonao rehetra izay samy mahalala ny fahorian ny fony avy ka mamelatra ny tanany manatrika ity trano ity izy",
+      "title": null
+    },
+    {
+      "book_id": 11,
+      "chapter": 12,
+      "verse_number": 32,
+      "text": "Ary Jeroboama nanendry andro firavoravoana tamin'ny andro fahadimy ambin'ny folo amin'ny volana fahavalo, tahaka ny andro firavoravoana tamin'ny Joda ihany, ka nanatitra fanatitra teo ambonin'ny alitara izy. Toy izany no nataony tao Betela, fa namono zavatra hatao fanatitra ho an'ireo ombilahy kely izay nataony izy; ary nampitoeriny tao Betela ireo mpisorona amin'ny fitoerana avo izay notendreny.",
+      "text_plain": "ary jeroboama nanendry andro firavoravoana tamin ny andro fahadimy ambin ny folo amin ny volana fahavalo tahaka ny andro firavoravoana tamin ny joda ihany ka nanatitra fanatitra teo ambonin ny alitara izy toy izany no nataony tao betela fa namono zavatra hatao fanatitra ho an ireo ombilahy kely izay nataony izy ary nampitoeriny tao betela ireo mpisorona amin ny fitoerana avo izay notendreny",
+      "title": null
+    },
+    {
+      "book_id": 39,
+      "chapter": 1,
+      "verse_number": 4,
+      "text": "Na dia hoy aza Edoma: Torotoro izahay, nefa mbola hamboarinay indray ny efa rava; dia izao no lazain'i Jehovah, Tompon'ny maro: Ireo dia hanamboatra, fa Izaho kosa handrava; ary dia hatao hoe tanin'ny faharatsiana, dia firenena tezeran'i Jehovah mandrakizay, ireo.",
+      "text_plain": "na dia hoy aza edoma torotoro izahay nefa mbola hamboarinay indray ny efa rava dia izao no lazain i jehovah tompon ny maro ireo dia hanamboatra fa izaho kosa handrava ary dia hatao hoe tanin ny faharatsiana dia firenena tezeran i jehovah mandrakizay ireo",
+      "title": null
+    },
+    {
+      "book_id": 39,
+      "chapter": 3,
+      "verse_number": 14,
+      "text": "Tamin'ny nanaovanareo hoe: zava-poana ny manompo an'Andriamanitra; ary inona moa no soa efa azo tamin'ny fitandremantsika izay nasainy notandremana sy tamin'ny nandehanantsika nitafy lamba fisaonana* teo anatrehan'i Jehovah, Tompon'ny maro? [*Na: nijoretra]",
+      "text_plain": "tamin ny nanaovanareo hoe zava poana ny manompo an andriamanitra ary inona moa no soa efa azo tamin ny fitandremantsika izay nasainy notandremana sy tamin ny nandehanantsika nitafy lamba fisaonana teo anatrehan i jehovah tompon ny maro na nijoretra",
+      "title": null
+    },
+    {
+      "book_id": 40,
+      "chapter": 8,
+      "verse_number": 17,
+      "text": "mba hahatanteraka izay nampilazaina an'Isaia mpaminany hoe: Izy naka ny rofintsika sy nitondra ny aretintsika (Isaia 53:4).",
+      "text_plain": "mba hahatanteraka izay nampilazaina an isaia mpaminany hoe izy naka ny rofintsika sy nitondra ny aretintsika isaia 53 4",
+      "title": null
+    },
+    {
+      "book_id": 40,
+      "chapter": 9,
+      "verse_number": 13,
+      "text": "Fa mandehana ka mianara izay hevitry ny teny hoe: Famindram-po no sitrako, fa tsy fanatitra alatsa-drà (Hosea 6:6); fa tsy tonga hiantso ny marina Aho, fa ny mpanota.",
+      "text_plain": "fa mandehana ka mianara izay hevitry ny teny hoe famindram po no sitrako fa tsy fanatitra alatsa dra hosea 6 6 fa tsy tonga hiantso ny marina aho fa ny mpanota",
+      "title": null
+    },
+    {
+      "book_id": 40,
+      "chapter": 15,
+      "verse_number": 33,
+      "text": "Fa hoy ny mpianatra taminy: Aiza no hahitanay mofo aty an'efitra ampy hahavoky izao vahoaka betsaka izao?",
+      "text_plain": "fa hoy ny mpianatra taminy aiza no hahitanay mofo aty an efitra ampy hahavoky izao vahoaka betsaka izao",
+      "title": null
+    },
+    {
+      "book_id": 40,
+      "chapter": 21,
+      "verse_number": 13,
+      "text": "dia hoy Izy taminy: Efa voasoratra hoe: Ny tranoko hatao hoe trano fivavahana (Isaia 56:7); fa ianareo kosa manao azy ho zohy fieren'ny jiolahy (Jeremia 7:11).",
+      "text_plain": "dia hoy izy taminy efa voasoratra hoe ny tranoko hatao hoe trano fivavahana isaia 56 7 fa ianareo kosa manao azy ho zohy fieren ny jiolahy jeremia 7 11",
+      "title": null
+    },
+    {
+      "book_id": 40,
+      "chapter": 25,
+      "verse_number": 11,
+      "text": "Ary rehefa afaka izany, dia tonga kosa ireo virijina teo ka nanao hoe: Tompoko, tompoko, vohay izahay.",
+      "text_plain": "ary rehefa afaka izany dia tonga kosa ireo virijina teo ka nanao hoe tompoko tompoko vohay izahay",
+      "title": null
+    },
+    {
+      "book_id": 41,
+      "chapter": 2,
+      "verse_number": 17,
+      "text": "Ary raha nahare izany Jesoa, dia nanao taminy hoe: Tsy ny finaritra no mila mpanao fanafody, fa ny marary; tsy tonga hiantso ny marina Aho, fa ny mpanota.",
+      "text_plain": "ary raha nahare izany jesoa dia nanao taminy hoe tsy ny finaritra no mila mpanao fanafody fa ny marary tsy tonga hiantso ny marina aho fa ny mpanota",
+      "title": null
+    },
+    {
+      "book_id": 41,
+      "chapter": 10,
+      "verse_number": 20,
+      "text": "Ary hoy izy taminy: Mpampianatra o, izany rehetra izany efa notandremako hatry ny fony aho mbola kely.",
+      "text_plain": "ary hoy izy taminy mpampianatra o izany rehetra izany efa notandremako hatry ny fony aho mbola kely",
+      "title": null
+    },
+    {
+      "book_id": 41,
+      "chapter": 11,
+      "verse_number": 26,
+      "text": "(Ampio hoe:) Fa raha ianareo tsy mamela heloka, ny Rainareo Izay any an-danitra kosa tsy hamela ny helokareo.",
+      "text_plain": "ampio hoe fa raha ianareo tsy mamela heloka ny rainareo izay any an danitra kosa tsy hamela ny helokareo",
+      "title": null
+    },
+    {
+      "book_id": 42,
+      "chapter": 5,
+      "verse_number": 5,
+      "text": "Fa Simona namaly ka nanao hoe: Tompoko, mandritra ny alina no efa nikelezanay aina, nefa tsy nahazo na inona na inona; kanefa noho ny teninao, dia halatsako ihany ny harato.",
+      "text_plain": "fa simona namaly ka nanao hoe tompoko mandritra ny alina no efa nikelezanay aina nefa tsy nahazo na inona na inona kanefa noho ny teninao dia halatsako ihany ny harato",
+      "title": null
+    },
+    {
+      "book_id": 42,
+      "chapter": 11,
+      "verse_number": 15,
+      "text": "Fa hoy ny sasany: Belzeboba, lohan'ny demonia, no amoahany ny demonia.",
+      "text_plain": "fa hoy ny sasany belzeboba lohan ny demonia no amoahany ny demonia",
+      "title": null
+    },
+    {
+      "book_id": 42,
+      "chapter": 13,
+      "verse_number": 7,
+      "text": "Ka dia hoy izy tamin'ny mpamboatra ny tanim-boaloboka: Indro, efa telo taona izay aho no tonga nitady voa tamin'ity aviavy ity, fa tsy nahita; kapao io; nahoana io no manimba ny tany?",
+      "text_plain": "ka dia hoy izy tamin ny mpamboatra ny tanim boaloboka indro efa telo taona izay aho no tonga nitady voa tamin ity aviavy ity fa tsy nahita kapao io nahoana io no manimba ny tany",
+      "title": null
+    },
+    {
+      "book_id": 42,
+      "chapter": 13,
+      "verse_number": 23,
+      "text": "Dia hoy ny anankiray taminy: Tompoko, moa vitsy va no hovonjena? Ary hoy Izy tamin'ny olona:",
+      "text_plain": "dia hoy ny anankiray taminy tompoko moa vitsy va no hovonjena ary hoy izy tamin ny olona",
+      "title": null
+    },
+    {
+      "book_id": 42,
+      "chapter": 17,
+      "verse_number": 4,
+      "text": "Ary raha manota aminao impito indray andro izy, ary mivalo aminao impito kosa manao hoe: Mibebaka aho, dia mamelà ny helony.",
+      "text_plain": "ary raha manota aminao impito indray andro izy ary mivalo aminao impito kosa manao hoe mibebaka aho dia mamela ny helony",
+      "title": null
+    },
+    {
+      "book_id": 42,
+      "chapter": 23,
+      "verse_number": 22,
+      "text": "Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony? Tsy hitako izay helony tokony hahafaty Azy koa hofaizako Izy, dia halefako.",
+      "text_plain": "fa hoy izy taminy fanintelony ka inona ary no ratsy nataony tsy hitako izay helony tokony hahafaty azy koa hofaizako izy dia halefako",
+      "title": null
+    },
+    {
+      "book_id": 43,
+      "chapter": 7,
+      "verse_number": 12,
+      "text": "Ary nitakoritsika Azy be ihany ny vahoaka. Hoy ny sasany: Tsara fanahy Izy; fa hoy kosa ny sasany: Tsia; fa mamitaka ny vahoaka Izy.",
+      "text_plain": "ary nitakoritsika azy be ihany ny vahoaka hoy ny sasany tsara fanahy izy fa hoy kosa ny sasany tsia fa mamitaka ny vahoaka izy",
+      "title": null
+    },
+    {
+      "book_id": 43,
+      "chapter": 11,
+      "verse_number": 24,
+      "text": "Fa hoy Marta taminy: Fantatro ihany fa hitsangana izy amin'ny fitsanganan'ny maty amin'ny andro farany.",
+      "text_plain": "fa hoy marta taminy fantatro ihany fa hitsangana izy amin ny fitsanganan ny maty amin ny andro farany",
+      "title": null
+    },
+    {
+      "book_id": 43,
+      "chapter": 19,
+      "verse_number": 13,
+      "text": "Ary rehefa ren'i Pilato izany teny izany, dia nitondra an'i Jesoa nivoaka izy ka nipetraka teo amin'ny seza fitsarana teo amin'ny fitoerana atao hoe Lampivato, fa amin'ny teny Hebreo Gabata.",
+      "text_plain": "ary rehefa ren i pilato izany teny izany dia nitondra an i jesoa nivoaka izy ka nipetraka teo amin ny seza fitsarana teo amin ny fitoerana atao hoe lampivato fa amin ny teny hebreo gabata",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 4,
+      "verse_number": 35,
+      "text": "ka napetrany teo anoloan'ny tongotry ny Apostoly, dia nozaraina tamin'izy rehetra araka izay nilainy avy.",
+      "text_plain": "ka napetrany teo anoloan ny tongotry ny apostoly dia nozaraina tamin izy rehetra araka izay nilainy avy",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 7,
+      "verse_number": 23,
+      "text": "Ary rehefa ho efa-polo taona izy, dia velona tao am-pony ny hamangy ny Zanak'Isiraely, rahalahiny.",
+      "text_plain": "ary rehefa ho efa polo taona izy dia velona tao am pony ny hamangy ny zanak isiraely rahalahiny",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 8,
+      "verse_number": 28,
+      "text": "dia nody izy ka nipetraka teo anatin'ny kalesiny ary namaky teny tao amin'Isaia mpaminany.",
+      "text_plain": "dia nody izy ka nipetraka teo anatin ny kalesiny ary namaky teny tao amin isaia mpaminany",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 9,
+      "verse_number": 21,
+      "text": "Ary talanjona izay rehetra nandre ka nanao hoe: Tsy ity va ilay nandringana izay niantso izany anarana izany tany Jerosalema, ary tonga koa izy mba hitondra azy mifatotra ho any amin'ny mpisoronabe?",
+      "text_plain": "ary talanjona izay rehetra nandre ka nanao hoe tsy ity va ilay nandringana izay niantso izany anarana izany tany jerosalema ary tonga koa izy mba hitondra azy mifatotra ho any amin ny mpisoronabe",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 13,
+      "verse_number": 36,
+      "text": "Fa Davida, rehefa nahatanteraka ny sitrapon'Andriamanitra hahasoa ny olona niara-belona taminy, dia nodi-mandry* ka nangonina ho any amin'ny razany izy ary tratry ny lo; [*Na: Fa Davida, rehefa nanompo ny olona niara-belona taminy, dia nodi-mandry araka ny sitrapon'Andriamanitra]",
+      "text_plain": "fa davida rehefa nahatanteraka ny sitrapon andriamanitra hahasoa ny olona niara belona taminy dia nodi mandry ka nangonina ho any amin ny razany izy ary tratry ny lo na fa davida rehefa nanompo ny olona niara belona taminy dia nodi mandry araka ny sitrapon andriamanitra",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 13,
+      "verse_number": 41,
+      "text": "Izahaonareo mpamotsifotsy, dia gagà, ka levona; Fa Izaho manao asa amin'ny andronareo, Dia asa izay tsy hinoanareo akory, na dia hisy hilaza aminareo aza (Habakoka 1:5).",
+      "text_plain": "izahaonareo mpamotsifotsy dia gaga ka levona fa izaho manao asa amin ny andronareo dia asa izay tsy hinoanareo akory na dia hisy hilaza aminareo aza habakoka 1 5",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 21,
+      "verse_number": 11,
+      "text": "Ary rehefa tonga tao aminay izy, dia noraisiny ny fehin-kibon'i Paoly, ka namatorany ny tongotra aman-tanan'ny tenany, dia hoy izy: Izao no lazain'ny Fanahy Masina: Toy izao no hamatoran'ny Jiosy any Jerosalema ny lehilahy tompon'ity fehin-kibo ity, ka hatolony ho eo an-tanan'ny jentilisa izy.",
+      "text_plain": "ary rehefa tonga tao aminay izy dia noraisiny ny fehin kibon i paoly ka namatorany ny tongotra aman tanan ny tenany dia hoy izy izao no lazain ny fanahy masina toy izao no hamatoran ny jiosy any jerosalema ny lehilahy tompon ity fehin kibo ity ka hatolony ho eo an tanan ny jentilisa izy",
+      "title": null
+    },
+    {
+      "book_id": 44,
+      "chapter": 28,
+      "verse_number": 21,
+      "text": "Ary hoy izy ireo taminy: Izahay tsy mbola nahazo taratasy avy tany Jodia milaza anao, ary tsy mbola nisy rahalahy izay nankaty nanambara na nilaza ratsy anao;",
+      "text_plain": "ary hoy izy ireo taminy izahay tsy mbola nahazo taratasy avy tany jodia milaza anao ary tsy mbola nisy rahalahy izay nankaty nanambara na nilaza ratsy anao",
+      "title": null
+    },
+    {
+      "book_id": 45,
+      "chapter": 3,
+      "verse_number": 13,
+      "text": "Fasana misokatra ny tendany; Ny lelany no anaovany fitaka (Salamo 5:9); Ny poizin'ny menarana no ao ambanin'ny molony (Salamo 140:3);",
+      "text_plain": "fasana misokatra ny tendany ny lelany no anaovany fitaka salamo 5 9 ny poizin ny menarana no ao ambanin ny molony salamo 140 3",
+      "title": null
+    },
+    {
+      "book_id": 45,
+      "chapter": 10,
+      "verse_number": 6,
+      "text": "Fa ny fahamarinana izay avy amin'ny finoana kosa manao hoe: Aza milaza ao am-ponao hoe: Iza no hiakatra any an-danitra? (dia ny hampidina an'i Kristy izany,)",
+      "text_plain": "fa ny fahamarinana izay avy amin ny finoana kosa manao hoe aza milaza ao am ponao hoe iza no hiakatra any an danitra dia ny hampidina an i kristy izany",
+      "title": null
+    },
+    {
+      "book_id": 45,
+      "chapter": 11,
+      "verse_number": 1,
+      "text": "Dia hoy izaho: Sao narian'Andriamanitra anie ny olony? Sanatria izany! fa izaho koa mba Isiraelita, taranak'i Abrahama ihany, avy amin'ny firenen'i Benjamina.",
+      "text_plain": "dia hoy izaho sao narian andriamanitra anie ny olony sanatria izany fa izaho koa mba isiraelita taranak i abrahama ihany avy amin ny firenen i benjamina",
+      "title": null
+    },
+    {
+      "book_id": 46,
+      "chapter": 14,
+      "verse_number": 1,
+      "text": "Miezaha mitady ny fitiavana, nefa maniria fatratra ny zava-panahy koa, indrindra fa ny haminany.",
+      "text_plain": "miezaha mitady ny fitiavana nefa maniria fatratra ny zava panahy koa indrindra fa ny haminany",
+      "title": "Ny fihoaran'ny fahaizana haminany noho ny fahaizana hanao fiteny tsy fantatra"
+    },
+    {
+      "book_id": 46,
+      "chapter": 14,
+      "verse_number": 16,
+      "text": "Fa raha misaotra am-panahy fotsiny ihany ianao, hataon'izay tsy mahay ahoana no hanao Amena, raha misaotra ianao, satria tsy mahalala izay lazainao izy?",
+      "text_plain": "fa raha misaotra am panahy fotsiny ihany ianao hataon izay tsy mahay ahoana no hanao amena raha misaotra ianao satria tsy mahalala izay lazainao izy",
+      "title": null
+    },
+    {
+      "book_id": 46,
+      "chapter": 15,
+      "verse_number": 45,
+      "text": "Ary araka izany koa no voasoratra hoe: Adama voalohan-dahy natao manan'aina (Genesisy 2:7); Adama farany natao fanahy mahavelona.",
+      "text_plain": "ary araka izany koa no voasoratra hoe adama voalohan dahy natao manan aina genesisy 2 7 adama farany natao fanahy mahavelona",
+      "title": null
+    },
+    {
+      "book_id": 47,
+      "chapter": 10,
+      "verse_number": 17,
+      "text": "Fa izay mirehareha, dia aoka Jehovah no ho reharehany (Jeremia 9:23).",
+      "text_plain": "fa izay mirehareha dia aoka jehovah no ho reharehany jeremia 9 23",
+      "title": null
+    },
+    {
+      "book_id": 48,
+      "chapter": 1,
+      "verse_number": 9,
+      "text": "Araka ny voalazanay fahiny no lazaiko indray ankehitriny: Raha misy olona mitory filazantsara hafa aminareo, afa-tsy izay efa noraisinareo, aoka ho voaozona* izy. [*Grika: anatema]",
+      "text_plain": "araka ny voalazanay fahiny no lazaiko indray ankehitriny raha misy olona mitory filazantsara hafa aminareo afa tsy izay efa noraisinareo aoka ho voaozona izy grika anatema",
+      "title": null
+    },
+    {
+      "book_id": 48,
+      "chapter": 3,
+      "verse_number": 21,
+      "text": "Ka moa manohitra ny teny fikasan'Andriamanitra va ny lalàna? Sanatria izany! Fa raha nisy lalàna mahavelona nomena, dia avy tamin'ny lalàna tokoa ny fahamarinana.",
+      "text_plain": "ka moa manohitra ny teny fikasan andriamanitra va ny lalana sanatria izany fa raha nisy lalana mahavelona nomena dia avy tamin ny lalana tokoa ny fahamarinana",
+      "title": null
+    },
+    {
+      "book_id": 48,
+      "chapter": 5,
+      "verse_number": 22,
+      "text": "Fa ny vokatry ny Fanahy kosa dia fitiavana, fifaliana, fiadanana, fahari-po, fahamoram-panahy, fanaovan-tsoa, fahamarinana,",
+      "text_plain": "fa ny vokatry ny fanahy kosa dia fitiavana fifaliana fiadanana fahari po fahamoram panahy fanaovan tsoa fahamarinana",
+      "title": null
+    },
+    {
+      "book_id": 52,
+      "chapter": 3,
+      "verse_number": 11,
+      "text": "Ary Andriamanitra Raintsika anie sy Jesoa Tompontsika hanitsy ny làlanay ho aty.",
+      "text_plain": "ary andriamanitra raintsika anie sy jesoa tompontsika hanitsy ny lalanay ho aty",
+      "title": null
+    },
+    {
+      "book_id": 54,
+      "chapter": 5,
+      "verse_number": 5,
+      "text": "Fa izay efa mpitondratena tokoa ka irery tena dia efa manantena an'Andriamanitra ka maharitra amin'ny fangatahana sy ny fivavahana andro aman'alina.",
+      "text_plain": "fa izay efa mpitondratena tokoa ka irery tena dia efa manantena an andriamanitra ka maharitra amin ny fangatahana sy ny fivavahana andro aman alina",
+      "title": null
+    },
+    {
+      "book_id": 58,
+      "chapter": 1,
+      "verse_number": 3,
+      "text": "Izy koa no famirapiratan'ny voninahiny sy endriky ny tenany indrindra ary mihazona ny zavatra rehetra amin'ny herin'ny teniny; ary rehefa nanao fanadiovana hahafaka ny fahotana Izy, dia nipetraka teo amin'ny tanana ankavanan'ny Lehibe any amin'ny avo,",
+      "text_plain": "izy koa no famirapiratan ny voninahiny sy endriky ny tenany indrindra ary mihazona ny zavatra rehetra amin ny herin ny teniny ary rehefa nanao fanadiovana hahafaka ny fahotana izy dia nipetraka teo amin ny tanana ankavanan ny lehibe any amin ny avo",
+      "title": null
+    },
+    {
+      "book_id": 59,
+      "chapter": 5,
+      "verse_number": 6,
+      "text": "Efa nanameloka namono ny marina* ianareo; fa tsy manohitra anareo izy. [*Na: Ilay marina. . . Izy]",
+      "text_plain": "efa nanameloka namono ny marina ianareo fa tsy manohitra anareo izy na ilay marina izy",
+      "title": null
+    },
+    {
+      "book_id": 62,
+      "chapter": 2,
+      "verse_number": 5,
+      "text": "Fa na iza na iza mitandrina ny teniny, dia tanteraka ao aminy marina tokoa ny fitiavana an'Andriamanitra*; izany no ahafantarantsika fa ao aminy isika. [*Na: ny fitiavan'Andriamanitra]",
+      "text_plain": "fa na iza na iza mitandrina ny teniny dia tanteraka ao aminy marina tokoa ny fitiavana an andriamanitra izany no ahafantarantsika fa ao aminy isika na ny fitiavan andriamanitra",
+      "title": null
+    },
+    {
+      "book_id": 62,
+      "chapter": 4,
+      "verse_number": 7,
+      "text": "Ry malala, aoka hifankatia isika; fa avy amin'Andriamanitra ny fitiavana, ary izay rehetra tia no naterak'Andriamanitra sady mahalala an'Andriamanitra.",
+      "text_plain": "ry malala aoka hifankatia isika fa avy amin andriamanitra ny fitiavana ary izay rehetra tia no naterak andriamanitra sady mahalala an andriamanitra",
+      "title": null
+    },
+    {
+      "book_id": 66,
+      "chapter": 10,
+      "verse_number": 7,
+      "text": "fa amin'ny andro hitsofan'ny anjely fahafito, rehefa hitsoka izy, dia ho tanteraka ny zava-miafina izay an'Andriamanitra, araka ny teny soa mahafaly nambarany tamin'ny mpaminany mpanompony.",
+      "text_plain": "fa amin ny andro hitsofan ny anjely fahafito rehefa hitsoka izy dia ho tanteraka ny zava miafina izay an andriamanitra araka ny teny soa mahafaly nambarany tamin ny mpaminany mpanompony",
+      "title": null
+    },
+    {
+      "book_id": 66,
+      "chapter": 19,
+      "verse_number": 4,
+      "text": "Ary ny loholona* efatra amby roa-polo sy ny zava-manan'aina efatra dia niankohoka nivavaka tamin'Andriamanitra, Izay mipetraka eo ambonin'ny seza fiandrianana, ka nanao hoe: Amena; Haleloia! [*Grika: presbytera]",
+      "text_plain": "ary ny loholona efatra amby roa polo sy ny zava manan aina efatra dia niankohoka nivavaka tamin andriamanitra izay mipetraka eo ambonin ny seza fiandrianana ka nanao hoe amena haleloia grika presbytera",
+      "title": null
+    },
+    {
+      "book_id": 66,
+      "chapter": 19,
+      "verse_number": 9,
+      "text": "Ary hoy koa izy tamiko: Soraty: Sambatra izay nantsoina ho amin'ny fanasana fampakaram-badin'ny Zanak'ondry. Fa hoy izy tamiko: Ireo dia teny marin'Andriamanitra.",
+      "text_plain": "ary hoy koa izy tamiko soraty sambatra izay nantsoina ho amin ny fanasana fampakaram badin ny zanak ondry fa hoy izy tamiko ireo dia teny marin andriamanitra",
+      "title": null
+    }
+  ],
+  "books": []
+}
