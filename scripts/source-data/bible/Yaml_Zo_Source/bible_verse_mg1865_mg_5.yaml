@@ -2901,7 +2901,7 @@ mg1865::mg_5::12::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa eo anatrehan''i Jehovah Andriamanitrao no hihinananao azy, dia eo amin''ny tany izay hofidin''i Jehovah Andriamanitrao, dia ianao sy ny zanakao-lahy sy ny zanakao-vavy sy ny ankizilahinao sy ny ankizivavinao ary ny Levita izay ao an-tanànanao; ary hifaly eo anatrehan''i Jehovah Andriamanitrao ianao amin''izay rehetra hanin''ny tananao.'
+  verse_text: 'Fa eo anatrehan''i Jehovah Andriamanitrao no hihinananao azy, dia eo amin''ny tany izay hofidin''i Jehovah Andriamanitrao, dia ianao sy ny zanakao-lahy sy ny zanakao-vavy sy ny ankizilahinao sy ny ankizivavinao ary ny Levita izay ao an-tanànanao; ary hifaly eo anatrehan''i Jehovah Andriamanitrao ianao amin''izay rehetra harin''ny tananao.'
 mg1865::mg_5::12::19:
   verse_version: mg1865
   verse_book: mg_5
@@ -4949,7 +4949,7 @@ mg1865::mg_5::23::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Jehovah Andriamanitrao mandeha eo afovoan''ny tobinao hamonjy anao sy hanolotra ny fahavalonao eo anoloanao; ka dia ho masina ny tobinao, mba tsy hahita zavatra maloto eo aminao izy ka tsy hiala aminao.'
+  verse_text: 'Fa Jehovah Andriamanitrao mandeha eo afovoan''ny tobinao hamonjy anao sy hanolotra ny fahavalonao eo anoloanao; ka dia ho masina ny tobinao, mba tsy hahita zavatra maloto eo aminao Izy ka tsy hiala aminao.'
 mg1865::mg_5::23::16:
   verse_version: mg1865
   verse_book: mg_5
@@ -5492,7 +5492,7 @@ mg1865::mg_5::26::16:
   verse_chapter: 26
   verse_number: 16
   verse_date_revised: null
-  verse_title: 'Teny farany hampahazoto ny Isiraely hatoky ny fahasoavan''i Jehovah sy mpanaraka Azy'
+  verse_title: 'Teny farany hampahazoto ny Isiraely hatoky ny fahasoavan''i Jehovah sy hanaraka Azy'
   verse_text: 'Anio no andidian''i Jehovah Andriamanitrao anao hanaraka ireo didy sy fitsipika ireo; koa tandremo sy araho amin''ny fonao rehetra sy ny fanahinao rehetra ireo.'
 mg1865::mg_5::26::17:
   verse_version: mg1865
@@ -5989,7 +5989,7 @@ mg1865::mg_5::28::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny vokatry ny taninao sy izay rehetra efa nisasaranao dia hohanin''ny firenena izay tsy fantatrao; any hanaovan''ny sasany an-keriny sy hotorotoroiny mandrakariva ianao.'
+  verse_text: 'Ny vokatry ny taninao sy izay rehetra efa nisasaranao dia hohanin''ny firenena izay tsy fantatrao; ary hanaovan''ny sasany an-keriny sy hotorotoroiny mandrakariva ianao.'
 mg1865::mg_5::28::34:
   verse_version: mg1865
   verse_book: mg_5
@@ -7397,7 +7397,7 @@ mg1865::mg_5::33::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jakoba no hampianariny ny fitsipikao, Ary Isiraely ny lalànao; Hametraka ditin-kazo manitra eo anatrehanao* izy Sy fanatitra dorana eo ambonin''ny alitaranao. [*Na: hitoetra eo anelanelan''ny sorony]'
+  verse_text: 'Jakoba no hampianariny ny fitsipikao, Ary Isiraely ny lalànao; Hametraka ditin-kazo manitra eo anatrehanao izy Sy fanatitra dorana eo ambonin''ny alitaranao.'
 mg1865::mg_5::33::11:
   verse_version: mg1865
   verse_book: mg_5
@@ -7413,7 +7413,7 @@ mg1865::mg_5::33::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny amin''i BENJAMINA dia hoy izy: Ny malalan''i Jehovah honina fahizay eo aminy, Dia halofany mandrakariva, Ary hobabeny eo an-damosiny.'
+  verse_text: 'Ary ny amin''i BENJAMINA dia hoy izy: Ny malalan''i Jehovah honina fahizay eo aminy, Dia halofany mandrakariva, Ary hobabeny eo an-damosiny*. [*Na: hitoetra eo anelanelan''ny sorony]'
 mg1865::mg_5::33::13:
   verse_version: mg1865
   verse_book: mg_5

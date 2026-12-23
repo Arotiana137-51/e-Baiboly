@@ -3621,7 +3621,7 @@ mg1865::mg_10::17::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny Isiraely sy ny Absaloma nitoby tany amin''ny tany Gileada.'
+  verse_text: 'Ary ny Isiraely sy Absaloma nitoby tany amin''ny tany Gileada.'
 mg1865::mg_10::17::27:
   verse_version: mg1865
   verse_book: mg_10
@@ -3973,14 +3973,14 @@ mg1865::mg_10::19::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivoaka ny mpanjaka ka nijanona teo am-bavahady; ary nolazaina tamin''ny vahoaka rehetra hoe: Indro, ny mpanjaka mijanona eo am-bavahady. Ary ny vahoaka rehetra dia nankeo anatrehan''ny mpanjaka. [*Ny nodian''i Davida indray] Ary ny Isiraely dia samy efa lasa nandositra ho any amin''ny lainy avy.'
+  verse_text: 'Dia nivoaka ny mpanjaka ka nijanona teo am-bavahady; ary nolazaina tamin''ny vahoaka rehetra hoe: Indro, ny mpanjaka mijanona eo am-bavahady. Ary ny vahoaka rehetra dia nankeo anatrehan''ny mpanjaka. Ary ny Isiraely dia samy efa lasa nandositra ho any amin''ny lainy avy.'
 mg1865::mg_10::19::10:
   verse_version: mg1865
   verse_book: mg_10
   verse_chapter: 19
   verse_number: 10
   verse_date_revised: null
-  verse_title: null
+  verse_title: 'Ny nodian''i Davida indray'
   verse_text: 'Ary ny vahoaka rehetra tamin''ny firenen''Isiraely nifanditra hoe: Ny mpanjaka no namonjy antsika tamin''ny tanan''ny fahavalontsika, indrindra fa tamin''ny tanan''ny Filistina; nefa ankehitriny dia efa nandositra niala tamin''ny tany izy noho ny amin''i Absaloma.'
 mg1865::mg_10::19::11:
   verse_version: mg1865
@@ -5117,7 +5117,7 @@ mg1865::mg_10::23::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny manarakaraka azy dia Eleazara, zanak''i Dodo, zanak''i Ahohita, anankiray amin''izy telo lahy mahery teo amin''i Davida, raha nihaika ny Filistina izay niangona hiady ireo, ka niakatra ny lehilahy amin''ny Isiraely;'
+  verse_text: 'Ary ny manarakaraka azy dia Eleazara, zanak''i Dodo Ahohita, anankiray amin''izy telo lahy mahery teo amin''i Davida, raha nihaika ny Filistina izay niangona hiady ireo, ka niakatra ny lehilahy amin''ny Isiraely;'
 mg1865::mg_10::23::10:
   verse_version: mg1865
   verse_book: mg_10

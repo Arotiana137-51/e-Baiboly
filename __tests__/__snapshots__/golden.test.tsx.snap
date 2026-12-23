@@ -30,13 +30,13 @@ exports[`search: 30 fixed queries results per query 1`] = `
     "topBookVersesSha": "4a6f4a42f7649f3f",
   },
   "Davida": {
-    "bibleBooks": "9:237 10:229 13:160 11:74 40:15 19:55 43:1 14:66 20:1 21:1 8:2 42:12 16:7 45:3 12:18 24:15 44:10 23:10 30:2 26:4 55:1 38:5 15:3 41:7 22:1 66:3 58:2 28:1",
-    "bibleSha": "b2647cff35034c26",
+    "bibleBooks": "9:237 10:228 13:160 11:74 40:15 19:55 43:1 14:66 20:1 21:1 8:2 42:12 16:7 45:3 12:18 24:15 44:10 23:10 30:2 26:4 55:1 38:5 15:3 41:7 22:1 66:3 58:2 28:1",
+    "bibleSha": "1f3d2afe1d06467b",
     "hymnCount": 5,
     "hymnSha": "f9d101587da8b076",
     "hymnTop": "fifo32:1 fifo14:1 ffpm589:1 fifo13:1 fifo60:1",
     "topBookVerses": "9:16:13 9:16:19 9:16:20 9:16:21 9:16:22",
-    "topBookVersesSha": "314346cb8110cb23",
+    "topBookVersesSha": "612a4d4d7a6e35f1",
   },
   "Fanahy Masina": {
     "bibleBooks": "44:40 42:14 58:5 65:1 43:4 55:1 59:1 41:4 19:2 47:2 45:7 49:3 52:2 40:6 60:2 46:2 61:1 66:1 56:1 14:1 21:1 9:1",
@@ -305,15 +305,15 @@ Eny tokoa, fahasoavana sy famindram-po no hanaraka ahy amin'ny andro rehetra hia
 exports[`verse text as the reader shows it every chapter, per book, both spellings of Jesus: per-book hash 1`] = `
 {
   "1": "e935ec5c384b430d",
-  "10": "fe5ef46a674edc14",
-  "11": "44f6b3258265a3de",
+  "10": "d6afdbac188a8c9e",
+  "11": "c792fdced44c930e",
   "12": "21b6f721a615c745",
   "13": "7fa505f4038b94d1",
   "14": "49a7713846e23b28",
   "15": "6700f39ec462dbb5",
   "16": "f34e4380d011e905",
   "17": "c983cf283f2f8469",
-  "18": "093be18f6f7ec307",
+  "18": "f930c752867b9db9",
   "19": "d3d0fe52d78f81ed",
   "2": "1086e996b7bae0ff",
   "20": "6ee808d52376ba33",
@@ -348,7 +348,7 @@ exports[`verse text as the reader shows it every chapter, per book, both spellin
   "47": "c371f2673708cf2a",
   "48": "5892e8bfccf84800",
   "49": "10dd1de595fff3c6",
-  "5": "a43fcd92b8967afb",
+  "5": "6ed4746d61c173a6",
   "50": "31b3e16cafafaba4",
   "51": "4f31e7ae8a42521d",
   "52": "38e1a7d3699b61a4",
@@ -359,7 +359,7 @@ exports[`verse text as the reader shows it every chapter, per book, both spellin
   "57": "3ca9442844000406",
   "58": "efe2d9a2f87ad84a",
   "59": "496f04e30315deb0",
-  "6": "38fbb363bc601ff2",
+  "6": "617cf1bc0ff413c6",
   "60": "2aae9de77cfd3855",
   "61": "8eb18f0284b0c235",
   "62": "1262267b3077162a",
@@ -369,7 +369,7 @@ exports[`verse text as the reader shows it every chapter, per book, both spellin
   "66": "8d51c2be79729cd0",
   "7": "ff2594b15f25eb87",
   "8": "7fc8c6924a83f5c1",
-  "9": "6512942ecc60df60",
+  "9": "89cbfd0cd8980fc1",
 }
 `;
 
