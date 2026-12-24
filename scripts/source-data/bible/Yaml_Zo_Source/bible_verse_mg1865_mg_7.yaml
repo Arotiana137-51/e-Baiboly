@@ -837,7 +837,7 @@ mg1865::mg_7::4::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nampifanaritahin''i Jehovah tamin''ny lelan-tsabatra Sisera teo anoloan''i Baraka sy ny kalesy rehetra ary ny miaramila rehetra; dia nidina niala tamin''ny kalesy Sisera ka nandositra nandeha tongotra.'
+  verse_text: 'Dia nampifanaritahin''i Jehovah* tamin''ny lelan-tsabatra Sisera teo anoloan''i Baraka sy ny kalesy rehetra ary ny miaramila rehetra; dia nidina niala tamin''ny kalesy Sisera ka nandositra nandeha tongotra. [*Dikany araka ny hebreo: nampikorontanin''i Jehovah sy nampiparitahiny]'
 mg1865::mg_7::4::16:
   verse_version: mg1865
   verse_book: mg_7
@@ -1693,7 +1693,7 @@ mg1865::mg_7::8::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy Gideona taminy: Zinona izao nataoko izao, raha oharina amin''izay nataonareo? Tsy tsara va ny fitsimponam-boalobok''i Efraima noho ny fiotazam-boalobok''i Abiezera?'
+  verse_text: 'Fa hoy Gideona taminy: Zinona izao nataoko izao, raha oharina amin''izay nataonareo? Tsy tsara va ny fitsimponam-boalobok''i Efraima* noho ny fiotazam-boalobok''i Abiezera? [*Dikany araka ny hebreo: ny fanangonana ny voaloboka sisa tavela taorian''ny fiotazana]'
 mg1865::mg_7::8::3:
   verse_version: mg1865
   verse_book: mg_7
@@ -1989,7 +1989,7 @@ mg1865::mg_7::9::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nomeny sekely volafotsy fito-polo avy tao an-tranon''i Bala-berita izy, ary nanambazan''i Abimeleka olom-poana sy marivo salosana* izany, ka dia nanaraka azy ireo. [*Dikany araka ny hebreo: olona tsy misaina sy maivam-panahy]'
+  verse_text: 'Dia nomeny sekely volafotsy fito-polo avy tao an-tranon''i Bala-berita izy, ary nanambazan''i Abimeleka** olom-poana sy marivo salosana* izany, ka dia nanaraka azy ireo. [*Dikany araka ny hebreo: olona tsy misaina sy maivam-panahy] [**Dikany araka ny hebreo: nanakaraman''i Abimeleka]'
 mg1865::mg_7::9::5:
   verse_version: mg1865
   verse_book: mg_7
@@ -2237,7 +2237,7 @@ mg1865::mg_7::9::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivoaka Gala, zanak''i Ebeda, ka nijanona teo anoloan''ny vavahadin''ny tanàna; dia niroatra avy tao am-panotrehana Abimeleka sy ny vahoaka teo aminy.'
+  verse_text: 'Dia nivoaka Gala, zanak''i Ebeda, ka nijanona teo anoloan''ny vavahadin''ny tanàna; dia niroatra avy tao am-panotrehana* Abimeleka sy ny vahoaka teo aminy. [*Dikany araka ny hebreo: fiafenana andrasana olona hotafihina]'
 mg1865::mg_7::9::36:
   verse_version: mg1865
   verse_book: mg_7
@@ -3421,7 +3421,7 @@ mg1865::mg_7::15::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia namely azy izy ka nahatapaka ranjo sy fe ary nahafaty be dia be; dia nidina izy ka nitoetra teo an-tsefatsefak''ilay harambato mitresaka any Etama.'
+  verse_text: 'Dia namely azy izy ka nahatapaka ranjo sy fe ary nahafaty be dia be; dia nidina izy ka nitoetra teo an-tsefatsefak''ilay harambato* mitresaka any Etama. [*Dikany araka ny hebreo: tao amin''ny triatry ny harambato]'
 mg1865::mg_7::15::9:
   verse_version: mg1865
   verse_book: mg_7
@@ -4341,7 +4341,7 @@ mg1865::mg_7::19::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ralehilahy taminy: Mitsangàna, andeha isika. Kanjo tsy nisy namaly. Dia nobetain-dralehilahy izy ka nasampiny teo amin''ny borikiny; dia niainga izy nandeha ho any amin''ny fonenany.'
+  verse_text: 'Ary hoy ralehilahy taminy: Mitsangàna, andeha isika. Kanjo tsy nisy namaly. Dia nobetain-dralehilahy* izy ka nasampiny teo amin''ny borikiny; dia niainga izy nandeha ho any amin''ny fonenany. [*Dikany araka ny hebreo: noraisin-dralehilahy]'
 mg1865::mg_7::19::29:
   verse_version: mg1865
   verse_book: mg_7

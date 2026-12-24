@@ -3821,7 +3821,7 @@ mg1865::mg_19::35::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy ahoan-tsy ahoana no nanaovany fandri-totofana hahazoany ahy; tsy ahoan-tsy ahoana no nandavahany hamandrihany ny aiko.'
+  verse_text: 'Fa tsy ahoan-tsy ahoana no nanaovany fandri-totofana* hahazoany ahy; tsy ahoan-tsy ahoana no nandavahany hamandrihany ny aiko. [*Dikany araka ny hebreo: fandrika miafina (lavaka nosaronana)]'
 mg1865::mg_19::35::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -4141,7 +4141,7 @@ mg1865::mg_19::37::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miantombena tsara miandry an''i Jehovah ianao ka manantenà Azy; Aza tezitra amin''izay ambinina amin''ny lalany dia amin''izay olona manao sain-dratsy.'
+  verse_text: 'Miantombena* tsara miandry an''i Jehovah ianao ka manantenà Azy; Aza tezitra amin''izay ambinina amin''ny lalany dia amin''izay olona manao sain-dratsy. [*Dikany araka ny hebreo: mangina ka miandrasa am-paharetana]'
 mg1865::mg_19::37::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -4909,7 +4909,7 @@ mg1865::mg_19::41::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no hahafantarako fa mankasitraka ahy Ianao, dia ny tsy anakoran''ny fahavaloko ahy.'
+  verse_text: 'Izao no hahafantarako fa mankasitraka ahy Ianao, dia ny tsy anakoran''ny fahavaloko* ahy. [*Dikany araka ny hebreo: ny tsy hiravoravoan''ny fahavaloko amin''ny naharesy ahy]'
 mg1865::mg_19::41::12:
   verse_version: mg1865
   verse_book: mg_19
@@ -6781,7 +6781,7 @@ mg1865::mg_19::58::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka ho tahaka ny lelosy izay mihalevona eny am-pandehanana izy; Aoka ho tahaka ny zaza-vakimanta izay tsy mahita masoandro izy.'
+  verse_text: 'Aoka ho tahaka ny lelosy izay mihalevona eny am-pandehanana izy; Aoka ho tahaka ny zaza-vakimanta* izay tsy mahita masoandro izy. [*Dikany araka ny hebreo: zaza teraka tsy tonga volana, maty vao teraka]'
 mg1865::mg_19::58::9:
   verse_version: mg1865
   verse_book: mg_19
@@ -7109,7 +7109,7 @@ mg1865::mg_19::62::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fiantombenan''ny fanahy izay manantena an''Andriamanitra, na dia mafy aza ny famelin''ny fahavalo. Ho an''ny mpiventy hira'
-  verse_text: 'Al-jedotona. Salamo nataon''i Davida. Andriamanitra tokoa no iantombenan''ny fanahiko; avy aminy ny famonjena ahy.'
+  verse_text: 'Al-jedotona. Salamo nataon''i Davida. Andriamanitra tokoa no iantombenan''ny fanahiko*; avy aminy ny famonjena ahy. [*Dikany araka ny hebreo: no andrasan''ny fanahiko amim-pahanginana]'
 mg1865::mg_19::62::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -7141,7 +7141,7 @@ mg1865::mg_19::62::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miantombena amin''Andriamanitra tokoa ianao, ry fanahiko; fa Izy no antenaiko.'
+  verse_text: 'Miantombena* amin''Andriamanitra tokoa ianao, ry fanahiko; fa Izy no antenaiko. [*Dikany araka ny hebreo: miandrasa mangina]'
 mg1865::mg_19::62::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -7325,7 +7325,7 @@ mg1865::mg_19::64::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hamafiny ny hevi-dratsiny; mifampitaona hanao fandri-totofana izy ka manao hoe: iza no hahita izany?'
+  verse_text: 'Hamafiny ny hevi-dratsiny; mifampitaona hanao fandri-totofana* izy ka manao hoe: iza no hahita izany? [*Dikany araka ny hebreo: fandrika miafina (lavaka nosaronana)]'
 mg1865::mg_19::64::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -7493,7 +7493,7 @@ mg1865::mg_19::66::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lazao amin''Andriamanitra hoe: endrey, mahatahotra ny asanao! ny fahalehibiazan''ny herinao no hikoizan''ny fahavalonao Anao.'
+  verse_text: 'Lazao amin''Andriamanitra hoe: endrey, mahatahotra ny asanao! ny fahalehibiazan''ny herinao no hikoizan''ny fahavalonao* Anao. [*Dikany araka ny hebreo: hody hanaiky Anao ny fahavalonao noho ny tahotra]'
 mg1865::mg_19::66::4:
   verse_version: mg1865
   verse_book: mg_19
@@ -7933,7 +7933,7 @@ mg1865::mg_19::68::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ho avy ny tremalahin''i Egypta; Etiopia halaky hananty tanana amin''Andriamanitra.'
+  verse_text: 'Ho avy ny tremalahin''i Egypta*; Etiopia halaky hananty tanana amin''Andriamanitra. [*Dikany araka ny hebreo: ny lehibe sy ny olo-mahery avy any Egypta]'
 mg1865::mg_19::68::32:
   verse_version: mg1865
   verse_book: mg_19
@@ -10005,7 +10005,7 @@ mg1865::mg_19::79::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mandra-pahoviana, Jehovah ô, no hanontolo fo Ianao, ka hirehitra tahaka ny afo ny fahasaro-piaoronao?'
+  verse_text: 'Mandra-pahoviana, Jehovah ô, no hanontolo fo Ianao, ka hirehitra tahaka ny afo ny fahasaro-piaoronao*? [*Dikany araka ny hebreo: ny fahasaro-piaronao (fr. jalousie)]'
 mg1865::mg_19::79::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -10421,7 +10421,7 @@ mg1865::mg_19::83::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fitarainana noho ny nikambanan''ny firenena maro hamely ny Isiraely'
-  verse_text: 'Tonon-kira. Salamo nataon''i Asafa. Andriamanitra o, aza mangina; aza mihombom-bava Ianao, ary aza mamitsaka, Andriamanitra o.'
+  verse_text: 'Tonon-kira. Salamo nataon''i Asafa. Andriamanitra o, aza mangina; aza mihombom-bava* Ianao, ary aza mamitsaka, Andriamanitra o. [*Dikany araka ny hebreo: mikatom-bava (mangina)]'
 mg1865::mg_19::83::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -12701,7 +12701,7 @@ mg1865::mg_19::102::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tahaka ny sama any an''efitra aho, Ary tahaka ny vorondolo any an-tanànaolo.'
+  verse_text: 'Tahaka ny sama any an''efitra aho, Ary tahaka ny vorondolo any an-tanànaolo*. [*Dikany araka ny hebreo: any amin''ny tanàna rava tsy misy mponina]'
 mg1865::mg_19::102::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -14413,7 +14413,7 @@ mg1865::mg_19::107::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hahita izany ny marina ka ho faly; Fa hihombom-bava kosa ny ratsy fanahy rehetra.'
+  verse_text: 'Hahita izany ny marina ka ho faly; Fa hihombom-bava* kosa ny ratsy fanahy rehetra. [*Dikany araka ny hebreo: hikatom-bava (tsy hiteny)]'
 mg1865::mg_19::107::43:
   verse_version: mg1865
   verse_book: mg_19

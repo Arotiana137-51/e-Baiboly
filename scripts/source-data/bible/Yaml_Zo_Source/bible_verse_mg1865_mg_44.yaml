@@ -669,7 +669,7 @@ mg1865::mg_44::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nihazona an''i Petera sy Jaona izy, dia niara-nirohitra ny olona rehetra ho eo amin''izy telo lahy teo amin''ny fialofana izay atao hoe Fialofan''i Solomona, ka talanjona.'
+  verse_text: 'Ary raha nihazona an''i Petera sy Jaona izy, dia niara-nirohitra* ny olona rehetra ho eo amin''izy telo lahy teo amin''ny fialofana izay atao hoe Fialofan''i Solomona, ka talanjona. [*Dikany araka ny grika: niara-nirohotra]'
 mg1865::mg_44::3::12:
   verse_version: mg1865
   verse_book: mg_44
@@ -5117,7 +5117,7 @@ mg1865::mg_44::18::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nanohitra sy niteny ratsy ireo, dia nanopakopa-damba izy ka nanao taminy hoe: Aoka ho ao an-dohanareo ny ranareo; afaka aho; ary amin''izao sisa izao dia hankany amin''ny jentilisa aho.'
+  verse_text: 'Ary nony nanohitra sy niteny ratsy ireo, dia nanopakopa-damba* izy ka nanao taminy hoe: Aoka ho ao an-dohanareo ny ranareo; afaka aho; ary amin''izao sisa izao dia hankany amin''ny jentilisa aho. [*Dikany araka ny grika: nanintsana ny lambany]'
 mg1865::mg_44::18::7:
   verse_version: mg1865
   verse_book: mg_44

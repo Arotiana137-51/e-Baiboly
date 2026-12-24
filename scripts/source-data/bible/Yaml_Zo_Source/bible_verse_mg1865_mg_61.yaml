@@ -45,7 +45,7 @@ mg1865::mg_61::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary amin''ny fahalalanareo dia fahononam-po, ary amin''ny fahononam-ponareo dia faharetana, ary amin''ny faharetanareo dia toe-panahy araka an''Andriamanitra,'
+  verse_text: 'ary amin''ny fahalalanareo dia fahononam-po*, ary amin''ny fahononam-ponareo dia faharetana, ary amin''ny faharetanareo dia toe-panahy araka an''Andriamanitra, [*Dikany araka ny grika: fifehezan-tena]'
 mg1865::mg_61::1::7:
   verse_version: mg1865
   verse_book: mg_61
@@ -325,7 +325,7 @@ mg1865::mg_61::2::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha misy efa afaka amin''ny fahalotoan''izao tontolo izao noho ny fahalalana tsara an''i Jesoa Kristy, Tompo sy Mpamonjy, nefa voasingotr''izany indray ka resy, ny farany dia ratsy noho ny voalohany.'
+  verse_text: 'Fa raha misy efa afaka amin''ny fahalotoan''izao tontolo izao noho ny fahalalana tsara an''i Jesoa Kristy, Tompo sy Mpamonjy, nefa voasingotr''izany* indray ka resy, ny farany dia ratsy noho ny voalohany. [*Dikany araka ny grika: voafandrik''izany (voafatotra) indray]'
 mg1865::mg_61::2::21:
   verse_version: mg1865
   verse_book: mg_61

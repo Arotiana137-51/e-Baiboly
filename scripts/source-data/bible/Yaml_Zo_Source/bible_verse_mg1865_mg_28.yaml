@@ -717,7 +717,7 @@ mg1865::mg_28::7::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa entin''ireo ho ao am-panotrehana ny fony, toy ny ho ao amin''ny fatana; Mandritra ny alina dia matory ihany ny mpanendy azy, ary nony maraina dia toy ny lelafo mirehitra ny fatana.'
+  verse_text: 'Fa entin''ireo ho ao am-panotrehana* ny fony, toy ny ho ao amin''ny fatana; Mandritra ny alina dia matory ihany ny mpanendy azy, ary nony maraina dia toy ny lelafo mirehitra ny fatana. [*Dikany araka ny hebreo: fiafenana andrasana olona hotafihina]'
 mg1865::mg_28::7::7:
   verse_version: mg1865
   verse_book: mg_28
@@ -1077,7 +1077,7 @@ mg1865::mg_28::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Niteniteny foana izy tamin''ny nianianany tsy to sy ny nanaovany fanekena; Ka nitrebona toy ny zava-mangidy eny am-bavasa eny an-tsaha ny rariny.'
+  verse_text: 'Niteniteny foana izy tamin''ny nianianany tsy to sy ny nanaovany fanekena; Ka nitrebona toy ny zava-mangidy eny am-bavasa* eny an-tsaha ny rariny. [*Dikany araka ny hebreo: ny tsipika voavaky amin''ny tany asaina (fr. sillons)]'
 mg1865::mg_28::10::5:
   verse_version: mg1865
   verse_book: mg_28
@@ -1349,7 +1349,7 @@ mg1865::mg_28::12::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tena heloka Gileada, dia ho tonga zava-poana tokoa izy; Tany Gilgala no namonoany omby betsaka ho fanatitra, koa ny alitarany dia ho toy ny korontam-bato eny am-bavasa any an-tsaha.'
+  verse_text: 'Raha tena heloka Gileada, dia ho tonga zava-poana tokoa izy; Tany Gilgala no namonoany omby betsaka ho fanatitra, koa ny alitarany dia ho toy ny korontam-bato eny am-bavasa* any an-tsaha. [*Dikany araka ny hebreo: ny tsipika voavaky amin''ny tany asaina (fr. sillons)]'
 mg1865::mg_28::12::13:
   verse_version: mg1865
   verse_book: mg_28

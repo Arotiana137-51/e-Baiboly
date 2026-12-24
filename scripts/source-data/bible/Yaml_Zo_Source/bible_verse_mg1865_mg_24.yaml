@@ -1213,7 +1213,7 @@ mg1865::mg_24::6::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no lazain''i Jehovah, Tompon''ny maro: Hotsimponina fatratra toy ny fitsimpona voaloboka izay sisa amin''ny Isiraely; Avereno ho amin''ny sakeliny* ny tananao toy ny mpioty voaloboka. [*Na: harona]'
+  verse_text: 'Izao no lazain''i Jehovah, Tompon''ny maro: Hotsimponina fatratra toy ny fitsimpona voaloboka** izay sisa amin''ny Isiraely; Avereno ho amin''ny sakeliny* ny tananao toy ny mpioty voaloboka. [*Na: harona] [**Dikany araka ny hebreo: ny fanangonana ny voaloboka sisa tavela taorian''ny fiotazana]'
 mg1865::mg_24::6::10:
   verse_version: mg1865
   verse_book: mg_24
@@ -2069,7 +2069,7 @@ mg1865::mg_24::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Volafotsy sy volamena no an-dravahany azy, ary hombo sy tantanana no entiny manamafy azy, mba tsy hihetsiketehany.'
+  verse_text: 'Volafotsy sy volamena no an-dravahany* azy, ary hombo sy tantanana no entiny manamafy azy, mba tsy hihetsiketehany. [*Dikany araka ny hebreo: ihaingoany]'
 mg1865::mg_24::10::5:
   verse_version: mg1865
   verse_book: mg_24
@@ -2093,7 +2093,7 @@ mg1865::mg_24::10::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Iza no tsy hatahotra Anao, ry Mpanjakan''ny firenena! Fa Ianao no iendrehan''izany, eny, amin''ny hendry rehetra amin''ny firenena sy amin''ny fanjakany rehetra dia tsy misy tahaka Anao.'
+  verse_text: 'Iza no tsy hatahotra Anao, ry Mpanjakan''ny firenena! Fa Ianao no iendrehan''izany*, eny, amin''ny hendry rehetra amin''ny firenena sy amin''ny fanjakany rehetra dia tsy misy tahaka Anao. [*Dikany araka ny hebreo: Anao no tokony hanaovana izany (mendrika Anao izany)]'
 mg1865::mg_24::10::8:
   verse_version: mg1865
   verse_book: mg_24

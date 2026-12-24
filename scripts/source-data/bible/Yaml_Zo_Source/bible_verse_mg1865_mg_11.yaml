@@ -629,7 +629,7 @@ mg1865::mg_11::2::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Abiatara mpisorona dia nilazan''ny mpanjaka hoe: Mandehana ianao hankany Anatota ho any an-tambohonao, fa olona tokony hatao maty ianao; nefa tsy hataoko maty amin''izao andro izao, satria nitondra ny fiaran''i Jehovah Tompo teo alohan''i Davida raiko ianao sady niara-nitondra fahoriana tamin''ny raiko tamin''izay rehetra nampahoriana azy.'
+  verse_text: 'Ary Abiatara mpisorona dia nilazan''ny mpanjaka hoe: Mandehana ianao hankany Anatota ho any an-tambohonao*, fa olona tokony hatao maty ianao; nefa tsy hataoko maty amin''izao andro izao, satria nitondra ny fiaran''i Jehovah Tompo teo alohan''i Davida raiko ianao sady niara-nitondra fahoriana tamin''ny raiko tamin''izay rehetra nampahoriana azy. [*Dikany araka ny hebreo: any amin''ny taninao manokana]'
 mg1865::mg_11::2::27:
   verse_version: mg1865
   verse_book: mg_11
@@ -1197,7 +1197,7 @@ mg1865::mg_11::5::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy omby mifahy folo sy omby an-tondraka roa-polo ary ondry aman''osy zato, afa-tsy ny diera koa sy ny gazela sy ny kapreola ary ny vorona mifahy.'
+  verse_text: 'sy omby mifahy folo sy omby an-tondraka* roa-polo ary ondry aman''osy zato, afa-tsy ny diera koa sy ny gazela sy ny kapreola ary ny vorona mifahy. [*Dikany araka ny hebreo: omby niandry teny an-kijana (tsy natavizina tao am-pahitra)]'
 mg1865::mg_11::5::4:
   verse_version: mg1865
   verse_book: mg_11
@@ -1925,7 +1925,7 @@ mg1865::mg_11::7::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tambanin''ny molotry ny tavin-drano lehibe* manodidina nisy sarim-boantango manodidina azy, folo amin''ny iray hakiho manodidina ny tavin-drano lehibe*, ary naidiny ho roa andalana ny sarim-boantango sady niara-nataony an-idina tamin''ny tavin-drano. [*Hebreo: ranomasina]'
+  verse_text: 'Ary tambanin''ny molotry ny tavin-drano lehibe* manodidina nisy sarim-boantango** manodidina azy, folo amin''ny iray hakiho manodidina ny tavin-drano lehibe*, ary naidiny ho roa andalana ny sarim-boantango sady niara-nataony an-idina tamin''ny tavin-drano. [*Hebreo: ranomasina] [**Dikany araka ny hebreo: haingo miendrika voatavo kely]'
 mg1865::mg_11::7::25:
   verse_version: mg1865
   verse_book: mg_11
@@ -2133,7 +2133,7 @@ mg1865::mg_11::7::50:
   verse_number: 50
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny vilia sy ny antsy sy ny lovia famafazana sy ny lovia kely sy ny fitoeran-davenon-jiro dia volamena tsara; ary ny vavin-tsavily ho amin''ny lela-varavaran''ny efitra anatiny, dia ny fitoerana masina indrindra, sy ho amin''ny lela-varavaran''ny efi-trano lehibe dia volamena avokoa.'
+  verse_text: 'ary ny vilia sy ny antsy sy ny lovia famafazana sy ny lovia kely sy ny fitoeran-davenon-jiro dia volamena tsara; ary ny vavin-tsavily* ho amin''ny lela-varavaran''ny efitra anatiny, dia ny fitoerana masina indrindra, sy ho amin''ny lela-varavaran''ny efi-trano lehibe dia volamena avokoa. [*Dikany araka ny hebreo: ny fihodinan''ny varavarana (fr. gonds)]'
 mg1865::mg_11::7::51:
   verse_version: mg1865
   verse_book: mg_11
@@ -3045,7 +3045,7 @@ mg1865::mg_11::10::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nisy ambaratonga enina tamin''ny seza fiandrianana; ary ny lohan''ny seza fiandrianana, dia boribory ny eo an-damosiny; ary nisy fitehenan-tanana teo an-daniny roa amin''ny fipetrahana; ary nisy sarin-diona roa teo an-danin''ny fitehenan-tanana.'
+  verse_text: 'Nisy ambaratonga enina tamin''ny seza fiandrianana; ary ny lohan''ny seza fiandrianana, dia boribory ny eo an-damosiny; ary nisy fitehenan-tanana* teo an-daniny roa amin''ny fipetrahana; ary nisy sarin-diona roa teo an-danin''ny fitehenan-tanana. [*Dikany araka ny hebreo: fiankinana sandry]'
 mg1865::mg_11::10::20:
   verse_version: mg1865
   verse_book: mg_11
@@ -3997,7 +3997,7 @@ mg1865::mg_11::13::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa afaka izany, Jeroboama dia tsy mbola niala tamin''ny lalan-dratsiny ihany, fa mbola naka tamin''ny ankabiazam-bahoaka ho mpisorona amin''ny fitoerana avo; koa na iza na iza tia izany dia natokany*, mba ho tonga mpisorona amin''ny fitoerana avo. [*Hebreo: nofenoiny ny tanany]'
+  verse_text: 'Rehefa afaka izany, Jeroboama dia tsy mbola niala tamin''ny lalan-dratsiny ihany, fa mbola naka tamin''ny ankabiazam-bahoaka** ho mpisorona amin''ny fitoerana avo; koa na iza na iza tia izany dia natokany*, mba ho tonga mpisorona amin''ny fitoerana avo. [*Hebreo: nofenoiny ny tanany] [**Dikany araka ny hebreo: olon-tsotra avy amin''ny vahoaka rehetra]'
 mg1865::mg_11::13::34:
   verse_version: mg1865
   verse_book: mg_11
@@ -4053,7 +4053,7 @@ mg1865::mg_11::14::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony ren''i Ahia ny fingodongodon''ny tongony, raha vao niditra teo am-baravarana izy, dia hoy izy: Mandrosoa, ry vadin''i Jeroboama; nahoana ianao no mody olonkafa? Fa izaho dia nirahina hitondra teny mafy aminao.'
+  verse_text: 'Ary nony ren''i Ahia ny fingodongodon''ny tongony*, raha vao niditra teo am-baravarana izy, dia hoy izy: Mandrosoa, ry vadin''i Jeroboama; nahoana ianao no mody olonkafa? Fa izaho dia nirahina hitondra teny mafy aminao. [*Dikany araka ny hebreo: ny feon''ny dian-tongony]'
 mg1865::mg_11::14::7:
   verse_version: mg1865
   verse_book: mg_11

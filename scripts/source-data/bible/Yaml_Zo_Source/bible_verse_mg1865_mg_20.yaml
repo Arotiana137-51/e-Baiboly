@@ -1309,7 +1309,7 @@ mg1865::mg_20::6::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hiarovana anao amin''ny vehivavy ratsy fanahy, Ary amin''ny fandroboan''ny lelan''ny vahiny janga*. [*Hebreo: lelam-bahiny]'
+  verse_text: 'Hiarovana anao amin''ny vehivavy ratsy fanahy, Ary amin''ny fandroboan''ny lelan''ny** vahiny janga*. [*Hebreo: lelam-bahiny] [**Dikany araka ny hebreo: ny teny malefaka mamitaka]'
 mg1865::mg_20::6::25:
   verse_version: mg1865
   verse_book: mg_20
@@ -1565,7 +1565,7 @@ mg1865::mg_20::7::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''ny teny maro no nampanekeny azy, Tamin''ny fandroboan''ny molony no nitaomany azy,'
+  verse_text: 'Tamin''ny teny maro no nampanekeny azy, Tamin''ny fandroboan''ny molony* no nitaomany azy, [*Dikany araka ny hebreo: ny teny malefaka mamitaka ataon''ny molony]'
 mg1865::mg_20::7::22:
   verse_version: mg1865
   verse_book: mg_20
@@ -6501,7 +6501,7 @@ mg1865::mg_20::28::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay itambesaran-keloka noho ny fandatsahan-drà dia handositra hatrany an-davaka; Aoka tsy hisy hihazona azy.'
+  verse_text: 'Izay itambesaran-keloka* noho ny fandatsahan-drà dia handositra hatrany an-davaka; Aoka tsy hisy hihazona azy. [*Dikany araka ny hebreo: izay mitondra enta-mavesatry ny heloka]'
 mg1865::mg_20::28::18:
   verse_version: mg1865
   verse_book: mg_20
@@ -6941,7 +6941,7 @@ mg1865::mg_20::30::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny maso izay miandranandrana amin-dray Sady tsy mety manaja reny Dia hotsaingotsaingohin''ny goaika eny an-dohasahan-driaka Ary hohanin''ny zana-boromahery.'
+  verse_text: 'Ny maso izay miandranandrana amin-dray Sady tsy mety manaja reny Dia hotsaingotsaingohin''ny goaika* eny an-dohasahan-driaka Ary hohanin''ny zana-boromahery. [*Dikany araka ny hebreo: hotsongotsongoin''ny goaika]'
 mg1865::mg_20::30::18:
   verse_version: mg1865
   verse_book: mg_20

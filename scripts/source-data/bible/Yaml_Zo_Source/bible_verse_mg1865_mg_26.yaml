@@ -341,7 +341,7 @@ mg1865::mg_26::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy ho any amin''ny firenena miboediboedi-piteny sy miboeriboerika no anirahana anao, fa ho any amin''ny taranak''Isiraely ihany;'
+  verse_text: 'Fa tsy ho any amin''ny firenena miboediboedi-piteny sy miboeriboerika* no anirahana anao, fa ho any amin''ny taranak''Isiraely ihany; [*Dikany araka ny hebreo: manana fiteny vahiny tsy mazava sy sarotra]'
 mg1865::mg_26::3::6:
   verse_version: mg1865
   verse_book: mg_26
@@ -349,7 +349,7 @@ mg1865::mg_26::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tsy ho amin''ny firenena maro, izay miboediboedi-piteny sy miboeriboerika, ka tsy ho azonao ny teniny, fa raha maniraka anao ho amin''ireto Aho, dia hihaino anao izy.'
+  verse_text: 'tsy ho amin''ny firenena maro, izay miboediboedi-piteny sy miboeriboerika*, ka tsy ho azonao ny teniny, fa raha maniraka anao ho amin''ireto Aho, dia hihaino anao izy. [*Dikany araka ny hebreo: manana fiteny vahiny tsy mazava sy sarotra]'
 mg1865::mg_26::3::7:
   verse_version: mg1865
   verse_book: mg_26
@@ -413,7 +413,7 @@ mg1865::mg_26::3::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy fanahy* nanainga ahy ka nitondra ahy, dia lasa aho sady nirehitra** tamin''ny fahavontosan''ny fanahiko; ary ny tanan''i Jehovah dia nahery tao amiko. [*Na: rivotra] [**Hebreo: mangidy]'
+  verse_text: 'Ary nisy fanahy* nanainga ahy ka nitondra ahy, dia lasa aho sady nirehitra** tamin''ny fahavontosan''ny fanahiko***; ary ny tanan''i Jehovah dia nahery tao amiko. [*Na: rivotra] [**Hebreo: mangidy] [***Dikany araka ny hebreo: ny hafanam-pon''ny fanahiko (fahatezerana)]'
 mg1865::mg_26::3::15:
   verse_version: mg1865
   verse_book: mg_26
@@ -1821,7 +1821,7 @@ mg1865::mg_26::12::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpanjaka, izay ao aminy dia hitondra ny entany eny an-tsorony nony efa maizina dia maizina ny andro ka hivoaka; hoboroboahan''ny olona ny manda hamoahana azy; hanarona ny tavany izy mba tsy ho hitan''ny masony ny tany.'
+  verse_text: 'Ary ny mpanjaka, izay ao aminy dia hitondra ny entany eny an-tsorony nony efa maizina dia maizina ny andro ka hivoaka; hoboroboahan''ny olona* ny manda hamoahana azy; hanarona ny tavany izy mba tsy ho hitan''ny masony ny tany. [*Dikany araka ny hebreo: holoahan''ny olona (hasiana lavaka) ny manda]'
 mg1865::mg_26::12::13:
   verse_version: mg1865
   verse_book: mg_26
@@ -2269,7 +2269,7 @@ mg1865::mg_26::14::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha mitondra sabatra mamely izany tany izany Aho ka manao hoe: Aoka hotetezin-tsabatra ny tany, ka hofongorako izy, na ny olona na ny biby,'
+  verse_text: 'Ary raha mitondra sabatra mamely izany tany izany Aho ka manao hoe: Aoka hotetezin-tsabatra* ny tany, ka hofongorako izy, na ny olona na ny biby, [*Dikany araka ny hebreo: hamakivakin''ny sabatra (ady)]'
 mg1865::mg_26::14::18:
   verse_version: mg1865
   verse_book: mg_26
@@ -4485,7 +4485,7 @@ mg1865::mg_26::23::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa naneho ny fijangajangany sy nampiseho ny fitanjahany izy, dia niombotra niala taminy ny fanahiko, toy ny efa niombotan''ny fanahiko niala tamin''ny rahavaviny ihany.'
+  verse_text: 'Ary rehefa naneho ny fijangajangany sy nampiseho ny fitanjahany izy, dia niombotra* niala taminy ny fanahiko, toy ny efa niombotan''ny fanahiko niala tamin''ny rahavaviny ihany. [*Dikany araka ny hebreo: nihataka (nisaraka) taminy]'
 mg1865::mg_26::23::19:
   verse_version: mg1865
   verse_book: mg_26
@@ -4517,7 +4517,7 @@ mg1865::mg_26::23::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa izao, ry Oholiba, no lazain''i Jehovah Tompo: Indro, hotairiko hamely anao ireny lehilahinao, izay efa niombotan''ny fanahinao, ka ho entiko avy amin''ny tany manodidina izy mba hamely anao,'
+  verse_text: 'Koa izao, ry Oholiba, no lazain''i Jehovah Tompo: Indro, hotairiko hamely anao ireny lehilahinao, izay efa niombotan''ny fanahinao*, ka ho entiko avy amin''ny tany manodidina izy mba hamely anao, [*Dikany araka ny hebreo: nihatahan''ny fanahinao (tsy tianao intsony)]'
 mg1865::mg_26::23::23:
   verse_version: mg1865
   verse_book: mg_26
@@ -4565,7 +4565,7 @@ mg1865::mg_26::23::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izao no lazain''i Jehovah Tompo: Indro, hatolotro eo an-tanan''izay halanao ianao, dia eo an-tanan''izay efa niombotan''ny fanahinao;'
+  verse_text: 'Fa izao no lazain''i Jehovah Tompo: Indro, hatolotro eo an-tanan''izay halanao ianao, dia eo an-tanan''izay efa niombotan''ny fanahinao*; [*Dikany araka ny hebreo: nihatahan''ny fanahinao (tsy tianao intsony)]'
 mg1865::mg_26::23::29:
   verse_version: mg1865
   verse_book: mg_26
@@ -4677,7 +4677,7 @@ mg1865::mg_26::23::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary teo aminy nisy ny feon''ny maro izay mipetraka tsy manana ahiahy, ary afa-tsy ny ankabiazam-bahoaka dia nisy mpiboboka nentina avy tany an''efitra; ary nasian''ireo haba teny an-tanan''izy mirahavavy sy satro-boninahitra tsara tarehy teny an-dohany.'
+  verse_text: 'Ary teo aminy nisy ny feon''ny maro izay mipetraka tsy manana ahiahy, ary afa-tsy ny ankabiazam-bahoaka* dia nisy mpiboboka nentina avy tany an''efitra; ary nasian''ireo haba teny an-tanan''izy mirahavavy sy satro-boninahitra tsara tarehy teny an-dohany. [*Dikany araka ny hebreo: olon-tsotra maro]'
 mg1865::mg_26::23::43:
   verse_version: mg1865
   verse_book: mg_26
@@ -5325,7 +5325,7 @@ mg1865::mg_26::27::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zokiolon''i Gebala sy izay hendry tany no tao aminao ho mpanentsin-tsambonao; ny sambo rehetra teny amin''ny ranomasina mbamin''ny matilony* dia tonga tao aminao hanakalo ny rantonao. [*Dikany araka ny hebreo: tantsambo (fr. matelots)]'
+  verse_text: 'Ny zokiolon''i Gebala sy izay hendry tany no tao aminao ho mpanentsin-tsambonao**; ny sambo rehetra teny amin''ny ranomasina mbamin''ny matilony* dia tonga tao aminao hanakalo ny rantonao. [*Dikany araka ny hebreo: tantsambo (fr. matelots)] [**Dikany araka ny hebreo: mpanentsina ny triatry ny sambonao mba tsy hidiran-drano]'
 mg1865::mg_26::27::10:
   verse_version: mg1865
   verse_book: mg_26
@@ -5469,7 +5469,7 @@ mg1865::mg_26::27::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny harenao sy ny vidin''entanao, ny varotrao, ny matilonao* sy ny mpitondra sambonao, ny mpanentsin-tsambonao sy ny mpividy ny entanao ary ny miaramilanao rehetra izay tao aminao mbamin''ny olona betsaka tafangona tao aminao dia nilentika tao amin''ny ranomasina tamin''ny andro nandravana anao. [*Dikany araka ny hebreo: tantsambo (fr. matelots)]'
+  verse_text: 'Ny harenao sy ny vidin''entanao, ny varotrao, ny matilonao* sy ny mpitondra sambonao, ny mpanentsin-tsambonao** sy ny mpividy ny entanao ary ny miaramilanao rehetra izay tao aminao mbamin''ny olona betsaka tafangona tao aminao dia nilentika tao amin''ny ranomasina tamin''ny andro nandravana anao. [*Dikany araka ny hebreo: tantsambo (fr. matelots)] [**Dikany araka ny hebreo: mpanentsina ny triatry ny sambonao mba tsy hidiran-drano]'
 mg1865::mg_26::27::28:
   verse_version: mg1865
   verse_book: mg_26
@@ -6453,7 +6453,7 @@ mg1865::mg_26::32::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa natao any am-paravodi-lavaka ny fasany, ary ny vahoakany maro be dia manodidina ny fasany; Voatrabaka izy rehetra, samy lavon''ny sabatra, dia ireo izay nahatonga tahotra tany amin''ny tanin''ny velona.'
+  verse_text: 'Efa natao any am-paravodi-lavaka* ny fasany, ary ny vahoakany maro be dia manodidina ny fasany; Voatrabaka izy rehetra, samy lavon''ny sabatra, dia ireo izay nahatonga tahotra tany amin''ny tanin''ny velona. [*Dikany araka ny hebreo: any amin''ny fanambanin''ny lavaka lalina indrindra]'
 mg1865::mg_26::32::24:
   verse_version: mg1865
   verse_book: mg_26
@@ -6957,7 +6957,7 @@ mg1865::mg_26::34::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Satria ny tehezanareo sy ny sorokareo no entinareo manosika ny marary rehetra, ary ny tandrokareo no entinareo manoto azy mandra-pandronjinareo azy ho any ivelany;'
+  verse_text: 'Satria ny tehezanareo sy ny sorokareo no entinareo manosika ny marary rehetra, ary ny tandrokareo no entinareo manoto azy mandra-pandronjinareo* azy ho any ivelany; [*Dikany araka ny hebreo: mandra-pandroakanareo sy fampielezanareo azy]'
 mg1865::mg_26::34::22:
   verse_version: mg1865
   verse_book: mg_26

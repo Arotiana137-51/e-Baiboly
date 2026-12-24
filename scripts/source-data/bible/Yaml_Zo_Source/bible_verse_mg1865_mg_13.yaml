@@ -3549,7 +3549,7 @@ mg1865::mg_13::11::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy koa no namono ilay Egyptiana makadiry, izay dimy hakiho ny halavany, nefa teny an-tanan''ilay Egyptiana nisy lefona tahaka ny vodi-tenon''ny mpanenona; nefa namorotsahan''i Benaia tamin''ny tehiny ihany izy, dia nosarihany ny lefona teny an-tanan''ilay Egyptiana, ka iny lefony iny ihany no namonoany azy.'
+  verse_text: 'Ary izy koa no namono ilay Egyptiana makadiry, izay dimy hakiho ny halavany, nefa teny an-tanan''ilay Egyptiana nisy lefona tahaka ny vodi-tenon''ny mpanenona; nefa namorotsahan''i Benaia* tamin''ny tehiny ihany izy, dia nosarihany ny lefona teny an-tanan''ilay Egyptiana, ka iny lefony iny ihany no namonoany azy. [*Dikany araka ny hebreo: notafihan''i Benaia (nirohotany)]'
 mg1865::mg_13::11::24:
   verse_version: mg1865
   verse_book: mg_13
@@ -5133,7 +5133,7 @@ mg1865::mg_13::18::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Davida nahazo babo kalesy arivo taminy sy mpitaingin-tsoavaly fito arivo ary miaramila an-tongotra roa alina; ary notraingotraingoin''i Davida avokoa ny soavalin-kalesy rehetra, fa ny tokony ho amin''ny kalesy zato ihany no navelany.'
+  verse_text: 'Ary Davida nahazo babo kalesy arivo taminy sy mpitaingin-tsoavaly fito arivo ary miaramila an-tongotra roa alina; ary notraingotraingoin''i Davida* avokoa ny soavalin-kalesy rehetra, fa ny tokony ho amin''ny kalesy zato ihany no navelany. [*Dikany araka ny hebreo: notapahin''i Davida ny ozatry ny tongony]'
 mg1865::mg_13::18::5:
   verse_version: mg1865
   verse_book: mg_13

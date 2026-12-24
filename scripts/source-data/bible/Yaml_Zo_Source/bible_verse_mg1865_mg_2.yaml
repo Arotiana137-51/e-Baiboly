@@ -1749,7 +1749,7 @@ mg1865::mg_2::9::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hitora-jofo eran''ny tany Egypta rehetra izany ka ho tonga vay mipoipoitra amin''ny olona sy amin''ny biby fiompy eran''ny tany Egypta rehetra.'
+  verse_text: 'Dia hitora-jofo* eran''ny tany Egypta rehetra izany ka ho tonga vay mipoipoitra amin''ny olona sy amin''ny biby fiompy eran''ny tany Egypta rehetra. [*Dikany araka ny hebreo: hiely ho vovoka manidina]'
 mg1865::mg_2::9::10:
   verse_version: mg1865
   verse_book: mg_2
@@ -3605,7 +3605,7 @@ mg1865::mg_2::16::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny omera dia ampahalofon''ny vata efaha.'
+  verse_text: 'Ary ny omera dia ampahalofon''ny* vata efaha. [*Dikany araka ny hebreo: ampahafolony]'
 mg1865::mg_2::17::1:
   verse_version: mg1865
   verse_book: mg_2
@@ -4405,7 +4405,7 @@ mg1865::mg_2::21::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia ho entin''ny tompony ho eo anatrehan''Andriamanitra izy, ary dia ho entiny ho eo amin''ny varavarana, na ho eo amin''ny tolam-baravarana, ka hotevehin''ny tompony amin''ny haolo ny sofiny; dia hanompo azy mandrakizay izy.'
+  verse_text: 'dia ho entin''ny tompony ho eo anatrehan''Andriamanitra izy, ary dia ho entiny ho eo amin''ny varavarana, na ho eo amin''ny tolam-baravarana, ka hotevehin''ny tompony* amin''ny haolo ny sofiny; dia hanompo azy mandrakizay izy. [*Dikany araka ny hebreo: hotrobahin''ny tompony ka hasiana loaka ny sofiny; ny haolo dia fanentsina maranitra]'
 mg1865::mg_2::21::7:
   verse_version: mg1865
   verse_book: mg_2
@@ -4717,7 +4717,7 @@ mg1865::mg_2::22::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny amin''ny zavatra ifandirana rehetra, na omby, na boriky, na ondry, na osy, na fitafiana, na zavatra very, izay ataon''olona ho azy, dia ho entina eo anatrehan''Andriamanitra ny tenin''izy roa tonta, koa izay helohih''Andriamanitra dia hanonitra roa heny ho an''ny namany.'
+  verse_text: 'Ny amin''ny zavatra ifandirana rehetra, na omby, na boriky, na ondry, na osy, na fitafiana, na zavatra very, izay ataon''olona ho azy, dia ho entina eo anatrehan''Andriamanitra ny tenin''izy roa tonta, koa izay helohih''Andriamanitra* dia hanonitra roa heny ho an''ny namany. [*Dikany araka ny hebreo: izay helohin''Andriamanitra, dia ny mpitsara mitsara eo anatrehany]'
 mg1865::mg_2::22::9:
   verse_version: mg1865
   verse_book: mg_2
@@ -5749,7 +5749,7 @@ mg1865::mg_2::26::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Folo hakiho ny hahavon''ny zana-kazo iray, ary iray hakiho sy sasany ny indraben''ny zana-kazo iray.'
+  verse_text: 'Folo hakiho ny hahavon''ny zana-kazo iray, ary iray hakiho sy sasany ny indraben''ny* zana-kazo iray. [*Dikany araka ny hebreo: ny sakany]'
 mg1865::mg_2::26::17:
   verse_version: mg1865
   verse_book: mg_2
@@ -6533,7 +6533,7 @@ mg1865::mg_2::29::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary alao ny safo-drorohany rehetra sy ny ila-atiny lehibe ary ny voany roa mbamin''ny fonom-boany, ka dory ho fofona eo ambonin''ny alitara;'
+  verse_text: 'ary alao ny safo-drorohany* rehetra sy ny ila-atiny lehibe ary ny voany roa mbamin''ny fonom-boany, ka dory ho fofona eo ambonin''ny alitara; [*Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_2::29::14:
   verse_version: mg1865
   verse_book: mg_2
@@ -6605,7 +6605,7 @@ mg1865::mg_2::29::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary alao ny saboran''ny ondrilahy sy ny hofany sy ny safo-drorohany sy ny ila-atiny lehibe sy ny voany roa mbamin''ny fonom-boany ary ny soroka ankavanana; fa ondrilahy fanokanana izy;'
+  verse_text: 'Ary alao ny saboran''ny ondrilahy sy ny hofany sy ny safo-drorohany* sy ny ila-atiny lehibe sy ny voany roa mbamin''ny fonom-boany ary ny soroka ankavanana; fa ondrilahy fanokanana izy; [*Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_2::29::23:
   verse_version: mg1865
   verse_book: mg_2
@@ -7701,7 +7701,7 @@ mg1865::mg_2::33::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'koa raha mandalo ny voninahitro, dia hataoko eo an-tsefaky ny harambato ianao, ka hosaronako ny tanako ianao mandra-pandaloko.'
+  verse_text: 'koa raha mandalo ny voninahitro, dia hataoko eo an-tsefaky* ny harambato ianao, ka hosaronako ny tanako ianao mandra-pandaloko. [*Dikany araka ny hebreo: ao amin''ny triatra (vaky) amin''ny harambato]'
 mg1865::mg_2::33::23:
   verse_version: mg1865
   verse_book: mg_2
@@ -8437,7 +8437,7 @@ mg1865::mg_2::36::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Folo hakiho ny hahavon''ny zana-kazo iray, ary iray hakiho sy sasany ny indraben''ny zana-kazo iray.'
+  verse_text: 'Folo hakiho ny hahavon''ny zana-kazo iray, ary iray hakiho sy sasany ny indraben''ny* zana-kazo iray. [*Dikany araka ny hebreo: ny sakany]'
 mg1865::mg_2::36::22:
   verse_version: mg1865
   verse_book: mg_2

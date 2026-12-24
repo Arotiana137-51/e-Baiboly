@@ -1053,7 +1053,7 @@ mg1865::mg_40::5::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Omeo izay mangataka aminao; ary aza ilaoza-mihodina izay te hisambotra aminao.'
+  verse_text: 'Omeo izay mangataka aminao; ary aza ilaoza-mihodina* izay te hisambotra aminao. [*Dikany araka ny grika: aza ialana na ihodinana]'
 mg1865::mg_40::5::43:
   verse_version: mg1865
   verse_book: mg_40
@@ -6245,7 +6245,7 @@ mg1865::mg_40::23::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy ny hoharabain''ny olona eny an-tsena ary ny hataon''ny olona hoe: Raby o!'
+  verse_text: 'sy ny hoharabain''ny olona* eny an-tsena ary ny hataon''ny olona hoe: Raby o! [*Dikany araka ny grika: ho arahabain''ny olona]'
 mg1865::mg_40::23::8:
   verse_version: mg1865
   verse_book: mg_40
@@ -6421,7 +6421,7 @@ mg1865::mg_40::23::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozanareo, mpanora-dalàna sy Fariseo, mpihatsaravelatsihy! fa manao ny fasan''ny mpaminany ianareo sady manisy haingony ny rarivatom-pasan''ny olona marina,'
+  verse_text: 'Lozanareo, mpanora-dalàna sy Fariseo, mpihatsaravelatsihy! fa manao ny fasan''ny mpaminany ianareo sady manisy haingony ny rarivatom-pasan''ny olona marina*, [*Dikany araka ny grika: ny trano vato amin''ny fasana (tsangambato fahatsiarovana)]'
 mg1865::mg_40::23::30:
   verse_version: mg1865
   verse_book: mg_40

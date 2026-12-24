@@ -229,7 +229,7 @@ mg1865::mg_1::1::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Andriamanitra nanao hoe: Indro, efa nomeko anareo ny anana manintsam-boa rehetra izay ambonin''ny tany rehetra ary ny hazo rehetra izay misy voa sady manintsam-boa; dia ho fihinana ho anareo ireny.'
+  verse_text: 'Ary Andriamanitra nanao hoe: Indro, efa nomeko anareo ny anana manintsam-boa* rehetra izay ambonin''ny tany rehetra ary ny hazo rehetra izay misy voa sady manintsam-boa; dia ho fihinana ho anareo ireny. [*Dikany araka ny hebreo: mamoa voa (manana voa azo afafy)]'
 mg1865::mg_1::1::30:
   verse_version: mg1865
   verse_book: mg_1
@@ -2157,7 +2157,7 @@ mg1865::mg_1::11::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niresadresaka hoe izy: Andeha isika hanao biriky ka handotra azy tsara. Ary ny biriky nataony solom-bato, ary ny asfalta nataony solon-drihitra.'
+  verse_text: 'Ary niresadresaka hoe izy: Andeha isika hanao biriky ka handotra azy tsara. Ary ny biriky nataony solom-bato, ary ny asfalta nataony solon-drihitra*. [*Dikany araka ny hebreo: solon''ny fotaka fampitambarana biriky (fr. mortier)]'
 mg1865::mg_1::11::4:
   verse_version: mg1865
   verse_book: mg_1
@@ -4093,7 +4093,7 @@ mg1865::mg_1::20::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy kosa izy tamin''i Saraha: Indro, efa nomeko sekely volafotsy arivo ny anadahinao; indro, ho fanampena-maso aminao izany, dia amin''izay rehetra momba anao: ka dia efa nahazo ny rariny ianao ny amin''izany rehetra izany.'
+  verse_text: 'Ary hoy kosa izy tamin''i Saraha: Indro, efa nomeko sekely volafotsy arivo ny anadahinao; indro, ho fanampena-maso* aminao izany, dia amin''izay rehetra momba anao: ka dia efa nahazo ny rariny ianao ny amin''izany rehetra izany. [*Dikany araka ny hebreo: fanarenana ny voninahitrao, mba tsy hisy hiteny ratsy anao]'
 mg1865::mg_1::20::17:
   verse_version: mg1865
   verse_book: mg_1
@@ -6149,7 +6149,7 @@ mg1865::mg_1::27::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: 'Ny nialan''i Jakoba tao amin''ny rainy handositra an''i Esao, ary ny nampakaran''i Esao ny zanakavavin''Isimaela ho vadiny'
-  verse_text: 'Ary Esao nanao fo-lentika tamin''i Jakoba noho ny tso-drano izay nataon-drainy taminy; dia hoy Esao anakampo: Efa antomotra ny andro hisaonana an''ikaky, dia hamono an''i Jakoba rahalahiko aho.'
+  verse_text: 'Ary Esao nanao fo-lentika* tamin''i Jakoba noho ny tso-drano izay nataon-drainy taminy; dia hoy Esao anakampo: Efa antomotra ny andro hisaonana an''ikaky, dia hamono an''i Jakoba rahalahiko aho. [*Dikany araka ny hebreo: lolom-po, fankahalana miafina]'
 mg1865::mg_1::27::42:
   verse_version: mg1865
   verse_book: mg_1
@@ -6829,7 +6829,7 @@ mg1865::mg_1::30::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanan''anaka izy ka niteraka zazalahy; dia hoy izy: Efa nahafa-tondromaso ahy Andriamanitra.'
+  verse_text: 'Ary nanan''anaka izy ka niteraka zazalahy; dia hoy izy: Efa nahafa-tondromaso* ahy Andriamanitra. [*Dikany araka ny hebreo: nanala ny henatra nanjo ahy]'
 mg1865::mg_1::30::24:
   verse_version: mg1865
   verse_book: mg_1
@@ -7621,7 +7621,7 @@ mg1865::mg_1::32::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia Jakoba irery no sisa nitoetra teo; ary nisy lehilahy anankiray nitolona taminy ambara-pahazavaratsin''ny andro.'
+  verse_text: 'Dia Jakoba irery no sisa nitoetra teo; ary nisy lehilahy anankiray nitolona taminy ambara-pahazavaratsin''ny andro*. [*Dikany araka ny hebreo: mandra-pahatongan''ny mangiran-dratsy, rehefa manomboka mazava ny andro]'
 mg1865::mg_1::32::26:
   verse_version: mg1865
   verse_book: mg_1
@@ -12173,7 +12173,7 @@ mg1865::mg_1::50::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa hitan''ny rahalahin''i Josefa fa maty ny rainy, dia hoy izy: Andrao hanao fo-lentika amintsika Josefa ka hamaly antsika tokoa noho izay ratsy rehetra nataontsika taminy.'
+  verse_text: 'Ary rehefa hitan''ny rahalahin''i Josefa fa maty ny rainy, dia hoy izy: Andrao hanao fo-lentika* amintsika Josefa ka hamaly antsika tokoa noho izay ratsy rehetra nataontsika taminy. [*Dikany araka ny hebreo: lolom-po, fankahalana miafina]'
 mg1865::mg_1::50::16:
   verse_version: mg1865
   verse_book: mg_1

@@ -717,7 +717,7 @@ mg1865::mg_12::4::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia notrotroin''ilay zatovo izy ka nentiny ho any amin-dreniny, ary nampofoiny* izy mandra-pitataovovonan''ny andro, dia maty. [*Dikany araka ny hebreo: antoandro be]'
+  verse_text: 'Dia notrotroin''ilay zatovo izy ka nentiny ho any amin-dreniny, ary nampofoiny izy mandra-pitataovovonan''ny andro*, dia maty. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_12::4::21:
   verse_version: mg1865
   verse_book: mg_12
@@ -2333,7 +2333,7 @@ mg1865::mg_12::10::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''izany andro izany no niantombohan''ny nanakelezan''i Jehovah ny Isiraely; fa Hazaela namely azy tamin''ny sisin-tanin''ny Isiraely rehetra'
+  verse_text: 'Tamin''izany andro izany no niantombohan''ny nanakelezan''i Jehovah* ny Isiraely; fa Hazaela namely azy tamin''ny sisin-tanin''ny Isiraely rehetra [*Dikany araka ny hebreo: nampihenan''i Jehovah ny tanin''ny Isiraely (nanaovany ho kely)]'
 mg1865::mg_12::10::33:
   verse_version: mg1865
   verse_book: mg_12
@@ -3853,7 +3853,7 @@ mg1865::mg_12::17::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia natahotra an''i Jehovah ny olona, ary izay avy tamin''ny ankabiazam-bahoaka no notendreny ho mpisorona amin''ny fitoerana avo, ary ireny no nanatitra fanatitra tao amin''ny trano eny amin''ny fitoerana avo nisolo ny vahoaka.'
+  verse_text: 'Dia natahotra an''i Jehovah ny olona, ary izay avy tamin''ny ankabiazam-bahoaka* no notendreny ho mpisorona amin''ny fitoerana avo, ary ireny no nanatitra fanatitra tao amin''ny trano eny amin''ny fitoerana avo nisolo ny vahoaka. [*Dikany araka ny hebreo: olon-tsotra avy amin''ny vahoaka rehetra]'
 mg1865::mg_12::17::33:
   verse_version: mg1865
   verse_book: mg_12

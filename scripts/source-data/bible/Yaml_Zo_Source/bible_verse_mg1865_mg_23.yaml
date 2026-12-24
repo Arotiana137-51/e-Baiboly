@@ -197,7 +197,7 @@ mg1865::mg_23::1::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hamerina ny tanako ho aminao Aho, Ka hodioviko amin''ny lavenona* ianao hahafahan''ny tain-drendrikao, ary hesoriko ny firaka rehetra aminao. [*Hebreo: sirahazo]'
+  verse_text: 'Dia hamerina ny tanako ho aminao Aho, Ka hodioviko amin''ny lavenona* ianao hahafahan''ny tain-drendrikao**, ary hesoriko ny firaka rehetra aminao. [*Hebreo: sirahazo] [**Dikany araka ny hebreo: ny loton''ny metaly voarendrika]'
 mg1865::mg_23::1::26:
   verse_version: mg1865
   verse_book: mg_23
@@ -821,7 +821,7 @@ mg1865::mg_23::5::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozan''izay mitari-keloka amin''ny kofehin''ny faharatsiana Ary mitarika ota toy ny amin''ny mahazakan-tsariety,'
+  verse_text: 'Lozan''izay mitari-keloka amin''ny kofehin''ny faharatsiana Ary mitarika ota toy ny amin''ny mahazakan-tsariety*, [*Dikany araka ny hebreo: tady fisintonana sariety]'
 mg1865::mg_23::5::19:
   verse_version: mg1865
   verse_book: mg_23
@@ -869,7 +869,7 @@ mg1865::mg_23::5::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa toy ny fandevonan''ny lelafo ny mololo, ary toy ny fifitsaky ny bozaka midedadeda, dia toy izany no hahalovan''ny fakany sy hijofoan''ny voniny hanjary vovoka, satria efa nandà ny lalàn''i Jehovah, Tompon''ny maro izy Sy nanamavo ny tenin''ny Iray Masin''ny Isiraely.'
+  verse_text: 'Koa toy ny fandevonan''ny lelafo ny mololo, ary toy ny fifitsaky ny bozaka midedadeda, dia toy izany no hahalovan''ny fakany sy hijofoan''ny voniny* hanjary vovoka, satria efa nandà ny lalàn''i Jehovah, Tompon''ny maro izy Sy nanamavo ny tenin''ny Iray Masin''ny Isiraely. [*Dikany araka ny hebreo: hiely ho vovoka manidina ny voniny]'
 mg1865::mg_23::5::25:
   verse_version: mg1865
   verse_book: mg_23
@@ -2669,7 +2669,7 @@ mg1865::mg_23::17::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ho tahaka ny fanangon''ny olona ny vary an-tahony amin''ny fararano izany, ka tangosan''ny sandriny ny salohim-bary; Eny, ho tahaka ny fanangon''ny olona salohim-bary eny amin''ny lohasahan''ny Refaita;'
+  verse_text: 'Ary ho tahaka ny fanangon''ny olona ny vary an-tahony amin''ny fararano izany, ka tangosan''ny sandriny* ny salohim-bary; Eny, ho tahaka ny fanangon''ny olona salohim-bary eny amin''ny lohasahan''ny Refaita; [*Dikany araka ny hebreo: jinjain''ny sandriny]'
 mg1865::mg_23::17::6:
   verse_version: mg1865
   verse_book: mg_23
@@ -2749,7 +2749,7 @@ mg1865::mg_23::18::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny haneken''ny Etiopiana an''i Jehovah noho ny handrenesany ny nandringanana ny Asyriana'
-  verse_text: 'Indrisy ny tany be fibiziziokan''elatra! Izay any an-dafin''ny onin''i Etiopia,'
+  verse_text: 'Indrisy ny tany be fibiziziokan''elatra*! Izay any an-dafin''ny onin''i Etiopia, [*Dikany araka ny hebreo: feon''elatra mimonomonona (bibikely maro manidina)]'
 mg1865::mg_23::18::2:
   verse_version: mg1865
   verse_book: mg_23
@@ -3629,7 +3629,7 @@ mg1865::mg_23::24::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ao amin''ny tany, ao amin''ny olona, dia hisy toy ny amin''ny fikapohana hazo oliva sy ny fitsimpontsimponam-boaloboka, rehefa tapitra ny andro fiotazana azy.'
+  verse_text: 'Fa ao amin''ny tany, ao amin''ny olona, dia hisy toy ny amin''ny fikapohana hazo oliva sy ny fitsimpontsimponam-boaloboka*, rehefa tapitra ny andro fiotazana azy. [*Dikany araka ny hebreo: ny fanangonana ny voaloboka sisa tavela taorian''ny fiotazana]'
 mg1865::mg_23::24::14:
   verse_version: mg1865
   verse_book: mg_23
@@ -3773,7 +3773,7 @@ mg1865::mg_23::25::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hofoanany tsy hisy mandrakizay ny fahafatesana; Ary Jehovah Tompo hamafa ny ranomaso amin''ny tava rehetra sady hanafa-tondromaso ny olony eny amin''ny tany rehetra, fa Jehovah no efa niteny.'
+  verse_text: 'Hofoanany tsy hisy mandrakizay ny fahafatesana; Ary Jehovah Tompo hamafa ny ranomaso amin''ny tava rehetra sady hanafa-tondromaso* ny olony eny amin''ny tany rehetra, fa Jehovah no efa niteny. [*Dikany araka ny hebreo: hanala ny henatry ny olony]'
 mg1865::mg_23::25::9:
   verse_version: mg1865
   verse_book: mg_23
@@ -4949,7 +4949,7 @@ mg1865::mg_23::32::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ho foana ny lapan''ny mpanjaka; Hitsahatra ny fihorikoriky** ny tanàna; Ofela* sy ny tilikambo fitazanana ho tonga naman''ny zohy ho mandrakizay, dia fikarenjen''ny boriki-dia sy fiandrasana ny andian''ny ondry aman''osy, [*Na: Ny havoana] [**Dikany araka ny hebreo: ny tabataban''ny vahoaka]'
+  verse_text: 'Fa ho foana ny lapan''ny mpanjaka; Hitsahatra ny fihorikoriky** ny tanàna; Ofela* sy ny tilikambo fitazanana ho tonga naman''ny zohy ho mandrakizay, dia fikarenjen''ny boriki-dia*** sy fiandrasana ny andian''ny ondry aman''osy, [*Na: Ny havoana] [**Dikany araka ny hebreo: ny tabataban''ny vahoaka] [***Dikany araka ny hebreo: toerana ifalian''ny boriki-dia sy itsambikimbikiany]'
 mg1865::mg_23::32::15:
   verse_version: mg1865
   verse_book: mg_23
@@ -5149,7 +5149,7 @@ mg1865::mg_23::33::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny firenena misetaseta* dia tsy ho hitanao intsony, dia ilay olona miboediboedi-piteny ka tsy fantatra, na ny lela mikodedidedy ka tsy azo. [*Dikany araka ny hebreo: masiaka sy mirehareha]'
+  verse_text: 'Ny firenena misetaseta* dia tsy ho hitanao intsony, dia ilay olona miboediboedi-piteny** ka tsy fantatra, na ny lela mikodedidedy ka tsy azo. [*Dikany araka ny hebreo: masiaka sy mirehareha] [**Dikany araka ny hebreo: manana fiteny tsy mazava sy tsy azo]'
 mg1865::mg_23::33::20:
   verse_version: mg1865
   verse_book: mg_23
@@ -5237,7 +5237,7 @@ mg1865::mg_23::34::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny sabatr''i Jehovah feno rà, eny, mihosi-menaka amin''ny matavy sy amin''ny ran''ny zanak''ondry sy ny osilahy ary amin''ny fonomboan''ny ondrilahy; Fa Jehovah mamono zavatra hatao fanatitra ao Bozra Ary mahafaty be ao amin''ny tany Edoma.'
+  verse_text: 'Ny sabatr''i Jehovah feno rà, eny, mihosi-menaka amin''ny matavy sy amin''ny ran''ny zanak''ondry sy ny osilahy ary amin''ny fonomboan''ny ondrilahy*; Fa Jehovah mamono zavatra hatao fanatitra ao Bozra Ary mahafaty be ao amin''ny tany Edoma. [*Dikany araka ny hebreo: ny tavin''ny voan''ny ondrilahy]'
 mg1865::mg_23::34::7:
   verse_version: mg1865
   verse_book: mg_23
@@ -8325,7 +8325,7 @@ mg1865::mg_23::51::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no lazain''i Jehovah Tomponao, dia Andriamanitrao, Izay mandaha-teny ho an''ny olony: Indro, esoriko eny an-tananao ny kapoaka mampiraikiraiky, dia ny kapoaka gobilian''ny fahatezerako; Tsy hisotroanao intsony iny,'
+  verse_text: 'Izao no lazain''i Jehovah Tomponao, dia Andriamanitrao, Izay mandaha-teny ho an''ny olony: Indro, esoriko eny an-tananao ny kapoaka mampiraikiraiky, dia ny kapoaka gobilian''ny fahatezerako*; Tsy hisotroanao intsony iny, [*Dikany araka ny hebreo: kapoaka lehibe (fr. gobelet)]'
 mg1865::mg_23::51::23:
   verse_version: mg1865
   verse_book: mg_23
@@ -8989,7 +8989,7 @@ mg1865::mg_23::57::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha mitaraina ianao, dia aoka ireo maronao no hamonjy anao, nefa hongahan''ny rivotra avokoa ireo sy ho lasan''ny tso-drivotra malemilemy aza; Fa izay mialoka amiko kosa no hanana ny tany sy handova ny tendrombohitro masina.'
+  verse_text: 'Raha mitaraina ianao, dia aoka ireo maronao no hamonjy anao, nefa hongahan''ny rivotra* avokoa ireo sy ho lasan''ny tso-drivotra malemilemy aza; Fa izay mialoka amiko kosa no hanana ny tany sy handova ny tendrombohitro masina. [*Dikany araka ny hebreo: hentin''ny rivotra ho lasa]'
 mg1865::mg_23::57::14:
   verse_version: mg1865
   verse_book: mg_23
@@ -9093,7 +9093,7 @@ mg1865::mg_23::58::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Moa fifadiana toy izany va no ankasitrahako? Dia andro hampahorian''ny olona tena? Ny hampiondrika ny lohany tahaka ny zozoro sy ny hamelatra lamba fisaonana rarahan-davenona ho fandriany, moa izany va no ataonao hoe fifadiana sy andro ankasitrahan''i Jehovah?'
+  verse_text: 'Moa fifadiana toy izany va no ankasitrahako? Dia andro hampahorian''ny olona tena? Ny hampiondrika ny lohany tahaka ny zozoro sy ny hamelatra lamba fisaonana rarahan-davenona* ho fandriany, moa izany va no ataonao hoe fifadiana sy andro ankasitrahan''i Jehovah? [*Dikany araka ny hebreo: nafafiana lavenona]'
 mg1865::mg_23::58::6:
   verse_version: mg1865
   verse_book: mg_23

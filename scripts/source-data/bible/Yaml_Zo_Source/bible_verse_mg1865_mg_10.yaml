@@ -1525,7 +1525,7 @@ mg1865::mg_10::8::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Davida nahazo babo taminy, dia miaramila an-tsoavaly fiton-jato amby arivo sy miaramila an-tongotra roa alina; ary notraingotraingoin''i Davida avokoa ny soavalin-kalesy rehetra, fa ny tokony ho amin''ny kalesy zato ihany no navelany.'
+  verse_text: 'Ary Davida nahazo babo taminy, dia miaramila an-tsoavaly fiton-jato amby arivo sy miaramila an-tongotra roa alina; ary notraingotraingoin''i Davida* avokoa ny soavalin-kalesy rehetra, fa ny tokony ho amin''ny kalesy zato ihany no navelany. [*Dikany araka ny hebreo: notapahin''i Davida ny ozatry ny tongony]'
 mg1865::mg_10::8::5:
   verse_version: mg1865
   verse_book: mg_10
@@ -1773,7 +1773,7 @@ mg1865::mg_10::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nosamborin''i Hanona ny mpanompon''i Davida, ka noharatany ny ila-somony, sady nofolonany* hatreo amin''ny foto-peny ny akanjony, ka dia nalefany hody izy. [*Dikany araka ny hebreo: notapahiny]'
+  verse_text: 'Dia nosamborin''i Hanona ny mpanompon''i Davida, ka noharatany ny ila-somony**, sady nofolonany* hatreo amin''ny foto-peny ny akanjony, ka dia nalefany hody izy. [*Dikany araka ny hebreo: notapahiny] [**Dikany araka ny hebreo: ny antsasaky ny volombavany]'
 mg1865::mg_10::10::5:
   verse_version: mg1865
   verse_book: mg_10
@@ -5213,7 +5213,7 @@ mg1865::mg_10::23::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary izy koa no namono ilay Egyptiana makadiry be; ary ilay Egyptiana nitondra lefona teny an-tanany, nefa namorotsahan''i Benaia tamin''ny tehiny ihany izy, dia nosarihany ny lefona teny an-tanan''ilay Egyptiana, ka iny lefony iny ihany no namonoany azy.'
+  verse_text: 'ary izy koa no namono ilay Egyptiana makadiry be; ary ilay Egyptiana nitondra lefona teny an-tanany, nefa namorotsahan''i Benaia* tamin''ny tehiny ihany izy, dia nosarihany ny lefona teny an-tanan''ilay Egyptiana, ka iny lefony iny ihany no namonoany azy. [*Dikany araka ny hebreo: notafihan''i Benaia (nirohotany)]'
 mg1865::mg_10::23::22:
   verse_version: mg1865
   verse_book: mg_10

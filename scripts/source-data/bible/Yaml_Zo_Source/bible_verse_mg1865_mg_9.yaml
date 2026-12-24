@@ -173,7 +173,7 @@ mg1865::mg_9::1::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Hana kosa tsy mba niakatra; fa hoy izy tamin''ny vadiny: Aoka aloha mandra-panoty ny zaza, fa amin''izay aho vao hitondra azy hiseho eo anatrehan''i Jehovah, ka hitoetra ao mandrakizay izy.'
+  verse_text: 'Fa Hana kosa tsy mba niakatra; fa hoy izy tamin''ny vadiny: Aoka aloha mandra-panoty ny zaza*, fa amin''izay aho vao hitondra azy hiseho eo anatrehan''i Jehovah, ka hitoetra ao mandrakizay izy. [*Dikany araka ny hebreo: mandra-pitsahatry ny fampinonoana ny zaza]'
 mg1865::mg_9::1::23:
   verse_version: mg1865
   verse_book: mg_9
@@ -1949,7 +1949,7 @@ mg1865::mg_9::11::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony maraina, dia nozarain''i Saoly ho telo toko ny olona, ka tonga teo amin''ny toby tamin''ny fiambenana maraina izy ary namely ny Amonita mandra-pahafampanan''ny andro; koa izay sisa dia niely patrana, ka tsy nisy olona tafaraka na dia hatramin''ny roa aza.'
+  verse_text: 'Ary nony maraina, dia nozarain''i Saoly ho telo toko ny olona, ka tonga teo amin''ny toby tamin''ny fiambenana maraina izy ary namely ny Amonita mandra-pahafampanan''ny andro*; koa izay sisa dia niely patrana, ka tsy nisy olona tafaraka na dia hatramin''ny roa aza. [*Dikany araka ny hebreo: mandra-pahamay ny andro (antoandro be)]'
 mg1865::mg_9::11::12:
   verse_version: mg1865
   verse_book: mg_9
@@ -3405,7 +3405,7 @@ mg1865::mg_9::17::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifoha maraina koa Davida ka namela ny ondriny hotandreman''olona, ary naka ny entany izy ka lasa nandeha araka ny nandidian''i Jese azy; ary tonga teo amin''ny sehatra-sariety izy; ary ny antokon''ny miaramila izay efa hivoaka hilahatra dia nanakora hiady tamin''izay.'
+  verse_text: 'Dia nifoha maraina koa Davida ka namela ny ondriny hotandreman''olona, ary naka ny entany izy ka lasa nandeha araka ny nandidian''i Jese azy; ary tonga teo amin''ny sehatra-sariety* izy; ary ny antokon''ny miaramila izay efa hivoaka hilahatra dia nanakora hiady tamin''izay. [*Dikany araka ny hebreo: ny toby voafefin''ny sariety]'
 mg1865::mg_9::17::21:
   verse_version: mg1865
   verse_book: mg_9
@@ -3453,7 +3453,7 @@ mg1865::mg_9::17::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''ny olona teo anilany: Ahoana sy ahoana ange no hatao amin''izay lehilahy mahafaty io Filistina io ka mahafa-tondromaso ny Isiraely? Fa zinona moa io Filistina tsy mifora io, no dia hihaika ny miaramilan''Andriamanitra velona?'
+  verse_text: 'Ary hoy Davida tamin''ny olona teo anilany: Ahoana sy ahoana ange no hatao amin''izay lehilahy mahafaty io Filistina io ka mahafa-tondromaso* ny Isiraely? Fa zinona moa io Filistina tsy mifora io, no dia hihaika ny miaramilan''Andriamanitra velona? [*Dikany araka ny hebreo: manala ny henatra amin''ny Isiraely]'
 mg1865::mg_9::17::27:
   verse_version: mg1865
   verse_book: mg_9
@@ -5509,7 +5509,7 @@ mg1865::mg_9::25::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony ren''i Davida fa maty Nabala, dia hoy izy: Isaorana anie Jehovah izay niady ho ahy ka nahafa-tondromaso ahy tamin''i Nabala sy niaro ny mpanompony tsy hahatanteraka ny ratsy; fa ny ratsy nataon''i Nabala dia nampodin''i Jehovah ho eo an-dohany ihany. Ary Davida naniraka hiresaka amin''i Abigaila hila azy ho vady.'
+  verse_text: 'Ary nony ren''i Davida fa maty Nabala, dia hoy izy: Isaorana anie Jehovah izay niady ho ahy ka nahafa-tondromaso* ahy tamin''i Nabala sy niaro ny mpanompony tsy hahatanteraka ny ratsy; fa ny ratsy nataon''i Nabala dia nampodin''i Jehovah ho eo an-dohany ihany. Ary Davida naniraka hiresaka amin''i Abigaila hila azy ho vady. [*Dikany araka ny hebreo: nanala ny henatra nataon''i Nabala tamiko]'
 mg1865::mg_9::25::40:
   verse_version: mg1865
   verse_book: mg_9
@@ -5589,7 +5589,7 @@ mg1865::mg_9::26::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niainga Davida ka tonga teo amin''ny nitobian''i Saoly; ary hitan''i Davida izay nandrian''i Saoly sy Abnera, zanak''i Nera, komandin''ny miaramilany; fa Saoly nandry teo anatin''ny sehatra-sariety, sady nitoby nanodidina azy ny vahoaka.'
+  verse_text: 'Dia niainga Davida ka tonga teo amin''ny nitobian''i Saoly; ary hitan''i Davida izay nandrian''i Saoly sy Abnera, zanak''i Nera, komandin''ny miaramilany; fa Saoly nandry teo anatin''ny sehatra-sariety*, sady nitoby nanodidina azy ny vahoaka. [*Dikany araka ny hebreo: ny toby voafefin''ny sariety]'
 mg1865::mg_9::26::6:
   verse_version: mg1865
   verse_book: mg_9
@@ -5605,7 +5605,7 @@ mg1865::mg_9::26::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tonga tao amin''ny vahoaka Davida sy Abisay nony alina; ary, indro, Saoly nandry ka natory teo anatin''ny sehatra-sariety, ary ny lefony nitsatoka amin''ny tany teo anilan''ny lohany; fa Abnera sy ny vahoaka nandry manodidina azy.'
+  verse_text: 'Ary tonga tao amin''ny vahoaka Davida sy Abisay nony alina; ary, indro, Saoly nandry ka natory teo anatin''ny sehatra-sariety*, ary ny lefony nitsatoka amin''ny tany teo anilan''ny lohany; fa Abnera sy ny vahoaka nandry manodidina azy. [*Dikany araka ny hebreo: ny toby voafefin''ny sariety]'
 mg1865::mg_9::26::8:
   verse_version: mg1865
   verse_book: mg_9

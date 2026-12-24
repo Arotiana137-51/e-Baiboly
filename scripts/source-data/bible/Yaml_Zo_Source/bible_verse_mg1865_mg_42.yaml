@@ -197,7 +197,7 @@ mg1865::mg_42::1::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no nataon''ny Tompo tamiko tamin''ny andro izay nitsinjovany hahafa-tondromaso ahy amin''ny olona.'
+  verse_text: 'Izao no nataon''ny Tompo tamiko tamin''ny andro izay nitsinjovany hahafa-tondromaso* ahy amin''ny olona. [*Dikany araka ny grika: hanala ny henatro teo imason''ny olona]'
 mg1865::mg_42::1::26:
   verse_version: mg1865
   verse_book: mg_42
@@ -2325,7 +2325,7 @@ mg1865::mg_42::6::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'omeo, dia mba homena ianareo; fatra tsara sady ahintsana no afatratra ka mihoatra no homeny ho ao am-pofoanareo. Fa izay fatra ataonareo no hamarana ho anareo kosa.'
+  verse_text: 'omeo, dia mba homena ianareo; fatra tsara sady ahintsana no afatratra ka mihoatra no homeny ho ao am-pofoanareo*. Fa izay fatra ataonareo no hamarana ho anareo kosa. [*Dikany araka ny grika: ny valan-damba eo an-tratra (fitoeran-javatra)]'
 mg1865::mg_42::6::39:
   verse_version: mg1865
   verse_book: mg_42
@@ -4469,7 +4469,7 @@ mg1865::mg_42::11::47:
   verse_number: 47
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozanareo! fa manao ny rarivatom-pasan''ny mpaminany ianareo, nefa ny razanareo ihany no namono azy.'
+  verse_text: 'Lozanareo! fa manao ny rarivatom-pasan''ny mpaminany* ianareo, nefa ny razanareo ihany no namono azy. [*Dikany araka ny grika: ny trano vato amin''ny fasana (tsangambato fahatsiarovana)]'
 mg1865::mg_42::11::48:
   verse_version: mg1865
   verse_book: mg_42
@@ -4477,7 +4477,7 @@ mg1865::mg_42::11::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia vavolombelona ianareo ka manaiky ny asan''ny razanareo; fa izy no namono azy, ary ianareo kosa manao ny rarivatom-pasany.'
+  verse_text: 'Dia vavolombelona ianareo ka manaiky ny asan''ny razanareo; fa izy no namono azy, ary ianareo kosa manao ny rarivatom-pasany*. [*Dikany araka ny grika: ny trano vato amin''ny fasana (tsangambato fahatsiarovana)]'
 mg1865::mg_42::11::49:
   verse_version: mg1865
   verse_book: mg_42
@@ -7453,7 +7453,7 @@ mg1865::mg_42::20::46:
   verse_number: 46
   verse_date_revised: '2022-03-25T17:24:00+0000'
   verse_title: null
-  verse_text: 'Mitandrema ny amin''ny mpanora-dalàna, izay mazoto mandehandeha miakanjo akanjo lava, ary te-hoharabain''ny olona eny an-tsena, sady tia ny fipetrahana aloha eo amin''ny synagoga sy ny fitoerana aloha eo amin''ny fanasana,'
+  verse_text: 'Mitandrema ny amin''ny mpanora-dalàna, izay mazoto mandehandeha miakanjo akanjo lava, ary te-hoharabain''ny olona* eny an-tsena, sady tia ny fipetrahana aloha eo amin''ny synagoga sy ny fitoerana aloha eo amin''ny fanasana, [*Dikany araka ny grika: te ho arahabain''ny olona]'
 mg1865::mg_42::20::47:
   verse_version: mg1865
   verse_book: mg_42

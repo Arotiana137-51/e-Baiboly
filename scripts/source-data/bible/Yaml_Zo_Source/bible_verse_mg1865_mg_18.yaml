@@ -781,7 +781,7 @@ mg1865::mg_18::5::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia misy fanantenana ho an''ny reraka; fa ny faharatsiana kosa mihombom-bava.'
+  verse_text: 'Dia misy fanantenana ho an''ny reraka; fa ny faharatsiana kosa mihombom-bava*. [*Dikany araka ny hebreo: mikatom-bava (tsy miteny)]'
 mg1865::mg_18::5::17:
   verse_version: mg1865
   verse_book: mg_18
@@ -1157,7 +1157,7 @@ mg1865::mg_18::7::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Faingana noho ny famahanan-tenona ny androko ka lany tsy misy fanantenana.'
+  verse_text: 'Faingana noho ny famahanan-tenona* ny androko ka lany tsy misy fanantenana. [*Dikany araka ny hebreo: ny fanenomana (fr. navette) mandeha faingana]'
 mg1865::mg_18::7::7:
   verse_version: mg1865
   verse_book: mg_18
@@ -5477,7 +5477,7 @@ mg1865::mg_18::29::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa niteny aho, dia tsy mba namaly intsony izy; ary nitetevan''ny teniko izy.'
+  verse_text: 'Rehefa niteny aho, dia tsy mba namaly intsony izy; ary nitetevan''ny teniko* izy. [*Dikany araka ny hebreo: nitete taminy toy ny ando ny teniko]'
 mg1865::mg_18::29::23:
   verse_version: mg1865
   verse_book: mg_18
@@ -5509,7 +5509,7 @@ mg1865::mg_18::30::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ankehitriny kosa dia mihomehy ahy na dia izay tokon-jandriko aza, dia zanak''ireo izay nolaviko tsy ho isan''ny amboa miandry ny ondriko akory aza.'
+  verse_text: 'Fa ankehitriny kosa dia mihomehy ahy na dia izay tokon-jandriko* aza, dia zanak''ireo izay nolaviko tsy ho isan''ny amboa miandry ny ondriko akory aza. [*Dikany araka ny hebreo: izay tanora noho izaho]'
 mg1865::mg_18::30::2:
   verse_version: mg1865
   verse_book: mg_18
@@ -5645,7 +5645,7 @@ mg1865::mg_18::30::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny haben''ny hery dia tonga tsy antonona ny akanjoko, manenda ahy tahaka ny vozon-dobaka izany.'
+  verse_text: 'Noho ny haben''ny hery dia tonga tsy antonona ny akanjoko, manenda ahy tahaka ny vozon-dobaka* izany. [*Dikany araka ny hebreo: ny vozon''akanjo (lobaka = akanjo)]'
 mg1865::mg_18::30::19:
   verse_version: mg1865
   verse_book: mg_18
@@ -6877,7 +6877,7 @@ mg1865::mg_18::35::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny habiazan''ny fampahoriana no itarainan''ny olona; Eny, minananana izy noho ny sandrin''ny mahery,'
+  verse_text: 'Noho ny habiazan''ny fampahoriana* no itarainan''ny olona; Eny, minananana izy noho ny sandrin''ny mahery, [*Dikany araka ny hebreo: ny hamaroan''ny fampahoriana]'
 mg1865::mg_18::35::10:
   verse_version: mg1865
   verse_book: mg_18
@@ -7325,7 +7325,7 @@ mg1865::mg_18::37::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fantatrao va ny fihevahevan''ny rahona matevina, dia ny fahagagana avon''Ilay tanteraka amin''ny fahalalana?'
+  verse_text: 'Fantatrao va ny fihevahevan''ny rahona* matevina, dia ny fahagagana avon''Ilay tanteraka amin''ny fahalalana? [*Dikany araka ny hebreo: ny fihantonan''ny rahona sy ny fitsingevany eny amin''ny lanitra]'
 mg1865::mg_18::37::17:
   verse_version: mg1865
   verse_book: mg_18
@@ -7501,7 +7501,7 @@ mg1865::mg_18::38::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hiova tahaka ny tanimanga tombohin-kase ny endriny, ka hiseho tahaka ny lamba misoratra* ny tarehiny, [*Hebreo: fitafiana]'
+  verse_text: 'Ary hiova tahaka ny tanimanga tombohin-kase** ny endriny, ka hiseho tahaka ny lamba misoratra* ny tarehiny, [*Hebreo: fitafiana] [**Dikany araka ny hebreo: hanindrian''ny kase ka mivoaka ny sariny]'
 mg1865::mg_18::38::15:
   verse_version: mg1865
   verse_book: mg_18
@@ -7797,7 +7797,7 @@ mg1865::mg_18::39::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mahafatotra ny ombimanga amin''ny mahazaka ho ao am-bavasanao va ianao? Na mety manaraka anao handravona bainga any an-dohasaha va izy?'
+  verse_text: 'Mahafatotra ny ombimanga amin''ny mahazaka ho ao am-bavasanao* va ianao? Na mety manaraka anao handravona bainga any an-dohasaha va izy? [*Dikany araka ny hebreo: ny tsipika voavaky amin''ny tany asaina (fr. sillons)]'
 mg1865::mg_18::39::11:
   verse_version: mg1865
   verse_book: mg_18
@@ -7933,7 +7933,7 @@ mg1865::mg_18::39::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny didinao va no iakaran''ny voromahery sy anaovany ny akaniny eny an-dringiringy?'
+  verse_text: 'Noho ny didinao va no iakaran''ny voromahery sy anaovany ny akaniny eny an-dringiringy*? [*Dikany araka ny hebreo: eny amin''ny toerana avo be]'
 mg1865::mg_18::39::28:
   verse_version: mg1865
   verse_book: mg_18

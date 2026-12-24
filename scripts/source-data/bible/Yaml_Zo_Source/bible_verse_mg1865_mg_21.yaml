@@ -1021,7 +1021,7 @@ mg1865::mg_21::7::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Amin''ny andro mahafaly dia mifalia; ary amin''ny andro mahory mieritrereta; fa nampitanandrifin''Andriamanitra ireo, mba tsy hahitan''ny olona akory izay ho avy any aoriany.'
+  verse_text: 'Amin''ny andro mahafaly dia mifalia; ary amin''ny andro mahory mieritrereta; fa nampitanandrifin''Andriamanitra* ireo, mba tsy hahitan''ny olona akory izay ho avy any aoriany. [*Dikany araka ny hebreo: nataon''Andriamanitra mifanandrify ireo, ny iray manoloana ny iray]'
 mg1865::mg_21::7::15:
   verse_version: mg1865
   verse_book: mg_21
@@ -1149,7 +1149,7 @@ mg1865::mg_21::8::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Iza no toy ny hendry? Ary iza no mahalala izay anton-javatra? Ny fahendren''ny olona mahamiramirana ny tarehiny, ary voaova ny fahadontoan''ny endriny.'
+  verse_text: 'Iza no toy ny hendry? Ary iza no mahalala izay anton-javatra? Ny fahendren''ny olona mahamiramirana ny tarehiny, ary voaova ny fahadontoan''ny endriny*. [*Dikany araka ny hebreo: ny hamafin''ny endriny (ny tarehy henjana)]'
 mg1865::mg_21::8::2:
   verse_version: mg1865
   verse_book: mg_21
@@ -1485,7 +1485,7 @@ mg1865::mg_21::10::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay mihady lavaka no ho latsaka ao, ary izay mandrava fefy vato no hokekerin''ny menarana.'
+  verse_text: 'Izay mihady lavaka no ho latsaka ao, ary izay mandrava fefy vato no hokekerin''ny menarana*. [*Dikany araka ny hebreo: hokaikerin''ny menarana]'
 mg1865::mg_21::10::9:
   verse_version: mg1865
   verse_book: mg_21
