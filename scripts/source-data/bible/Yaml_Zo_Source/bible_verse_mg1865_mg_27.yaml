@@ -709,7 +709,7 @@ mg1865::mg_27::3::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia feno fahatezerana Nebokadnezara, ka niova ny tarehiny tamin''i Sadraka sy Mesaka ary Abednego, dia nasainy nafanaina ho impito mihoatra noho ny famana azy ny lafaoro.'
+  verse_text: 'Dia feno fahatezerana Nebokadnezara, ka niova ny tarehiny tamin''i Sadraka sy Mesaka ary Abednego, dia nasainy nafanaina ho impito mihoatra noho ny famana azy* ny lafaoro. [*Dikany araka ny aramea: ny fanafanana azy mahazatra]'
 mg1865::mg_27::3::20:
   verse_version: mg1865
   verse_book: mg_27
@@ -1085,7 +1085,7 @@ mg1865::mg_27::4::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''izay dia nody tamiko ny saiko, ary nody tamiko koa ny fahalehibiazako sy ny voninahitro ho tabihan''ny fanjakako, ary ny mpanolotsaiko sy ny andriandahiko nikatsaka ahy, ka nampitoerina teo amin''ny fanjakako aho, sady nanampy ho ahy ny fahalehibiazana malaza.'
+  verse_text: 'Tamin''izay dia nody tamiko ny saiko, ary nody tamiko koa ny fahalehibiazako sy ny voninahitro ho tabihan''ny fanjakako*, ary ny mpanolotsaiko sy ny andriandahiko nikatsaka ahy, ka nampitoerina teo amin''ny fanjakako aho, sady nanampy ho ahy ny fahalehibiazana malaza. [*Dikany araka ny aramea: ho voninahitry ny fanjakako]'
 mg1865::mg_27::4::34:
   verse_version: mg1865
   verse_book: mg_27
@@ -1165,7 +1165,7 @@ mg1865::mg_27::5::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia natahotra indrindra Belsazara mpanjaka, ka nivaloarika ny tarehiny, ary vaka tery ny mpanolo-tsainy.'
+  verse_text: 'Dia natahotra indrindra Belsazara mpanjaka, ka nivaloarika ny tarehiny, ary vaka tery* ny mpanolo-tsainy. [*Dikany araka ny aramea: very hevitra]'
 mg1865::mg_27::5::10:
   verse_version: mg1865
   verse_book: mg_27
@@ -1669,7 +1669,7 @@ mg1865::mg_27::7::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mbola nahita tamin''ny fahitana tamin''ny alina ihany aho, ary, indro, nisy toy ny zanak''olona avy tamin''ny rahon''ny lanitra, ary nankeo amin''ny Fahagola Izy, dia nampanakekeny teo anatrehany.'
+  verse_text: 'Ary mbola nahita tamin''ny fahitana tamin''ny alina ihany aho, ary, indro, nisy toy ny zanak''olona avy tamin''ny rahon''ny lanitra, ary nankeo amin''ny Fahagola Izy, dia nampanakekeny* teo anatrehany. [*Dikany araka ny aramea: nentin''izy ireo teo akaikiny Izy]'
 mg1865::mg_27::7::14:
   verse_version: mg1865
   verse_book: mg_27
@@ -2581,7 +2581,7 @@ mg1865::mg_27::11::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hiditra tsy ampoizina amin''ny faritany mahavokatra indrindra izy ka hanao izay tsy nataon''ny rainy na ny razany; hahahany eny amin''ireny ny sambotra sy ny babo ary ny harena; ary hamoron-tsaina izy ka hamely ny fiarovana mandra-pahalanin''ny fotoana.'
+  verse_text: 'Hiditra tsy ampoizina amin''ny faritany mahavokatra indrindra izy ka hanao izay tsy nataon''ny rainy na ny razany; hahahany* eny amin''ireny ny sambotra sy ny babo ary ny harena; ary hamoron-tsaina izy ka hamely ny fiarovana mandra-pahalanin''ny fotoana. [*Dikany araka ny hebreo: hozarazarainy, haeliny]'
 mg1865::mg_27::11::25:
   verse_version: mg1865
   verse_book: mg_27
@@ -2645,7 +2645,7 @@ mg1865::mg_27::11::32:
   verse_number: 32
   verse_date_revised: '2022-07-06T04:32:05+0000'
   verse_title: null
-  verse_text: 'Ary izay mivadika ny fanekena dia hambosiny amin''ny fandroboana; fa ny olona izay mahalala an''Andriamaniny kosa dia hifikitra amin''izany ka hankatò azy*. [*Na: dia hahery ka hahefa]'
+  verse_text: 'Ary izay mivadika ny fanekena dia hambosiny amin''ny fandroboana**; fa ny olona izay mahalala an''Andriamaniny kosa dia hifikitra amin''izany ka hankatò azy*. [*Na: dia hahery ka hahefa] [**Dikany araka ny hebreo: hosimbainy amin''ny teny malefaka sy fandokafana]'
 mg1865::mg_27::11::33:
   verse_version: mg1865
   verse_book: mg_27

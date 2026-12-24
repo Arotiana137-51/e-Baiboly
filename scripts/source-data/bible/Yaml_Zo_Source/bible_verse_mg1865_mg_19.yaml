@@ -2253,7 +2253,7 @@ mg1865::mg_19::22::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mahisa ny taolako rehetra aho; ireo dia mibanjina sady mangarika ahy.'
+  verse_text: 'Mahisa ny taolako rehetra aho; ireo dia mibanjina sady mangarika ahy*. [*Dikany araka ny hebreo: mijery ahy amin''ny fifaliana ratsy]'
 mg1865::mg_19::22::18:
   verse_version: mg1865
   verse_book: mg_19
@@ -3925,7 +3925,7 @@ mg1865::mg_19::35::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy fihavanana no lazainy; fa mamorom-pitaka izy hamelezany izay mibonaika ambonin''ny tany.'
+  verse_text: 'Fa tsy fihavanana no lazainy; fa mamorom-pitaka izy hamelezany izay mibonaika* ambonin''ny tany. [*Dikany araka ny hebreo: ny olona tony sy tsy manelingelina]'
 mg1865::mg_19::35::21:
   verse_version: mg1865
   verse_book: mg_19
@@ -5173,7 +5173,7 @@ mg1865::mg_19::44::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsaroako mandrakariva ny fahafaham-boninahitro, ary efa manafotra ahy ny fangaihaizako,'
+  verse_text: 'Tsaroako mandrakariva ny fahafaham-boninahitro, ary efa manafotra ahy ny fangaihaizako*, [*Dikany araka ny hebreo: ny henatra eo amin''ny tavako]'
 mg1865::mg_19::44::16:
   verse_version: mg1865
   verse_book: mg_19
@@ -7445,7 +7445,7 @@ mg1865::mg_19::65::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mahampoka ny tany voasa Ianao ka mampiravona azy; ranonorana mivatravatra no amontosanao azy; mitahy ny fitsimohany Ianao.'
+  verse_text: 'Mahampoka* ny tany voasa Ianao ka mampiravona azy; ranonorana mivatravatra no amontosanao azy; mitahy ny fitsimohany Ianao. [*Dikany araka ny hebreo: manondraka tsara]'
 mg1865::mg_19::65::11:
   verse_version: mg1865
   verse_book: mg_19
@@ -12029,7 +12029,7 @@ mg1865::mg_19::94::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Sambatra izay olona anarinao, Jehovah ô, Sady ampianarinao avy amin''ny lalànao,'
+  verse_text: 'Sambatra izay olona anarinao*, Jehovah ô, Sady ampianarinao avy amin''ny lalànao, [*Dikany araka ny hebreo: faizinao]'
 mg1865::mg_19::94::13:
   verse_version: mg1865
   verse_book: mg_19
@@ -18749,7 +18749,7 @@ mg1865::mg_19::141::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Toy ny fiasa sy ny fihevo ny tany No nanelezana ny taolanay teo am-bavan''ny fiainan-tsy hita*. [*Hebreo: Sheola]'
+  verse_text: 'Toy ny fiasa sy ny fihevo ny tany** No nanelezana ny taolanay teo am-bavan''ny fiainan-tsy hita*. [*Hebreo: Sheola] [**Dikany araka ny hebreo: toy ny fiasana sy famakiana ny tany]'
 mg1865::mg_19::141::8:
   verse_version: mg1865
   verse_book: mg_19

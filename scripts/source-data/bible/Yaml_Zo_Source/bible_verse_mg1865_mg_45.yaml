@@ -1853,7 +1853,7 @@ mg1865::mg_45::9::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary na dia taranak''i Abrahama aza ireo, tsy dia ary zanany avokoa; fa avy amin''Isaka no hantsoina izay taranaka ho anao (Genesisy 21:12).'
+  verse_text: 'Ary na dia taranak''i Abrahama aza ireo, tsy dia ary zanany avokoa*; fa avy amin''Isaka no hantsoina izay taranaka ho anao (Genesisy 21:12). [*Dikany araka ny grika: tsy zanany avokoa izy rehetra]'
 mg1865::mg_45::9::8:
   verse_version: mg1865
   verse_book: mg_45
@@ -3141,7 +3141,7 @@ mg1865::mg_45::15::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa dia nataoko ho voninahitro ny hitory ny filazantsara toy izao: tsy eo amin''izay efa niantsoana an''i Kristy anefa, fandrao hanovona eo ambonin''izay efa naorin''ny sasany aho;'
+  verse_text: 'Koa dia nataoko ho voninahitro ny hitory ny filazantsara toy izao: tsy eo amin''izay efa niantsoana an''i Kristy anefa, fandrao hanovona* eo ambonin''izay efa naorin''ny sasany aho; [*Dikany araka ny grika: hanorina]'
 mg1865::mg_45::15::21:
   verse_version: mg1865
   verse_book: mg_45
@@ -3205,7 +3205,7 @@ mg1865::mg_45::15::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa vitako izany, ka voatolotro azy soa aman-tsara izany vokatra izany, dia hihazo any aminareo aho, raha mankany Spania.'
+  verse_text: 'Ary rehefa vitako izany, ka voatolotro azy soa aman-tsara izany vokatra izany, dia hihazo* any aminareo aho, raha mankany Spania. [*Dikany araka ny grika: handalo]'
 mg1865::mg_45::15::29:
   verse_version: mg1865
   verse_book: mg_45
@@ -3389,7 +3389,7 @@ mg1865::mg_45::16::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izy ireny tsy mba manompo an''i Kristy Tompontsika, fa ny kibony ihany; ary teny malefaka sady tsara lahatra no amitahany ny fon''ny tsy ary saina.'
+  verse_text: 'Fa izy ireny tsy mba manompo an''i Kristy Tompontsika, fa ny kibony ihany; ary teny malefaka sady tsara lahatra no amitahany ny fon''ny tsy ary saina*. [*Dikany araka ny grika: ny tsotra fo, ny tsy mahay manavaka]'
 mg1865::mg_45::16::19:
   verse_version: mg1865
   verse_book: mg_45

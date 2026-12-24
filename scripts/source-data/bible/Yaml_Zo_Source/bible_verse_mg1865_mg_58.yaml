@@ -1053,7 +1053,7 @@ mg1865::mg_58::8::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny mpisoronabe rehetra dia tendrena hanatitra fanomezana sy fanatitra; ary amin''izany dia tsy maintsy mba manan-katerina koa Izy.'
+  verse_text: 'Fa ny mpisoronabe rehetra dia tendrena hanatitra fanomezana sy fanatitra; ary amin''izany dia tsy maintsy mba manan-katerina* koa Izy. [*Dikany araka ny grika: manana zavatra haterina ho fanatitra]'
 mg1865::mg_58::8::4:
   verse_version: mg1865
   verse_book: mg_58
@@ -1757,7 +1757,7 @@ mg1865::mg_58::11::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary na Saraha aza, dia finoana koa no nandraisany hery hanan''anaka, rehefa nitsaha-jaza izy, satria nataony fa mahatoky Ilay efa nanome ny teny fikasana.'
+  verse_text: 'Ary na Saraha aza, dia finoana koa no nandraisany hery hanan''anaka, rehefa nitsaha-jaza* izy, satria nataony fa mahatoky Ilay efa nanome ny teny fikasana. [*Dikany araka ny grika: rehefa efa lasa ny taonan''ny fiterahany]'
 mg1865::mg_58::11::12:
   verse_version: mg1865
   verse_book: mg_58

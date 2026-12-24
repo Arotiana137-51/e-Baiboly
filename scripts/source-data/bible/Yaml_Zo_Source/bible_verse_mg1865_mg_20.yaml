@@ -61,7 +61,7 @@ mg1865::mg_20::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: 'Fananarana tsy hikambana amin''ny mpanao ratsy'
-  verse_text: 'Anaka, mihainoa ny ana-drainao, Ary aza mahafoy ny lalàn-dreninao;'
+  verse_text: 'Anaka, mihainoa ny ana-drainao*, Ary aza mahafoy ny lalàn-dreninao; [*Dikany araka ny hebreo: ny anatry ny rainao]'
 mg1865::mg_20::1::9:
   verse_version: mg1865
   verse_book: mg_20
@@ -2837,7 +2837,7 @@ mg1865::mg_20::13::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny haren''ny olona dia avotry ny ainy; Fa ny levilevy tsy mampiraika ny malahelo akory.'
+  verse_text: 'Ny haren''ny olona dia avotry ny ainy; Fa ny levilevy tsy mampiraika* ny malahelo akory. [*Dikany araka ny hebreo: ny mahantra tsy mandre fandrahonana akory]'
 mg1865::mg_20::13::9:
   verse_version: mg1865
   verse_book: mg_20
@@ -2949,7 +2949,7 @@ mg1865::mg_20::13::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tsara fanahy mahenina lova ny zafiny, Fa ny haren''ny mpanota kosa voatahiry ho an''ny marina.'
+  verse_text: 'Ny tsara fanahy mahenina lova* ny zafiny, Fa ny haren''ny mpanota kosa voatahiry ho an''ny marina. [*Dikany araka ny hebreo: mamela lova]'
 mg1865::mg_20::13::23:
   verse_version: mg1865
   verse_book: mg_20
@@ -3765,7 +3765,7 @@ mg1865::mg_20::16::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Satroboninahitra tsara tarehy ny volofotsy, Ao amin''ny lalan''ny fahamarinana no ahazoana azy.'
+  verse_text: 'Satroboninahitra tsara tarehy ny volofotsy*, Ao amin''ny lalan''ny fahamarinana no ahazoana azy. [*Dikany araka ny hebreo: volo fotsy, fahanterana]'
 mg1865::mg_20::16::32:
   verse_version: mg1865
   verse_book: mg_20
@@ -4389,7 +4389,7 @@ mg1865::mg_20::19::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny malaina dia mangarona ny eo an-dovia amin''ny tanany, Nefa ny mampakatra azy ho amin''ny vavany dia tsy zakany.'
+  verse_text: 'Ny malaina dia mangarona* ny eo an-dovia amin''ny tanany, Nefa ny mampakatra azy ho amin''ny vavany dia tsy zakany. [*Dikany araka ny hebreo: manatsoka ny tanany ao anaty lovia]'
 mg1865::mg_20::19::25:
   verse_version: mg1865
   verse_book: mg_20

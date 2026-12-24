@@ -949,7 +949,7 @@ mg1865::mg_24::5::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa nahoana Aho no hamela ny helokao? Efa nahafoy Ahy ny zanakao ka efa nianiana tamin''izay tsy Andriamanitra; Efa nampianianiko* izy, nefa nijangajanga ihany ka nirohitra niditra tao an-tranon''ny vehivavy janga. [*Na: efa novokisako]'
+  verse_text: 'Koa nahoana Aho no hamela ny helokao? Efa nahafoy Ahy ny zanakao ka efa nianiana tamin''izay tsy Andriamanitra; Efa nampianianiko* izy, nefa nijangajanga ihany ka nirohitra** niditra tao an-tranon''ny vehivavy janga. [*Na: efa novokisako] [**Dikany araka ny hebreo: nivondrona betsaka]'
 mg1865::mg_24::5::8:
   verse_version: mg1865
   verse_book: mg_24
@@ -3245,7 +3245,7 @@ mg1865::mg_24::16::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, Izaho haniraka mpamono maro, hoy Jehovah, Izay hamono azy; Ary rehefa afaka izany, dia haniraka mpihaza maro Aho, Izay hihaza azy any amin''ny tendrombohitra sy ny havoana rehetra ary any an-tsefatsefaky ny harambato.'
+  verse_text: 'Indro, Izaho haniraka mpamono maro*, hoy Jehovah, Izay hamono azy; Ary rehefa afaka izany, dia haniraka mpihaza maro Aho, Izay hihaza azy any amin''ny tendrombohitra sy ny havoana rehetra ary any an-tsefatsefaky ny harambato. [*Dikany araka ny hebreo: mpanjono maro, izay hanjono azy]'
 mg1865::mg_24::16::17:
   verse_version: mg1865
   verse_book: mg_24
@@ -7013,7 +7013,7 @@ mg1865::mg_24::34::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, handidy Aho, hoy Jehovah, ary hampivereniko ho amin''ity tanàna ity ireo; ary hasiany ity ka ho afany, dia hodorany amin''ny afo; ary ny tanànan''ny Joda dia hofoanako tsy hisy mponina.'
+  verse_text: 'Indro, handidy Aho, hoy Jehovah, ary hampivereniko ho amin''ity tanàna ity ireo; ary hasiany ity* ka ho afany, dia hodorany amin''ny afo; ary ny tanànan''ny Joda dia hofoanako tsy hisy mponina. [*Dikany araka ny hebreo: hiady amin''ity tanàna ity izy ireo]'
 mg1865::mg_24::35::1:
   verse_version: mg1865
   verse_book: mg_24
@@ -8909,7 +8909,7 @@ mg1865::mg_24::46::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nahoana no voapaoka ny maherinao? Tsy nahafahatra izy, satria Jehovah no nandroaka azy.'
+  verse_text: 'Nahoana no voapaoka ny maherinao? Tsy nahafahatra* izy, satria Jehovah no nandroaka azy. [*Dikany araka ny hebreo: tsy nahatoetra]'
 mg1865::mg_24::46::16:
   verse_version: mg1865
   verse_book: mg_24

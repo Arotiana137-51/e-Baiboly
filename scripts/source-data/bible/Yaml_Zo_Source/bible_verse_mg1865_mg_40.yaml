@@ -2165,7 +2165,7 @@ mg1865::mg_40::9::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nahita ny vahoaka Jesoa, dia nahonena Azy ny fijeriny ireo, satria nampahantraina ireo ka nafoy toy ny ondry tsy misy mpiandry.'
+  verse_text: 'Ary nony nahita ny vahoaka Jesoa, dia nahonena Azy* ny fijeriny ireo, satria nampahantraina ireo ka nafoy toy ny ondry tsy misy mpiandry. [*Dikany araka ny grika: nangoraka azy ireo Izy]'
 mg1865::mg_40::9::37:
   verse_version: mg1865
   verse_book: mg_40
@@ -2997,7 +2997,7 @@ mg1865::mg_40::12::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay tsy momba Ahy dia manohitra Ahy; ary izay tsy miara-mamory amiko dia manahaka.'
+  verse_text: 'Izay tsy momba Ahy dia manohitra Ahy; ary izay tsy miara-mamory amiko dia manahaka*. [*Dikany araka ny grika: manaparitaka]'
 mg1865::mg_40::12::31:
   verse_version: mg1865
   verse_book: mg_40
@@ -5213,7 +5213,7 @@ mg1865::mg_40::20::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka hoy izy taminy: Mandehana koa ianareo hankany amin''ny tanim-boaloboka, fa izay an-keviny marina dia homeko anareo. Ka dia lasa ireny.'
+  verse_text: 'ka hoy izy taminy: Mandehana koa ianareo hankany amin''ny tanim-boaloboka, fa izay an-keviny marina* dia homeko anareo. Ka dia lasa ireny. [*Dikany araka ny grika: izay rariny]'
 mg1865::mg_40::20::5:
   verse_version: mg1865
   verse_book: mg_40

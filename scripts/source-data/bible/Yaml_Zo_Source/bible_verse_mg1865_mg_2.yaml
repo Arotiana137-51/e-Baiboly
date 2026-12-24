@@ -261,7 +261,7 @@ mg1865::mg_2::2::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: 'Ny nataon''i Mosesy hamonjeny ny namany, sy ny nandosirany nankany Midiana'
-  verse_text: 'Ary tamin''izany andro izany, rehefa lehibe Mosesy, dia nivoaka nankany amin''ny rahalahiny izy ka nijery ny fanompoany mafy, ary nahita lehilahy Egyptiana nanavokavoka ny anankiray tamin''ny Hebreo rahalahiny.'
+  verse_text: 'Ary tamin''izany andro izany, rehefa lehibe Mosesy, dia nivoaka nankany amin''ny rahalahiny izy ka nijery ny fanompoany mafy, ary nahita lehilahy Egyptiana nanavokavoka* ny anankiray tamin''ny Hebreo rahalahiny. [*Dikany araka ny hebreo: namely, nikapoka]'
 mg1865::mg_2::2::12:
   verse_version: mg1865
   verse_book: mg_2
@@ -2341,7 +2341,7 @@ mg1865::mg_2::12::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza hanina manta na voahandro amin''ny rano izy, fa atsatsiho amin''ny afo mbamin''ny lohany sy ny tongony ary ny fadiny.'
+  verse_text: 'Aza hanina manta na voahandro amin''ny rano izy, fa atsatsiho amin''ny afo mbamin''ny lohany sy ny tongony ary ny fadiny*. [*Dikany araka ny hebreo: ny atiny, ny tsinainy]'
 mg1865::mg_2::12::10:
   verse_version: mg1865
   verse_book: mg_2
@@ -4509,7 +4509,7 @@ mg1865::mg_2::21::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'raha afa-mitsangana indray ka mandehandeha mitehina eny ala-trano izy, dia ho afa-tsiny ilay namely azy; kanefa handoa ny hevitr''andro tsy nanaovany zavatra izy sady hitsabo azy mandra-pahasitrany.'
+  verse_text: 'raha afa-mitsangana indray ka mandehandeha mitehina eny ala-trano izy, dia ho afa-tsiny ilay namely azy; kanefa handoa ny hevitr''andro* tsy nanaovany zavatra izy sady hitsabo azy mandra-pahasitrany. [*Dikany araka ny hebreo: ny vidin''ny andro tsy nahafahany niasa]'
 mg1865::mg_2::21::20:
   verse_version: mg1865
   verse_book: mg_2
@@ -6557,7 +6557,7 @@ mg1865::mg_2::29::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia vonoy ny ondrilahy, ka tantazo ny ràny, dia atopazy manodidina amin''ny lafin''ny alitara;'
+  verse_text: 'dia vonoy ny ondrilahy, ka tantazo* ny ràny, dia atopazy manodidina amin''ny lafin''ny alitara; [*Dikany araka ny hebreo: raiso]'
 mg1865::mg_2::29::17:
   verse_version: mg1865
   verse_book: mg_2
@@ -9077,7 +9077,7 @@ mg1865::mg_2::39::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary namisaka ny volamena ho takelaka manify izy, dia nandidididy azy ho kofehy volamena, hahasiny amin''ny manga sy ny volomparasy sy ny mena ary ny rongony fotsy madinika, dia asan''ny mpanenona mahay.'
+  verse_text: 'Ary namisaka ny volamena ho takelaka manify izy, dia nandidididy azy ho kofehy volamena, hahasiny* amin''ny manga sy ny volomparasy sy ny mena ary ny rongony fotsy madinika, dia asan''ny mpanenona mahay. [*Dikany araka ny hebreo: hampidirina ho tenona miaraka amin''ny]'
 mg1865::mg_2::39::4:
   verse_version: mg1865
   verse_book: mg_2

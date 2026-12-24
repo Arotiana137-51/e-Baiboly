@@ -2477,7 +2477,7 @@ mg1865::mg_9::14::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tokony ho roa-polo lahy no matiny aloha, izay novonoin''i Jonatana sy ny mpitondra ny fiadiany tao anatin''ny tany tokony ho antsasaky ny vavasa iray akera.'
+  verse_text: 'Ary tokony ho roa-polo lahy no matiny aloha, izay novonoin''i Jonatana sy ny mpitondra ny fiadiany tao anatin''ny tany tokony ho antsasaky ny vavasa iray akera*. [*Dikany araka ny hebreo: tany tokony ho antsasaky ny azon''ny omby roa asaina indray andro]'
 mg1865::mg_9::14::15:
   verse_version: mg1865
   verse_book: mg_9
@@ -3157,7 +3157,7 @@ mg1865::mg_9::16::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia naniraka izy ka nitondra azy hiditra. Ary mena volo* izy sady bary maso no tsara tarehy. Ary hoy Jehovah: Mitsangàna, hosory izy, fa io no izy. [*Na: tendron-tava]'
+  verse_text: 'Dia naniraka izy ka nitondra azy hiditra. Ary mena volo* izy sady bary maso** no tsara tarehy. Ary hoy Jehovah: Mitsangàna, hosory izy, fa io no izy. [*Na: tendron-tava] [**Dikany araka ny hebreo: tsara maso]'
 mg1865::mg_9::16::13:
   verse_version: mg1865
   verse_book: mg_9
@@ -4605,7 +4605,7 @@ mg1865::mg_9::21::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izaho moa mitady olona very saina, no nitondranareo ity olona very saina ity mba hanondrana eto anatrehako? Moa hiditra ato an-tranoko va ilehio?'
+  verse_text: 'Izaho moa mitady olona very saina, no nitondranareo ity olona very saina ity mba hanondrana* eto anatrehako? Moa hiditra ato an-tranoko va ilehio? [*Dikany araka ny hebreo: hanao fihetsika toy ny adala]'
 mg1865::mg_9::22::1:
   verse_version: mg1865
   verse_book: mg_9
@@ -6261,7 +6261,7 @@ mg1865::mg_9::30::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nentiny nidina izy, indreo, miely eran''ny tany izy ka homana sy misotro ary milanona noho ny haben''ny babo rehetra izay azony tamin''ny tanin''ny Filistina sy ny tanin''ny Joda.'
+  verse_text: 'Ary nony nentiny nidina izy, indreo, miely eran''ny tany izy ka homana sy misotro ary milanona* noho ny haben''ny babo rehetra izay azony tamin''ny tanin''ny Filistina sy ny tanin''ny Joda. [*Dikany araka ny hebreo: nandihy sy nanao fety]'
 mg1865::mg_9::30::17:
   verse_version: mg1865
   verse_book: mg_9

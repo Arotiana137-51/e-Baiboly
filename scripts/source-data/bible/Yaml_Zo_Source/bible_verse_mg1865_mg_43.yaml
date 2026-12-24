@@ -1125,7 +1125,7 @@ mg1865::mg_43::4::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Andeha hizaha izaroa Lehilahy izaroana, Izay nilaza tamiko ny nataoko rehetra; Izao angaha no Kristy?'
+  verse_text: 'Andeha hizaha izaroa Lehilahy izaroana*, Izay nilaza tamiko ny nataoko rehetra; Izao angaha no Kristy? [*Dikany araka ny grika: Andeha hijery lehilahy iray]'
 mg1865::mg_43::4::30:
   verse_version: mg1865
   verse_book: mg_43
@@ -3965,7 +3965,7 @@ mg1865::mg_43::11::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tonga Jesoa, dia hitany fa efa nilevina hefarana izy.'
+  verse_text: 'Ary nony tonga Jesoa, dia hitany fa efa nilevina hefarana* izy. [*Dikany araka ny grika: efa efatra andro tao am-pasana izy]'
 mg1865::mg_43::11::18:
   verse_version: mg1865
   verse_book: mg_43

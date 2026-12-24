@@ -357,7 +357,7 @@ mg1865::mg_11::1::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Zadoka mpisorona sy Natana mpaminany efa nanosotra azy teo Gihona ho mpanjaka; ary niakatra avy teo izy sady nifaly, ka dia nihorika tery ny tanàna. Izany no hotakotaka renareo.'
+  verse_text: 'Ary Zadoka mpisorona sy Natana mpaminany efa nanosotra azy teo Gihona ho mpanjaka; ary niakatra avy teo izy sady nifaly, ka dia nihorika tery* ny tanàna. Izany no hotakotaka renareo. [*Dikany araka ny hebreo: nanakoako sy nitabataba]'
 mg1865::mg_11::1::46:
   verse_version: mg1865
   verse_book: mg_11
@@ -1805,7 +1805,7 @@ mg1865::mg_11::7::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany rehetra izany dia vato tsara avokoa voapaika araka ny marika, sady voatsofa ny atiny sy ny ivelany, hatramin''ny fanambaniny ka hatramin''ny tongolany, ary teo ivelany koa hatramin''ny kianja lehibe.'
+  verse_text: 'Izany rehetra izany dia vato tsara avokoa voapaika araka ny marika, sady voatsofa ny atiny sy ny ivelany, hatramin''ny fanambaniny ka hatramin''ny tongolany*, ary teo ivelany koa hatramin''ny kianja lehibe. [*Dikany araka ny hebreo: ny tampon''ny rindrina]'
 mg1865::mg_11::7::10:
   verse_version: mg1865
   verse_book: mg_11
@@ -3237,7 +3237,7 @@ mg1865::mg_11::11::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jehovah nanangana fahavalo hanohitra an''i Solomona, dia Hadada Edomita, tamingan''ny mpanjakan''i Edoma.'
+  verse_text: 'Ary Jehovah nanangana fahavalo hanohitra an''i Solomona, dia Hadada Edomita, tamingan''ny mpanjakan''i Edoma*. [*Dikany araka ny hebreo: taranaky ny mpanjakan''i Edoma]'
 mg1865::mg_11::11::15:
   verse_version: mg1865
   verse_book: mg_11
@@ -5317,7 +5317,7 @@ mg1865::mg_11::18::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Elia tamin''i Ahaba: Miakara hihinana sy hisotro, fa misasasasa izato ny ranonorana be.'
+  verse_text: 'Ary hoy Elia tamin''i Ahaba: Miakara hihinana sy hisotro, fa misasasasa* izato ny ranonorana be. [*Dikany araka ny hebreo: efa re ny feon''ny ranonorana be]'
 mg1865::mg_11::18::42:
   verse_version: mg1865
   verse_book: mg_11

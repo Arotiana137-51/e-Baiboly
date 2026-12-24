@@ -1669,7 +1669,7 @@ mg1865::mg_18::9::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha hoy izaho: Hanadino ny alaheloko aho, hitsahatra tsy hanjonitra aho ka ho miramirana,'
+  verse_text: 'Raha hoy izaho: Hanadino ny alaheloko aho, hitsahatra tsy hanjonitra* aho ka ho miramirana, [*Dikany araka ny hebreo: ho malahelo]'
 mg1865::mg_18::9::28:
   verse_version: mg1865
   verse_book: mg_18
@@ -3061,7 +3061,7 @@ mg1865::mg_18::16::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Bangabangainy lalandava aho, ka miroatra hamely ahy tahaka ny lehilahy mahery Izy.'
+  verse_text: 'Bangabangainy lalandava aho, ka miroatra* hamely ahy tahaka ny lehilahy mahery Izy. [*Dikany araka ny hebreo: mirohotra]'
 mg1865::mg_18::16::15:
   verse_version: mg1865
   verse_book: mg_18
@@ -5757,7 +5757,7 @@ mg1865::mg_18::31::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa nampanekeko ny masoko; Koa hataoko ahoana indray no fijery zazavavy*? [*Hebreo: virijina]'
+  verse_text: 'Efa nampanekeko ny masoko**; Koa hataoko ahoana indray no fijery zazavavy*? [*Hebreo: virijina] [**Dikany araka ny hebreo: efa nanao fanekena tamin''ny masoko aho]'
 mg1865::mg_18::31::2:
   verse_version: mg1865
   verse_book: mg_18
@@ -5925,7 +5925,7 @@ mg1865::mg_18::31::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia aoka ny foto-tsandriko hitsoaka hiala amin''ny rangomainako, eny, aoka ny sandriko ho latsaka hiala amin''ny taolam-panaviko.'
+  verse_text: 'Dia aoka ny foto-tsandriko hitsoaka hiala amin''ny rangomainako*, eny, aoka ny sandriko ho latsaka hiala amin''ny taolam-panaviko. [*Dikany araka ny hebreo: ny taolan-tsoroko]'
 mg1865::mg_18::31::23:
   verse_version: mg1865
   verse_book: mg_18
@@ -6021,7 +6021,7 @@ mg1865::mg_18::31::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Satria nampihorohoro ny foko ny vahoaka maro be, ary natahotra aho, fandrao hamavoin''ny fokon''olona, ka dia namitsaka, fa tsy sahy nivoaka ny varavarana'
+  verse_text: 'Satria nampihorohoro ny foko ny vahoaka maro be, ary natahotra aho, fandrao hamavoin''ny fokon''olona, ka dia namitsaka*, fa tsy sahy nivoaka ny varavarana [*Dikany araka ny hebreo: nangina aho]'
 mg1865::mg_18::31::35:
   verse_version: mg1865
   verse_book: mg_18

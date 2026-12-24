@@ -133,7 +133,7 @@ mg1865::mg_66::1::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nahita Azy aho, dia lavo niankohoka tahaka ny maty teo anoloan''ny tongony. Fa Izy nanendry ahy tamin''ny tanany ankavanana ka nanao hoe: Aza matahotra; Izaho no Voalohany sy Farany,'
+  verse_text: 'Ary raha nahita Azy aho, dia lavo niankohoka tahaka ny maty teo anoloan''ny tongony. Fa Izy nanendry ahy* tamin''ny tanany ankavanana ka nanao hoe: Aza matahotra; Izaho no Voalohany sy Farany, [*Dikany araka ny grika: nametraka ny tanany tamiko Izy]'
 mg1865::mg_66::1::18:
   verse_version: mg1865
   verse_book: mg_66
@@ -757,7 +757,7 @@ mg1865::mg_66::5::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izao zavatra ary rehetra izao, na izay any an-danitra, na izay ety ambonin''ny tany sy any ambanin''ny tany, na izay any an-dranomasina mbamin''izay rehetra ao anatiny, dia reko samy nanao hoe: Ho an''ilay mipetraka eo ambonin''ny seza fiandrianana sy ho an''ny Zanak''ondry anie ny saotra sy ny haja sy ny voninahitra ary ny fanjakana mandrakizay mandrakizay.'
+  verse_text: 'Ary izao zavatra ary rehetra izao*, na izay any an-danitra, na izay ety ambonin''ny tany sy any ambanin''ny tany, na izay any an-dranomasina mbamin''izay rehetra ao anatiny, dia reko samy nanao hoe: Ho an''ilay mipetraka eo ambonin''ny seza fiandrianana sy ho an''ny Zanak''ondry anie ny saotra sy ny haja sy ny voninahitra ary ny fanjakana mandrakizay mandrakizay. [*Dikany araka ny grika: ny zavatra noharian''Andriamanitra rehetra]'
 mg1865::mg_66::5::14:
   verse_version: mg1865
   verse_book: mg_66
@@ -1133,7 +1133,7 @@ mg1865::mg_66::8::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny anjely fahefatra nitsoka, dia nasiana ny ampahatelon''ny masoandro sy ny ampahatelon''ny volana ary ny ampahatelon''ny kintana rehetra, mba ho maizina ny ampahatelony, ka tsy hazava ny ampahatelon''ny andro, mba ho toy izany koa ny alina.'
+  verse_text: 'Ary ny anjely fahefatra nitsoka, dia nasiana* ny ampahatelon''ny masoandro sy ny ampahatelon''ny volana ary ny ampahatelon''ny kintana rehetra, mba ho maizina ny ampahatelony, ka tsy hazava ny ampahatelon''ny andro, mba ho toy izany koa ny alina. [*Dikany araka ny grika: voadona]'
 mg1865::mg_66::8::13:
   verse_version: mg1865
   verse_book: mg_66

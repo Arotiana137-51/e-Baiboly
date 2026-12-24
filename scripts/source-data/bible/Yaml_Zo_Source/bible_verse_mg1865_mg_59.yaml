@@ -53,7 +53,7 @@ mg1865::mg_59::1::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa aoka tsy hanampo handray zavatra amin''ny Tompo izany olona izany:'
+  verse_text: 'Fa aoka tsy hanampo* handray zavatra amin''ny Tompo izany olona izany: [*Dikany araka ny grika: hanantena]'
 mg1865::mg_59::1::8:
   verse_version: mg1865
   verse_book: mg_59
@@ -469,7 +469,7 @@ mg1865::mg_59::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary afo ny lela, dia faharatsiana tsy hita lany; eo amin''ny momba ny tenantsika dia ny lela no mampipentimpentina ny tena rehetra ka mampirehitra izao zavatra ary rehetra izao, sady arehitry ny helo* izy; [*Grika: Gehena]'
+  verse_text: 'Ary afo ny lela, dia faharatsiana tsy hita lany; eo amin''ny momba ny tenantsika dia ny lela no mampipentimpentina ny tena rehetra ka mampirehitra izao zavatra ary rehetra izao**, sady arehitry ny helo* izy; [*Grika: Gehena] [**Dikany araka ny grika: ny fihodinan''ny fiainana manontolo]'
 mg1865::mg_59::3::7:
   verse_version: mg1865
   verse_book: mg_59
@@ -741,7 +741,7 @@ mg1865::mg_59::5::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa velona tamin''ny fy tety ambonin''ny tany ianareo sady nanaram-po tamin''ny fahafinaretana; efa namahy ny fonareo tamin''ny andro hamonoana ianareo.'
+  verse_text: 'Efa velona tamin''ny fy tety ambonin''ny tany ianareo sady nanaram-po tamin''ny fahafinaretana; efa namahy ny fonareo* tamin''ny andro hamonoana ianareo. [*Dikany araka ny grika: nanatavy ny fonareo]'
 mg1865::mg_59::5::6:
   verse_version: mg1865
   verse_book: mg_59

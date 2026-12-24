@@ -6757,7 +6757,7 @@ mg1865::mg_1::30::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nivoaka nitsangantsangana Robena tamin''ny andro fijinjam-bary ka nahita dodaima naniry tany an-tsaha, dia nitondra azy ho any amin''i Lea reniny. Ary hoy Rahely tamin''i Lea: Veloma ianao, mba anomezo ahy kely ny dodaiman''ny zanakao.'
+  verse_text: 'Ary nivoaka nitsangantsangana Robena tamin''ny andro fijinjam-bary ka nahita dodaima naniry tany an-tsaha, dia nitondra azy ho any amin''i Lea reniny. Ary hoy Rahely tamin''i Lea: Veloma* ianao, mba anomezo ahy kely ny dodaiman''ny zanakao. [*Dikany araka ny hebreo: azafady]'
 mg1865::mg_1::30::15:
   verse_version: mg1865
   verse_book: mg_1
@@ -7949,7 +7949,7 @@ mg1865::mg_1::34::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny zanak''i Jakoba namaly an''i Sekema sy Hamora rainy tamin''ny fitaka ka nisaroro azy noho ny nandotoany an''i Dina anabaviny;'
+  verse_text: 'Ary ny zanak''i Jakoba namaly an''i Sekema sy Hamora rainy tamin''ny fitaka ka nisaroro* azy noho ny nandotoany an''i Dina anabaviny; [*Dikany araka ny hebreo: niteny taminy izy ireo]'
 mg1865::mg_1::34::14:
   verse_version: mg1865
   verse_book: mg_1
@@ -11845,7 +11845,7 @@ mg1865::mg_1::49::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ho voaozona anie ny fahatezerany, fa nasiaka izany, ary ny fahavinirany, fa loza izany; hampihahakahaka azy eny amin''i Jakoba aho, ary hanely azy eny amin''Isiraely.'
+  verse_text: 'Ho voaozona anie ny fahatezerany, fa nasiaka* izany, ary ny fahavinirany, fa loza izany; hampihahakahaka azy eny amin''i Jakoba aho, ary hanely azy eny amin''Isiraely. [*Dikany araka ny hebreo: masiaka]'
 mg1865::mg_1::49::8:
   verse_version: mg1865
   verse_book: mg_1

@@ -157,7 +157,7 @@ mg1865::mg_61::1::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa fantatrareo voalohany indrindra fa ny famoahan-kevitry ny faminaniana ao amin''ny Soratra Masina dia tsy efan''ny fisainan''ny olona fotsiny ihany;'
+  verse_text: 'fa fantatrareo voalohany indrindra fa ny famoahan-kevitry ny faminaniana ao amin''ny Soratra Masina dia tsy efan''ny fisainan''ny olona* fotsiny ihany; [*Dikany araka ny grika: tsy azon''ny olona tsirairay hadika araka ny heviny]'
 mg1865::mg_61::1::21:
   verse_version: mg1865
   verse_book: mg_61
@@ -469,7 +469,7 @@ mg1865::mg_61::3::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tahaka ny ataony ao amin''ny epistiliny rehetra koa, fa milaza izany zavatra izany ao aminy izy; ary amin''ireo efa misy zavatra saro-pantarina, izay aolan''ny olona kely fahalalana sady tsy miorina tsara, tahaka ny anaovany ny teny sasany amin''ny Soratra Masina koa, ka mahatonga fahaverezana ho an''ny tenany.'
+  verse_text: 'tahaka ny ataony ao amin''ny epistiliny rehetra koa, fa milaza izany zavatra izany ao aminy izy; ary amin''ireo efa misy zavatra saro-pantarina, izay aolan''ny olona kely fahalalana* sady tsy miorina tsara, tahaka ny anaovany ny teny sasany amin''ny Soratra Masina koa, ka mahatonga fahaverezana ho an''ny tenany. [*Dikany araka ny grika: izay ahodin''ny olona kely fahalalana ny heviny]'
 mg1865::mg_61::3::17:
   verse_version: mg1865
   verse_book: mg_61

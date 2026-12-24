@@ -165,7 +165,7 @@ mg1865::mg_51::1::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ianareo, izay olon-ko azy fahiny sy fahavalo tamin''ny sainareo noho ny fanaovan-dratsy, no efa nampihavaniny ankehitriny'
+  verse_text: 'Ary ianareo, izay olon-ko azy* fahiny sy fahavalo tamin''ny sainareo noho ny fanaovan-dratsy, no efa nampihavaniny ankehitriny [*Dikany araka ny grika: olon-kafa, lavitra an''Andriamanitra]'
 mg1865::mg_51::1::22:
   verse_version: mg1865
   verse_book: mg_51
@@ -413,7 +413,7 @@ mg1865::mg_51::2::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany rehetra izany dia ankalazaina ho fahendrena amin''ny fivavahana haitraitra sy ny fanetren-tena ary ny fampahoriana ny tena, nefa tsy manan-kery akory hahasakana ny fampanaranana ny nofo.'
+  verse_text: 'Izany rehetra izany dia ankalazaina ho fahendrena amin''ny fivavahana haitraitra sy ny fanetren-tena ary ny fampahoriana ny tena, nefa tsy manan-kery akory hahasakana ny fampanaranana* ny nofo. [*Dikany araka ny grika: fanarahana ny filan''ny nofo]'
 mg1865::mg_51::3::1:
   verse_version: mg1865
   verse_book: mg_51

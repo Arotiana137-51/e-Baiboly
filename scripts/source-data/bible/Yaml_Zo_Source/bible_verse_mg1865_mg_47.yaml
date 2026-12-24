@@ -941,7 +941,7 @@ mg1865::mg_47::7::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ataovy omby anay ny fonareo, tsy nanao izay tsy marina tamin''ny olona izahay, tsy nanimba olona, tsy nanambaka olona.'
+  verse_text: 'Ataovy omby anay* ny fonareo, tsy nanao izay tsy marina tamin''ny olona izahay, tsy nanimba olona, tsy nanambaka olona. [*Dikany araka ny grika: omeo toerana ho anay ao am-ponareo]'
 mg1865::mg_47::7::3:
   verse_version: mg1865
   verse_book: mg_47
@@ -1285,7 +1285,7 @@ mg1865::mg_47::9::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa nataoko fa tsy maintsy mangataka ny rahalahy handeha hialoha ho any aminareo aho ka hahavita rahateo ny fiantranareo izay nokasainareo teo aloha, mba hovitaina toy ny fiantrana izany, fa tsy toy ny fahihirana.'
+  verse_text: 'Koa nataoko fa tsy maintsy mangataka ny rahalahy handeha hialoha ho any aminareo aho ka hahavita rahateo ny fiantranareo izay nokasainareo teo aloha, mba hovitaina toy ny fiantrana izany, fa tsy toy ny fahihirana*. [*Dikany araka ny grika: zavatra omena amin''ny fitiavam-bola, tsy an-tsitrapo]'
 mg1865::mg_47::9::6:
   verse_version: mg1865
   verse_book: mg_47

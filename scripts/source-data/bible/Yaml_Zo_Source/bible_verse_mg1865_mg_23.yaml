@@ -1309,7 +1309,7 @@ mg1865::mg_23::8::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izao no nolazain''i Jehovah tamiko, raha nanindry ahy mafy ny tanany, Ka nanariny tsy handeha amin''ny falehan''ity firenena ity aho:'
+  verse_text: 'Fa izao no nolazain''i Jehovah tamiko, raha nanindry ahy mafy ny tanany, Ka nanariny* tsy handeha amin''ny falehan''ity firenena ity aho: [*Dikany araka ny hebreo: nananatra ahy Izy mba tsy handeha]'
 mg1865::mg_23::8::12:
   verse_version: mg1865
   verse_book: mg_23
@@ -1885,7 +1885,7 @@ mg1865::mg_23::11::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny amboadia* hiara-mitoetra amin''ny zanak''ondry; Ny leoparda hiara-mandry amin''ny zanak''osy; Ary ny zanak''omby sy ny liona tanora sy ny ombikely mifahy hiray toerana, Ary ny zazakely no hiroaka azy. [*lopa]'
+  verse_text: 'Ary ny amboadia* hiara-mitoetra amin''ny zanak''ondry; Ny leoparda hiara-mandry amin''ny zanak''osy; Ary ny zanak''omby sy ny liona tanora sy ny ombikely mifahy hiray toerana, Ary ny zazakely no hiroaka azy**. [*lopa] [**Dikany araka ny hebreo: hitarika azy]'
 mg1865::mg_23::11::7:
   verse_version: mg1865
   verse_book: mg_23
@@ -5981,7 +5981,7 @@ mg1865::mg_23::38::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fonenako nesorina ka nafindra tsy ho amiko, tahaka ny lain''ny mpiandry ondry; Ahoroko tahaka ny tenona ny androko, fa efa hotapahiny ho afaka amin''ny haraka izy; Indray andro monja no anaperanao ny aiko.'
+  verse_text: 'Ny fonenako nesorina ka nafindra tsy ho amiko, tahaka ny lain''ny mpiandry ondry; Ahoroko tahaka ny tenona ny androko, fa efa hotapahiny ho afaka amin''ny haraka* izy; Indray andro monja no anaperanao ny aiko. [*Dikany araka ny hebreo: hotapahiny hiala amin''ny fanenomana aho]'
 mg1865::mg_23::38::13:
   verse_version: mg1865
   verse_book: mg_23
@@ -7461,7 +7461,7 @@ mg1865::mg_23::46::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny fahatsinontsinon''ny sampin''i Babylona, sy fanomezan-toky ny Isiraely hifikitra amin''i Jehovah, ary ny hery sy ny fahalalan''i Jehovah'
-  verse_text: 'Mangozohozo Bela, efa miraika Nebo, ny sampiny dia nampitondraina ny biby folahina sy ny biby fiompy; Ny zavatra fitondranareo dia asampy ka tonga enta-mavesatra entin''ireo biby reraka.'
+  verse_text: 'Mangozohozo Bela, efa miraika Nebo, ny sampiny dia nampitondraina ny biby folahina sy ny biby fiompy; Ny zavatra fitondranareo dia asampy* ka tonga enta-mavesatra entin''ireo biby reraka. [*Dikany araka ny hebreo: entina mavesatra]'
 mg1865::mg_23::46::2:
   verse_version: mg1865
   verse_book: mg_23

@@ -277,7 +277,7 @@ mg1865::mg_49::2::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'eny, tsarovy fa tamin''izany andro izany dia tsy nanana an''i Kristy ianareo, fa olon-ko azy tamin''ny fanjakan''ny Isiraely ary vahiny tamin''ireo faneken''ny teny fikasana, dia tsy nanana fanantenana sady tsy nanana an''Andriamanitra teo amin''izao tontolo izao;'
+  verse_text: 'eny, tsarovy fa tamin''izany andro izany dia tsy nanana an''i Kristy ianareo, fa olon-ko azy* tamin''ny fanjakan''ny Isiraely ary vahiny tamin''ireo faneken''ny teny fikasana, dia tsy nanana fanantenana sady tsy nanana an''Andriamanitra teo amin''izao tontolo izao; [*Dikany araka ny grika: olon-kafa, vahiny]'
 mg1865::mg_49::2::13:
   verse_version: mg1865
   verse_book: mg_49
@@ -653,7 +653,7 @@ mg1865::mg_49::4::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izy no itomboan''ny tena rehetra (izay akambana sy ampiarahina tsara) noho ny fifanompoan''ny isan-tonony, araka ny fiàsan''izay rehetra momba azy amin''izay mety ho anjara-asany avy ka hampandrosoany ny tenany amin''ny fitiavana.'
+  verse_text: 'Izy no itomboan''ny tena rehetra (izay akambana sy ampiarahina tsara) noho ny fifanompoan''ny isan-tonony*, araka ny fiàsan''izay rehetra momba azy amin''izay mety ho anjara-asany avy ka hampandrosoany ny tenany amin''ny fitiavana. [*Dikany araka ny grika: ny tonon-taolana tsirairay]'
 mg1865::mg_49::4::17:
   verse_version: mg1865
   verse_book: mg_49
@@ -669,7 +669,7 @@ mg1865::mg_49::4::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa efa tonga maizin-tsaina sy olon-ko azy amin''ny fiainan''Andriamanitra ireny noho ny tsy fahalalana ny anatiny, noho ny hamafin''ny fony,'
+  verse_text: 'fa efa tonga maizin-tsaina sy olon-ko azy* amin''ny fiainan''Andriamanitra ireny noho ny tsy fahalalana ny anatiny, noho ny hamafin''ny fony, [*Dikany araka ny grika: lavitra sy tsy anisan''ny]'
 mg1865::mg_49::4::19:
   verse_version: mg1865
   verse_book: mg_49

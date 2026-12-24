@@ -749,7 +749,7 @@ mg1865::mg_16::5::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izaho taminy: Izahay araka izay tratry ny nanananay dia efa nanavotra ny Jiosy rahalahinay, izay efa namidy tamin''ny jentilisa; fa ianareo kosa moa hivarotra ny rahalahinareo va, ka hamidy aminay va izy? Dia sina izy, fa tsy hitany izay havaliny.'
+  verse_text: 'Ary hoy izaho taminy: Izahay araka izay tratry ny nanananay dia efa nanavotra ny Jiosy rahalahinay, izay efa namidy tamin''ny jentilisa; fa ianareo kosa moa hivarotra ny rahalahinareo va, ka hamidy aminay va izy? Dia sina* izy, fa tsy hitany izay havaliny. [*Dikany araka ny hebreo: nangina izy ireo]'
 mg1865::mg_16::5::9:
   verse_version: mg1865
   verse_book: mg_16

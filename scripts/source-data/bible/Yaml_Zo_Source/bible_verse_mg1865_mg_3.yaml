@@ -333,7 +333,7 @@ mg1865::mg_3::3::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hangalan''ireo ny fanati-pihavanana ka hateriny ho fanatitra atao amin''ny afo ho an''i Jehovah, dia ny hofany manontolo (faranana hatreo amin''ny faran''ny taolan-damosina no fanaisony izany) sy ny saborany, dia ny safodrorohany sy ny saboran-tsinainy'
+  verse_text: 'Ary hangalan''ireo ny fanati-pihavanana ka hateriny ho fanatitra atao amin''ny afo ho an''i Jehovah, dia ny hofany manontolo (faranana* hatreo amin''ny faran''ny taolan-damosina no fanaisony izany) sy ny saborany, dia ny safodrorohany sy ny saboran-tsinainy [*Dikany araka ny hebreo: hesorina, hotapahina]'
 mg1865::mg_3::3::10:
   verse_version: mg1865
   verse_book: mg_3
@@ -1349,7 +1349,7 @@ mg1865::mg_3::7::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany no anjaran''i Arona sy ny zanany avy amin''ny fanatitra atao amin''ny afo ho an''i Jehovah, amin''ilay andro ampanakekeny azy mba ho mpisorona ho an''i Jehovah,'
+  verse_text: 'Izany no anjaran''i Arona sy ny zanany avy amin''ny fanatitra atao amin''ny afo ho an''i Jehovah, amin''ilay andro ampanakekeny* azy mba ho mpisorona ho an''i Jehovah, [*Dikany araka ny hebreo: nanolorany azy ireo]'
 mg1865::mg_3::7::36:
   verse_version: mg1865
   verse_book: mg_3
@@ -2997,7 +2997,7 @@ mg1865::mg_3::14::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amin''ny andro fahafito dia hanaratra ny volony rehetra izy, na ny volon-dohany, na ny somony, na ny manja-masony; ny volony rehetra hoharatany avokoa ary hanasa ny fitafiany izy sady handro amin''ny rano, dia hadio izy.'
+  verse_text: 'Ary amin''ny andro fahafito dia hanaratra ny volony rehetra izy, na ny volon-dohany, na ny somony, na ny manja-masony*; ny volony rehetra hoharatany avokoa ary hanasa ny fitafiany izy sady handro amin''ny rano, dia hadio izy. [*Dikany araka ny hebreo: ny volomasony]'
 mg1865::mg_3::14::10:
   verse_version: mg1865
   verse_book: mg_3
@@ -4957,7 +4957,7 @@ mg1865::mg_3::21::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'na ny vokoka, na ny sahozanina, na ny misy pentimpentina eo amin''ny masony, na ny hatenina, na ny tsingaohina, na ny torotoro vihy.'
+  verse_text: 'na ny vokoka*, na ny sahozanina**, na ny misy pentimpentina eo amin''ny masony, na ny hatenina, na ny tsingaohina, na ny torotoro vihy. [*Dikany araka ny hebreo: miforitra ny lamosina] [**Dikany araka ny hebreo: mahia na kely tena loatra]'
 mg1865::mg_3::21::21:
   verse_version: mg1865
   verse_book: mg_3
