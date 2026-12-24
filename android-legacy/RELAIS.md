@@ -116,7 +116,10 @@ fichier est le témoin qu'on se passe.
   20261225). La lecture de nuit est finie (nuit du 23 déc.) et a préparé p024 à p045. Le 24 déc.,
   toutes leurs corrections nettes sont appliquées et publiées (patchs Bible 20261232 à 20261234,
   cantiques 20261226 et 20261227). Les écarts sont notés dans `text-check/portions/appliquees.md`,
-  et les 114 choix de langue restants dans `text-check/portions/a-choisir-nuit.md`. Une version de
+  et les 114 choix de langue restants dans `text-check/portions/a-choisir-nuit.md` (15 autres, des
+  portions de jour, dans `a-choisir-jour.md`). Lot 3 des nets (165, `nets-003.md`) publié en
+  Bible 20261235 ; les 3 « apply » que `merge.js` montre encore sont voulus (« an'efitra » gardé
+  deux fois, Obadia 1:12 en « ; » comme 1:13). Une version de
   base peut dépasser le calendrier (20261232) : c'est un entier croissant, et les deux applis
   acceptent 20000000 à 99999999. Avec la lecture finie, les nuits du mercredi et du vendredi
   n'ont plus rien à faire tant qu'on ne leur donne pas une autre tâche. Le texte imprimé reste à
