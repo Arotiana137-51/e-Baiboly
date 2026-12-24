@@ -112,6 +112,18 @@ fichier est le témoin qu'on se passe.
   `text-check/portions/` (pNNN.md en français, pNNN.jsonl avec les textes exacts) : le
   jour, les montrer au mainteneur et appliquer ce qu'il accepte. Le jour : `git pull` dans
   `text-check`, puis `scripts/merge.js`, puis des portions au mainteneur.
+  Lots 14 et suivants (23-24 déc.) : portions de jour p015 à p024 appliquées (cantiques jusqu'à
+  20261225). La lecture de nuit est finie (nuit du 23 déc.) et a préparé p024 à p045. Le 24 déc.,
+  toutes leurs corrections nettes sont appliquées et publiées (patchs Bible 20261232 à 20261234,
+  cantiques 20261226 et 20261227). Les écarts sont notés dans `text-check/portions/appliquees.md`,
+  et les 114 choix de langue restants dans `text-check/portions/a-choisir-nuit.md`. Une version de
+  base peut dépasser le calendrier (20261232) : c'est un entier croissant, et les deux applis
+  acceptent 20000000 à 99999999. Avec la lecture finie, les nuits du mercredi et du vendredi
+  n'ont plus rien à faire tant qu'on ne leur donne pas une autre tâche. Le texte imprimé reste à
+  voir pour les fins de versets perdues (Mpitsara 11:27, Genesisy 41:56, Nomery 7:86, 8:22,
+  18:9, 18:15, 33:55, I Samoela 25:21, II Samoela 17:22, 17:27, Josoa 13:6, II Mpanjaka 7:18,
+  Levitikosy 26:31, Deoteronomia 28:57, 28:65). Outils de plus (scratchpad) : night.py (liste à
+  appliquer depuis une portion de nuit), review.py, next.sh.
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
