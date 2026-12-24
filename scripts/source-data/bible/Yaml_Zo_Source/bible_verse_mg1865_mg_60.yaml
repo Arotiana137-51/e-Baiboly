@@ -613,7 +613,7 @@ mg1865::mg_60::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'nefa hampamoahin''ilay efa vonona hitsara ny velona sy ny maty'
+  verse_text: 'nefa hampamoahin''ilay efa vonona hitsara ny velona sy ny maty.'
 mg1865::mg_60::4::6:
   verse_version: mg1865
   verse_book: mg_60
@@ -661,7 +661,7 @@ mg1865::mg_60::4::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha misy olona miteny, dia aoka izy hiteny toy ny milaza tenin''Andriamanitra; raha misy olona manompo, dia aoka izy hanao izany araka ny hery izay omen''Andriamanitra azy; mba hankalazana an''Andriamanitra amin''ny zavatra rehetra amin''ny alalan''i Jesoa Kristy; fa Azy ny voninahitra sy ny fanjakana mandrakizay mandrakizay. Amena,'
+  verse_text: 'Raha misy olona miteny, dia aoka izy hiteny toy ny milaza tenin''Andriamanitra; raha misy olona manompo, dia aoka izy hanao izany araka ny hery izay omen''Andriamanitra azy; mba hankalazana an''Andriamanitra amin''ny zavatra rehetra amin''ny alalan''i Jesoa Kristy; fa Azy ny voninahitra sy ny fanjakana mandrakizay mandrakizay. Amena.'
 mg1865::mg_60::4::12:
   verse_version: mg1865
   verse_book: mg_60
@@ -717,7 +717,7 @@ mg1865::mg_60::4::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary "raha saiky tsy voavonjy ny marina, aiza no hisehoan''ny ratsy fanahy sy ny mpanota? (Ohabolana 11:31).'
+  verse_text: 'Ary "raha saiky tsy voavonjy ny marina, aiza no hisehoan''ny ratsy fanahy sy ny mpanota?" (Ohabolana 11:31).'
 mg1865::mg_60::4::19:
   verse_version: mg1865
   verse_book: mg_60
@@ -757,7 +757,7 @@ mg1865::mg_60::5::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa miseho ny Lohan''ny mpiandry, dia hahazo ny satro-boninahitra tsy mety simba ianareo,'
+  verse_text: 'Ary rehefa miseho ny Lohan''ny mpiandry, dia hahazo ny satro-boninahitra tsy mety simba ianareo.'
 mg1865::mg_60::5::5:
   verse_version: mg1865
   verse_book: mg_60

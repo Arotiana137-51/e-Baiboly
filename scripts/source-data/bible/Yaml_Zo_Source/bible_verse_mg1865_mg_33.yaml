@@ -117,7 +117,7 @@ mg1865::mg_33::1::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mbola hitondrako olon-kandova ianao. Ry mponina ao Maresa*; Ho tonga hatrany Adolama aza ny voninahitr''Isiraely. [*Maresa = lova]'
+  verse_text: 'Mbola hitondrako olon-kandova ianao, ry mponina ao Maresa*; Ho tonga hatrany Adolama aza ny voninahitr''Isiraely. [*Maresa = lova]'
 mg1865::mg_33::1::16:
   verse_version: mg1865
   verse_book: mg_33
@@ -389,7 +389,7 @@ mg1865::mg_33::4::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ianao, ry tilikambon''ny andiany*. Tendrombohitr''i Ziona** zanakavavy, Aminao no ho tonga izany, eny, ho tonga ny fanapahana voalohany, Dia ny fanjakan***''i Jerosalema zanakavavy. [*Na: tilikambon''i Edera] [**Na: Ofelan''i Ziona] [***Na: hanjakana aminy]'
+  verse_text: 'Ary ianao, ry tilikambon''ny andiany*, Tendrombohitr''i Ziona** zanakavavy, Aminao no ho tonga izany, eny, ho tonga ny fanapahana voalohany, Dia ny fanjakan***''i Jerosalema zanakavavy. [*Na: tilikambon''i Edera] [**Na: Ofelan''i Ziona] [***Na: hanjakana aminy]'
 mg1865::mg_33::4::9:
   verse_version: mg1865
   verse_book: mg_33
@@ -461,7 +461,7 @@ mg1865::mg_33::5::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hitsangana Izy hiandry ny ondriny amin''ny herin''i Jehovah. Sy amin''ny voninahitry ny anaran''i Jehovah Andriamaniny, Ka handry fahizay ireny, Fa izao dia ho lehibe hatrany amin''ny faran''ny tany Izy.'
+  verse_text: 'Ary hitsangana Izy hiandry ny ondriny amin''ny herin''i Jehovah, Sy amin''ny voninahitry ny anaran''i Jehovah Andriamaniny, Ka handry fahizay ireny, Fa izao dia ho lehibe hatrany amin''ny faran''ny tany Izy.'
 mg1865::mg_33::5::4:
   verse_version: mg1865
   verse_book: mg_33
@@ -613,7 +613,7 @@ mg1865::mg_33::6::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ry olombelona, efa naseho anao izay tsara Sy izay ilain''i Jehovah aminao, Dia izao ihany: Ny hanao ny marina sy ny ho tia famindram-po Ary ny hanaraka an''Andriamanitrao amin''ny fanetren-tena'
+  verse_text: 'Ry olombelona, efa naseho anao izay tsara Sy izay ilain''i Jehovah aminao, Dia izao ihany: Ny hanao ny marina sy ny ho tia famindram-po Ary ny hanaraka an''Andriamanitrao amin''ny fanetren-tena.'
 mg1865::mg_33::6::9:
   verse_version: mg1865
   verse_book: mg_33
@@ -765,7 +765,7 @@ mg1865::mg_33::7::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'He ny andro hananganana ny mandanao! Amin''izany andro izany dia hitarina ny faritra.32 [*Na: ho lavitra ny didy]'
+  verse_text: 'He ny andro hananganana ny mandanao! Amin''izany andro izany dia hitarina ny faritra*. [*Na: ho lavitra ny didy]'
 mg1865::mg_33::7::12:
   verse_version: mg1865
   verse_book: mg_33

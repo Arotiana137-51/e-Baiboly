@@ -1237,8 +1237,8 @@ TEXT	43.14.1	jesosy	Jaona 14:1	Aza malahelo ny fonareo; minoa an'Andriamanitra, 
 TEXT	43.14.1	jesoa	Jaona 14:1	Aza malahelo ny fonareo; minoa an'Andriamanitra, ary minoa Ahy koa.
 TEXT	45.12.12	jesosy	Romana 12:12	Mifalia amin'ny fanantenana; miareta amin'ny fahoriana; mahareta amin'ny fivavahana.
 TEXT	45.12.12	jesoa	Romana 12:12	Mifalia amin'ny fanantenana; miareta amin'ny fahoriana; mahareta amin'ny fivavahana.
-TEXT	33.6.8	jesosy	Mika 6:8	Ry olombelona, efa naseho anao izay tsara Sy izay ilain'i Jehovah aminao, Dia izao ihany: Ny hanao ny marina sy ny ho tia famindram-po Ary ny hanaraka an'Andriamanitrao amin'ny fanetren-tena
-TEXT	33.6.8	jesoa	Mika 6:8	Ry olombelona, efa naseho anao izay tsara Sy izay ilain'i Jehovah aminao, Dia izao ihany: Ny hanao ny marina sy ny ho tia famindram-po Ary ny hanaraka an'Andriamanitrao amin'ny fanetren-tena
+TEXT	33.6.8	jesosy	Mika 6:8	Ry olombelona, efa naseho anao izay tsara Sy izay ilain'i Jehovah aminao, Dia izao ihany: Ny hanao ny marina sy ny ho tia famindram-po Ary ny hanaraka an'Andriamanitrao amin'ny fanetren-tena.
+TEXT	33.6.8	jesoa	Mika 6:8	Ry olombelona, efa naseho anao izay tsara Sy izay ilain'i Jehovah aminao, Dia izao ihany: Ny hanao ny marina sy ny ho tia famindram-po Ary ny hanaraka an'Andriamanitrao amin'ny fanetren-tena.
 TEXT	46.13.13	jesosy	1 Korintiana 13:13	Ary ankehitriny dia ireto telo ireto no mitoetra: ny finoana, ny fanantenana, ny fitiavana: fa ny fitiavana no lehibe amin'ireo.
 TEXT	46.13.13	jesoa	1 Korintiana 13:13	Ary ankehitriny dia ireto telo ireto no mitoetra: ny finoana, ny fanantenana, ny fitiavana: fa ny fitiavana no lehibe amin'ireo.
 TEXT	50.4.7	jesosy	Filipiana 4:7	Ary ny fiadanan'Andriamanitra, izay mihoatra noho ny fahalalana rehetra, hiaro ny fonareo sy ny hevitrareo ao amin'i Kristy Jesosy.
@@ -1619,8 +1619,8 @@ TEXT	43.11.25	jesosy	Jaona 11:25	Hoy Jesosy taminy: Izaho no fananganana ny maty
 TEXT	43.11.25	jesoa	Jaona 11:25	Hoy Jesoa taminy: Izaho no fananganana ny maty sy fiainana; izay mino Ahy, na dia maty aza, dia ho velona indray.
 TEXT	42.2.10-11	jesosy	Lioka 2:10-11	Ary hoy ny anjely taminy: Aza matahotra; fa, indro, milaza teny soa mahafaly aminareo aho, dia fifaliana lehibe izay ho an'ny olona rehetra; fa Mpamonjy no teraka ho anareo anio ao an-tanànan'i Davida, dia Kristy Tompo.
 TEXT	42.2.10-11	jesoa	Lioka 2:10-11	Ary hoy ny anjely taminy: Aza matahotra; fa, indro, milaza teny soa mahafaly aminareo aho, dia fifaliana lehibe izay ho an'ny olona rehetra; fa Mpamonjy no teraka ho anareo anio ao an-tanànan'i Davida, dia Kristy Tompo.
-TEXT	23.9.5	jesosy	Isaia 9:5	Fa Zaza no teraka ho antsika, Zazalahy no omena antsika; Ary ny fanapahana dia eo an-tsorony, ary ny anarany atao hoe Mahagaga, Mpanolo-tsaina, Andriamanitra Mahery, Rain'ny mandrakizay Andrian'ny fiadanana.
-TEXT	23.9.5	jesoa	Isaia 9:5	Fa Zaza no teraka ho antsika, Zazalahy no omena antsika; Ary ny fanapahana dia eo an-tsorony, ary ny anarany atao hoe Mahagaga, Mpanolo-tsaina, Andriamanitra Mahery, Rain'ny mandrakizay Andrian'ny fiadanana.
+TEXT	23.9.5	jesosy	Isaia 9:5	Fa Zaza no teraka ho antsika, Zazalahy no omena antsika; Ary ny fanapahana dia eo an-tsorony, ary ny anarany atao hoe Mahagaga, Mpanolo-tsaina, Andriamanitra Mahery, Rain'ny mandrakizay, Andrian'ny fiadanana.
+TEXT	23.9.5	jesoa	Isaia 9:5	Fa Zaza no teraka ho antsika, Zazalahy no omena antsika; Ary ny fanapahana dia eo an-tsorony, ary ny anarany atao hoe Mahagaga, Mpanolo-tsaina, Andriamanitra Mahery, Rain'ny mandrakizay, Andrian'ny fiadanana.
 TEXT	43.1.14	jesosy	Jaona 1:14	Ary ny Teny dia tonga nofo ka nonina tamintsika; ary hitanay ny voninahiny, dia voninahitra miendrika ho an'ny Lahitokana avy tamin'ny Ray, sady feno fahasoavana sy fahamarinana.
 TEXT	43.1.14	jesoa	Jaona 1:14	Ary ny Teny dia tonga nofo ka nonina tamintsika; ary hitanay ny voninahiny, dia voninahitra miendrika ho an'ny Lahitokana avy tamin'ny Ray, sady feno fahasoavana sy fahamarinana.
 TEXT	19.25.4	jesosy	Salamo 25:4	Ampahafantaro ny lalanao aho, Jehovah ô; ampianaro ny sitrakao aho.
