@@ -5,7 +5,7 @@ mg1865::mg_18::1::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny toetr''i Joba sy ny fizahan-toetra azy voalohany'
-  verse_text: 'Nisy lehilahy tany amin''ny tany Oza Joba no anarany; ary marina sy mahitsy izany lehilahy izany sady natahotra an''Andriamanitra ka nifady ny ratsy.'
+  verse_text: 'Nisy lehilahy tany amin''ny tany Oza, Joba no anarany; ary marina sy mahitsy izany lehilahy izany sady natahotra an''Andriamanitra ka nifady ny ratsy.'
 mg1865::mg_18::1::2:
   verse_version: mg1865
   verse_book: mg_18
@@ -165,7 +165,7 @@ mg1865::mg_18::1::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sady nanao hoe: Nitanjaka no nivoahako avy tany an-kibon''ineny, ary mitanjaka no hiverenako any; Jehovah no nanome, ary Jehovah no nanaisotra; isaorana anie ny anaran''i Jehovah'
+  verse_text: 'sady nanao hoe: Nitanjaka no nivoahako avy tany an-kibon''ineny, ary mitanjaka no hiverenako any; Jehovah no nanome, ary Jehovah no nanaisotra; isaorana anie ny anaran''i Jehovah.'
 mg1865::mg_18::1::22:
   verse_version: mg1865
   verse_book: mg_18
@@ -205,7 +205,7 @@ mg1865::mg_18::2::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Satana dia namaly an''i Jehovah ka nanao hoe: Hoditra fefin''ny hoditra, eny, izay rehetra ananan''ny olona dia homeny ho-fefin''ny ainy.'
+  verse_text: 'Ary Satana dia namaly an''i Jehovah ka nanao hoe: Hoditra fefin''ny hoditra, eny, izay rehetra ananan''ny olona dia homeny ho fefin''ny ainy.'
 mg1865::mg_18::2::5:
   verse_version: mg1865
   verse_book: mg_18
@@ -517,7 +517,7 @@ mg1865::mg_18::4::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny teninao efa nanohana izay efa saiky lavo, ary ny lohalika malemy efa nampahatanjahinao'
+  verse_text: 'Ny teninao efa nanohana izay efa saiky lavo, ary ny lohalika malemy efa nampahatanjahinao.'
 mg1865::mg_18::4::5:
   verse_version: mg1865
   verse_book: mg_18
@@ -525,7 +525,7 @@ mg1865::mg_18::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa ankehitriny mba manjo anao kosa izany, ka dia kivy ianao, Mihatra aminao izany, ka raiki-tahotra ianao'
+  verse_text: 'Nefa ankehitriny mba manjo anao kosa izany, ka dia kivy ianao, Mihatra aminao izany, ka raiki-tahotra ianao.'
 mg1865::mg_18::4::6:
   verse_version: mg1865
   verse_book: mg_18
@@ -565,7 +565,7 @@ mg1865::mg_18::4::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny feon''ny olona, eny, ny feon''ny liona masiaka, ary ny nifin''ny liona tanora dia ombotana;'
+  verse_text: 'Ny feon''ny liona, eny, ny feon''ny liona masiaka, ary ny nifin''ny liona tanora dia ombotana;'
 mg1865::mg_18::4::11:
   verse_version: mg1865
   verse_book: mg_18
@@ -693,7 +693,7 @@ mg1865::mg_18::5::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny vokatry ny taniny dia lanin''ny noana, eny, alainy na dia voafefy tsilo aza; ary ny fandrika mitanatana vava hahazo ny fananany'
+  verse_text: 'Ny vokatry ny taniny dia lanin''ny noana, eny, alainy na dia voafefy tsilo aza; ary ny fandrika mitanatana vava hahazo ny fananany.'
 mg1865::mg_18::5::6:
   verse_version: mg1865
   verse_book: mg_18
@@ -709,7 +709,7 @@ mg1865::mg_18::5::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa teraka ho amin''ny fahoriana ny olombelona, dia tahaka ny fanidin''ny kilalaon''afo miakatra'
+  verse_text: 'Nefa teraka ho amin''ny fahoriana ny olombelona, dia tahaka ny fanidin''ny kilalaon''afo miakatra.'
 mg1865::mg_18::5::8:
   verse_version: mg1865
   verse_book: mg_18
@@ -781,7 +781,7 @@ mg1865::mg_18::5::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia misy fanantenana ho an''ny reraka; fa ny faharatsiana kosa mihombom-bava'
+  verse_text: 'Dia misy fanantenana ho an''ny reraka; fa ny faharatsiana kosa mihombom-bava.'
 mg1865::mg_18::5::17:
   verse_version: mg1865
   verse_book: mg_18
@@ -1109,7 +1109,7 @@ mg1865::mg_18::6::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Moa misy heloka va eo amin''ny lelako?'
+  verse_text: 'Moa misy heloka va eo amin''ny lelako? Tsy mahafantatra izay ratsy va ny vavako?'
 mg1865::mg_18::7::1:
   verse_version: mg1865
   verse_book: mg_18
@@ -1117,7 +1117,7 @@ mg1865::mg_18::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy mahafantatra izay ratsy va ny vavako? Tsy mpiantafika va ny zanak''olombelona ety ambonin''ny tany? Ary tsy tahaka ny andron''ny mpikarama va ny androny?'
+  verse_text: 'Tsy mpiantafika va ny zanak''olombelona ety ambonin''ny tany? Ary tsy tahaka ny andron''ny mpikarama va ny androny?'
 mg1865::mg_18::7::2:
   verse_version: mg1865
   verse_book: mg_18
@@ -1317,7 +1317,7 @@ mg1865::mg_18::8::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha ianao kosa mandroso mitady an''Andriamanitra ka mifona amin''ny Tsitoha.'
+  verse_text: 'Fa raha ianao kosa mandroso mitady an''Andriamanitra ka mifona amin''ny Tsitoha,'
 mg1865::mg_18::8::6:
   verse_version: mg1865
   verse_book: mg_18
@@ -1805,7 +1805,7 @@ mg1865::mg_18::10::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Masina Ianao, tsarovy fa notefenao toy ny tanimanga aho, ka hamerina ahy amin''ny vovoka indray Ianao!'
+  verse_text: 'Masïna Ianao, tsarovy fa notefenao toy ny tanimanga aho, ka hamerina ahy amin''ny vovoka indray Ianao!'
 mg1865::mg_18::10::10:
   verse_version: mg1865
   verse_book: mg_18
@@ -2301,7 +2301,7 @@ mg1865::mg_18::13::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ianareo kosa dia mpamoron-dainga; Dokotera tsy mahomby ianareo rehetra,'
+  verse_text: 'Fa ianareo kosa dia mpamoron-dainga; Dokotera tsy mahomby ianareo rehetra.'
 mg1865::mg_18::13::5:
   verse_version: mg1865
   verse_book: mg_18
@@ -2437,7 +2437,7 @@ mg1865::mg_18::13::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Esory hanalavitra ahy ny tananao, ary aoka tsy hampahatsiravina ahy fampitahoranao.'
+  verse_text: 'Esory hanalavitra ahy ny tananao, ary aoka tsy hampahatsiravina ahy ny fampitahoranao.'
 mg1865::mg_18::13::22:
   verse_version: mg1865
   verse_book: mg_18
@@ -2517,7 +2517,7 @@ mg1865::mg_18::14::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'kanefa amin''izay toy izany foana no ampihiratanao ny masonao? ka dia izay izaho avy no entinao hifandahatra aminao amin''ny fitsarana*! [*Na: fitsaranao]'
+  verse_text: 'Kanefa amin''izay toy izany foana no ampihiratanao ny masonao? ka dia izay izaho avy no entinao hifandahatra aminao amin''ny fitsarana*! [*Na: fitsaranao]'
 mg1865::mg_18::14::4:
   verse_version: mg1865
   verse_book: mg_18
@@ -2597,7 +2597,7 @@ mg1865::mg_18::14::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Enga anie ka hanafina ahy any amin''ny fiainan-tsy hita* Ianao Ka hampiery ahy mandra-pahafaky ny fahatezeranao! Ary hanendry fetr''andro ho ahy, dia hahatsiaro ahy [*Hebreo: Sheola]'
+  verse_text: 'Enga anie ka hanafina ahy any amin''ny fiainan-tsy hita* Ianao Ka hampiery ahy mandra-pahafaky ny fahatezeranao! Ary hanendry fetr''andro ho ahy, dia hahatsiaro ahy! [*Hebreo: Sheola]'
 mg1865::mg_18::14::14:
   verse_version: mg1865
   verse_book: mg_18
@@ -2989,7 +2989,7 @@ mg1865::mg_18::16::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mahazo mampahery anareo amin''ny Vavako aho, ary mahazo mampitony ny alahelonareo ny fampiononana ataon''ny molotro.'
+  verse_text: 'Mahazo mampahery anareo amin''ny vavako aho, ary mahazo mampitony ny alahelonareo ny fampiononana ataon''ny molotro.'
 mg1865::mg_18::16::6:
   verse_version: mg1865
   verse_book: mg_18
@@ -3205,7 +3205,7 @@ mg1865::mg_18::17::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Avia avokoa indray ary ianareo rehetra tsy mahita izay olon-kendry eo aminareo aho.'
+  verse_text: 'Avia avokoa indray ary ianareo rehetra; tsy mahita izay olon-kendry eo aminareo aho.'
 mg1865::mg_18::17::11:
   verse_version: mg1865
   verse_book: mg_18
@@ -3325,7 +3325,7 @@ mg1865::mg_18::18::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Azon''ny fandrika ny ombelahin-tongony ary voahazon''ny tadivavarana'
+  verse_text: 'Azon''ny fandrika ny ombelahin-tongony ary voahazon''ny tadivavarana.'
 mg1865::mg_18::18::10:
   verse_version: mg1865
   verse_book: mg_18
@@ -3453,7 +3453,7 @@ mg1865::mg_18::19::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha diso tokoa aho, dia izaho ihany no andrian''ny fa hadisoako.'
+  verse_text: 'Ary raha diso tokoa aho, dia izaho ihany no andrian''ny hadisoako.'
 mg1865::mg_18::19::5:
   verse_version: mg1865
   verse_book: mg_18
@@ -3869,7 +3869,7 @@ mg1865::mg_18::20::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hambaran''ny lanitra ny helony, Ary ny tany hitsangana hiampanga azy,'
+  verse_text: 'Hambaran''ny lanitra ny helony, Ary ny tany hitsangana hiampanga azy.'
 mg1865::mg_18::20::28:
   verse_version: mg1865
   verse_book: mg_18
@@ -4117,7 +4117,7 @@ mg1865::mg_18::21::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanefa tsy mba nanontany tamin''ny mpandeha amin''ny tany lavitra va ianareo? Ary tsy heverinareo va ny zava-mahagaga*, ambaran''Ireo hoe: [*Hebreo: famantarana]'
+  verse_text: 'Kanefa tsy mba nanontany tamin''ny mpandeha amin''ny tany lavitra va ianareo? Ary tsy heverinareo va ny zava-mahagaga*, ambaran''ireo hoe: [*Hebreo: famantarana]'
 mg1865::mg_18::21::30:
   verse_version: mg1865
   verse_book: mg_18
@@ -4517,7 +4517,7 @@ mg1865::mg_18::23::15:
   verse_number: 15
   verse_date_revised: '2022-07-02T07:35:49+0000'
   verse_title: null
-  verse_text: 'Toa Izany no mampangovitra ahy eo anatrehany; Raha misaintsaina izany aho, dia matahotra Azy.'
+  verse_text: 'Koa izany no mampangovitra ahy eo anatrehany; Raha misaintsaina izany aho, dia matahotra Azy.'
 mg1865::mg_18::23::16:
   verse_version: mg1865
   verse_book: mg_18
@@ -4541,7 +4541,7 @@ mg1865::mg_18::24::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nahoana no tsy misy fotoan''andro voatendrin''ny Tsitoha, ary nahoana no tsy hitan''ny mahalala Azy izany androny Izany?'
+  verse_text: 'Nahoana no tsy misy fotoan''andro voatendrin''ny Tsitoha, ary nahoana no tsy hitan''ny mahalala Azy izany androny izany?'
 mg1865::mg_18::24::2:
   verse_version: mg1865
   verse_book: mg_18
@@ -4861,7 +4861,7 @@ mg1865::mg_18::26::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Asiany faritra manodidina eny ambonin''ny rano. Hatramin''izay ihaonan''ny mazava sy ny maizina.'
+  verse_text: 'Asiany faritra manodidina eny ambonin''ny rano, Hatramin''izay ihaonan''ny mazava sy ny maizina.'
 mg1865::mg_18::26::11:
   verse_version: mg1865
   verse_book: mg_18
@@ -4909,7 +4909,7 @@ mg1865::mg_18::27::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha velona koa Andriamanitra, Izay efa nandà tsy hanome ahy ny rariny, sy ny Tsitoha, Izay efa nampangidy ny aiko.'
+  verse_text: 'Raha velona koa Andriamanitra, Izay efa nandà tsy hanome ahy ny rariny, sy ny Tsitoha, Izay efa nampangidy ny aiko,'
 mg1865::mg_18::27::3:
   verse_version: mg1865
   verse_book: mg_18

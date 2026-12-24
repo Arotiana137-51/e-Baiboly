@@ -1311,8 +1311,8 @@ TEXT	46.10.12	jesosy	1 Korintiana 10:12	Koa izay manao azy fa efa mijoro tsara, 
 TEXT	46.10.12	jesoa	1 Korintiana 10:12	Koa izay manao azy fa efa mijoro tsara, dia aoka izy hitandrina, fandrao ho lavo.
 TEXT	20.30.5	jesosy	Ohabolana 30:5	Ny tenin'Andriamanitra dia voadio avokoa; Ampinga ho an'izay mialoka aminy Izy.
 TEXT	20.30.5	jesoa	Ohabolana 30:5	Ny tenin'Andriamanitra dia voadio avokoa; Ampinga ho an'izay mialoka aminy Izy.
-TEXT	27.12.3	jesosy	Daniela 12:3	Ary izay hendry dia hamirapiratra toy ny famirapiratry ny lanitra; ary izay mamerina ny maro ho amin'ny fahamarinana dia ho tahaka ny kitana mandrakizay doria.
-TEXT	27.12.3	jesoa	Daniela 12:3	Ary izay hendry dia hamirapiratra toy ny famirapiratry ny lanitra; ary izay mamerina ny maro ho amin'ny fahamarinana dia ho tahaka ny kitana mandrakizay doria.
+TEXT	27.12.3	jesosy	Daniela 12:3	Ary izay hendry dia hamirapiratra toy ny famirapiratry ny lanitra; ary izay mamerina ny maro ho amin'ny fahamarinana dia ho tahaka ny kintana mandrakizay doria.
+TEXT	27.12.3	jesoa	Daniela 12:3	Ary izay hendry dia hamirapiratra toy ny famirapiratry ny lanitra; ary izay mamerina ny maro ho amin'ny fahamarinana dia ho tahaka ny kintana mandrakizay doria.
 TEXT	40.18.20	jesosy	Matio 18:20	Fa na aiza na aiza no iangonan'ny roa na telo amin'ny anarako, dia ao afovoany Aho.
 TEXT	40.18.20	jesoa	Matio 18:20	Fa na aiza na aiza no iangonan'ny roa na telo amin'ny anarako, dia ao afovoany Aho.
 TEXT	42.6.21	jesosy	Lioka 6:21	Sambatra ianareo noana ankehitriny, fa hovokisana ianareo. Sambatra ianareo mitomany ankehitriny, fa hihomehy ianareo.
@@ -1793,8 +1793,8 @@ TEXT	40.19.14	jesosy	Matio 19:14	Nefa Jesosy kosa nanao hoe: Avelao ny zaza, ary
 TEXT	40.19.14	jesoa	Matio 19:14	Nefa Jesoa kosa nanao hoe: Avelao ny zaza, ary aza raràna tsy hanatona Ahy; fa an'ny toa azy ny fanjakan'ny lanitra.
 TEXT	43.17.15	jesosy	Jaona 17:15	Izaho tsy mangataka aminao mba hampiala azy amin'izao tontolo izao, fa ny mba hiaro azy amin'ny ratsy.
 TEXT	43.17.15	jesoa	Jaona 17:15	Izaho tsy mangataka aminao mba hampiala azy amin'izao tontolo izao, fa ny mba hiaro azy amin'ny ratsy.
-TEXT	23.43.5	jesosy	Isaia 43:5	Aza mahatahotra, fa momba anao Aho; Hitondra ny taranakao avy any atsinanana Aho, ary avy any andrefana no hanangonako anao;
-TEXT	23.43.5	jesoa	Isaia 43:5	Aza mahatahotra, fa momba anao Aho; Hitondra ny taranakao avy any atsinanana Aho, ary avy any andrefana no hanangonako anao;
+TEXT	23.43.5	jesosy	Isaia 43:5	Aza matahotra, fa momba anao Aho; Hitondra ny taranakao avy any atsinanana Aho, ary avy any andrefana no hanangonako anao;
+TEXT	23.43.5	jesoa	Isaia 43:5	Aza matahotra, fa momba anao Aho; Hitondra ny taranakao avy any atsinanana Aho, ary avy any andrefana no hanangonako anao;
 TEXT	44.16.31	jesosy	Asan'ny Apostoly 16:31	Dia hoy izy roa lahy: Minoa an'i Jesosy Tompo, dia hovonjena ianao sy ny ankohonanao.
 TEXT	44.16.31	jesoa	Asan'ny Apostoly 16:31	Dia hoy izy roa lahy: Minoa an'i Jesoa Tompo, dia hovonjena ianao sy ny ankohonanao.
 TEXT	19.37.25	jesosy	Salamo 37:25	Efa mba tanora ihany aho, ary efa antitra ankehitriny; Fa tsy mbola hitako izay marina nafoy, na ny zanany mangataka hanina.

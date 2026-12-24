@@ -1085,14 +1085,14 @@ mg1865::mg_28::10::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny mponina any Samaria matahotra noho ny amin''ny ombivavy kely ao Betavena; Fa ny olony mitomany azy,'
+  verse_text: 'Ny mponina any Samaria matahotra noho ny amin''ny ombivavy kely ao Betavena; Fa ny olony mitomany azy, Ary ny mpisorony mangovitra noho ny aminy, dia noho ny amin''ny voninahiny, fa lasan-ko babo izany.'
 mg1865::mg_28::10::6:
   verse_version: mg1865
   verse_book: mg_28
   verse_chapter: 10
   verse_number: 6
   verse_date_revised: null
-  verse_title: 'Ary ny mpisorony mangovitra noho ny aminy, dia noho ny amin''ny voninahiny, fa lasan-ko babo izany'
+  verse_title: null
   verse_text: 'Iny koa ho entina any Asyria ho fanomezana ho an''i Jareba mpanjaka; Ho afa-baraka Efraima, eny, hangaihay Isiraely noho ny saina nataony.'
 mg1865::mg_28::10::7:
   verse_version: mg1865
@@ -1397,7 +1397,7 @@ mg1865::mg_28::13::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa ho toy ny rahona maraina izy sy ho toy ny ando izay levona, raha mbola maraina ny andro, sy ho toy ny akofa izay paohin''ny rivotra hiala amin''ny fa noloana, ary ho toy ny setroka avy amin''ny varavarana makarakara.'
+  verse_text: 'Koa ho toy ny rahona maraina izy sy ho toy ny ando izay levona, raha mbola maraina ny andro, sy ho toy ny akofa izay paohin''ny rivotra hiala amin''ny famoloana, ary ho toy ny setroka avy amin''ny varavarana makarakara.'
 mg1865::mg_28::13::4:
   verse_version: mg1865
   verse_book: mg_28

@@ -77,7 +77,7 @@ mg1865::mg_17::1::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny andro fahafito, nony faly ny fon''ny mpanjaka azon''ny divay, dia nomeny teny Mehomana sy Bizta sy Harbona sy Bigta sy Abagta sy Zetara ry Karkasa, tsindranolahy* fito izay nanompo teo anatrehan''i Ahasoerosy mpanjaka, [*Hebreo: ionoka]'
+  verse_text: 'Ary tamin''ny andro fahafito, nony faly ny fon''ny mpanjaka azon''ny divay, dia nomeny teny Mehomana sy Bizta sy Harbona sy Bigta sy Abagta sy Zetara sy Karkasa, tsindranolahy* fito izay nanompo teo anatrehan''i Ahasoerosy mpanjaka, [*Hebreo: ionoka]'
 mg1865::mg_17::1::11:
   verse_version: mg1865
   verse_book: mg_17
@@ -109,7 +109,7 @@ mg1865::mg_17::1::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny teo akaikiny dia Rarsena, Setara, Admata, Tarsisy, Maresa, Marsena, Memokana, mpanapaka fito tamin''i Persia sy Media, izay nahita ny tarehin''ny mpanjaka ka nipetraka tamin''ny fitoerana aloha teo amin''ny fanjakana):'
+  verse_text: 'ary ny teo akaikiny dia Karsena, Setara, Admata, Tarsisy, Maresa, Marsena, Memokana, mpanapaka fito tamin''i Persia sy Media, izay nahita ny tarehin''ny mpanjaka ka nipetraka tamin''ny fitoerana aloha teo amin''ny fanjakana):'
 mg1865::mg_17::1::15:
   verse_version: mg1865
   verse_book: mg_17
@@ -357,7 +357,7 @@ mg1865::mg_17::2::23:
   verse_number: 23
   verse_date_revised: '2022-06-21T11:25:11+0000'
   verse_title: null
-  verse_text: 'ary rehefa nodinihina izany zavatra izany, dia, indro, marina; ka dia nahantona tamin''ny hazo izy roa lahy; ary nosoratana tao amin''ny bokin''ny tantara teo anatrehan''ny mpanjaka izany.'
+  verse_text: 'Ary rehefa nodinihina izany zavatra izany, dia, indro, marina; ka dia nahantona tamin''ny hazo izy roa lahy; ary nosoratana tao amin''ny bokin''ny tantara teo anatrehan''ny mpanjaka izany.'
 mg1865::mg_17::3::1:
   verse_version: mg1865
   verse_book: mg_17
@@ -413,7 +413,7 @@ mg1865::mg_17::3::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''ny volana voalohany (volana Nisana izany) tamin''ny taona faharoa ambin''ny folo nanjakan''i Ahasoerosy mpanjaka, nisy nanao pora (filokana izany) teo anatrehan''i Hamana ny amin''ny isan''andro isan''andro sy ny isam-bolana isam-bolana hatramin''ny volana faharoa ambin''ny folo (volana Adara izany)'
+  verse_text: 'Tamin''ny volana voalohany (volana Nisana izany) tamin''ny taona faharoa ambin''ny folo nanjakan''i Ahasoerosy mpanjaka, nisy nanao pora (filokana izany) teo anatrehan''i Hamana ny amin''ny isan''andro isan''andro sy ny isam-bolana isam-bolana hatramin''ny volana faharoa ambin''ny folo (volana Adara izany).'
 mg1865::mg_17::3::8:
   verse_version: mg1865
   verse_book: mg_17
@@ -645,7 +645,7 @@ mg1865::mg_17::5::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia namaly Estera ka nanao hoe: Raha sitraky ny mpanjaka aoka, ny mpanjaka sy Hamana hankao anio amin''ny fanasana izay efa namboariko ho azy.'
+  verse_text: 'Dia namaly Estera ka nanao hoe: Raha sitraky ny mpanjaka, aoka ny mpanjaka sy Hamana hankao anio amin''ny fanasana izay efa namboariko ho azy.'
 mg1865::mg_17::5::5:
   verse_version: mg1865
   verse_book: mg_17
@@ -813,7 +813,7 @@ mg1865::mg_17::6::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nalain''i Hamana ny akanjo sy ny soavaly, ka nampiakanjo an''i Mordekay izy ary nampitaigina azy tamin''ny soavaly, dia nitondra azy ho eny an-kalalahana teo an-tanàna ka niantso teo alohany hoe: Izao no hatao amin''ny lehilahy izay tian''ny mpanjaka homem-boninahitra.'
+  verse_text: 'Dia nalain''i Hamana ny akanjo sy ny soavaly, ka nampiakanjo an''i Mordekay izy ary nampitaingina azy tamin''ny soavaly, dia nitondra azy ho eny an-kalalahana teo an-tanàna ka niantso teo alohany hoe: Izao no hatao amin''ny lehilahy izay tian''ny mpanjaka homem-boninahitra.'
 mg1865::mg_17::6::12:
   verse_version: mg1865
   verse_book: mg_17
@@ -845,7 +845,7 @@ mg1865::mg_17::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanonganana an''i Hamana sy ny namonoana azy'
-  verse_text: 'Ary ny mpanjaka sy Hamana dia nankao amin''i Estera, vadin''ny mpanjaka, ho ao amin''ny fanasana'
+  verse_text: 'Ary ny mpanjaka sy Hamana dia nankao amin''i Estera, vadin''ny mpanjaka, ho ao amin''ny fanasana.'
 mg1865::mg_17::7::2:
   verse_version: mg1865
   verse_book: mg_17
@@ -901,7 +901,7 @@ mg1865::mg_17::7::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpanjaka niverina avy teo an-tanimbolin''ny trano ho ao amin''ilay efa nisotroany divay teo, ary Hamana sendra niapoka tamin''ny farafara nandrian''i Estera. Dia hoy ny mpanjaka: Moa hisavika ny vadin''ny mpanjaka eto anatrehako eto an-trano va io? Raha vantany vao naloaky ny vavan''ny mpanjaka izany teny izany, dia nisy nanarona ny tavan''i Hamana'
+  verse_text: 'Ary ny mpanjaka niverina avy teo an-tanimbolin''ny trano ho ao amin''ilay efa nisotroany divay teo, ary Hamana sendra niapoka tamin''ny farafara nandrian''i Estera. Dia hoy ny mpanjaka: Moa hisavika ny vadin''ny mpanjaka eto anatrehako eto an-trano va io? Raha vantany vao naloaky ny vavan''ny mpanjaka izany teny izany, dia nisy nanarona ny tavan''i Hamana.'
 mg1865::mg_17::7::9:
   verse_version: mg1865
   verse_book: mg_17
@@ -909,7 +909,7 @@ mg1865::mg_17::7::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Harbona, tsindranolahy* anankiray, izay teo anatrehan''ny mpanjaka, dia nilaza hoe Indro miorina eo akaikin''ny tranon''i Hamana ny hazo, dimam-polo hakiho ny hahavony, izay nataon''i Hamana hanantonany an''i Mordekay, ilay niteny soa ho an''ny mpanjaka. Dia hoy ny mpanjaka ahantòny amin''io izy. [*Hebreo: ionoka]'
+  verse_text: 'Ary Harbona, tsindranolahy* anankiray, izay teo anatrehan''ny mpanjaka, dia nilaza hoe Indro miorina eo akaikin''ny tranon''i Hamana ny hazo, dimam-polo hakiho ny hahavony, izay nataon''i Hamana hanantonany an''i Mordekay, ilay niteny soa ho an''ny mpanjaka. Dia hoy ny mpanjaka: Ahantòny amin''io izy. [*Hebreo: ionoka]'
 mg1865::mg_17::7::10:
   verse_version: mg1865
   verse_book: mg_17
@@ -925,7 +925,7 @@ mg1865::mg_17::8::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanandratana an''i Mordekay, sy ny nahazoan''i Estera teny avy amin''ny mpanjaka ka hamela ny Jiosy hiaro tena'
-  verse_text: 'Tamin''izany andro izany dia nomen''i Ahasoerosy mpanjaka ho an''i Estera, vadin''ny mpanjaka, ny tranon''i Hamana, fahavalon''ny Jiosy. Ary Mordekay nankeo anatrehan''ny mpanjaka, fa efa voalazan''i Estera fa rainy izy'
+  verse_text: 'Tamin''izany andro izany dia nomen''i Ahasoerosy mpanjaka ho an''i Estera, vadin''ny mpanjaka, ny tranon''i Hamana, fahavalon''ny Jiosy. Ary Mordekay nankeo anatrehan''ny mpanjaka, fa efa voalazan''i Estera fa rainy izy.'
 mg1865::mg_17::8::2:
   verse_version: mg1865
   verse_book: mg_17
@@ -981,7 +981,7 @@ mg1865::mg_17::8::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ianareo kosa dia manorata amin''ny anaran''ny mpanjaka izay sitrakareo hamonjy ny Jiosy, ka tombohy amin''ny peratra fanombohan''ny mpanjaka izany; fa tsy misy mahavadika ny soratra izay efa voasoratra tamin''ny anaran''ny mpanjaka sy efa voatomboka tamin''ny peratra fanombohan''ny mpanjaka'
+  verse_text: 'ary ianareo kosa dia manorata amin''ny anaran''ny mpanjaka izay sitrakareo hamonjy ny Jiosy, ka tombohy amin''ny peratra fanombohan''ny mpanjaka izany; fa tsy misy mahavadika ny soratra izay efa voasoratra tamin''ny anaran''ny mpanjaka sy efa voatomboka tamin''ny peratra fanombohan''ny mpanjaka.'
 mg1865::mg_17::8::9:
   verse_version: mg1865
   verse_book: mg_17
@@ -1069,7 +1069,7 @@ mg1865::mg_17::9::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nivory tany an-tanànany avy ny Jiosy, tany amin''ny isan-tokony eran''ny fanjakan''i Ahasoerosy mpanjaka, mba hamely izay nividy hanisy ratsy azy; ary tsy nisy olona nahajanona teo anoloany, fa efa nahazo ny olona rehetra ny fahatahorana azy.'
+  verse_text: 'dia nivory tany an-tanànany avy ny Jiosy, tany amin''ny isan-tokony eran''ny fanjakan''i Ahasoerosy mpanjaka, mba hamely izay nitady hanisy ratsy azy; ary tsy nisy olona nahajanona teo anoloany, fa efa nahazo ny olona rehetra ny fahatahorana azy.'
 mg1865::mg_17::9::3:
   verse_version: mg1865
   verse_book: mg_17
@@ -1157,7 +1157,7 @@ mg1865::mg_17::9::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Estera: Raha sitraky ny mpanjaka, dia aoka ny Jiosy izay eto Sesana havela hanao toy ny natao androany ihany koa rahampitso, ary aoka hahantona amin''ny hazo koa izy folo lahy, zanak''i Hamana.'
+  verse_text: 'Dia hoy Estera: Raha sitraky ny mpanjaka, dia aoka ny Jiosy izay eto Sosana havela hanao toy ny natao androany ihany koa rahampitso, ary aoka hahantona amin''ny hazo koa izy folo lahy, zanak''i Hamana.'
 mg1865::mg_17::9::14:
   verse_version: mg1865
   verse_book: mg_17
