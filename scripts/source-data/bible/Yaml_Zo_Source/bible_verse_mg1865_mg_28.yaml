@@ -149,7 +149,7 @@ mg1865::mg_28::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tsy fantany fa Izaho no nanome azy ny vary sy ny ranom-boaloboka sy ny diloilo, sady nataoko be ny volafotsiny sy ny volamenany, izay nolaniny ho an*''i Bala, [*Na: nataony ho]'
+  verse_text: 'Ary tsy fantany fa Izaho no nanome azy ny vary sy ny ranom-boaloboka sy ny diloilo, sady nataoko be ny volafotsiny sy ny volamenany, izay nolaniny ho an*''i Bala. [*Na: nataony ho]'
 mg1865::mg_28::2::11:
   verse_version: mg1865
   verse_book: mg_28
@@ -429,7 +429,7 @@ mg1865::mg_28::4::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Na dia mijangajanga aza ianao, ry Isiraely. Aoka ny Joda tsy mba hanota; Ary aza mankany Gilgala na miakatra any Betavena ianareo; Ary aza mianiana hoe: Raha velona koa Jehovah!'
+  verse_text: 'Na dia mijangajanga aza ianao, ry Isiraely, Aoka ny Joda tsy mba hanota; Ary aza mankany Gilgala na miakatra any Betavena ianareo; Ary aza mianiana hoe: Raha velona koa Jehovah!'
 mg1865::mg_28::4::16:
   verse_version: mg1865
   verse_book: mg_28
@@ -549,7 +549,7 @@ mg1865::mg_28::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ampahorina Efraima sady voatorotoron''ny fitsarana, satria ninia nanaraka didin''olombelona izy,'
+  verse_text: 'Ampahorina Efraima sady voatorotoron''ny fitsarana, satria ninia nanaraka didin''olombelona izy.'
 mg1865::mg_28::5::12:
   verse_version: mg1865
   verse_book: mg_28
@@ -597,7 +597,7 @@ mg1865::mg_28::6::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa afaka indroa andro, dia hovelominy indray isika; Ary amin''ny andro fahatelo, dia hatsangany ho velona eo anatrehany isika'
+  verse_text: 'Rehefa afaka indroa andro, dia hovelominy indray isika; Ary amin''ny andro fahatelo, dia hatsangany ho velona eo anatrehany isika.'
 mg1865::mg_28::6::3:
   verse_version: mg1865
   verse_book: mg_28
@@ -725,7 +725,7 @@ mg1865::mg_28::7::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Samy mahamay toy ny fatana izy rehetra ka mandevona ny andriambaventiny; Efa lavo avokoa, ny mpanjakany, tsy misy miantso Ahy izy rehetra.'
+  verse_text: 'Samy mahamay toy ny fatana izy rehetra ka mandevona ny andriambaventiny; Efa lavo avokoa ny mpanjakany, tsy misy miantso Ahy izy rehetra.'
 mg1865::mg_28::7::8:
   verse_version: mg1865
   verse_book: mg_28
@@ -789,7 +789,7 @@ mg1865::mg_28::7::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Izaho no nampianatra sy nanatanjaka ny sandriny, nefa izy kosa dia misaintsain-dratsy Ahy,'
+  verse_text: 'Ary Izaho no nampianatra sy nanatanjaka ny sandriny, nefa izy kosa dia misaintsain-dratsy Ahy.'
 mg1865::mg_28::7::16:
   verse_version: mg1865
   verse_book: mg_28
@@ -869,7 +869,7 @@ mg1865::mg_28::8::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa niakatra ho any Asyria izy Toy ny borikidia mandeha irery; Efraima dia nanangy ireo lehilahiny* [*Hebreo: fitiavany]'
+  verse_text: 'Fa niakatra ho any Asyria izy, Toy ny borikidia mandeha irery; Efraima dia nanangy ireo lehilahiny*. [*Hebreo: fitiavany]'
 mg1865::mg_28::8::10:
   verse_version: mg1865
   verse_book: mg_28
@@ -1109,7 +1109,7 @@ mg1865::mg_28::10::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ho rava koa ny fitoerana avo ho Avena, izay anotan''Isiraely; Ho rakotry ny tsilo sy ny ahitra ratsy ny alitarany; Ary izy hanao amin''ny tendrombohitra hoe: sarony izahay, ary amin''ny havoana hoe: Mianjerà aminay.'
+  verse_text: 'Ary ho rava koa ny fitoerana avo ho Avena, izay anotan''Isiraely; Ho rakotry ny tsilo sy ny ahitra ratsy ny alitarany; Ary izy hanao amin''ny tendrombohitra hoe: Sarony izahay, ary amin''ny havoana hoe: Mianjerà aminay.'
 mg1865::mg_28::10::9:
   verse_version: mg1865
   verse_book: mg_28

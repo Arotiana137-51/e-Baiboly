@@ -165,7 +165,7 @@ mg1865::mg_60::1::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay mino an''Andriamanitra amin''ny alalany, dia Ilay nanangana Azy tamin''ny maty ka nanome voninahitra Azy,- mba hiorenan''ny finoanareo sy ny fanantenanareo amin''Andriamanitra.'
+  verse_text: 'izay mino an''Andriamanitra amin''ny alalany, dia Ilay nanangana Azy tamin''ny maty ka nanome voninahitra Azy,- mba hiorenan''ny finoanareo sy ny fanantenanareo amin''Andriamanitra.'
 mg1865::mg_60::1::22:
   verse_version: mg1865
   verse_book: mg_60
@@ -637,7 +637,7 @@ mg1865::mg_60::4::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa "ny fitiavana manarona fahotana maro" (Ohabolana 10:12)'
+  verse_text: 'Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa "ny fitiavana manarona fahotana maro" (Ohabolana 10:12).'
 mg1865::mg_60::4::9:
   verse_version: mg1865
   verse_book: mg_60
@@ -749,7 +749,7 @@ mg1865::mg_60::5::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tsy ho mpanjakazaka, amin''ny anjara-fiandrasana, fa ho fianaran''ny ondry.'
+  verse_text: 'tsy ho mpanjakazaka amin''ny anjara-fiandrasana, fa ho fianaran''ny ondry.'
 mg1865::mg_60::5::4:
   verse_version: mg1865
   verse_book: mg_60

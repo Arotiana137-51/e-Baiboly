@@ -16,5 +16,5 @@
  * `yarn bump:db-version` script — it updates both files atomically.
  */
 
-export const BIBLE_DB_VERSION = 20261232;
-export const HYMNS_DB_VERSION = 20261225;
+export const BIBLE_DB_VERSION = 20261233;
+export const HYMNS_DB_VERSION = 20261226;

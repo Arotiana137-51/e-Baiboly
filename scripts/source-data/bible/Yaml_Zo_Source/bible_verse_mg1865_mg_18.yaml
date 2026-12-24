@@ -1013,7 +1013,7 @@ mg1865::mg_18::6::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mivilivily no fandehany tankina izy ka levona.'
+  verse_text: 'Mivilivily no fandehany, tankina izy ka levona.'
 mg1865::mg_18::6::19:
   verse_version: mg1865
   verse_book: mg_18
@@ -1645,7 +1645,7 @@ mg1865::mg_18::9::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tany efa voatolotra ho eo an-tanan''ny ratsy fanahy; Manarona ny tavan''ny mpitsara eo Izy; Raha tsy Izy no manao izany, dia iza, kosa ary?'
+  verse_text: 'Ny tany efa voatolotra ho eo an-tanan''ny ratsy fanahy; Manarona ny tavan''ny mpitsara eo Izy; Raha tsy Izy no manao izany, dia iza kosa ary?'
 mg1865::mg_18::9::25:
   verse_version: mg1865
   verse_book: mg_18
@@ -3213,7 +3213,7 @@ mg1865::mg_18::17::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihelina ny androko, voaongotra ny fikasako. Dia izay hevitra fikirin''ny foko indrindra;'
+  verse_text: 'Mihelina ny androko, voaongotra ny fikasako, Dia izay hevitra fikirin''ny foko indrindra;'
 mg1865::mg_18::17::12:
   verse_version: mg1865
   verse_book: mg_18

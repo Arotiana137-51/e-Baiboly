@@ -385,7 +385,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Raha tonga ny andro\nIzay itsarana anao\nAmin'izay fotoana izay\nHadinina ianao\nKa hiatrika ilay Mpanjakanao\nEfa vonona ve ianao ? (Ary koa) \nEfa ampy ve izay anananao\nHiatrehanao ny Tomponao.",
+                "tononkira": "Raha tonga ny andro\nIzay itsarana anao\nAmin'izay fotoana izay\nHadinina ianao\nKa hiatrika ilay Mpanjakanao\nEfa vonona ve ianao ? (Ary koa) \nEfa ampy ve izay anananao\nHiatrehanao ny Tomponao?",
                 "fiverenany": false
             },
             {
@@ -395,7 +395,7 @@
             },
             {
                 "andininy": 2,
-                "tononkira": "Raha tonga ny andro\nIzay itsaràna anao\nAmin'izay fotoana izay\nHadinina ianao\nEfa ampy ve izay nafafinao\nMba ho voa mendrika tokoa ?(Ary koa)\nEfa tontosa ve ny anjaranao\nTsy hahameloka anao rahatrizay.",
+                "tononkira": "Raha tonga ny andro\nIzay itsaràna anao\nAmin'izay fotoana izay\nHadinina ianao\nEfa ampy ve izay nafafinao\nMba ho voa mendrika tokoa ?(Ary koa)\nEfa tontosa ve ny anjaranao\nTsy hahameloka anao rahatrizay?",
                 "fiverenany": false
             },
             {
@@ -528,7 +528,7 @@
             },
             {
                 "andininy": 2,
-                "tononkira": "ry velona tsarovy,ny andronao\n fa mandalo\ntsy mba manam-pijanonana\nKa tandremo sao variana\nianao\n'Zao tontolo izao\nho levona avokoa.",
+                "tononkira": "ry velona tsarovy ny andronao\n fa mandalo\ntsy mba manam-pijanonana\nKa tandremo sao variana\nianao\n'Zao tontolo izao\nho levona avokoa.",
                 "fiverenany": false
             },
             {
@@ -621,7 +621,7 @@
             },
             {
                 "andininy": 0,
-                "tononkira": "He ! Ravo ny fo \nHe!mirana koa \nMifaly (falifaly), sambatra doria \nMiventy ny hiran'ny lanitra \nHALELOIA !",
+                "tononkira": "He ! Ravo ny fo \nHe! mirana koa \nMifaly (falifaly), sambatra doria \nMiventy ny hiran'ny lanitra \nHALELOIA !",
                 "fiverenany": true
             },
             {
@@ -1950,7 +1950,7 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Mila anao ny Tompo ankehitriny\nRy fiangonana ô!\nKa mijoroa miaingà fa ianao no iriny\nMba ho irany tokoa tokoa",
+                "tononkira": "Mila anao ny Tompo ankehitriny\nRy fiangonana ô!\nKa mijoroa, miaingà fa ianao no iriny\nMba ho irany tokoa tokoa",
                 "fiverenany": false
             }
         ]

@@ -1385,8 +1385,8 @@ TEXT	19.33.18	jesosy	Salamo 33:18	Indro, ny mason'i Jehovah mitsinjo izay mataho
 TEXT	19.33.18	jesoa	Salamo 33:18	Indro, ny mason'i Jehovah mitsinjo izay matahotra Azy, dia izay manantena ny famindram-pony,
 TEXT	19.33.20	jesosy	Salamo 33:20	Ny fanahintsika miandry an'i Jehovah; famonjena antsika sy ampingantsika Izy.
 TEXT	19.33.20	jesoa	Salamo 33:20	Ny fanahintsika miandry an'i Jehovah; famonjena antsika sy ampingantsika Izy.
-TEXT	23.46.4	jesosy	Isaia 46:4	Na dia mandra-pahantitrareo aza, dia tsy miova Aho, ary mandra-pahafotsy volonareo, dia Izaho ihany no hisahirana mitondra anareo. Izaho no nanao, ka Izaho ihany no hitrotro, eny, izaho no hitondra sy hanafaka.
-TEXT	23.46.4	jesoa	Isaia 46:4	Na dia mandra-pahantitrareo aza, dia tsy miova Aho, ary mandra-pahafotsy volonareo, dia Izaho ihany no hisahirana mitondra anareo. Izaho no nanao, ka Izaho ihany no hitrotro, eny, izaho no hitondra sy hanafaka.
+TEXT	23.46.4	jesosy	Isaia 46:4	Na dia mandra-pahantitrareo aza, dia tsy miova Aho, ary mandra-pahafotsy volonareo, dia Izaho ihany no hisahirana mitondra anareo. Izaho no nanao, ka Izaho ihany no hitrotro, eny, Izaho no hitondra sy hanafaka.
+TEXT	23.46.4	jesoa	Isaia 46:4	Na dia mandra-pahantitrareo aza, dia tsy miova Aho, ary mandra-pahafotsy volonareo, dia Izaho ihany no hisahirana mitondra anareo. Izaho no nanao, ka Izaho ihany no hitrotro, eny, Izaho no hitondra sy hanafaka.
 TEXT	49.4.29	jesosy	Efesiana 4:29	Aoka tsy haloaky ny vavanareo izay teny maloto, fa izay tsara ho fampandrosoana, araka izay tokony hanaovana, mba hahazoan'ny mihaino fahasoavana.
 TEXT	49.4.29	jesoa	Efesiana 4:29	Aoka tsy haloaky ny vavanareo izay teny maloto, fa izay tsara ho fampandrosoana, araka izay tokony hanaovana, mba hahazoan'ny mihaino fahasoavana.
 TEXT	24.31.25	jesosy	Jeremia 31:25	Fa ny fanahy ana dia hampisotroiko, ary ny fanahy mihaosa rehetra dia hovokisako.
@@ -1415,8 +1415,8 @@ TEXT	50.1.6	jesosy	Filipiana 1:6	Ary matoky indrindra aho fa Izay nanomboka asa 
 TEXT	50.1.6	jesoa	Filipiana 1:6	Ary matoky indrindra aho fa Izay nanomboka asa tsara ao anatinareo no hahatanteraka izany mandra-pihavin'ny andron'i Jesoa Kristy;
 TEXT	58.11.6	jesosy	Hebreo 11:6	Fa raha tsy amin'ny finoana, dia tsy misy azo atao hahazoana sitraka aminy; fa izay manatona an'Andriamanitra dia tsy maintsy mino fa misy Izy sady Mpamaly soa izay mazoto mitady Azy.
 TEXT	58.11.6	jesoa	Hebreo 11:6	Fa raha tsy amin'ny finoana, dia tsy misy azo atao hahazoana sitraka aminy; fa izay manatona an'Andriamanitra dia tsy maintsy mino fa misy Izy sady Mpamaly soa izay mazoto mitady Azy.
-TEXT	60.4.8	jesosy	1 Petera 4:8	Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa "ny fitiavana manarona fahotana maro"
-TEXT	60.4.8	jesoa	1 Petera 4:8	Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa "ny fitiavana manarona fahotana maro"
+TEXT	60.4.8	jesosy	1 Petera 4:8	Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa "ny fitiavana manarona fahotana maro".
+TEXT	60.4.8	jesoa	1 Petera 4:8	Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa "ny fitiavana manarona fahotana maro".
 TEXT	42.12.15	jesosy	Lioka 12:15	Ary hoy Izy tamin'ny olona: Mitandrema, ka miarova tena mba tsy ho azon'ny fieremana ianareo; fa ny ain'ny olona tsy miankina amin'ny habetsahan'ny zavatra ananany.
 TEXT	42.12.15	jesoa	Lioka 12:15	Ary hoy Izy tamin'ny olona: Mitandrema, ka miarova tena mba tsy ho azon'ny fieremana ianareo; fa ny ain'ny olona tsy miankina amin'ny habetsahan'ny zavatra ananany.
 TEXT	62.4.16	jesosy	1 Jaona 4:16	Ary isika efa mahalala sy mino ny fitiavan'Andriamanitra antsika. Andriamanitra dia fitiavana; ary izay mitoetra amin'ny fitiavana no mitoetra ao amin'Andriamanitra, ary Andriamanitra ao aminy.
