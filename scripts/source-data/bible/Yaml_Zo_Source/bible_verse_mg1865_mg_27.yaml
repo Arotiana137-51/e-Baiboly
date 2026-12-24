@@ -821,7 +821,7 @@ mg1865::mg_27::3::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Akory ny halehiben''ny famantarany! Ny fanjakany dia fanjakana mandrakizay, ary ny fanapahany dia hahatratra ny taranaka fara mandimby.'
+  verse_text: 'Akory ny halehiben''ny famantarany*! Ny fanjakany dia fanjakana mandrakizay, ary ny fanapahany dia hahatratra ny taranaka fara mandimby. [*Dikany araka ny aramea: ary akory ny herin''ny fahagagana ataony!]'
 mg1865::mg_27::4::1:
   verse_version: mg1865
   verse_book: mg_27
@@ -2237,7 +2237,7 @@ mg1865::mg_27::10::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''izany andro izany izaho Daniela dia nisaona roatokom-bolana mipaka.'
+  verse_text: 'Tamin''izany andro izany izaho Daniela dia nisaona roatokom-bolana* mipaka. [*Dikany araka ny hebreo: telo herinandro]'
 mg1865::mg_27::10::3:
   verse_version: mg1865
   verse_book: mg_27

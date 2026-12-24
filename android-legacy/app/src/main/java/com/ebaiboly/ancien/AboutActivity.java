@@ -81,7 +81,10 @@ public class AboutActivity extends Activity {
                 "Mobile Money: " + PHONE_SHOWN);
         card(c, "Fampahafantarana", "Version: " + Tutorials.version(this), "Misy amin'ny Android sy iOS.",
                 "Concordance: OpenBible.info (CC BY)",
-                "Diksionera: Evans sy Randzavola Henri, Diksionera amin' ny Baiboly (Librairie Protestante, 1952)");
+                "Diksionera: Evans sy Randzavola Henri, Diksionera amin' ny Baiboly (Librairie Protestante, 1952)",
+                "Baiboly: MG1865. Nodinihina tamin'ny soratra tany am-boalohany (hebreo, aramea, grika) sy ny dikan-teny"
+                        + " latina (Vulgata) ny dikan'ny teny sarotra sy ny andininy tsy mazava; ny fanamarihana « Dikany »"
+                        + " no manazava azy ireo.");
         card(c, "Torohevitra",
                 "Ataovy 'Mise à jour matetika ny Application mba hahazoana fanitsiana sy fanamboarana.",
                 "Lazao ny lesoka na tsy fitoviana amin'ny alalan'ny bokotra Tatero.",

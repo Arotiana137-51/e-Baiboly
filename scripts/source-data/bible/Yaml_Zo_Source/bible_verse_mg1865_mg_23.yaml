@@ -4373,7 +4373,7 @@ mg1865::mg_23::29::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ho tahaka ny olona noana manonofy, fa, indro, mihinana izy; kanjo nony mahatsiaro, dia noana ihany izy; Na ho tahaka ny olona mangetaheta manonofy, fa, indro, misotro izy; kanjo nony mahatsiaro, indro, ana ihany izy, ary ny fanahiny mbola maniry ihany: Dia ho tahaka izany ireo firenena betsaka rehetra ireo Izay mivory hamely ny tendrombohitra Ziona.'
+  verse_text: 'Ary ho tahaka ny olona noana manonofy, fa, indro, mihinana izy; kanjo nony mahatsiaro, dia noana ihany izy; Na ho tahaka ny olona mangetaheta manonofy, fa, indro, misotro izy; kanjo nony mahatsiaro, indro, ana* ihany izy, ary ny fanahiny mbola maniry ihany: Dia ho tahaka izany ireo firenena betsaka rehetra ireo Izay mivory hamely ny tendrombohitra Ziona. [*Dikany araka ny hebreo: reraka sady mbola mangetaheta ihany izy]'
 mg1865::mg_23::29::9:
   verse_version: mg1865
   verse_book: mg_23
@@ -4853,7 +4853,7 @@ mg1865::mg_23::32::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hisy lehilahy* ho fierena amin''ny rivotra sy ho fialofana amin''ny ranonoram-baratra; Ho ranovelona ao amin''ny tany karankaina izy, ho alo-batolampy lehibe amin''ny tany mahana. [*Na: Ary samy]'
+  verse_text: 'Ary hisy lehilahy* ho fierena amin''ny rivotra sy ho fialofana amin''ny ranonoram-baratra; Ho ranovelona ao amin''ny tany karankaina izy, ho alo-batolampy lehibe amin''ny tany mahana**. [*Na: Ary samy] [**Dikany araka ny hebreo: tany maina sy karankaina]'
 mg1865::mg_23::32::3:
   verse_version: mg1865
   verse_book: mg_23
@@ -6557,7 +6557,7 @@ mg1865::mg_23::41::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ambarao anay izay zavatra ho avy rahatrizay, mba ho fantatray fa andriamanitra ianareo; Eny, manaova soa, na manaova ratsy, mba hitaha isika, ka samy hahita.'
+  verse_text: 'Ambarao anay izay zavatra ho avy rahatrizay, mba ho fantatray fa andriamanitra ianareo; Eny, manaova soa, na manaova ratsy, mba hitaha* isika, ka samy hahita. [*Dikany araka ny hebreo: mba ho gaga sy ho raiki-tahotra isika (tsy hoe hitahy)]'
 mg1865::mg_23::41::24:
   verse_version: mg1865
   verse_book: mg_23
@@ -7629,7 +7629,7 @@ mg1865::mg_23::47::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanjo hanjo anao tampoka amin''ny indray andro monja ireto zavatra roa ireto, dia ny fahafoanan''anaka sy ny fananoan-tena; Hotanterahina aminao avokoa izany, na dia maro aza ny fankatovanao, ary na dia be dia be aza ny odinao.'
+  verse_text: 'Kanjo hanjo anao tampoka amin''ny indray andro monja ireto zavatra roa ireto, dia ny fahafoanan''anaka sy ny fananoan-tena*; Hotanterahina aminao avokoa izany, na dia maro aza ny fankatovanao, ary na dia be dia be aza ny odinao. [*Dikany araka ny hebreo: maty vady]'
 mg1865::mg_23::47::10:
   verse_version: mg1865
   verse_book: mg_23

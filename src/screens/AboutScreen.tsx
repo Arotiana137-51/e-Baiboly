@@ -74,6 +74,7 @@ const AboutScreen = () => {
           // asks for this credit in the app.
           'Concordance: OpenBible.info (CC BY)',
           "Diksionera: Evans sy Randzavola Henri, Diksionera amin' ny Baiboly (Librairie Protestante, 1952)",
+          "Baiboly: MG1865. Nodinihina tamin'ny soratra tany am-boalohany (hebreo, aramea, grika) sy ny dikan-teny latina (Vulgata) ny dikan'ny teny sarotra sy ny andininy tsy mazava; ny fanamarihana « Dikany » no manazava azy ireo.",
         ],
       },
       {

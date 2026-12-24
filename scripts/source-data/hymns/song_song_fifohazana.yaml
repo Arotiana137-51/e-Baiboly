@@ -1516,7 +1516,7 @@ fifohazana::39:
     Afaka re ny fahoriana tamiko !
     Raha nahita ny Mpianatra, 
     Teo ambonin'ny hazo fijaliana
-    Tsy eto va o vao mahafinaritra !
+    Tsy eto va no vao mahafinaritra !
     Tsy eto va no nahatapaka ny kofehy?
     Tsy eto va no niala
     Ny entana an-damosiko?
@@ -1944,7 +1944,7 @@ fifohazana::49:
     Nefa ary ny fahadalanay
     Dia tsy mba nojerenao, 
     Satria lehibe ny fitiavanao anay;
-    Ka tsy mandrika handray saotra
+    Ka tsy mendrika handray saotra
     Aman-dera afa-tsy Ianao ihany » -}
     
     {Endre! mampieritreritra anay
@@ -2018,7 +2018,7 @@ fifohazana::50:
     Isaorako anie ny Andriamanitry ny famonjena, fa tsy maty tamin'ny ratsy nataoko aho, 
     Fa tsy maty tamin'ny ratsy nataoko aho!
     Isaorako anie ny Andriamanitry ny famonjena
-    Fa mbola tsy maty tamin'ny ratsy nataoko anie ahoe » -}
+    Fa mbola tsy maty tamin'ny ratsy nataoko anie aho e » -}
     
     {Raha mbola velona koa, 
     aoka tsy mba hohadinoina mandrakizay
@@ -2308,7 +2308,7 @@ fifohazana::57:
     Haka Fanjakany hatrizay
     Zanaka Malala, 
     'Lay Tokana tsy foy
-    Nefa toy ny olon-kala, 
+    Nefa toy ny olon-kafa, 
     Dia, tsy mimoimoy » -}
     
     {- « Haleloia
@@ -2582,7 +2582,7 @@ fifohazana::63:
     {2.
     He ! ny heloko betsaka navelana, 
     Ry Mpanjakako be indrafo !
-    Ka tohano ny iako hanaraka Anao, 
+    Ka tohano ny diako hanaraka Anao, 
     Hahatrarako tsara ny To
     [FIV.]}
     
@@ -3056,13 +3056,13 @@ fifohazana::75:
     Ry Jeso Tomponay izao}
     
     {4.
-    Mba omeo fahalalana aoa, 
+    Mba omeo fahalalana aho, 
     Mba ho mpianatrao.
     Ry mpanota isika, 
     Miverena hianao.}
     
     {5.
-    Mba hibebak izay natao, 
+    Mba hibebak'izay natao, 
     Ao ny Tompontsika izao, 
     Izay Mpamindra fo izao;
     Jeso ao ambony.}
@@ -4867,7 +4867,7 @@ fifohazana::116:
     {3.
     He! miantso antsika ho ao
     Mpamonjy 'zay tonga izao, 
-    Fa ny fahatongavany dia hianao:
+    Fa ny fahatongavany dia ho anao:
     Mandrosoa, mandrosoa ianao
     [FIV.]}
     
@@ -7387,7 +7387,7 @@ fifohazana::178:
   song_comment: null
   song_text: |-
     {- « Havaozy Tompo ô!
-    Izaho rehetra izao
+    Izahay rehetra izao
     Ka aoka ho hitanay
     Ny voninahitrao »}
     
@@ -9265,7 +9265,7 @@ fifohazana::224:
     {{Inona no vitanao
     Mba ho tsangabatonao, 
     Fa izao tontolo izao
-    Manna-tsotra aminao?}}
+    Manatsotra aminao?}}
     
     {2.
     Misy feo miantso mafy
@@ -9346,7 +9346,7 @@ fifohazana::225:
     {4.
     O! ry voatendry hanafika!
     Mifalia fa tsara Mpitarika:
-    Aoka tsy hiverin'ilàlana
+    Aoka tsy hiverin-dàlana
     Eny! Mahereza tanàna!
     [FIV.]}
   song_chapter: fifohazana::XIII
@@ -9539,7 +9539,7 @@ fifohazana::230:
     {1.
     O! ry raozy, mifohaza re!
     Tonga indray ny lohataona soa, 
-    Soa hianao matory, tsy mandre.
+    Sao hianao matory, tsy mandre?
     Ny voahary, samy taitra avokoa!
     Velona, mahazo aim-baovao.}
     
@@ -9869,7 +9869,7 @@ fifohazana::237:
     No andro famafazana
     Fa ny ao ankoatr'
     Izao fiainana izao, 
-    Dia andro efa hijinjana izay nahaty.
+    Dia andro efa hijinjana izay nafafy.
     Mahereza, ry sakaiza, raha mbola ety :
     Ao ny lova ho anao}
     
@@ -11319,7 +11319,7 @@ fifohazana::273:
     {1.
     Ambatoreny tanàna malala, 
     Anatin'ny efitra be mpahalala
-    Aono akany nipoiran'ny aina.
+    Ao no akany nipoiran'ny aina.
     Ambatoreny tsy maintsy hajaina !}
     
     {2.
@@ -13463,8 +13463,8 @@ fifohazana::326:
     
     {2.
     Mety tsy haraina intsony ny ampitso
-    Hovoafitaka ny hevitrao
-    Zao no ra ankasitrahana ka aoka
+    Ho voafitaka ny hevitrao
+    Zao no ora ankasitrahana ka aoka
     Hovonjena 'zao anio izao.}
     
     {3.
@@ -14019,7 +14019,7 @@ fifohazana::346:
     Henoinao izao :
     Izaho be fitia
     Mangora-po anao ;
-    Ry zanko ! modia, 
+    Ry zanako ! modia, 
     Sao maty hianao, 
     Fa be ny bibidia;
     Modia re !}
@@ -14439,7 +14439,7 @@ fifohazana::356:
     Hitoriana ny famonjenao
     Hanitarana ny ambain-dainao
     Ho fadiko izany hoe hanao
-    Zava-mifanohitra ami-baikonao
+    Zava-mifanohitra amin'ny baikonao
     Na hitondra ny Fiangonanao
     Hanao ny fanaon'izao tontolo izao.
     [FIV.]}

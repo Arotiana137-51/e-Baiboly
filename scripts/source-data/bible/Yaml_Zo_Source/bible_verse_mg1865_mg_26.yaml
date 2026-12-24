@@ -6221,7 +6221,7 @@ mg1865::mg_26::31::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izay fahavalo masiaka indrindra amin''ny firenena no nanapaka azy sady nanary azy; Teny an-tendrombohitra sy teny amin''ny lohasaha rehetra no nihahafan''ny sampany, ary notapatapahina teny amoron''ny ony rehetra amin''ny tany ny rantsany; Ary nidina niala tamin''ny alokalony ny firenena rehetra ka nahafoy azy.'
+  verse_text: 'Ary izay fahavalo masiaka indrindra amin''ny firenena no nanapaka azy sady nanary azy; Teny an-tendrombohitra sy teny amin''ny lohasaha rehetra no nihahafan''ny sampany*, ary notapatapahina teny amoron''ny ony rehetra amin''ny tany ny rantsany; Ary nidina niala tamin''ny alokalony ny firenena rehetra ka nahafoy azy. [*Dikany araka ny hebreo: nianjera ny sampany]'
 mg1865::mg_26::31::13:
   verse_version: mg1865
   verse_book: mg_26
