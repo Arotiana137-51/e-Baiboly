@@ -101,7 +101,7 @@ mg1865::mg_28::2::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: 'Ny hamaizana ny Isiraely, sy ny mbola hampodian''i Jehovah azy'
-  verse_text: 'Mifandahara amin-dreninareo, eny, mifandahara fa izy tsy vadiko, ary Izaho tsy vadiny, ary aoka hesoriny ny fijejojejoany hiala eo amin''ny tavany sy ny fijangajangany tsy ho eo an-tratrany;'
+  verse_text: 'Mifandahara amin-dreninareo, eny, mifandahara fa izy tsy vadiko, ary Izaho tsy vadiny, ary aoka hesoriny ny fijejojejoany* hiala eo amin''ny tavany sy ny fijangajangany tsy ho eo an-tratrany; [*Dikany araka ny hebreo: ny fijangajangany]'
 mg1865::mg_28::2::5:
   verse_version: mg1865
   verse_book: mg_28
@@ -109,7 +109,7 @@ mg1865::mg_28::2::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fandrao hampihanjahanjaiko izy ka hataoko toy ny tamin''ny andro nahaterahany, ary hataoko toy ny efitra sy ny tany karankaina izy, eny, hataoko matin-ketaheta izy.'
+  verse_text: 'Fandrao hampihanjahanjaiko* izy ka hataoko toy ny tamin''ny andro nahaterahany, ary hataoko toy ny efitra sy ny tany karankaina izy, eny, hataoko matin-ketaheta izy. [*Dikany araka ny hebreo: hesoriko ny akanjony ka hitanjaka izy]'
 mg1865::mg_28::2::6:
   verse_version: mg1865
   verse_book: mg_28
@@ -237,7 +237,7 @@ mg1865::mg_28::2::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hofofoiko ho vadiko mandrakizay ianao, eny, hofofoiko ho vadiko amin''ny rariny sy ny hitsiny ary amin''ny fitiavana sy ny indrafo ianao;'
+  verse_text: 'Ary hofofoiko* ho vadiko mandrakizay ianao, eny, hofofoiko ho vadiko amin''ny rariny sy ny hitsiny ary amin''ny fitiavana sy ny indrafo ianao; [*Dikany araka ny hebreo: hataoko fofombadiko]'
 mg1865::mg_28::2::22:
   verse_version: mg1865
   verse_book: mg_28
@@ -421,7 +421,7 @@ mg1865::mg_28::4::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy hamaly ny zanakavavinareo Aho, raha mijejojejo izy, na ny vinantovavinareo, raha mijangajanga izy; Fa ny tenanareo* aza dia miavaka hankamin''ny mpijangajanga sady mamono zavatra hatao fanatitra miaraka amin''ireo vehivavy mpanolotena hijangajanga ho fanompoan-tsampy, ka dia ho lavo ny firenena tsy misaina. [*Hebreo: ireny]'
+  verse_text: 'Tsy hamaly ny zanakavavinareo Aho, raha mijejojejo** izy, na ny vinantovavinareo, raha mijangajanga izy; Fa ny tenanareo* aza dia miavaka hankamin''ny mpijangajanga sady mamono zavatra hatao fanatitra miaraka amin''ireo vehivavy mpanolotena hijangajanga ho fanompoan-tsampy, ka dia ho lavo ny firenena tsy misaina. [*Hebreo: ireny] [**Dikany araka ny hebreo: mijangajanga]'
 mg1865::mg_28::4::15:
   verse_version: mg1865
   verse_book: mg_28
@@ -701,7 +701,7 @@ mg1865::mg_28::7::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Samy mpaka vadin''olona avokoa izy rehetra ka toy ny fatana voafanan''ny mpanendy mofo, izay mitsahatra tsy misorona afo hatramin''ny ametafetany ny koba ka ambara-pitombony.'
+  verse_text: 'Samy mpaka vadin''olona avokoa izy rehetra ka toy ny fatana voafanan''ny mpanendy mofo, izay mitsahatra tsy misorona afo hatramin''ny ametafetany* ny koba ka ambara-pitombony. [*Dikany araka ny hebreo: anaferaferany]'
 mg1865::mg_28::7::5:
   verse_version: mg1865
   verse_book: mg_28
@@ -725,7 +725,7 @@ mg1865::mg_28::7::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Samy mahamay toy ny fatana izy rehetra ka mandevona ny andriambaventiny; Efa lavo avokoa ny mpanjakany, tsy misy miantso Ahy izy rehetra.'
+  verse_text: 'Samy mahamay toy ny fatana izy rehetra ka mandevona ny andriambaventiny*; Efa lavo avokoa ny mpanjakany, tsy misy miantso Ahy izy rehetra. [*Dikany araka ny hebreo: ny mpitsarany sy ny lehibeny]'
 mg1865::mg_28::7::8:
   verse_version: mg1865
   verse_book: mg_28
@@ -733,7 +733,7 @@ mg1865::mg_28::7::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efraima dia miharoharo amin''ireo firenena; Efraima dia efa tonga ampempa tsy voavadika.'
+  verse_text: 'Efraima dia miharoharo amin''ireo firenena; Efraima dia efa tonga ampempa* tsy voavadika. [*Dikany araka ny hebreo: mofo tsy voavadika (masaka ila)]'
 mg1865::mg_28::7::9:
   verse_version: mg1865
   verse_book: mg_28
@@ -965,7 +965,7 @@ mg1865::mg_28::9::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tonga ireo andro famaliana, tonga ireo andro fanodiavana; Ho fantatr''Isiraely fa adala ny mpaminany, ary very saina ny olona tsindriam-panahy noho ny hamaroan''ny helokao sy ny habetsahan''ny fanoherana.'
+  verse_text: 'Tonga ireo andro famaliana, tonga ireo andro fanodiavana*; Ho fantatr''Isiraely fa adala ny mpaminany, ary very saina ny olona tsindriam-panahy noho ny hamaroan''ny helokao sy ny habetsahan''ny fanoherana. [*Dikany araka ny hebreo: famaliana]'
 mg1865::mg_28::9::8:
   verse_version: mg1865
   verse_book: mg_28
@@ -1437,7 +1437,7 @@ mg1865::mg_28::13::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mamely azy toy ny famelin''ny bera very anaka Aho, ka mandriatra ny sarom-pony, eny, any no andrapahako azy toy ny fandrapaky ny liom-bavy; Ny bibi-dia no hamiravira azy.'
+  verse_text: 'Mamely azy toy ny famelin''ny bera very anaka Aho, ka mandriatra ny sarom-pony, eny, any no andrapahako* azy toy ny fandrapaky ny liom-bavy; Ny bibi-dia no hamiravira azy. [*Dikany araka ny hebreo: handrapahako, hihinanako azy]'
 mg1865::mg_28::13::9:
   verse_version: mg1865
   verse_book: mg_28
@@ -1453,7 +1453,7 @@ mg1865::mg_28::13::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aiza ary izay mpanjakanao, Mba hamonjy anao ao an-tanànanao rehetra? Ary aiza ireo andriambaventinao, izay nantsoinao hoe: Omeo mpanjaka sy mpanapaka aho?'
+  verse_text: 'Aiza ary izay mpanjakanao, Mba hamonjy anao ao an-tanànanao rehetra? Ary aiza ireo andriambaventinao*, izay nantsoinao hoe: Omeo mpanjaka sy mpanapaka aho? [*Dikany araka ny hebreo: ny mpitsaranao sy ny lehibenao]'
 mg1865::mg_28::13::11:
   verse_version: mg1865
   verse_book: mg_28

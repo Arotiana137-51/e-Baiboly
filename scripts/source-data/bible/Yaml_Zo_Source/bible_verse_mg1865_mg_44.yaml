@@ -645,7 +645,7 @@ mg1865::mg_44::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niantsambotra izy ka nijoro, dia nitsangantsangana ary niara-niditra taminy ho eo an-kianjan''ny tempoly, nitsangantsangana sy niantsambotsambotra sady nidera an''Andriamanitra.'
+  verse_text: 'Ary niantsambotra izy ka nijoro, dia nitsangantsangana ary niara-niditra taminy ho eo an-kianjan''ny tempoly, nitsangantsangana sy niantsambotsambotra* sady nidera an''Andriamanitra. [*Dikany araka ny grika: nitsambikimbikina]'
 mg1865::mg_44::3::9:
   verse_version: mg1865
   verse_book: mg_44
@@ -3517,7 +3517,7 @@ mg1865::mg_44::13::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nandefasana an''i Barnabasy sy Saoly ho misionera, sy ny nampianarany tao Kyprosy'
-  verse_text: 'Ary teo amin''ny fiangonana tany Antiokia nisy mpaminany sy mpampianatra: Barnabasy sy Simeona, izay atao hoe Nigera, sy Losio Kyreniana sy Menahema (izay niolonono tamin''i Heroda mpanapaka) ary Saoly.'
+  verse_text: 'Ary teo amin''ny fiangonana tany Antiokia nisy mpaminany sy mpampianatra: Barnabasy sy Simeona, izay atao hoe Nigera, sy Losio Kyreniana sy Menahema (izay niolonono* tamin''i Heroda mpanapaka) ary Saoly. [*Dikany araka ny grika: niara-nobeazina, rahalahy am-pitaizana]'
 mg1865::mg_44::13::2:
   verse_version: mg1865
   verse_book: mg_44
@@ -3597,7 +3597,7 @@ mg1865::mg_44::13::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary, indro, ankehitriny ny tanan''ny Tompo hamely an''ialahy, dia ho jamba ialahy ka tsy hahita masoandro aloha. Dia latsaka tao aminy niaraka tamin''izay ny mampanjambena sy ny aizina, ary niraparapa nitady olona hitantana azy izy.'
+  verse_text: 'Ary, indro, ankehitriny ny tanan''ny Tompo hamely an''ialahy, dia ho jamba ialahy ka tsy hahita masoandro aloha. Dia latsaka tao aminy niaraka tamin''izay ny mampanjambena* sy ny aizina, ary niraparapa nitady olona hitantana azy izy. [*Dikany araka ny grika: zavona manajamba]'
 mg1865::mg_44::13::12:
   verse_version: mg1865
   verse_book: mg_44
@@ -4669,7 +4669,7 @@ mg1865::mg_44::16::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nahazo teny toy izany ralehilahy, dia nataony tao amin''ny tranomaizina anatiny indrindra izy, ary ny tongony nobolokiny mafy tamin''ny boloky hazo.'
+  verse_text: 'Ary rehefa nahazo teny toy izany ralehilahy, dia nataony tao amin''ny tranomaizina anatiny indrindra izy, ary ny tongony nobolokiny* mafy tamin''ny boloky hazo. [*Dikany araka ny grika: nofatorany tamin''ny hazo famatorana tongotra]'
 mg1865::mg_44::16::25:
   verse_version: mg1865
   verse_book: mg_44
@@ -4709,7 +4709,7 @@ mg1865::mg_44::16::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy niantso jiro, dia nikaretsaka niditra sady tora-kovitra ka niankohoka teo anatrehan''i Paoly sy Silasy.'
+  verse_text: 'Ary izy niantso jiro, dia nikaretsaka* niditra sady tora-kovitra ka niankohoka teo anatrehan''i Paoly sy Silasy. [*Dikany araka ny grika: nirohotra niditra]'
 mg1865::mg_44::16::30:
   verse_version: mg1865
   verse_book: mg_44
@@ -5365,7 +5365,7 @@ mg1865::mg_44::19::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha nikiribiby ny sasany ka tsy nanaiky, fa niteny ratsy izany fampianarana* izany teo imason''ny olona maro, dia niala tamin''ireo izy ka nitondra ny mpianatra nitokana, dia niady hevitra isan''andro tao amin''ny trano fampianaran''i Tyrano. [*Grika: lalana]'
+  verse_text: 'Fa raha nikiribiby** ny sasany ka tsy nanaiky, fa niteny ratsy izany fampianarana* izany teo imason''ny olona maro, dia niala tamin''ireo izy ka nitondra ny mpianatra nitokana, dia niady hevitra isan''andro tao amin''ny trano fampianaran''i Tyrano. [*Grika: lalana] [**Dikany araka ny grika: nanamafy ny fony]'
 mg1865::mg_44::19::10:
   verse_version: mg1865
   verse_book: mg_44
@@ -5397,7 +5397,7 @@ mg1865::mg_44::19::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy Jiosy sasany, mpiriorio mamoaka fanahy ratsy, izay ninia nanonona ny anaran''i Jesoa Tompo koa teo ambonin''ny manana fanahy ratsy ka nanao hoe: Mampianiana anareo amin''i Jesoa Izay torin''i Paoly aho.'
+  verse_text: 'Ary nisy Jiosy sasany, mpiriorio* mamoaka fanahy ratsy, izay ninia nanonona ny anaran''i Jesoa Tompo koa teo ambonin''ny manana fanahy ratsy ka nanao hoe: Mampianiana anareo amin''i Jesoa Izay torin''i Paoly aho. [*Dikany araka ny grika: mpirenireny]'
 mg1865::mg_44::19::14:
   verse_version: mg1865
   verse_book: mg_44
@@ -5445,7 +5445,7 @@ mg1865::mg_44::19::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary maro ny mpanao ody no nanangona ny bokiny ka nandoro azy teo imason''ny olona rehetra; ary nony voatontaly ny tokom-bidiny, dia hita fa volafotsy dimy alina izany.'
+  verse_text: 'Ary maro ny mpanao ody no nanangona ny bokiny ka nandoro azy teo imason''ny olona rehetra; ary nony voatontaly* ny tokom-bidiny, dia hita fa volafotsy dimy alina izany. [*Dikany araka ny grika: voaisa]'
 mg1865::mg_44::19::20:
   verse_version: mg1865
   verse_book: mg_44
@@ -5549,7 +5549,7 @@ mg1865::mg_44::19::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny sasany niantso zavatra iray, ary ny sasany kosa zavatra hafa; fa nihorikorika ny olona vory; koa ny ankamaroany tsy nahalala izay anton''ny niangonany teo.'
+  verse_text: 'Ary ny sasany niantso zavatra iray, ary ny sasany kosa zavatra hafa; fa nihorikorika* ny olona vory; koa ny ankamaroany tsy nahalala izay anton''ny niangonany teo. [*Dikany araka ny grika: nikorontana]'
 mg1865::mg_44::19::33:
   verse_version: mg1865
   verse_book: mg_44
@@ -5701,7 +5701,7 @@ mg1865::mg_44::20::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Paoly nidina, dia niankohoka taminy sy nanohona azy ka nanao hoe: Aza mihorikorika ianareo, fa mbola misy aina ihany izy.'
+  verse_text: 'Ary Paoly nidina, dia niankohoka taminy sy nanohona azy ka nanao hoe: Aza mihorikorika* ianareo, fa mbola misy aina ihany izy. [*Dikany araka ny grika: aza mikorontana]'
 mg1865::mg_44::20::11:
   verse_version: mg1865
   verse_book: mg_44
@@ -6141,7 +6141,7 @@ mg1865::mg_44::21::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: 'Ny nisamborana an''i Paoly, sy ny teny nalahany tamin''izany'
-  verse_text: 'Ary rehefa ho tapitra ny hafitoana, dia nahita an''i Paoly teo an-kianjan''ny tempoly ny Jiosy avy tany Asia, ka nampikotaba ny vahoaka rehetra izy sady nisambotra an''i Paoly,'
+  verse_text: 'Ary rehefa ho tapitra ny hafitoana, dia nahita an''i Paoly teo an-kianjan''ny tempoly ny Jiosy avy tany Asia, ka nampikotaba* ny vahoaka rehetra izy sady nisambotra an''i Paoly, [*Dikany araka ny grika: nampitabataba]'
 mg1865::mg_44::21::28:
   verse_version: mg1865
   verse_book: mg_44
@@ -6173,7 +6173,7 @@ mg1865::mg_44::21::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nitady hamono azy ny olona, dia nisy teny nakarina tany amin''ny mpifehy arivo tamin''ny antokon''ny miaramila nilaza fa mikotaba avokoa Jerosalema rehetra;'
+  verse_text: 'Ary raha nitady hamono azy ny olona, dia nisy teny nakarina tany amin''ny mpifehy arivo tamin''ny antokon''ny miaramila nilaza fa mikotaba* avokoa Jerosalema rehetra; [*Dikany araka ny grika: mitabataba sy mikorontana]'
 mg1865::mg_44::21::32:
   verse_version: mg1865
   verse_book: mg_44
@@ -6197,7 +6197,7 @@ mg1865::mg_44::21::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny sasany tamin''ny olona maro niantso mafy nilaza zavatra iray, ary ny sasany kosa zavatra hafa; ary rehefa tsy azony nofantarina izay marina noho ny fikotranana, dia nasainy nentina ho any anati-rova Paoly.'
+  verse_text: 'Ary ny sasany tamin''ny olona maro niantso mafy nilaza zavatra iray, ary ny sasany kosa zavatra hafa; ary rehefa tsy azony nofantarina izay marina noho ny fikotranana*, dia nasainy nentina ho any anati-rova Paoly. [*Dikany araka ny grika: tabataba]'
 mg1865::mg_44::21::35:
   verse_version: mg1865
   verse_book: mg_44
@@ -6941,7 +6941,7 @@ mg1865::mg_44::24::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary satria fantatr''i Feliksa tsaratsara kokoa ny amin''izany fampianarana* izany, dia nampandeha azy rehetra izy aloha ka nanao hoe: Rehefa tafidinay Lysia, mpifehy arivo, dia hofotorako tsara ny raharahanareo. [*Grika: lalàna]'
+  verse_text: 'Ary satria fantatr''i Feliksa tsaratsara kokoa ny amin''izany fampianarana* izany, dia nampandeha azy rehetra izy aloha ka nanao hoe: Rehefa tafidinay Lysia, mpifehy arivo, dia hofotorako** tsara ny raharahanareo. [*Grika: lalàna] [**Dikany araka ny grika: hodinihiko tsara]'
 mg1865::mg_44::24::23:
   verse_version: mg1865
   verse_book: mg_44
@@ -6965,7 +6965,7 @@ mg1865::mg_44::24::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nitory ny amin''ny fahamarinana sy ny fahononana ary ny fitsarana ho avy izy, dia raiki-tahotra Feliksa ka namaly hoe: Mandehana angaloha; fa raha malalaka, dia hampaka anao indray aho.'
+  verse_text: 'Ary raha nitory ny amin''ny fahamarinana sy ny fahononana ary ny fitsarana ho avy izy, dia raiki-tahotra Feliksa ka namaly hoe: Mandehana angaloha*; fa raha malalaka, dia hampaka anao indray aho. [*Dikany araka ny grika: aloha, amin''izao fotoana izao]'
 mg1865::mg_44::24::26:
   verse_version: mg1865
   verse_book: mg_44
@@ -7581,7 +7581,7 @@ mg1865::mg_44::27::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nandeha faingana nanara-morona ny nosy atao hoe Kaoda* nihazo ny ilany takon-drivotra izahay, dia saiky tsy nahazo ny salopy; [*Na: (Klaoda)]'
+  verse_text: 'Ary raha nandeha faingana nanara-morona ny nosy atao hoe Kaoda* nihazo ny ilany takon-drivotra izahay, dia saiky tsy nahazo ny salopy**; [*Na: (Klaoda)] [**Dikany araka ny grika: lakana kely (fr. chaloupe)]'
 mg1865::mg_44::27::17:
   verse_version: mg1865
   verse_book: mg_44
@@ -7589,7 +7589,7 @@ mg1865::mg_44::27::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary rehefa nakarina izany, dia novahorany manodidina ny sambo; ary natahotra izy, fandrao hihatra any amin''ilay fasika mandrevo*, dia nampidina ny lay, ka navelany handeha ho azy ny sambo. [*Grika: Syrtisy]'
+  verse_text: 'ary rehefa nakarina izany, dia novahorany** manodidina ny sambo; ary natahotra izy, fandrao hihatra any amin''ilay fasika mandrevo*, dia nampidina ny lay, ka navelany handeha ho azy ny sambo. [*Grika: Syrtisy] [**Dikany araka ny grika: nofehezina tady manodidina]'
 mg1865::mg_44::27::18:
   verse_version: mg1865
   verse_book: mg_44
@@ -7781,7 +7781,7 @@ mg1865::mg_44::27::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha tonga tamin''izay nisy fihaonan-dranomasina izy, dia navelany hidona tamin''ny tany ny sambo; ary ny loha-sambo nihizina ka nitoetra tsy nihetsika, fa ny vodi-sambo kosa dia vakivaky azon''ny herin''ny onja.'
+  verse_text: 'Ary raha tonga tamin''izay nisy fihaonan-dranomasina izy, dia navelany hidona tamin''ny tany ny sambo; ary ny loha-sambo nihizina* ka nitoetra tsy nihetsika, fa ny vodi-sambo kosa dia vakivaky azon''ny herin''ny onja. [*Dikany araka ny grika: niraikitra tsy nihetsika]'
 mg1865::mg_44::27::42:
   verse_version: mg1865
   verse_book: mg_44
@@ -7845,7 +7845,7 @@ mg1865::mg_44::28::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa nakifiny ho eo amin''ny afo ilay biby, ka tsy nisy naninona izy na dia kely akory aza.'
+  verse_text: 'Fa nakifiny* ho eo amin''ny afo ilay biby, ka tsy nisy naninona izy na dia kely akory aza. [*Dikany araka ny grika: nahintsany]'
 mg1865::mg_44::28::6:
   verse_version: mg1865
   verse_book: mg_44
@@ -7909,7 +7909,7 @@ mg1865::mg_44::28::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony niala teo izahay, dia nisompirana nankany Regioma; ary rehefa afaka indray andro, dia nifofofofo avy any atsimo ny rivotra, koa nony ampitso dia tonga tao Potioly izahay;'
+  verse_text: 'Ary nony niala teo izahay, dia nisompirana* nankany Regioma; ary rehefa afaka indray andro, dia nifofofofo avy any atsimo ny rivotra, koa nony ampitso dia tonga tao Potioly izahay; [*Dikany araka ny grika: nanodidina]'
 mg1865::mg_44::28::14:
   verse_version: mg1865
   verse_book: mg_44

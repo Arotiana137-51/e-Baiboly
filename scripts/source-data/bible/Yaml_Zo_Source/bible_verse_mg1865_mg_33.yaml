@@ -125,7 +125,7 @@ mg1865::mg_33::1::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miheteza sy mikakasa Noho ny zanakao nahafinaritra; Halehibiazo ny solanao ho toy ny an''ny voltora*, Fa lasan-ko babo niala taminao izy. [*karazam-borona lehibe izay sola]'
+  verse_text: 'Miheteza sy mikakasa** Noho ny zanakao nahafinaritra; Halehibiazo ny solanao ho toy ny an''ny voltora*, Fa lasan-ko babo niala taminao izy. [*karazam-borona lehibe izay sola] [**Dikany araka ny hebreo: manaraha volo ho sola]'
 mg1865::mg_33::2::1:
   verse_version: mg1865
   verse_book: mg_33
@@ -229,7 +229,7 @@ mg1865::mg_33::2::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny mpanabanga miakatra eo alohany, Manabanga izy ka mandroso ho eo amin''ny vavahady, Dia mivoaka eo aminy; Ny mpanjakany mandroso eo alohany, Ary Jehovah no mitarika azy.'
+  verse_text: 'Ny mpanabanga* miakatra eo alohany, Manabanga izy ka mandroso ho eo amin''ny vavahady, Dia mivoaka eo aminy; Ny mpanjakany mandroso eo alohany, Ary Jehovah no mitarika azy. [*Dikany araka ny hebreo: ilay mamaky lalana]'
 mg1865::mg_33::3::1:
   verse_version: mg1865
   verse_book: mg_33
@@ -701,7 +701,7 @@ mg1865::mg_33::7::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Vonona hanao ratsy ny tanany; Mila ny mpanapaka, Azon-kolikoly ny mpitsara, Ary ny lehibe milaza ny fitsiriritan''ny fanahiny, Koa izany no entiny mandrarirary azy.'
+  verse_text: 'Vonona hanao ratsy ny tanany; Mila ny mpanapaka, Azon-kolikoly ny mpitsara, Ary ny lehibe milaza ny fitsiriritan''ny fanahiny, Koa izany no entiny mandrarirary* azy. [*Dikany araka ny hebreo: mamorona tetika miaraka]'
 mg1865::mg_33::7::4:
   verse_version: mg1865
   verse_book: mg_33

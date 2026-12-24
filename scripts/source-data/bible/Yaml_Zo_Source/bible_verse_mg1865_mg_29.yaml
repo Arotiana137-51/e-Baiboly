@@ -85,7 +85,7 @@ mg1865::mg_29::1::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka ho menatra ianareo mpiasa tany; midradradradrà, ianareo mpamboatra tanim-boaloboka, noho ny vary tritika sy ny vary hordea; Fa majifa ny vokatry ny saha;'
+  verse_text: 'Aoka ho menatra ianareo mpiasa tany; midradradradrà, ianareo mpamboatra tanim-boaloboka, noho ny vary tritika sy ny vary hordea; Fa majifa* ny vokatry ny saha; [*Dikany araka ny hebreo: simba, lany]'
 mg1865::mg_29::1::12:
   verse_version: mg1865
   verse_book: mg_29
@@ -445,7 +445,7 @@ mg1865::mg_29::4::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ianareo koa, ry Tyro sy Sidona, sy ry tany Filistia rehetra, moa mampaninona Ahy akory ianareo? Hamaly Ahy va ianareo, sa hanahoana Ahy? Faingana dia faingana no hanatsingerenako ny nataonareo ho eo an-dohanareo,'
+  verse_text: 'Ary ianareo koa, ry Tyro sy Sidona, sy ry tany Filistia rehetra, moa mampaninona Ahy akory ianareo? Hamaly Ahy va ianareo, sa hanahoana Ahy? Faingana dia faingana no hanatsingerenako* ny nataonareo ho eo an-dohanareo, [*Dikany araka ny hebreo: hampiverenako]'
 mg1865::mg_29::4::5:
   verse_version: mg1865
   verse_book: mg_29
@@ -469,7 +469,7 @@ mg1865::mg_29::4::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, hofohaziko izy hiala ny amin''ny tany izay nahaverezany noho ny nahalafosanareo azy, ary hatsingeriko ho eo an-dohanareo ny nataonareo,'
+  verse_text: 'Indro, hofohaziko izy hiala ny amin''ny tany izay nahaverezany noho ny nahalafosanareo* azy, ary hatsingeriko ho eo an-dohanareo ny nataonareo, [*Dikany araka ny hebreo: nivarotanareo]'
 mg1865::mg_29::4::8:
   verse_version: mg1865
   verse_book: mg_29

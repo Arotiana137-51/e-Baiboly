@@ -53,7 +53,7 @@ mg1865::mg_54::1::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia olona izay te-ho mpampiana-dalàna, kanefa tsy fantany akory izay lazainy na izay itompoany.'
+  verse_text: 'dia olona izay te-ho mpampiana-dalàna, kanefa tsy fantany akory izay lazainy na izay itompoany*. [*Dikany araka ny grika: izay hamafisiny ho marina]'
 mg1865::mg_54::1::8:
   verse_version: mg1865
   verse_book: mg_54
@@ -325,7 +325,7 @@ mg1865::mg_54::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tsy izay zazavao amin''ny fivavahana, fandrao hieboebo foana izy ka ho latsaka amin''ny fahamelohan''ny devoly.'
+  verse_text: 'tsy izay zazavao amin''ny fivavahana, fandrao hieboebo* foana izy ka ho latsaka amin''ny fahamelohan''ny devoly. [*Dikany araka ny grika: hirehareha]'
 mg1865::mg_54::3::7:
   verse_version: mg1865
   verse_book: mg_54
@@ -717,7 +717,7 @@ mg1865::mg_54::5::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza misotro rano intsony fa misotroa divay kely noho ny vava-fonao sy ny fahosaosanao matetika.'
+  verse_text: 'Aza misotro rano intsony fa misotroa divay kely noho ny vava-fonao sy ny fahosaosanao* matetika. [*Dikany araka ny grika: ny fahalemenao sy ny aretinao]'
 mg1865::mg_54::5::24:
   verse_version: mg1865
   verse_book: mg_54
@@ -893,7 +893,7 @@ mg1865::mg_54::6::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ry Timoty, tehirizo ilay natolotra anao, ka mialà amin''ny fibedibedena foana sy ny fanoherana avy amin''izay atao hoe fahalalana, kanjo tsy izy,'
+  verse_text: 'Ry Timoty, tehirizo ilay natolotra anao, ka mialà amin''ny fibedibedena* foana sy ny fanoherana avy amin''izay atao hoe fahalalana, kanjo tsy izy, [*Dikany araka ny grika: resaka foana]'
 mg1865::mg_54::6::21:
   verse_version: mg1865
   verse_book: mg_54

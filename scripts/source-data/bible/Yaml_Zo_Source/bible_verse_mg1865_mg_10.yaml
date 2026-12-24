@@ -397,7 +397,7 @@ mg1865::mg_10::2::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa tsy nety nivily ihany izy, ka dia nasian''i Abnera ny antsedefona ny kibony, ka dia niboroaka teo an-damosiny ny lefona, ary nikarapoka teo izy ka maty niaraka tamin''izay. Ary izay rehetra tonga teo amin''ilay nikarapohan''i Asahela sy nahafatesany dia nijanona.'
+  verse_text: 'Nefa tsy nety nivily ihany izy, ka dia nasian''i Abnera ny antsedefona* ny kibony, ka dia niboroaka** teo an-damosiny ny lefona, ary nikarapoka teo izy ka maty niaraka tamin''izay. Ary izay rehetra tonga teo amin''ilay nikarapohan''i Asahela sy nahafatesany dia nijanona. [*Dikany araka ny hebreo: ny vodin''ny lefona] [**Dikany araka ny hebreo: nivoaka namakivaky]'
 mg1865::mg_10::2::24:
   verse_version: mg1865
   verse_book: mg_10
@@ -717,7 +717,7 @@ mg1865::mg_10::3::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''i Joaba sy ny olona rehetra izay teo aminy: Triaro ny fitafianareo, ary misikìna lamba fisaonana*, ka aoka hisaona eo anoloan''i Abnera ianareo. Ary Davida mpanjaka nanaraka ny tranovorona. [*Hebreo: lamba malailay]'
+  verse_text: 'Ary hoy Davida tamin''i Joaba sy ny olona rehetra izay teo aminy: Triaro ny fitafianareo, ary misikìna lamba fisaonana*, ka aoka hisaona eo anoloan''i Abnera ianareo. Ary Davida mpanjaka nanaraka ny tranovorona**. [*Hebreo: lamba malailay] [**Dikany araka ny hebreo: ny filanjana nitondrana ny faty]'
 mg1865::mg_10::3::32:
   verse_version: mg1865
   verse_book: mg_10
@@ -1773,7 +1773,7 @@ mg1865::mg_10::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nosamborin''i Hanona ny mpanompon''i Davida, ka noharatany ny ila-somony, sady nofolonany hatreo amin''ny foto-peny ny akanjony, ka dia nalefany hody izy.'
+  verse_text: 'Dia nosamborin''i Hanona ny mpanompon''i Davida, ka noharatany ny ila-somony, sady nofolonany* hatreo amin''ny foto-peny ny akanjony, ka dia nalefany hody izy. [*Dikany araka ny hebreo: notapahiny]'
 mg1865::mg_10::10::5:
   verse_version: mg1865
   verse_book: mg_10
@@ -1837,7 +1837,7 @@ mg1865::mg_10::10::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mahereza ary, ka aoka hitombandahy isika ho an''ny firenentsika sy ny tanànan''Andriamanitsika; ary aoka Jehovah hanao izay sitrapony.'
+  verse_text: 'Mahereza ary, ka aoka hitombandahy* isika ho an''ny firenentsika sy ny tanànan''Andriamanitsika; ary aoka Jehovah hanao izay sitrapony. [*Dikany araka ny hebreo: hiseho ho lehilahy mahery]'
 mg1865::mg_10::10::13:
   verse_version: mg1865
   verse_book: mg_10
@@ -2261,7 +2261,7 @@ mg1865::mg_10::12::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony hitan''i Davida fa nitakoritsika ny mpanompony, dia fantany fa maty ny zaza; ka hoy izy tamin''ny mpanompony: Maty va ny zaza? Ary hoy ireo: Maty.'
+  verse_text: 'Ary nony hitan''i Davida fa nitakoritsika* ny mpanompony, dia fantany fa maty ny zaza; ka hoy izy tamin''ny mpanompony: Maty va ny zaza? Ary hoy ireo: Maty. [*Dikany araka ny hebreo: nifamosafosa]'
 mg1865::mg_10::12::20:
   verse_version: mg1865
   verse_book: mg_10
@@ -2421,7 +2421,7 @@ mg1865::mg_10::13::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nandeha Tamara nankany an-tranon''i Amnona anadahiny; ary nandry ny anadahiny. Dia naka koba razazavavy, ka nofetafetainy ary nataony mofo teo imasony, ary nendasiny ny mofo.'
+  verse_text: 'Dia nandeha Tamara nankany an-tranon''i Amnona anadahiny; ary nandry ny anadahiny. Dia naka koba razazavavy, ka nofetafetainy* ary nataony mofo teo imasony, ary nendasiny ny mofo. [*Dikany araka ny hebreo: noferaferainy]'
 mg1865::mg_10::13::9:
   verse_version: mg1865
   verse_book: mg_10
@@ -2453,7 +2453,7 @@ mg1865::mg_10::13::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny anabaviny: Sanatria, ranadahy! Aza misavika ahy; fa tsy fanao eto amin''ny Isiraely izany; aza manao izany zavatra fady indrindra* izany ianao. [*Hebreo: fahadalana]'
+  verse_text: 'Ary hoy ny anabaviny: Sanatria, ranadahy! Aza misavika ahy**; fa tsy fanao eto amin''ny Isiraely izany; aza manao izany zavatra fady indrindra* izany ianao. [*Hebreo: fahadalana] [**Dikany araka ny hebreo: aza manery ahy hiara-mandry aminao]'
 mg1865::mg_10::13::13:
   verse_version: mg1865
   verse_book: mg_10
@@ -2533,7 +2533,7 @@ mg1865::mg_10::13::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Absaloma tsy nifampiteny tamin''i Amnona rahalahiny akory na soa na ratsy; fa halan''i Absaloma izy noho ny nisavihany an''i Tamara anabaviny.'
+  verse_text: 'Ary Absaloma tsy nifampiteny tamin''i Amnona rahalahiny akory na soa na ratsy; fa halan''i Absaloma izy noho ny nisavihany* an''i Tamara anabaviny. [*Dikany araka ny hebreo: nanerena azy hiara-mandry taminy]'
 mg1865::mg_10::13::23:
   verse_version: mg1865
   verse_book: mg_10
@@ -4037,7 +4037,7 @@ mg1865::mg_10::19::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Simey, zanak''i Gera, Benjamita avy any Bahorima, dia nidodododo nidina niaraka tamin''ny lehilahy amin''ny Joda hitsena an''i Davida mpanjaka.'
+  verse_text: 'Ary Simey, zanak''i Gera, Benjamita avy any Bahorima, dia nidodododo* nidina niaraka tamin''ny lehilahy amin''ny Joda hitsena an''i Davida mpanjaka. [*Dikany araka ny hebreo: nirohotra, nandeha haingana]'
 mg1865::mg_10::19::18:
   verse_version: mg1865
   verse_book: mg_10
@@ -4053,7 +4053,7 @@ mg1865::mg_10::19::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary navoivoy teo ny lakana hampitana ny ankohonan''ny mpanjaka sy hanaovany izay sitrany. Ary nony efa hita an''i Jordana ny mpanjaka, dia indro Simey, zanak''i Gera, niankohoka teo anatrehany.'
+  verse_text: 'Ary navoivoy* teo ny lakana hampitana ny ankohonan''ny mpanjaka sy hanaovany izay sitrany. Ary nony efa hita an''i Jordana ny mpanjaka, dia indro Simey, zanak''i Gera, niankohoka teo anatrehany. [*Dikany araka ny hebreo: nampitaina tety sy tery]'
 mg1865::mg_10::19::20:
   verse_version: mg1865
   verse_book: mg_10
@@ -4125,7 +4125,7 @@ mg1865::mg_10::19::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa nendrikendrehiny tamin''ny mpanjaka tompoko izaho mpanomponao; fa ny mpanjaka tompoko dia toy Ilay Anjelin''Andriamanitra; koa ataovy izay sitrakao.'
+  verse_text: 'Nefa nendrikendrehiny* tamin''ny mpanjaka tompoko izaho mpanomponao; fa ny mpanjaka tompoko dia toy Ilay Anjelin''Andriamanitra; koa ataovy izay sitrakao. [*Dikany araka ny hebreo: nanaratsy ahy]'
 mg1865::mg_10::19::29:
   verse_version: mg1865
   verse_book: mg_10
@@ -4333,7 +4333,7 @@ mg1865::mg_10::20::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Amasa tsy nanahinahy ny sabatra teny an-tanan''i Joaba, kanjo nasiany tamin''ny kibony izy, ka dia nivaroraka tamin''ny tany ny tsinainy, ary tsy nasiany intsony, fa matiny tamin''izay. Ary Joaba sy Abisay rahalahiny nanenjika an''i Seba, zanak''i Bikry.'
+  verse_text: 'Fa Amasa tsy nanahinahy* ny sabatra teny an-tanan''i Joaba, kanjo nasiany tamin''ny kibony izy, ka dia nivaroraka tamin''ny tany ny tsinainy, ary tsy nasiany intsony, fa matiny tamin''izay. Ary Joaba sy Abisay rahalahiny nanenjika an''i Seba, zanak''i Bikry. [*Dikany araka ny hebreo: tsy nitandrina]'
 mg1865::mg_10::20::11:
   verse_version: mg1865
   verse_book: mg_10
@@ -5077,7 +5077,7 @@ mg1865::mg_10::23::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izany dia toy ny fahazavan''ny maraina, raha miposaka ny masoandro, dia ilay maraina tsy misy rahona iny; Ary ny ahitra manorobona amin''ny tany noho ny hain''andro manarakaraka ny ranonorana.'
+  verse_text: 'Ary izany dia toy ny fahazavan''ny maraina, raha miposaka ny masoandro, dia ilay maraina tsy misy rahona iny; Ary ny ahitra manorobona* amin''ny tany noho ny hain''andro manarakaraka ny ranonorana. [*Dikany araka ny hebreo: maniry vao maitso]'
 mg1865::mg_10::23::5:
   verse_version: mg1865
   verse_book: mg_10

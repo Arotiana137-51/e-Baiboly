@@ -133,7 +133,7 @@ mg1865::mg_39::2::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, hasiako teny mafy ny voa afafinareo, ary hofafazako tain-droroha ny tavanareo, dia ny tain-droroha avy amin''ny andro firavoravoanareo; ary hailika miaraka aminy ianareo.'
+  verse_text: 'Indro, hasiako teny mafy ny voa afafinareo, ary hofafazako tain-droroha ny tavanareo, dia ny tain-droroha avy amin''ny andro firavoravoanareo; ary hailika* miaraka aminy ianareo. [*Dikany araka ny hebreo: hariana]'
 mg1865::mg_39::2::4:
   verse_version: mg1865
   verse_book: mg_39
@@ -237,7 +237,7 @@ mg1865::mg_39::2::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa halako ny fisaoram-bady, hoy Jehovah, Andriamanitry ny Isiraely, sy ny fanosenana fampahoriana amin''ny fitafiany, hoy Jehovah, Tompon''ny maro; koa tandremo ny fanahinareo, ary aza mamitaka ianareo.'
+  verse_text: 'Fa halako ny fisaoram-bady, hoy Jehovah, Andriamanitry ny Isiraely, sy ny fanosenana* fampahoriana amin''ny fitafiany, hoy Jehovah, Tompon''ny maro; koa tandremo ny fanahinareo, ary aza mamitaka ianareo. [*Dikany araka ny hebreo: ny fanaronana herisetra amin''ny akanjo]'
 mg1865::mg_39::2::17:
   verse_version: mg1865
   verse_book: mg_39

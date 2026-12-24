@@ -1493,7 +1493,7 @@ mg1865::mg_41::5::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia tonga tao an-tranon''ilay mpanapaka ny synagoga izy ireo, ka hitan''i Jesoa ny tabataba, dia ny olona izay nitomany sy ninaonaona be ihany.'
+  verse_text: 'Ary dia tonga tao an-tranon''ilay mpanapaka ny synagoga izy ireo, ka hitan''i Jesoa ny tabataba, dia ny olona izay nitomany sy ninaonaona* be ihany. [*Dikany araka ny grika: nidradradradra]'
 mg1865::mg_41::5::39:
   verse_version: mg1865
   verse_book: mg_41
@@ -2277,7 +2277,7 @@ mg1865::mg_41::7::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia talanjona indrindra ny olona ka nanao hoe: Tsara ny nanaovany ny zavatra rehetra; fa sady mampahalady ny marenina Izy no mampiteny ny moana.'
+  verse_text: 'Dia talanjona indrindra ny olona ka nanao hoe: Tsara ny nanaovany ny zavatra rehetra; fa sady mampahalady* ny marenina Izy no mampiteny ny moana. [*Dikany araka ny grika: mampandre]'
 mg1865::mg_41::8::1:
   verse_version: mg1865
   verse_book: mg_41
@@ -2725,7 +2725,7 @@ mg1865::mg_41::9::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary na aiza na aiza no ahazoany azy, dia ampihinjitrinjiriny izy, ary mandoa vory, dia mikitro-nify sady valaka dia valaka; ary niteny tamin''ny mpianatrao aho mba hamoaka izany; fa tsy hainy.'
+  verse_text: 'ary na aiza na aiza no ahazoany azy, dia ampihinjitrinjiriny* izy, ary mandoa vory, dia mikitro-nify sady valaka dia valaka; ary niteny tamin''ny mpianatrao aho mba hamoaka izany; fa tsy hainy. [*Dikany araka ny grika: ampihetsiketsehiny mafy]'
 mg1865::mg_41::9::19:
   verse_version: mg1865
   verse_book: mg_41
@@ -2741,7 +2741,7 @@ mg1865::mg_41::9::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nentiny teo aminy izy; fa nony nahita an''i Jesoa izy, dia nampifanintontsintona ny tenany niaraka tamin''izay ny fanahy. Dia lavo tamin''ny tany izy sady nitsinkasinkasina sy nandoa vory.'
+  verse_text: 'Dia nentiny teo aminy izy; fa nony nahita an''i Jesoa izy, dia nampifanintontsintona ny tenany niaraka tamin''izay ny fanahy. Dia lavo tamin''ny tany izy sady nitsinkasinkasina* sy nandoa vory. [*Dikany araka ny grika: nihosinkosina]'
 mg1865::mg_41::9::21:
   verse_version: mg1865
   verse_book: mg_41
@@ -3381,7 +3381,7 @@ mg1865::mg_41::10::50:
   verse_number: 50
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanary ny lambany izy ka niantsambotra nankeo amin''i Jesoa.'
+  verse_text: 'Dia nanary ny lambany izy ka niantsambotra* nankeo amin''i Jesoa. [*Dikany araka ny grika: nitsambikina]'
 mg1865::mg_41::10::51:
   verse_version: mg1865
   verse_book: mg_41
@@ -3581,7 +3581,7 @@ mg1865::mg_41::11::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lazaiko aminareo marina tokoa: Na zovy na zovy no hilaza amin''ity tendrombohitra ity hoe: Mifindrà, ka mianjerà any an-dranomasina, ka tsy hiahanahana ao am-pony, fa hino fa ho tonga ny zavatra lazainy, dia ho azony izany.'
+  verse_text: 'Lazaiko aminareo marina tokoa: Na zovy na zovy no hilaza amin''ity tendrombohitra ity hoe: Mifindrà, ka mianjerà any an-dranomasina, ka tsy hiahanahana* ao am-pony, fa hino fa ho tonga ny zavatra lazainy, dia ho azony izany. [*Dikany araka ny grika: hisalasala]'
 mg1865::mg_41::11::24:
   verse_version: mg1865
   verse_book: mg_41
@@ -5173,7 +5173,7 @@ mg1865::mg_41::15::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny anankiray nihazakazaka, dia nanatsoboka sipaonjy tamin''ny vinaingitra, ka notohiziny tamin''ny volotara, dia natohony hotsentsefin''i Jesoa, fa hoy izy: Aoka hoe hizahantsika, na ho avy hampidina Azy Elia, na tsia.'
+  verse_text: 'Ary ny anankiray nihazakazaka, dia nanatsoboka sipaonjy* tamin''ny vinaingitra, ka notohiziny tamin''ny volotara, dia natohony hotsentsefin''i Jesoa, fa hoy izy: Aoka hoe hizahantsika, na ho avy hampidina Azy Elia, na tsia. [*Dikany araka ny grika: eponjy (fr. éponge)]'
 mg1865::mg_41::15::37:
   verse_version: mg1865
   verse_book: mg_41

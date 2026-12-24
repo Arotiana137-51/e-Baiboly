@@ -45,7 +45,7 @@ mg1865::mg_9::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny rafiny dia nanorisory azy mba hampalahelo azy mafy noho ny nanaovan''i Jehovah azy momba.'
+  verse_text: 'Ary ny rafiny dia nanorisory* azy mba hampalahelo azy mafy noho ny nanaovan''i Jehovah azy momba. [*Dikany araka ny hebreo: nanesoeso sy nampahatezitra azy]'
 mg1865::mg_9::1::7:
   verse_version: mg1865
   verse_book: mg_9
@@ -517,7 +517,7 @@ mg1865::mg_9::3::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny niantsoana an''i Samoela ho mpaminanin''i Jehovah'
-  verse_text: 'Ary Samoela zaza nanao fanompoam-pivavahana tamin''i Jehovah teo anatrehan''i Ely. Ary tamin''izany andro izany efa nahàlana ny tenin''i Jehovah: tsy nisy fahitana niseho loatra.'
+  verse_text: 'Ary Samoela zaza nanao fanompoam-pivavahana tamin''i Jehovah teo anatrehan''i Ely. Ary tamin''izany andro izany efa nahàlana* ny tenin''i Jehovah: tsy nisy fahitana niseho loatra. [*Dikany araka ny hebreo: tsy fahita firy, sarobidy]'
 mg1865::mg_9::3::2:
   verse_version: mg1865
   verse_book: mg_9
@@ -1373,7 +1373,7 @@ mg1865::mg_9::8::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny ampahafolon''ny voan-javatrareo sy ny tanim-boalobokareo dia halainy ka homeny ho an''ny tandapany* sy ny tandonany. [*Hebreo: ionoka]'
+  verse_text: 'ary ny ampahafolon''ny voan-javatrareo sy ny tanim-boalobokareo dia halainy ka homeny ho an''ny tandapany* sy ny tandonany**. [*Hebreo: ionoka] [**Dikany araka ny hebreo: ny mpanompony]'
 mg1865::mg_9::8::16:
   verse_version: mg1865
   verse_book: mg_9
@@ -2453,7 +2453,7 @@ mg1865::mg_9::14::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niseho tamin''ny miaramilan''ny Filistina izy roa lahy, ary hoy ny Filistina: Indreo, misy Hebreo mifongatra avy any an-davaka niereny.'
+  verse_text: 'Dia niseho tamin''ny miaramilan''ny Filistina izy roa lahy, ary hoy ny Filistina: Indreo, misy Hebreo mifongatra* avy any an-davaka niereny. [*Dikany araka ny hebreo: mivoaka, mipoitra]'
 mg1865::mg_9::14::12:
   verse_version: mg1865
   verse_book: mg_9
@@ -3525,7 +3525,7 @@ mg1865::mg_9::17::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nanenjika azy aho ka namely azy, ary azoko teny am-bavany ilay zanak''ondry; ary nony handramatra ahy izy, dia nohazoniko tamin''ny somony, ary nasiako ka matiko.'
+  verse_text: 'dia nanenjika azy aho ka namely azy, ary azoko teny am-bavany ilay zanak''ondry; ary nony handramatra* ahy izy, dia nohazoniko tamin''ny somony, ary nasiako ka matiko. [*Dikany araka ny hebreo: nitsangana hamely ahy]'
 mg1865::mg_9::17::36:
   verse_version: mg1865
   verse_book: mg_9
@@ -3581,7 +3581,7 @@ mg1865::mg_9::17::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nijerijery an''i Davida ilay Filistina ka nahita azy, dia nianjonanjona taminy, fa tanora izy sady mena volo* no tsara tarehy. [*Na: tendron-tava]'
+  verse_text: 'Ary nony nijerijery an''i Davida ilay Filistina ka nahita azy, dia nianjonanjona** taminy, fa tanora izy sady mena volo* no tsara tarehy. [*Na: tendron-tava] [**Dikany araka ny hebreo: nanamavo azy]'
 mg1865::mg_9::17::43:
   verse_version: mg1865
   verse_book: mg_9
@@ -4189,7 +4189,7 @@ mg1865::mg_9::20::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa raha hitan''ny rainao fa tsy eo aho, dia ataovy hoe: Niera fatratra tamiko Davida mba hikaretsaka kely hankany Betlehema tanànany; fa misy fanatitra fanao amin''izy mianakavy rehetra isan-taona any.'
+  verse_text: 'Koa raha hitan''ny rainao fa tsy eo aho, dia ataovy hoe: Niera fatratra tamiko Davida mba hikaretsaka* kely hankany Betlehema tanànany; fa misy fanatitra fanao amin''izy mianakavy rehetra isan-taona any. [*Dikany araka ny hebreo: handeha haingana]'
 mg1865::mg_9::20::7:
   verse_version: mg1865
   verse_book: mg_9
@@ -4197,7 +4197,7 @@ mg1865::mg_9::20::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha lazainy hoe: Tsara izany, dia fiadanana no ho an''ny mpanomponao; fa raha tezitra mafy kosa izy, dia aoka ho fantatrao tsara fa misy ratsy ifofoany ahy.'
+  verse_text: 'Ary raha lazainy hoe: Tsara izany, dia fiadanana no ho an''ny mpanomponao; fa raha tezitra mafy kosa izy, dia aoka ho fantatrao tsara fa misy ratsy ifofoany* ahy. [*Dikany araka ny hebreo: kasainy hatao amiko]'
 mg1865::mg_9::20::8:
   verse_version: mg1865
   verse_book: mg_9
@@ -4237,7 +4237,7 @@ mg1865::mg_9::20::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Jonatana tamin''i Davida: Jehovah, Andriamanitry ny Isiraely, anie ho vavolombelona! Rehefa fotorako tsara rahampitso na afaka ampitso toy izao ny hevitry ny raiko, ka hitako fa misy soa ho an''i Davida, ka tsy maniraka any aminao aho sy manambara izany aminao,'
+  verse_text: 'Ary hoy Jonatana tamin''i Davida: Jehovah, Andriamanitry ny Isiraely, anie ho vavolombelona! Rehefa fotorako* tsara rahampitso na afaka ampitso toy izao ny hevitry ny raiko, ka hitako fa misy soa ho an''i Davida, ka tsy maniraka any aminao aho sy manambara izany aminao, [*Dikany araka ny hebreo: rehefa nanadihady tsara ny hevitry ny raiko aho]'
 mg1865::mg_9::20::13:
   verse_version: mg1865
   verse_book: mg_9
@@ -5493,7 +5493,7 @@ mg1865::mg_9::25::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony maraina, ka afaka ny hamamoan''i Nabala, dia nambaran''ny vavy taminy izany zavatra izany, ka dia matihena ny fony ka tonga tahaka ny vato.'
+  verse_text: 'Ary nony maraina, ka afaka ny hamamoan''i Nabala, dia nambaran''ny vavy taminy izany zavatra izany, ka dia matihena* ny fony ka tonga tahaka ny vato. [*Dikany araka ny hebreo: kivy tanteraka, tsy nihetsika intsony ny fony]'
 mg1865::mg_9::25::38:
   verse_version: mg1865
   verse_book: mg_9

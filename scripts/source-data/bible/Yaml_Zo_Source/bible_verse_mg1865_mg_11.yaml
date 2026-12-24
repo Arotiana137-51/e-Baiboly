@@ -1357,7 +1357,7 @@ mg1865::mg_11::5::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny vahoakako hitondra azy midina avy any Libanona ho any amin''ny ranomasina, ary hofeheziko ka hampandehaniko mitsinkafona amin''ny rano ho any amin''izay hotononinao, ary any vao hoberahiko izy, ka dia ianao kosa no hampaka azy; ary ianao dia hanao izay iriko amin''ny fanomezan-kanina ho an''ny ankohonako.'
+  verse_text: 'Ny vahoakako hitondra azy midina avy any Libanona ho any amin''ny ranomasina, ary hofeheziko ka hampandehaniko mitsinkafona amin''ny rano ho any amin''izay hotononinao, ary any vao hoberahiko* izy, ka dia ianao kosa no hampaka azy; ary ianao dia hanao izay iriko amin''ny fanomezan-kanina ho an''ny ankohonako. [*Dikany araka ny hebreo: hovahako ny fehin-kazo]'
 mg1865::mg_11::5::24:
   verse_version: mg1865
   verse_book: mg_11
@@ -2733,7 +2733,7 @@ mg1865::mg_11::9::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary na dia avo aza ity trano ity, dia mbola hitalanjonan''izay rehetra mandalo izy sady hisitrisirany ka hanaovany hoe: Naninona re no dia nataon''i Jehovah toy izao ity tany sy ity trano ity?'
+  verse_text: 'ary na dia avo aza ity trano ity, dia mbola hitalanjonan''izay rehetra mandalo izy sady hisitrisirany* ka hanaovany hoe: Naninona re no dia nataon''i Jehovah toy izao ity tany sy ity trano ity? [*Dikany araka ny hebreo: hisiotsioka noho ny gaga]'
 mg1865::mg_11::9::9:
   verse_version: mg1865
   verse_book: mg_11
@@ -3765,7 +3765,7 @@ mg1865::mg_11::13::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony ren''i Jeroboama mpanjaka ny tenin''ny lehilahin''Andriamanitra izay niantso ny alitara tao Betela, dia naninjitra ny tanany niala tamin''ny alitara izy ka nanao hoe: Hazony ilehio. Dia maty* iny tanany nahinjiny nanondro azy iny ka tsy azony noketrahina intsony. [*Hebreo: maina]'
+  verse_text: 'Ary nony ren''i Jeroboama mpanjaka ny tenin''ny lehilahin''Andriamanitra izay niantso ny alitara tao Betela, dia naninjitra ny tanany niala tamin''ny alitara izy ka nanao hoe: Hazony ilehio. Dia maty* iny tanany nahinjiny nanondro azy iny ka tsy azony noketrahina** intsony. [*Hebreo: maina] [**Dikany araka ny hebreo: navoritra, naverina]'
 mg1865::mg_11::13::5:
   verse_version: mg1865
   verse_book: mg_11
@@ -3781,7 +3781,7 @@ mg1865::mg_11::13::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpanjaka namaly ilay lehilahin''Andriamanitra nanao hoe: Mba ifony amin''i Jehovah Andriamanitrao aho, ka mivavaha ho ahy, mba ho azoko ketrahina indray ny tanako. Ary ilay lehilahin''Andriamanitra dia nifona tamin''i Jehovah, ka dia azon''ny mpanjaka noketrahina indray ny tanany ka tonga tahaka ny teo.'
+  verse_text: 'Ary ny mpanjaka namaly ilay lehilahin''Andriamanitra nanao hoe: Mba ifony amin''i Jehovah Andriamanitrao aho, ka mivavaha ho ahy, mba ho azoko ketrahina* indray ny tanako. Ary ilay lehilahin''Andriamanitra dia nifona tamin''i Jehovah, ka dia azon''ny mpanjaka noketrahina indray ny tanany ka tonga tahaka ny teo. [*Dikany araka ny hebreo: averina]'
 mg1865::mg_11::13::7:
   verse_version: mg1865
   verse_book: mg_11
@@ -5197,7 +5197,7 @@ mg1865::mg_11::18::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia naka ny vantotr''ombilahy izay nomeny azy ireo ka namboatra azy, dia niantso ny anaran''i Bala hatramin''ny maraina ka mandra-pitataovovonan''ny andro izy ka nanao hoe: Ry Bala o, henoy izahay! Kanjo tsy nisy nanoina na namaly akory. Ary nihinjakinjaka tamin''ny alitara izay nataony izy.'
+  verse_text: 'Dia naka ny vantotr''ombilahy izay nomeny azy ireo ka namboatra azy, dia niantso ny anaran''i Bala hatramin''ny maraina ka mandra-pitataovovonan''ny andro izy ka nanao hoe: Ry Bala o, henoy izahay! Kanjo tsy nisy nanoina na namaly akory. Ary nihinjakinjaka* tamin''ny alitara izay nataony izy. [*Dikany araka ny hebreo: nitsambikimbikina]'
 mg1865::mg_11::18::27:
   verse_version: mg1865
   verse_book: mg_11
@@ -5205,7 +5205,7 @@ mg1865::mg_11::18::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nitataovovonana ny andro, dia nanesoeso azy Elia ka nanao hoe: Miantsoa mafy ihany, fa andriamanitra izy; angamba sondrian-dresaka izy, na miavela, na nisy nalehany, na matory angaha izy ka tsy maintsy hofohazina.'
+  verse_text: 'Ary nony nitataovovonana* ny andro, dia nanesoeso azy Elia ka nanao hoe: Miantsoa mafy ihany, fa andriamanitra izy; angamba sondrian-dresaka izy, na miavela, na nisy nalehany, na matory angaha izy ka tsy maintsy hofohazina. [*Dikany araka ny hebreo: nony antoandro be]'
 mg1865::mg_11::18::28:
   verse_version: mg1865
   verse_book: mg_11
@@ -5845,7 +5845,7 @@ mg1865::mg_11::20::40:
   verse_number: 40
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanjo nony nikeninkenina tetsy sy teroa ny mpanomponao, dia lasa izy. Ary hoy ny mpanjakan''ny Isiraely taminy: Ho tahaka izany ihany no hitsarana anao; ny tenanao no nilaza izany.'
+  verse_text: 'Kanjo nony nikeninkenina* tetsy sy teroa ny mpanomponao, dia lasa izy. Ary hoy ny mpanjakan''ny Isiraely taminy: Ho tahaka izany ihany no hitsarana anao; ny tenanao no nilaza izany. [*Dikany araka ny hebreo: sahirana nanao raharaha]'
 mg1865::mg_11::20::41:
   verse_version: mg1865
   verse_book: mg_11
@@ -6085,7 +6085,7 @@ mg1865::mg_11::21::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa ren''i Ahaba izany teny izany, dia nandriatra ny fitafiany izy ka nitafy lamba fisaonana nataony manolo-koditra sady nifady hanina sy nandry tamin-damba fisaonana ary nijoretra teny am-pandehanana.'
+  verse_text: 'Ary rehefa ren''i Ahaba izany teny izany, dia nandriatra ny fitafiany izy ka nitafy lamba fisaonana nataony manolo-koditra sady nifady hanina sy nandry tamin-damba fisaonana ary nijoretra* teny am-pandehanana. [*Dikany araka ny hebreo: nandeha moramora sady nalahelo]'
 mg1865::mg_11::21::28:
   verse_version: mg1865
   verse_book: mg_11
@@ -6189,7 +6189,7 @@ mg1865::mg_11::22::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Zedekia, zanak''i Kenana, dia nanao tandroby ka nanao hoe: Izao no lazain''i Jehovah: ireto no hanotoanao ny Syriana mandra-paharingany.'
+  verse_text: 'Ary Zedekia, zanak''i Kenana, dia nanao tandroby* ka nanao hoe: Izao no lazain''i Jehovah: ireto no hanotoanao ny Syriana mandra-paharingany. [*Dikany araka ny hebreo: tandroka vy]'
 mg1865::mg_11::22::12:
   verse_version: mg1865
   verse_book: mg_11

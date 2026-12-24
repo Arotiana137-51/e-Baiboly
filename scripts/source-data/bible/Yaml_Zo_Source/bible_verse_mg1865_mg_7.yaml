@@ -53,7 +53,7 @@ mg1865::mg_7::1::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Adoni-bezeka: Mpanjaka fito-polo voatapaka ny ankihiben-tanany sy ny ankihiben-tongony no nitsindroka hanina teo ambanin''ny latabatro; ka mba tahaka ny nataoko ihany lahy ity no navalin''Andriamanitra ahy! Ary nentin''ireo ho any Jerosalema izy ka maty tany.'
+  verse_text: 'Ary hoy Adoni-bezeka: Mpanjaka fito-polo voatapaka ny ankihiben-tanany sy ny ankihiben-tongony no nitsindroka* hanina teo ambanin''ny latabatro; ka mba tahaka ny nataoko ihany lahy ity no navalin''Andriamanitra ahy! Ary nentin''ireo ho any Jerosalema izy ka maty tany. [*Dikany araka ny hebreo: nitsimpona sombin-kanina]'
 mg1865::mg_7::1::8:
   verse_version: mg1865
   verse_book: mg_7
@@ -885,7 +885,7 @@ mg1865::mg_7::4::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia naka tsima-day Jaela, vadin''i Hebera, sady nitondra tantanana teny an-tanany ka nitsaitsaika nankeo aminy; dia natsatony tamin''ny fihirifany ny tsima-day, ka nihatra tamin''ny tany fa efa renoky ny torimaso Sisera, satria sasatra ka dia maty izy.'
+  verse_text: 'Dia naka tsima-day Jaela, vadin''i Hebera, sady nitondra tantanana teny an-tanany ka nitsaitsaika* nankeo aminy; dia natsatony tamin''ny fihirifany ny tsima-day, ka nihatra tamin''ny tany fa efa renoky ny torimaso Sisera, satria sasatra ka dia maty izy. [*Dikany araka ny hebreo: nandeha moramora tsy nisy feo]'
 mg1865::mg_7::4::22:
   verse_version: mg1865
   verse_book: mg_7
@@ -1117,7 +1117,7 @@ mg1865::mg_7::5::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tanany nandray ny tsima-day, Ary ny tanany ankavanana nandray ny tantanan''ny mpiasa, dia namely an''i Sisera tamin''ny tantanana izy ka nahavoa ny lohany; Namely mafy izy, dia nahaboroaka ny fihirifany.'
+  verse_text: 'Ny tanany nandray ny tsima-day, Ary ny tanany ankavanana nandray ny tantanan''ny mpiasa, dia namely an''i Sisera tamin''ny tantanana izy ka nahavoa ny lohany; Namely mafy izy, dia nahaboroaka* ny fihirifany. [*Dikany araka ny hebreo: nahatrobaka]'
 mg1865::mg_7::5::27:
   verse_version: mg1865
   verse_book: mg_7
@@ -1125,7 +1125,7 @@ mg1865::mg_7::5::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Teo amin''ny tongo-dravehivavy no niondrehany nahalavoany niamparany, eny, teo amin''ny tongony no niondrehany nahalavoany; teo amin''izay niondrehany no niamparan''ny fatiny.'
+  verse_text: 'Teo amin''ny tongo-dravehivavy no niondrehany nahalavoany niamparany*, eny, teo amin''ny tongony no niondrehany nahalavoany; teo amin''izay niondrehany no niamparan''ny fatiny. [*Dikany araka ny hebreo: nandry nivelatra]'
 mg1865::mg_7::5::28:
   verse_version: mg1865
   verse_book: mg_7
@@ -1733,7 +1733,7 @@ mg1865::mg_7::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Gideona: Rehefa voatolotr''i Jehovah eo an-tanako Zebaha sy Zalmona, dia handalasiko amin''ny tsilo avy any an''efitra sy ny sampivato ny tenanareo*. [*Hebreo: nofonareo]'
+  verse_text: 'Dia hoy Gideona: Rehefa voatolotr''i Jehovah eo an-tanako Zebaha sy Zalmona, dia handalasiko** amin''ny tsilo avy any an''efitra sy ny sampivato ny tenanareo*. [*Hebreo: nofonareo] [**Dikany araka ny hebreo: hokapohiko sy horovitiko]'
 mg1865::mg_7::8::8:
   verse_version: mg1865
   verse_book: mg_7
@@ -1989,7 +1989,7 @@ mg1865::mg_7::9::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nomeny sekely volafotsy fito-polo avy tao an-tranon''i Bala-berita izy, ary nanambazan''i Abimeleka olom-poana sy marivo salosana izany, ka dia nanaraka azy ireo.'
+  verse_text: 'Dia nomeny sekely volafotsy fito-polo avy tao an-tranon''i Bala-berita izy, ary nanambazan''i Abimeleka olom-poana sy marivo salosana* izany, ka dia nanaraka azy ireo. [*Dikany araka ny hebreo: olona tsy misaina sy maivam-panahy]'
 mg1865::mg_7::9::5:
   verse_version: mg1865
   verse_book: mg_7
@@ -2221,7 +2221,7 @@ mg1865::mg_7::9::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha maraina, raha vao miposaka ny masoandro, dia mifohaza maraina koa ianao, ka miroata hamely ny tanàna; ary, indro, raha mivoaka hiady aminao izy sy ny vahoaka eo aminy, dia ataovy aminy izay zakan''ny tananao.'
+  verse_text: 'Ary raha maraina, raha vao miposaka ny masoandro, dia mifohaza maraina koa ianao, ka miroata* hamely ny tanàna; ary, indro, raha mivoaka hiady aminao izy sy ny vahoaka eo aminy, dia ataovy aminy izay zakan''ny tananao. [*Dikany araka ny hebreo: mirohota]'
 mg1865::mg_7::9::34:
   verse_version: mg1865
   verse_book: mg_7
@@ -3333,7 +3333,7 @@ mg1865::mg_7::14::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nitomany teo anatrehany tamin''ny hafitoana izay nisian''ny fanasana ravehivavy; ary nony tamin''ny andro fahafito dia nolazain''i Samsona taminy, satria nitorikisina taminy izy; ary izy kosa nilaza ny fampanonona tamin''ny zanaky ny fireneny.'
+  verse_text: 'Dia nitomany teo anatrehany tamin''ny hafitoana izay nisian''ny fanasana ravehivavy; ary nony tamin''ny andro fahafito dia nolazain''i Samsona taminy, satria nitorikisina* taminy izy; ary izy kosa nilaza ny fampanonona tamin''ny zanaky ny fireneny. [*Dikany araka ny hebreo: nanery mafy azy tamin''ny teny]'
 mg1865::mg_7::14::18:
   verse_version: mg1865
   verse_book: mg_7
@@ -3533,7 +3533,7 @@ mg1865::mg_7::16::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nolazaina tamin''ny Gazita hoe: Tonga aty Samsona. Dia nanemitra azy izy ary nanotrika mandritra ny alina teo am-bavahadin''ny tanàna ka nangina mandritra ny alina; fa hoy izy: Raha maraina ny andro, dia hovonointsika izy.'
+  verse_text: 'Ary nolazaina tamin''ny Gazita hoe: Tonga aty Samsona. Dia nanemitra* azy izy ary nanotrika mandritra ny alina teo am-bavahadin''ny tanàna ka nangina mandritra ny alina; fa hoy izy: Raha maraina ny andro, dia hovonointsika izy. [*Dikany araka ny hebreo: nanodidina azy]'
 mg1865::mg_7::16::3:
   verse_version: mg1865
   verse_book: mg_7
@@ -3645,7 +3645,7 @@ mg1865::mg_7::16::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nitorikisina taminy isan''andro ravehivavy ka nahasosotsosotra azy, dia tsy nahafinaritra azy intsony ny miaina.'
+  verse_text: 'Ary rehefa nitorikisina* taminy isan''andro ravehivavy ka nahasosotsosotra azy, dia tsy nahafinaritra azy intsony ny miaina. [*Dikany araka ny hebreo: nanery azy tamin''ny teny]'
 mg1865::mg_7::16::17:
   verse_version: mg1865
   verse_book: mg_7
@@ -3685,7 +3685,7 @@ mg1865::mg_7::16::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nisambotra azy ny Filistina ka namotsitra ny masony, dia nitondra azy nidina nankany Gaza ary namatotra azy tamin''ny gadra varahina; ary nitoto vary tao an-trano famatorana izy.'
+  verse_text: 'Dia nisambotra azy ny Filistina ka namotsitra* ny masony, dia nitondra azy nidina nankany Gaza ary namatotra azy tamin''ny gadra varahina; ary nitoto vary tao an-trano famatorana izy. [*Dikany araka ny hebreo: nanala ny masony]'
 mg1865::mg_7::16::22:
   verse_version: mg1865
   verse_book: mg_7
@@ -4325,7 +4325,7 @@ mg1865::mg_7::19::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa ho maraina ny andro, dia tonga ravehivavy, ka lavo teo am-baravaran''ny tranon-dralehilahy, izay nitoeran''ny vadiny, ka nivalandotra teo mandra-pahazavan''ny andro.'
+  verse_text: 'Ary rehefa ho maraina ny andro, dia tonga ravehivavy, ka lavo teo am-baravaran''ny tranon-dralehilahy, izay nitoeran''ny vadiny, ka nivalandotra* teo mandra-pahazavan''ny andro. [*Dikany araka ny hebreo: lavo nivalampatra]'
 mg1865::mg_7::19::27:
   verse_version: mg1865
   verse_book: mg_7

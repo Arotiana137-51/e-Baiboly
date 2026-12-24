@@ -165,7 +165,7 @@ mg1865::mg_30::2::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no lazain''i Jehovah: Noho ny fahotana telon''Isiraely, eny, efatra aza, dia tsy havelako* izy, satria namidiny volafotsy ny olona marina sy kapa iray lomisy ny malahelo, [*Hebreo: tsy hahemotro]'
+  verse_text: 'Izao no lazain''i Jehovah: Noho ny fahotana telon''Isiraely, eny, efatra aza, dia tsy havelako* izy, satria namidiny volafotsy ny olona marina sy kapa iray lomisy** ny malahelo, [*Hebreo: tsy hahemotro] [**Dikany araka ny hebreo: kapa iray mpiray tsiroaroa]'
 mg1865::mg_30::2::7:
   verse_version: mg1865
   verse_book: mg_30
@@ -181,7 +181,7 @@ mg1865::mg_30::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Amin''ny lamba azony tamin''ny tsatòka izy no mitsilailay eny anilan''ny alitara rehetra, ary misotro divay novidina tamin''ny sazy* ao an-tranon''ireo andriamaniny izy. [*Hebreo: divain''ny voasazy]'
+  verse_text: 'Amin''ny lamba azony tamin''ny tsatòka izy no mitsilailay** eny anilan''ny alitara rehetra, ary misotro divay novidina tamin''ny sazy* ao an-tranon''ireo andriamaniny izy. [*Hebreo: divain''ny voasazy] [**Dikany araka ny hebreo: mandry mivelatra]'
 mg1865::mg_30::2::9:
   verse_version: mg1865
   verse_book: mg_30
@@ -661,7 +661,7 @@ mg1865::mg_30::5::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary aoka ny fitsarana hanalonalona toy ny rano, ary ny fahamarinana toy ny renirano tsy mety ritra.'
+  verse_text: 'Ary aoka ny fitsarana hanalonalona* toy ny rano, ary ny fahamarinana toy ny renirano tsy mety ritra. [*Dikany araka ny hebreo: hikoriana]'
 mg1865::mg_30::5::25:
   verse_version: mg1865
   verse_book: mg_30
@@ -1005,7 +1005,7 @@ mg1865::mg_30::8::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amin''izany andro izany, hoy Jehovah Tompo, dia halentiko mitataovovonana ny masoandro, ary hohamaiziniko antoandrobenanahary ny tany;'
+  verse_text: 'Ary amin''izany andro izany, hoy Jehovah Tompo, dia halentiko mitataovovonana ny masoandro, ary hohamaiziniko antoandrobenanahary* ny tany; [*Dikany araka ny hebreo: amin''ny antoandro mazava tsara]'
 mg1865::mg_30::8::10:
   verse_version: mg1865
   verse_book: mg_30
@@ -1013,7 +1013,7 @@ mg1865::mg_30::8::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hampodiko ho fitomaniana ny andro firavoravoanareo, ary ho hira fahalahelovana ny hiranareo rehetra, hofeheziko lamba fisaonana* ny valahana rehetra, sady hokakasako ny loha rehetra; Ary hataoko ho toy ny fisaonana zanakalahy tokana izany, Ka ny farany dia ho tahaka ny andro mangidy. [*Hebreo: lamba malailay]'
+  verse_text: 'Hampodiko ho fitomaniana ny andro firavoravoanareo, ary ho hira fahalahelovana ny hiranareo rehetra, hofeheziko lamba fisaonana* ny valahana rehetra, sady hokakasako** ny loha rehetra; Ary hataoko ho toy ny fisaonana zanakalahy tokana izany, Ka ny farany dia ho tahaka ny andro mangidy. [*Hebreo: lamba malailay] [**Dikany araka ny hebreo: hataoko sola]'
 mg1865::mg_30::8::11:
   verse_version: mg1865
   verse_book: mg_30
@@ -1037,7 +1037,7 @@ mg1865::mg_30::8::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Amin''izany andro izany dia ho jemby noho ny hetaheta ny virijina tsara tarehy sy ny zatovolahy,'
+  verse_text: 'Amin''izany andro izany dia ho jemby* noho ny hetaheta ny virijina tsara tarehy sy ny zatovolahy, [*Dikany araka ny hebreo: ho reraka sy ho torana]'
 mg1865::mg_30::8::14:
   verse_version: mg1865
   verse_book: mg_30
@@ -1061,7 +1061,7 @@ mg1865::mg_30::9::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Na dia mibosesika ho any amin''ny fiainan-tsy hita aza izy, dia any no hanalan''ny tanako azy; Ary na dia miakatra ho any an-danitra aza izy, dia avy any no hampidinako azy.'
+  verse_text: 'Na dia mibosesika* ho any amin''ny fiainan-tsy hita aza izy, dia any no hanalan''ny tanako azy; Ary na dia miakatra ho any an-danitra aza izy, dia avy any no hampidinako azy. [*Dikany araka ny hebreo: mandavaka]'
 mg1865::mg_30::9::3:
   verse_version: mg1865
   verse_book: mg_30

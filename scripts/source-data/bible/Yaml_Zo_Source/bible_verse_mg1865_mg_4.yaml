@@ -1677,7 +1677,7 @@ mg1865::mg_4::5::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ity rano mitondra ozona ity dia hiditra ao an-kibonao ka hampivonto ny kibonao sy hampifezaka ny fenao. Ary ravehivavy hanao hoe: Amena, amena.'
+  verse_text: 'ary ity rano mitondra ozona ity dia hiditra ao an-kibonao ka hampivonto ny kibonao sy hampifezaka* ny fenao. Ary ravehivavy hanao hoe: Amena, amena. [*Dikany araka ny hebreo: hampihena sy hampalazo ny fenao]'
 mg1865::mg_4::5::23:
   verse_version: mg1865
   verse_book: mg_4
@@ -1717,7 +1717,7 @@ mg1865::mg_4::5::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nampisotroina ny rano izy, ary voaloto, satria nanao izay nahadiso azy tamin''ny vadiny, dia hiditra ao anatiny ho zava-mangidy ny rano mitondra ozona, ary hivonto ny kibony, sady hifezaka ny feny; ka dia ho fiozonana eo amin''ny fireneny ravehivavy.'
+  verse_text: 'Ary rehefa nampisotroina ny rano izy, ary voaloto, satria nanao izay nahadiso azy tamin''ny vadiny, dia hiditra ao anatiny ho zava-mangidy ny rano mitondra ozona, ary hivonto ny kibony, sady hifezaka* ny feny; ka dia ho fiozonana eo amin''ny fireneny ravehivavy. [*Dikany araka ny hebreo: hihena sy halazo ny feny]'
 mg1865::mg_4::5::28:
   verse_version: mg1865
   verse_book: mg_4
@@ -3509,7 +3509,7 @@ mg1865::mg_4::11::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy indray andro no hihinananareo na indroa andro, na hadimiana, na hafoloana, na roa-polo andro aza,'
+  verse_text: 'Tsy indray andro no hihinananareo na indroa andro, na hadimiana*, na hafoloana**, na roa-polo andro aza, [*Dikany araka ny hebreo: dimy andro] [**Dikany araka ny hebreo: folo andro]'
 mg1865::mg_4::11::20:
   verse_version: mg1865
   verse_book: mg_4
@@ -3925,7 +3925,7 @@ mg1865::mg_4::13::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny toetry ny tany, na lonaka, na màzana, na misy hazo eo, na tsia; ary mahereza ianareo, ka itondray ny vokatry ny tany. Ary ny andro fahizany dia fahamasahan''ny voaloboka mialin-taona.'
+  verse_text: 'ary ny toetry ny tany, na lonaka, na màzana*, na misy hazo eo, na tsia; ary mahereza ianareo, ka itondray ny vokatry ny tany. Ary ny andro fahizany dia fahamasahan''ny voaloboka mialin-taona. [*Dikany araka ny hebreo: tsy mahavokatra]'
 mg1865::mg_4::13::21:
   verse_version: mg1865
   verse_book: mg_4
@@ -4693,7 +4693,7 @@ mg1865::mg_4::15::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitenena amin''ny Zanak''Isiraely, ka asaovy asiany somotraviavy ny sisin''ny fitafiany hatramin''ny taranany fara mandimby, ary aoka hasiany kofehy manga eo amin''ny somotraviaviny.'
+  verse_text: 'Mitenena amin''ny Zanak''Isiraely, ka asaovy asiany somotraviavy* ny sisin''ny fitafiany hatramin''ny taranany fara mandimby, ary aoka hasiany kofehy manga eo amin''ny somotraviaviny. [*Dikany araka ny hebreo: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_4::15::39:
   verse_version: mg1865
   verse_book: mg_4
@@ -4757,7 +4757,7 @@ mg1865::mg_4::16::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka niteny tamin''i Kora sy ny namany rehetra nanao hoe: Rahampitso dia hasehon''i Jehovah izay Azy sy izay masina ka hampanakekeny Azy; dia izay fidiny no hampanakekeny Azy.'
+  verse_text: 'ka niteny tamin''i Kora sy ny namany rehetra nanao hoe: Rahampitso dia hasehon''i Jehovah izay Azy sy izay masina ka hampanakekeny* Azy; dia izay fidiny no hampanakekeny Azy. [*Dikany araka ny hebreo: hampanatoniny Azy]'
 mg1865::mg_4::16::6:
   verse_version: mg1865
   verse_book: mg_4
@@ -5245,7 +5245,7 @@ mg1865::mg_4::18::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hitandrina ny anjara-raharahanao sy ny anjara-raharaha rehetra momba ny trano-lay izy; kanefa ny fanaky ny fitoerana masina sy ny alitara dia tsy mba hakekeny, fandrao maty ireo sy ny tenanareo koa.'
+  verse_text: 'Dia hitandrina ny anjara-raharahanao sy ny anjara-raharaha rehetra momba ny trano-lay izy; kanefa ny fanaky ny fitoerana masina sy ny alitara dia tsy mba hakekeny*, fandrao maty ireo sy ny tenanareo koa. [*Dikany araka ny hebreo: tsy hanatonany]'
 mg1865::mg_4::18::4:
   verse_version: mg1865
   verse_book: mg_4
@@ -6365,7 +6365,7 @@ mg1865::mg_4::22::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny boriky nahita Ilay Anjelin''i Jehovah, dia niampify teo amin''ny fefy ka nanery ny tongotr''i Balama tamin''ny fefy; dia nikapoka azy indray izy.'
+  verse_text: 'Ary ny boriky nahita Ilay Anjelin''i Jehovah, dia niampify* teo amin''ny fefy ka nanery ny tongotr''i Balama tamin''ny fefy; dia nikapoka azy indray izy. [*Dikany araka ny hebreo: nifanery tamin''ny fefy]'
 mg1865::mg_4::22::26:
   verse_version: mg1865
   verse_book: mg_4
@@ -6645,7 +6645,7 @@ mg1865::mg_4::23::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Andriamanitra tsy mba olona ka handainga, na zanak''olombelona ka hanenina; moa efa nilaza va Izy, ka tsy hefainy? na efa niteny va Izy, ka tsy hotoviny?'
+  verse_text: 'Andriamanitra tsy mba olona ka handainga, na zanak''olombelona ka hanenina; moa efa nilaza va Izy, ka tsy hefainy? na efa niteny va Izy, ka tsy hotoviny*? [*Dikany araka ny hebreo: hotanterahiny]'
 mg1865::mg_4::23::20:
   verse_version: mg1865
   verse_book: mg_4
@@ -6997,7 +6997,7 @@ mg1865::mg_4::25::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nandeha nanaraka ilay lehilahy Isiraelita tao an-day izy, ary nataony indray nandefona izy roroa, dia ny lehilahy Isiraelita sy ny vehivavy, ka voagorobaka hatrany amin''ny kibon-dravehivavy. Dia natsahatra ny areti-mandringana teo amin''ny Zanak''Isiraely.'
+  verse_text: 'dia nandeha nanaraka ilay lehilahy Isiraelita tao an-day izy, ary nataony indray nandefona izy roroa, dia ny lehilahy Isiraelita sy ny vehivavy, ka voagorobaka* hatrany amin''ny kibon-dravehivavy. Dia natsahatra ny areti-mandringana teo amin''ny Zanak''Isiraely. [*Dikany araka ny hebreo: voatsatoka hatrany]'
 mg1865::mg_4::25::9:
   verse_version: mg1865
   verse_book: mg_4

@@ -2717,7 +2717,7 @@ mg1865::mg_42::7::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nijanona teo ivohony tanilan''ny tongony izy ka nitomany, dia nahakotsa ny tongony tamin''ny ranomasony sy namaoka azy tamin''ny volon-dohany, dia nanoroka fatratra ny tongony ka nanosotra azy tamin''ny menaka manitra,'
+  verse_text: 'ary nijanona teo ivohony tanilan''ny tongony izy ka nitomany, dia nahakotsa* ny tongony tamin''ny ranomasony sy namaoka azy tamin''ny volon-dohany, dia nanoroka fatratra ny tongony ka nanosotra azy tamin''ny menaka manitra, [*Dikany araka ny grika: nanatondraka]'
 mg1865::mg_42::7::39:
   verse_version: mg1865
   verse_book: mg_42
@@ -3597,7 +3597,7 @@ mg1865::mg_42::9::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha mbola nanatona izy, dia nampihinjitrinjitra sy nampifanintontsintona azy ny demonia. Ary Jesoa niteny mafy ny fanahy maloto ka nahasitrana ny zazalahy; dia natolony tamin-drainy indray izy.'
+  verse_text: 'Ary raha mbola nanatona izy, dia nampihinjitrinjitra* sy nampifanintontsintona azy ny demonia. Ary Jesoa niteny mafy ny fanahy maloto ka nahasitrana ny zazalahy; dia natolony tamin-drainy indray izy. [*Dikany araka ny grika: nampihetsiketsika mafy]'
 mg1865::mg_42::9::43:
   verse_version: mg1865
   verse_book: mg_42
@@ -5085,7 +5085,7 @@ mg1865::mg_42::13::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary, indro, nisy vehivavy izay nanana fanahy mahafarofy valo ambin''ny folo taona, ary nanjoko izy ka tsy nahatraka akory.'
+  verse_text: 'Ary, indro, nisy vehivavy izay nanana fanahy mahafarofy* valo ambin''ny folo taona, ary nanjoko izy ka tsy nahatraka akory. [*Dikany araka ny grika: mahalemy, mampandringa]'
 mg1865::mg_42::13::12:
   verse_version: mg1865
   verse_book: mg_42
@@ -8013,7 +8013,7 @@ mg1865::mg_42::22::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny Tompo: Ry Simona, ry Simona, indro, Satana efa nilofo nitady anareo hokororohiny toy ny vary.'
+  verse_text: 'Ary hoy ny Tompo: Ry Simona, ry Simona, indro, Satana efa nilofo nitady anareo hokororohiny* toy ny vary. [*Dikany araka ny grika: hanofahofany]'
 mg1865::mg_42::22::32:
   verse_version: mg1865
   verse_book: mg_42

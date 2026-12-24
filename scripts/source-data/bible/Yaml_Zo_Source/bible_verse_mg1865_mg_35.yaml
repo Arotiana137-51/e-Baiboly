@@ -253,7 +253,7 @@ mg1865::mg_35::2::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozan''izay mampisotro divay ny namany Dia ianao izay manampy fahatezerana ka mampahamano azy, Mba hijery ny fitanjahany;'
+  verse_text: 'Lozan''izay mampisotro divay ny namany Dia ianao izay manampy fahatezerana ka mampahamano* azy, Mba hijery ny fitanjahany; [*Dikany araka ny hebreo: mampamamo azy]'
 mg1865::mg_35::2::16:
   verse_version: mg1865
   verse_book: mg_35
@@ -405,7 +405,7 @@ mg1865::mg_35::3::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny lefony ihany no anaboroahanao ny lohan''ireo miaramilany betsaka, Izay avy toy ny tadio hanely ahy, Sady mifaly handany mangingina ny ory izy.'
+  verse_text: 'Ny lefony ihany no anaboroahanao* ny lohan''ireo miaramilany betsaka, Izay avy toy ny tadio hanely ahy, Sady mifaly handany mangingina ny ory izy. [*Dikany araka ny hebreo: anatrobahanao]'
 mg1865::mg_35::3::15:
   verse_version: mg1865
   verse_book: mg_35
@@ -413,7 +413,7 @@ mg1865::mg_35::3::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitety ny ranomasina amin''ny soavalinao Ianao, Dia eny amin''ny rano be miavovona.'
+  verse_text: 'Mitety ny ranomasina amin''ny soavalinao Ianao, Dia eny amin''ny rano be miavovona*. [*Dikany araka ny hebreo: mivongona]'
 mg1865::mg_35::3::16:
   verse_version: mg1865
   verse_book: mg_35

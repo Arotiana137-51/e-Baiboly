@@ -1309,7 +1309,7 @@ mg1865::mg_43::4::52:
   verse_number: 52
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy nanontany azy ny ora izay nanaretany. Dia hoy ireo taminy: Omaly tamin''ny ora fahafito no nialan''ny tazo taminy.'
+  verse_text: 'Ary izy nanontany azy ny ora izay nanaretany*. Dia hoy ireo taminy: Omaly tamin''ny ora fahafito no nialan''ny tazo taminy. [*Dikany araka ny grika: nihatsarany]'
 mg1865::mg_43::4::53:
   verse_version: mg1865
   verse_book: mg_43
@@ -1381,7 +1381,7 @@ mg1865::mg_43::5::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ilay marary namaly Azy hoe: Tompoko, raha hetsehina ny rano, dia tsy mba misy olona handroboka ahy eto amin''ny farihy; nefa raha mandeha aho, dia misy olon-kafa misosoka eo alohako.'
+  verse_text: 'Ilay marary namaly Azy hoe: Tompoko, raha hetsehina ny rano, dia tsy mba misy olona handroboka* ahy eto amin''ny farihy; nefa raha mandeha aho, dia misy olon-kafa misosoka eo alohako. [*Dikany araka ny grika: hampiditra ahy ao anaty rano]'
 mg1865::mg_43::5::8:
   verse_version: mg1865
   verse_book: mg_43
@@ -5973,7 +5973,7 @@ mg1865::mg_43::18::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha Jesoa vao nilaza taminy hoe: Izaho no Izy, dia nianotra ireo ka lavo tamin''ny tany.'
+  verse_text: 'Ary raha Jesoa vao nilaza taminy hoe: Izaho no Izy, dia nianotra* ireo ka lavo tamin''ny tany. [*Dikany araka ny grika: nihemotra]'
 mg1865::mg_43::18::7:
   verse_version: mg1865
   verse_book: mg_43

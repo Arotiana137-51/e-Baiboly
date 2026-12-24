@@ -197,7 +197,7 @@ mg1865::mg_56::2::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny mpanompo koa dia anaro hanaiky ny tompony ka hanao izay sitrapony amin''ny zavatra rehetra, fa tsy hamalivaly,'
+  verse_text: 'Ny mpanompo koa dia anaro hanaiky ny tompony ka hanao izay sitrapony amin''ny zavatra rehetra, fa tsy hamalivaly*, [*Dikany araka ny grika: tsy hamaly teny tsy mendrika]'
 mg1865::mg_56::2::10:
   verse_version: mg1865
   verse_book: mg_56
@@ -309,7 +309,7 @@ mg1865::mg_56::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mahatoky izany teny izany, ary izany zavatra izany dia tiako hitompoanao mafy, mba hotandreman''izay efa mino an''Andriamanitra ny hanao asa tsara. Sady tsara no mahasoa ny olona izany zavatra izany.'
+  verse_text: 'Mahatoky izany teny izany, ary izany zavatra izany dia tiako hitompoanao* mafy, mba hotandreman''izay efa mino an''Andriamanitra ny hanao asa tsara. Sady tsara no mahasoa ny olona izany zavatra izany. [*Dikany araka ny grika: hamafisinao]'
 mg1865::mg_56::3::9:
   verse_version: mg1865
   verse_book: mg_56

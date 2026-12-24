@@ -477,7 +477,7 @@ mg1865::mg_40::3::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'eny an-tanany ny fikororohany, ary Izy hanadio tsara ny eo am-pamoloany ka hanangona ny variny ho any an-tsompitra; fa ny akofa sy ny mololo hodorany amin''ny afo tsy mety maty.'
+  verse_text: 'eny an-tanany ny fikororohany*, ary Izy hanadio tsara ny eo am-pamoloany ka hanangona ny variny ho any an-tsompitra; fa ny akofa sy ny mololo hodorany amin''ny afo tsy mety maty. [*Dikany araka ny grika: ny sahafa fanofahofany]'
 mg1865::mg_40::3::13:
   verse_version: mg1865
   verse_book: mg_40
@@ -973,7 +973,7 @@ mg1865::mg_40::5::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Izaho kosa milaza aminareo hoe: Izay rehetra misaotra ny vadiny afa-tsy noho ny fijangajangana ihany dia mampijangajanga azy; ary na zovy na zovy no manambady izay voasaotra, dia mijangajanga.'
+  verse_text: 'Fa Izaho kosa milaza aminareo hoe: Izay rehetra misaotra ny vadiny afa-tsy noho ny fijangajangana ihany dia mampijangajanga azy; ary na zovy na zovy no manambady izay voasaotra*, dia mijangajanga. [*Dikany araka ny grika: izay nisaorana, vehivavy nisaraka tamin''ny vadiny]'
 mg1865::mg_40::5::33:
   verse_version: mg1865
   verse_book: mg_40
@@ -1229,7 +1229,7 @@ mg1865::mg_40::6::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha mifady hanina ianareo, aza mety ho tahaka ny mpihatsaravelatsihy, izay malahelo tarehy; fa mampisotisoty ny tavany izy mba ho hitan''ny olona fa mifady. Lazaiko aminareo marina tokoa fa efa azony ny valim-pitiany.'
+  verse_text: 'Ary raha mifady hanina ianareo, aza mety ho tahaka ny mpihatsaravelatsihy, izay malahelo tarehy; fa mampisotisoty* ny tavany izy mba ho hitan''ny olona fa mifady. Lazaiko aminareo marina tokoa fa efa azony ny valim-pitiany. [*Dikany araka ny grika: manimba ny endriky ny tavany]'
 mg1865::mg_40::6::17:
   verse_version: mg1865
   verse_book: mg_40
@@ -2005,7 +2005,7 @@ mg1865::mg_40::9::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tsy misy olona manampina lamba tonta amin''ny tapa-damba tsy mbola voalòna; fa ny vaovao izay natampina dia handrovitra ny lamba, ka hitatra ny triatra.'
+  verse_text: 'Ary tsy misy olona manampina lamba tonta amin''ny tapa-damba tsy mbola voalòna*; fa ny vaovao izay natampina dia handrovitra ny lamba, ka hitatra ny triatra. [*Dikany araka ny grika: tsy mbola nolomana tamin''ny rano, lamba vaovao]'
 mg1865::mg_40::9::17:
   verse_version: mg1865
   verse_book: mg_40
@@ -4885,7 +4885,7 @@ mg1865::mg_40::18::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa nony nivoaka izany mpanompo izany, dia nahita mpanompo namany anankiray, izay nitrosa denaria* zato taminy; dia nosamboriny izy ka notraohiny sady nataony hoe: Aloavy izay trosako aminao. [*Anaram-bola tokony ho venty no heviny]'
+  verse_text: 'Nefa nony nivoaka izany mpanompo izany, dia nahita mpanompo namany anankiray, izay nitrosa denaria* zato taminy; dia nosamboriny izy ka notraohiny** sady nataony hoe: Aloavy izay trosako aminao. [*Anaram-bola tokony ho venty no heviny] [**Dikany araka ny grika: nokendainy]'
 mg1865::mg_40::18::29:
   verse_version: mg1865
   verse_book: mg_40
@@ -5277,7 +5277,7 @@ mg1865::mg_40::20::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ireo olona farany ireo dia niasa ora iray monja, kanefa nataonao mitovy aminay, izay niaritra ny fahatrotrahana sy ny hainandro.'
+  verse_text: 'Ireo olona farany ireo dia niasa ora iray monja, kanefa nataonao mitovy aminay, izay niaritra ny fahatrotrahana* sy ny hainandro. [*Dikany araka ny grika: ny havesatry ny asa]'
 mg1865::mg_40::20::13:
   verse_version: mg1865
   verse_book: mg_40
@@ -6381,7 +6381,7 @@ mg1865::mg_40::23::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ry mpitarika jamba! tantavaninareo ny moka, nefa atelinareo ny rameva.'
+  verse_text: 'Ry mpitarika jamba! tantavaninareo* ny moka, nefa atelinareo ny rameva. [*Dikany araka ny grika: sivaninareo]'
 mg1865::mg_40::23::25:
   verse_version: mg1865
   verse_book: mg_40
@@ -6389,7 +6389,7 @@ mg1865::mg_40::23::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozanareo, mpanora-dalàna sy Fariseo, mpihatsaravelatsihy! fa diovinareo ny vohon''ny kapoaka sy ny lovia, nefa ny ao anatiny dia feno rombaka sy tsy fahononana.'
+  verse_text: 'Lozanareo, mpanora-dalàna sy Fariseo, mpihatsaravelatsihy! fa diovinareo ny vohon''ny kapoaka sy ny lovia, nefa ny ao anatiny dia feno rombaka sy tsy fahononana*. [*Dikany araka ny grika: fitiavan-tena tsy voafehy]'
 mg1865::mg_40::23::26:
   verse_version: mg1865
   verse_book: mg_40
@@ -6517,7 +6517,7 @@ mg1865::mg_40::24::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Izy namaly ka nanao taminy hoe: Tsy hitanareo va ireo rehetra ireo? Lazaiko aminareo marina tokoa: Tsy havela hisy vato hifanongoa eto ka tsy horavana. [*Na: Tsy hitanareo izany rehetra izany]'
+  verse_text: 'Fa Izy namaly ka nanao taminy hoe: Tsy hitanareo va ireo rehetra ireo? Lazaiko aminareo marina tokoa: Tsy havela hisy vato hifanongoa** eto ka tsy horavana. [*Na: Tsy hitanareo izany rehetra izany] [**Dikany araka ny grika: hifanongona]'
 mg1865::mg_40::24::3:
   verse_version: mg1865
   verse_book: mg_40
@@ -7565,7 +7565,7 @@ mg1865::mg_40::26::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: 'Jesoa tao Getsemane.'
-  verse_text: 'Ary Jesoa mbamin''ny mpianany dia tonga tao amin''ny saha anankiray atao hoe Getsemane, ary hoy Izy tamin''ny mpianany: Mipetraha eto aloha ianareo, raha mbola mankeroa hivavaka Aho.'
+  verse_text: 'Ary Jesoa mbamin''ny mpianany dia tonga tao amin''ny saha anankiray atao hoe Getsemane, ary hoy Izy tamin''ny mpianany: Mipetraha eto aloha ianareo, raha mbola mankeroa* hivavaka Aho. [*Dikany araka ny grika: mandeha any lavidavitra kely any]'
 mg1865::mg_40::26::37:
   verse_version: mg1865
   verse_book: mg_40
@@ -7621,7 +7621,7 @@ mg1865::mg_40::26::43:
   verse_number: 43
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tonga Izy, dia nahita azy matory indray; fa efa nilondolondo ny masony.'
+  verse_text: 'Ary nony tonga Izy, dia nahita azy matory indray; fa efa nilondolondo* ny masony. [*Dikany araka ny grika: nihavesatra noho ny torimaso]'
 mg1865::mg_40::26::44:
   verse_version: mg1865
   verse_book: mg_40
@@ -8261,7 +8261,7 @@ mg1865::mg_40::27::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niaraka tamin''izay ny anankiray teo aminy dia nihazakazaka ka nandray sipaonjy, ary rehefa natsobony tamin''ny vinaingitra izany ka notohiziny tamin''ny volotara, dia natohony hotsentsefin''i Jesoa.'
+  verse_text: 'Ary niaraka tamin''izay ny anankiray teo aminy dia nihazakazaka ka nandray sipaonjy*, ary rehefa natsobony tamin''ny vinaingitra izany ka notohiziny tamin''ny volotara, dia natohony hotsentsefin''i Jesoa. [*Dikany araka ny grika: eponjy (fr. éponge)]'
 mg1865::mg_40::27::49:
   verse_version: mg1865
   verse_book: mg_40

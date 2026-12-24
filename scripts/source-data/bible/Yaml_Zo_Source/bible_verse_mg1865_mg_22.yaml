@@ -37,7 +37,7 @@ mg1865::mg_22::1::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mivalomainty aho, nefa tsara tarehy, ry zanakavavin''i Jerosalema, toy ny lain''i Kedara, toy ny ambain-dain''i Solomona.'
+  verse_text: 'Mivalomainty* aho, nefa tsara tarehy, ry zanakavavin''i Jerosalema, toy ny lain''i Kedara, toy ny ambain-dain''i Solomona. [*Dikany araka ny hebreo: mainty hoditra]'
 mg1865::mg_22::1::6:
   verse_version: mg1865
   verse_book: mg_22
@@ -205,7 +205,7 @@ mg1865::mg_22::2::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny malalako dia tahaka ny gazela* na ny diera* tanora; Indro, mijanona eo ala-tranonay** izy, mitsidika eo am-baravarankely, manarangarana eo amin''ny makarakara. [*Anaram-biby haingan-tongotra] [**Hebreo: ivelan''ny rindrinay]'
+  verse_text: 'Ny malalako dia tahaka ny gazela* na ny diera* tanora; Indro, mijanona eo ala-tranonay** izy, mitsidika eo am-baravarankely, manarangarana*** eo amin''ny makarakara. [*Anaram-biby haingan-tongotra] [**Hebreo: ivelan''ny rindrinay] [***Dikany araka ny hebreo: mitsirika]'
 mg1865::mg_22::2::10:
   verse_version: mg1865
   verse_book: mg_22
@@ -293,7 +293,7 @@ mg1865::mg_22::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hitan''ny antily izay mandehandeha eny an-tanàna aho; Dia hoy izaho: Sao mba hitanareo lahy ilay tian''ny fanahiko iny?'
+  verse_text: 'Hitan''ny antily* izay mandehandeha eny an-tanàna aho; Dia hoy izaho: Sao mba hitanareo lahy ilay tian''ny fanahiko iny? [*Dikany araka ny hebreo: mpiambina]'
 mg1865::mg_22::3::4:
   verse_version: mg1865
   verse_book: mg_22
@@ -317,7 +317,7 @@ mg1865::mg_22::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: 'Ny amin''ny nampakarana an-dravehivavy'
-  verse_text: 'Iza moa iry vehivavy miakatra avy any an''efitra, tahaka ny setroka mitankosina, sady tsara fofona amin''ny miora sy ny ditin-kazo mani-pofona mbamin''ny vovoka manitra samy hafa entin''ny mpandranto?'
+  verse_text: 'Iza moa iry vehivavy miakatra avy any an''efitra, tahaka ny setroka mitankosina*, sady tsara fofona amin''ny miora sy ny ditin-kazo mani-pofona mbamin''ny vovoka manitra samy hafa entin''ny mpandranto? [*Dikany araka ny hebreo: miakatra toy ny andry]'
 mg1865::mg_22::3::7:
   verse_version: mg1865
   verse_book: mg_22
@@ -573,7 +573,7 @@ mg1865::mg_22::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny lohany dia toy ny tena volamena tsara; Ny volony dia milantolanto sady mangilohilo toy ny goaika.'
+  verse_text: 'Ny lohany dia toy ny tena volamena tsara; Ny volony dia milantolanto sady mangilohilo* toy ny goaika. [*Dikany araka ny hebreo: mainty manganohano]'
 mg1865::mg_22::5::12:
   verse_version: mg1865
   verse_book: mg_22
@@ -653,7 +653,7 @@ mg1865::mg_22::6::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Avilio ny masonao tsy hijery ahy, Fa mampiontanontana ny foko izy; Ny volonao dia tahaka ny osy andiany, izay mandriandry eny ankilan''i Gileada.'
+  verse_text: 'Avilio ny masonao tsy hijery ahy, Fa mampiontanontana* ny foko izy; Ny volonao dia tahaka ny osy andiany, izay mandriandry eny ankilan''i Gileada. [*Dikany araka ny hebreo: mandresy ahy, mampikorontana ny foko]'
 mg1865::mg_22::6::6:
   verse_version: mg1865
   verse_book: mg_22
@@ -733,7 +733,7 @@ mg1865::mg_22::7::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny foitrao dia tahaka ny tomaboha kivorivory; Tsy ho diso divay noharoharoan-java-manitra anie izy! Ny kibonao dia tahaka ny vary tritika voatoby sady voaravaka lilia manodidina.'
+  verse_text: 'Ny foitrao dia tahaka ny tomaboha kivorivory*; Tsy ho diso divay noharoharoan-java-manitra anie izy! Ny kibonao dia tahaka ny vary tritika voatoby sady voaravaka lilia manodidina. [*Dikany araka ny hebreo: boribory]'
 mg1865::mg_22::7::4:
   verse_version: mg1865
   verse_book: mg_22
@@ -829,7 +829,7 @@ mg1865::mg_22::8::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Enga anie ka ho tahaka ny anadahiko, izay ninono an''ineny, ianao! Dia ho nahita anao teny ala-trano aho ka ho nanoroka anao. Eny tsy ho azon''olona notevatevaina aho.'
+  verse_text: 'Enga anie ka ho tahaka ny anadahiko, izay ninono an''ineny, ianao! Dia ho nahita anao teny ala-trano aho ka ho nanoroka anao. Eny tsy ho azon''olona notevatevaina* aho. [*Dikany araka ny hebreo: nohamavoina]'
 mg1865::mg_22::8::2:
   verse_version: mg1865
   verse_book: mg_22

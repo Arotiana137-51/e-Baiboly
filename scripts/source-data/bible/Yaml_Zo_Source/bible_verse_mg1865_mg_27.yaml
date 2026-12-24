@@ -237,7 +237,7 @@ mg1865::mg_27::2::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha tsy hampahafantarinareo ahy ny nofy, dia lalàna iray monja no hitondrana anareo; fa ianareo miray tetika hilaza teny lainga sy arirarira foana eto anatrehako mandra-pahatongan''izay andro mahamety*; koa ambarao ahy ny nofy, dia ho fantatro fa mahalaza ny heviny amiko koa ianareo. [*Aramiana. mandra-piovan''ny andro]'
+  verse_text: 'Fa raha tsy hampahafantarinareo ahy ny nofy, dia lalàna iray monja no hitondrana anareo; fa ianareo miray tetika hilaza teny lainga sy arirarira** foana eto anatrehako mandra-pahatongan''izay andro mahamety*; koa ambarao ahy ny nofy, dia ho fantatro fa mahalaza ny heviny amiko koa ianareo. [*Aramiana. mandra-piovan''ny andro] [**Dikany araka ny aramea: teny ratsy sy fitaka]'
 mg1865::mg_27::2::10:
   verse_version: mg1865
   verse_book: mg_27
@@ -437,7 +437,7 @@ mg1865::mg_27::2::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nijery ianao ambara-pahanisy vato voaendaka, nefa tsy nendahan-tanana, ary namely ilay sary teo amin''ny tongony vy sy tanimanga iny ka nahatorotoro azy.'
+  verse_text: 'Nijery ianao ambara-pahanisy vato voaendaka*, nefa tsy nendahan-tanana, ary namely ilay sary teo amin''ny tongony vy sy tanimanga iny ka nahatorotoro azy. [*Dikany araka ny aramea: notapahina tamin''ny tendrombohitra]'
 mg1865::mg_27::2::35:
   verse_version: mg1865
   verse_book: mg_27
@@ -525,7 +525,7 @@ mg1865::mg_27::2::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa toy ilay nahitanao ny vato nendahana tamin''ny tendrombohitra, nefa tsy nendahan-tanana, sy ny nanorotoroany ny vy sy ny varahina sy ny tanimanga sy ny volafotsy ary ny volamena, dia ampahafantarin''Andriamanitra lehibe ny mpanjaka ny amin''ny zavatra ho avy rahatrizay: marina ny nofy, ary tsy maintsy ho to ny heviny.'
+  verse_text: 'Fa toy ilay nahitanao ny vato nendahana* tamin''ny tendrombohitra, nefa tsy nendahan-tanana, sy ny nanorotoroany ny vy sy ny varahina sy ny tanimanga sy ny volafotsy ary ny volamena, dia ampahafantarin''Andriamanitra lehibe ny mpanjaka ny amin''ny zavatra ho avy rahatrizay: marina ny nofy, ary tsy maintsy ho to ny heviny. [*Dikany araka ny aramea: notapahina]'
 mg1865::mg_27::2::46:
   verse_version: mg1865
   verse_book: mg_27
@@ -773,7 +773,7 @@ mg1865::mg_27::3::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifanatona ny solo-mpanjaka sy ny mpanapaka sy ny governora ary ny mpanolotsain''ny mpanjaka ka nahita ireo lehilahy ireo, fa tsy nanan-kery hampaninona ny tenany akory ny afo, na nisy singam-bolo nikainkona tamin''ny lohany, na niova ny lobany, ary tsy nisy fofon''afo akory taminy.'
+  verse_text: 'Dia nifanatona ny solo-mpanjaka sy ny mpanapaka sy ny governora ary ny mpanolotsain''ny mpanjaka ka nahita ireo lehilahy ireo, fa tsy nanan-kery hampaninona ny tenany akory ny afo, na nisy singam-bolo nikainkona* tamin''ny lohany, na niova ny lobany, ary tsy nisy fofon''afo akory taminy. [*Dikany araka ny aramea: may kely]'
 mg1865::mg_27::3::28:
   verse_version: mg1865
   verse_book: mg_27
@@ -1141,7 +1141,7 @@ mg1865::mg_27::5::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivaloarika ny tarehin''ny mpanjaka, ary naharaiki-tahotra azy ny eritreriny, ka dia nivahavaha ny valahany, sady niady ny lohaliny.'
+  verse_text: 'Dia nivaloarika ny tarehin''ny mpanjaka, ary naharaiki-tahotra azy ny eritreriny, ka dia nivahavaha* ny valahany, sady niady ny lohaliny. [*Dikany araka ny aramea: nilefy ny tongony]'
 mg1865::mg_27::5::7:
   verse_version: mg1865
   verse_book: mg_27
@@ -1389,7 +1389,7 @@ mg1865::mg_27::6::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia somaritaka nivory ho any amin''ny mpanjaka ireo komandy lehibe sy solo-mpanjaka ireo; ary izao no nataony taminy: Ry Dariosa mpanjaka o, ho velona mandrakizay anie ianao.'
+  verse_text: 'Dia somaritaka* nivory ho any amin''ny mpanjaka ireo komandy lehibe sy solo-mpanjaka ireo; ary izao no nataony taminy: Ry Dariosa mpanjaka o, ho velona mandrakizay anie ianao. [*Dikany araka ny aramea: niara-nirohotra]'
 mg1865::mg_27::6::8:
   verse_version: mg1865
   verse_book: mg_27
@@ -1621,7 +1621,7 @@ mg1865::mg_27::7::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nony afaka izany, dia nahita tamin''ny fahitana tamin''ny alina aho, ary, indro ny fahefatra, biby mahatsiravina sady matanjaka sy mahery indrindra, ary nanana nify vy lehibe izy; nihinana sy nanotahota izy, ary ny sisa tsy laniny dia nohosihosen''ny tongony; ary hafa noho ny biby rehetra teo alohany izy sady nanana tandroka folo.'
+  verse_text: 'Nony afaka izany, dia nahita tamin''ny fahitana tamin''ny alina aho, ary, indro ny fahefatra, biby mahatsiravina sady matanjaka sy mahery indrindra, ary nanana nify vy lehibe izy; nihinana sy nanotahota* izy, ary ny sisa tsy laniny dia nohosihosen''ny tongony; ary hafa noho ny biby rehetra teo alohany izy sady nanana tandroka folo. [*Dikany araka ny aramea: nanorotoro]'
 mg1865::mg_27::7::8:
   verse_version: mg1865
   verse_book: mg_27
@@ -2149,7 +2149,7 @@ mg1865::mg_27::9::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Andriamanitra o, atongilano ny sofinao, ka mihainoa; ahirato ny masonao, ka jereo ny fahafoananay sy ny tanàna izay nantsoina amin''ny anaranao; fa tsy amin''ny fahamarinanay no andoaranay ny fifonanay eto anatrehanao, fa amin''ny halehiben''ny indrafonao.'
+  verse_text: 'Andriamanitra o, atongilano ny sofinao, ka mihainoa; ahirato ny masonao, ka jereo ny fahafoananay sy ny tanàna izay nantsoina amin''ny anaranao; fa tsy amin''ny fahamarinanay no andoaranay* ny fifonanay eto anatrehanao, fa amin''ny halehiben''ny indrafonao. [*Dikany araka ny hebreo: anaterananay]'
 mg1865::mg_27::9::19:
   verse_version: mg1865
   verse_book: mg_27
@@ -2477,7 +2477,7 @@ mg1865::mg_27::11::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia hisafoaka ny mpanjakan''ny atsimo, ka hivoaka hiady aminy izy, dia amin''ny mpanjakan''ny avaratra, ary izy hanangona maro be; ary ny maro be dia hatolotra ho eo an-tanany.'
+  verse_text: 'Ary dia hisafoaka* ny mpanjakan''ny atsimo, ka hivoaka hiady aminy izy, dia amin''ny mpanjakan''ny avaratra, ary izy hanangona maro be; ary ny maro be dia hatolotra ho eo an-tanany. [*Dikany araka ny hebreo: ho tezitra mafy]'
 mg1865::mg_27::11::12:
   verse_version: mg1865
   verse_book: mg_27
@@ -2557,7 +2557,7 @@ mg1865::mg_27::11::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hisy olona famingavinga hitsangana handimby io indray, izay tsy homena ny voninahitry ny fanjakana; fa hiditra tsy ampoizina izy ka hahazo ny fanjakana amin''ny fahafetsena,'
+  verse_text: 'Ary hisy olona famingavinga* hitsangana handimby io indray, izay tsy homena ny voninahitry ny fanjakana; fa hiditra tsy ampoizina izy ka hahazo ny fanjakana amin''ny fahafetsena, [*Dikany araka ny hebreo: olona nohamavoina]'
 mg1865::mg_27::11::22:
   verse_version: mg1865
   verse_book: mg_27
@@ -2781,7 +2781,7 @@ mg1865::mg_27::12::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: 'Teny farany'
-  verse_text: 'Ary ianao, ry Daniela, dia ahoroninao ny teny, ka asio tombo-kase ny taratasy mandra-pihavin''ny andro farany; maro no hazoto mandinika*, ka hitombo ny fahalalana. [*Hebreo: hivoivoy]'
+  verse_text: 'Ary ianao, ry Daniela, dia ahoroninao** ny teny, ka asio tombo-kase ny taratasy mandra-pihavin''ny andro farany; maro no hazoto mandinika*, ka hitombo ny fahalalana. [*Hebreo: hivoivoy] [**Dikany araka ny hebreo: akatony, tehirizo]'
 mg1865::mg_27::12::5:
   verse_version: mg1865
   verse_book: mg_27

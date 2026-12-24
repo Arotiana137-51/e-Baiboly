@@ -661,7 +661,7 @@ mg1865::mg_5::2::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanefa ny tanin''ny taranak''i Amona no tsy nakekenareo, dia ny tany amoron''ny lohasahan-driaka Jaboka, sy ny tanàna ao amin''ny tany havoana, ary izay rehetra nandraran''i Jehovah Andriamanitsika antsika.'
+  verse_text: 'Kanefa ny tanin''ny taranak''i Amona no tsy nakekenareo*, dia ny tany amoron''ny lohasahan-driaka Jaboka, sy ny tanàna ao amin''ny tany havoana, ary izay rehetra nandraran''i Jehovah Andriamanitsika antsika. [*Dikany araka ny hebreo: tsy nanatonanareo]'
 mg1865::mg_5::3::1:
   verse_version: mg1865
   verse_book: mg_5
@@ -3525,7 +3525,7 @@ mg1865::mg_5::15::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia halainao ny haolo ka hotevehinao amin''ny varavarana ny sofiny, dia ho mpanomponao mandrakizay izy. Ary toy izany koa no hataonao amin''ny ankizivavinao.'
+  verse_text: 'dia halainao ny haolo ka hotevehinao* amin''ny varavarana ny sofiny, dia ho mpanomponao mandrakizay izy. Ary toy izany koa no hataonao amin''ny ankizivavinao. [*Dikany araka ny hebreo: hotrobahinao]'
 mg1865::mg_5::15::18:
   verse_version: mg1865
   verse_book: mg_5
@@ -3885,7 +3885,7 @@ mg1865::mg_5::17::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary aoka tsy hamporafy maro izy, fandrao hivily ny fony; ary aoka tsy hamory volafotsy na volamena be ho azy izy.'
+  verse_text: 'Ary aoka tsy hamporafy* maro izy, fandrao hivily ny fony; ary aoka tsy hamory volafotsy na volamena be ho azy izy. [*Dikany araka ny hebreo: haka vady maro]'
 mg1865::mg_5::17::18:
   verse_version: mg1865
   verse_book: mg_5
@@ -4533,7 +4533,7 @@ mg1865::mg_5::21::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: 'Ny amin''ny lovan''ny lahimatoa'
-  verse_text: 'Raha misy lehilahy mamporafy, ka ny anankiray tiany, fa ny anankiray kosa tsy tiany, ary samy miteraka zaza aminy izy roa vavy, na ny tiany na ny tsy tiany, ary zanak''ilay tsy tiany no lahimatoa:'
+  verse_text: 'Raha misy lehilahy mamporafy*, ka ny anankiray tiany, fa ny anankiray kosa tsy tiany, ary samy miteraka zaza aminy izy roa vavy, na ny tiany na ny tsy tiany, ary zanak''ilay tsy tiany no lahimatoa: [*Dikany araka ny hebreo: manana vady roa]'
 mg1865::mg_5::21::16:
   verse_version: mg1865
   verse_book: mg_5
@@ -4829,7 +4829,7 @@ mg1865::mg_5::22::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hanome sekely volafotsy dimam-polo ho an''ny rain-drazazavavy ralehilahy izay nandry taminy; ary hovadiny izy, satria efa nosavihiny sady nandriany; ary tsy azony hisaorana izy amin''ny andro rehetra hiainany.'
+  verse_text: 'dia hanome sekely volafotsy dimam-polo ho an''ny rain-drazazavavy ralehilahy izay nandry taminy; ary hovadiny izy, satria efa nosavihiny* sady nandriany; ary tsy azony hisaorana izy amin''ny andro rehetra hiainany. [*Dikany araka ny hebreo: notereny, nolotoiny]'
 mg1865::mg_5::23::1:
   verse_version: mg1865
   verse_book: mg_5
@@ -5533,7 +5533,7 @@ mg1865::mg_5::27::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary amin''ny andro izay hitànareo an''i Jordana ho any amin''ny tany izay omen''i Jehovah Andriamanitrao anao, dia manangàna vato lehibe ho anao, ka lalory sokay;'
+  verse_text: 'Ary amin''ny andro izay hitànareo an''i Jordana ho any amin''ny tany izay omen''i Jehovah Andriamanitrao anao, dia manangàna vato lehibe ho anao, ka lalory* sokay; [*Dikany araka ny hebreo: hosory]'
 mg1865::mg_5::27::3:
   verse_version: mg1865
   verse_book: mg_5
@@ -5917,7 +5917,7 @@ mg1865::mg_5::28::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hataon''i Jehovah vovoka sy jofo ny ranonorana amin''ny taninao; avy any an-danitra no hidinan''izany aminao mandra-paharinganao.'
+  verse_text: 'Hataon''i Jehovah vovoka sy jofo* ny ranonorana amin''ny taninao; avy any an-danitra no hidinan''izany aminao mandra-paharinganao. [*Dikany araka ny hebreo: vovoka manidina]'
 mg1865::mg_5::28::25:
   verse_version: mg1865
   verse_book: mg_5
@@ -6157,7 +6157,7 @@ mg1865::mg_5::28::54:
   verse_number: 54
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny lehilahy malemilemy sy mihantahanta indrindra eo aminao dia ho ratsy fijery ny rahalahiny sy ny vadiny andefimandry ary ny zanany sisa,'
+  verse_text: 'Ny lehilahy malemilemy sy mihantahanta indrindra eo aminao dia ho ratsy fijery ny rahalahiny sy ny vadiny andefimandry* ary ny zanany sisa, [*Dikany araka ny hebreo: ny vadiny malalany indrindra]'
 mg1865::mg_5::28::55:
   verse_version: mg1865
   verse_book: mg_5
@@ -7181,7 +7181,7 @@ mg1865::mg_5::32::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ahy ny famaliana sy ny fampanodiavana, Raha avy izay hahasolafaka ny tongony; Fa antomotra ny andro hahitany loza, Ary ho avy faingana ny zava-boatendry hanjo azy.'
+  verse_text: 'Ahy ny famaliana sy ny fampanodiavana*, Raha avy izay hahasolafaka ny tongony; Fa antomotra ny andro hahitany loza, Ary ho avy faingana ny zava-boatendry hanjo azy. [*Dikany araka ny hebreo: ny famaliana ny ratsy natao]'
 mg1865::mg_5::32::36:
   verse_version: mg1865
   verse_book: mg_5

@@ -333,7 +333,7 @@ mg1865::mg_12::2::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nitodika izy ka nahita azy, dia nanozona azy tamin''ny anaran''i Jehovah. Ary dia nisy beravavy roa avy tany an''ala namiravira roa amby efa-polo tamin''ireo ankizilahy madinika ireo.'
+  verse_text: 'Ary nitodika izy ka nahita azy, dia nanozona azy tamin''ny anaran''i Jehovah. Ary dia nisy beravavy* roa avy tany an''ala namiravira roa amby efa-polo tamin''ireo ankizilahy madinika ireo. [*Dikany araka ny hebreo: orsa vavy (fr. ourse)]'
 mg1865::mg_12::2::25:
   verse_version: mg1865
   verse_book: mg_12
@@ -717,7 +717,7 @@ mg1865::mg_12::4::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia notrotroin''ilay zatovo izy ka nentiny ho any amin-dreniny, ary nampofoiny izy mandra-pitataovovonan''ny andro, dia maty.'
+  verse_text: 'Dia notrotroin''ilay zatovo izy ka nentiny ho any amin-dreniny, ary nampofoiny* izy mandra-pitataovovonan''ny andro, dia maty. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_12::4::21:
   verse_version: mg1865
   verse_book: mg_12
@@ -749,7 +749,7 @@ mg1865::mg_12::4::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ravehivavy dia nanisy lasely ny borikivavy, ka hoy izy tamin''ny zatovony: Ampandehano izy, ka mizora; aza miahotrahotra akory amin''ny fampandehananao azy, raha tsy ampijanoniko ianao.'
+  verse_text: 'Ary ravehivavy dia nanisy lasely ny borikivavy, ka hoy izy tamin''ny zatovony: Ampandehano izy, ka mizora; aza miahotrahotra* akory amin''ny fampandehananao azy, raha tsy ampijanoniko ianao. [*Dikany araka ny hebreo: aza mampiadana ny dia]'
 mg1865::mg_12::4::25:
   verse_version: mg1865
   verse_book: mg_12
@@ -869,7 +869,7 @@ mg1865::mg_12::4::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny anankiray nivoaka tany an-tsaha hitsongo anana ka nahita voantangomboalavo maniry ho azy, dia nanangona voany iray trotroana avy amin''io; ary nony tonga izy, dia nosolatsolarany narotsany tao amin''ny vilany nisy ny hanina, fa tsy nisy nahafantatra.'
+  verse_text: 'Ary ny anankiray nivoaka tany an-tsaha hitsongo anana ka nahita voantangomboalavo maniry ho azy, dia nanangona voany iray trotroana avy amin''io; ary nony tonga izy, dia nosolatsolarany* narotsany tao amin''ny vilany nisy ny hanina, fa tsy nisy nahafantatra. [*Dikany araka ny hebreo: notetehiny madinika]'
 mg1865::mg_12::4::40:
   verse_version: mg1865
   verse_book: mg_12
@@ -877,7 +877,7 @@ mg1865::mg_12::4::40:
   verse_number: 40
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka dia noloarany hohanin''ny olona izany. Ary raha mbola nihinana izy, dia nitaraina hoe: Ry lehilahin''Andriamanitra o, misy mahafaty* ao am-bilany. Ary tsy azony nohanina. [*Hebreo: fahafatesana]'
+  verse_text: 'Ka dia noloarany** hohanin''ny olona izany. Ary raha mbola nihinana izy, dia nitaraina hoe: Ry lehilahin''Andriamanitra o, misy mahafaty* ao am-bilany. Ary tsy azony nohanina. [*Hebreo: fahafatesana] [**Dikany araka ny hebreo: nasiany tao anaty lovia]'
 mg1865::mg_12::4::41:
   verse_version: mg1865
   verse_book: mg_12
@@ -1645,7 +1645,7 @@ mg1865::mg_12::8::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Hazaela: Nahoana no mitomany ianao, tompoko? Ary izy namaly hoe: Satria fantatro izay ratsy hataonao amin''ny Zanak''Isiraely: ny fiarovany mafy hodoranao, ny zatovony hovonoinao amin''ny sabatra, ny zanany madinika hotorotoroinao, ary izay bevohoka eo aminy hotatahanao.'
+  verse_text: 'Ary hoy Hazaela: Nahoana no mitomany ianao, tompoko? Ary izy namaly hoe: Satria fantatro izay ratsy hataonao amin''ny Zanak''Isiraely: ny fiarovany mafy hodoranao, ny zatovony hovonoinao amin''ny sabatra, ny zanany madinika hotorotoroinao, ary izay bevohoka eo aminy hotatahanao*. [*Dikany araka ny hebreo: horovitinao ny kibony]'
 mg1865::mg_12::8::13:
   verse_version: mg1865
   verse_book: mg_12
@@ -1837,7 +1837,7 @@ mg1865::mg_12::9::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hamely ny tamingan''i Ahaba tomponao ianao, mba hampanodiaviko an''i Jezebela ny ran''ny mpaminany mpanompoko sy ny ran''ny mpanompon''i Jehovah rehetra.'
+  verse_text: 'Ary hamely ny tamingan''i Ahaba tomponao ianao, mba hampanodiaviko* an''i Jezebela ny ran''ny mpaminany mpanompoko sy ny ran''ny mpanompon''i Jehovah rehetra. [*Dikany araka ny hebreo: mba hamaliako ny ran''ny mpaminany amin''i Jezebela]'
 mg1865::mg_12::9::8:
   verse_version: mg1865
   verse_book: mg_12
@@ -1941,7 +1941,7 @@ mg1865::mg_12::9::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpitily nilaza indray hoe: Tonga teny aminy koa iny, fa tsy niverina; ary ny fampiriotrany dia hoatra ny fampiriotran''i Jeho, zanak''i Nimsy; fa mampiriotra hoatra ny olona adala izy.'
+  verse_text: 'Ary ny mpitily nilaza indray hoe: Tonga teny aminy koa iny, fa tsy niverina; ary ny fampiriotrany dia hoatra ny fampiriotran''i Jeho, zanak''i Nimsy; fa mampiriotra* hoatra ny olona adala izy. [*Dikany araka ny hebreo: mitondra kalesy mafy dia mafy]'
 mg1865::mg_12::9::21:
   verse_version: mg1865
   verse_book: mg_12
@@ -3261,7 +3261,7 @@ mg1865::mg_12::15::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamin''izany Menahema dia niala tany Tirza ka namely an''i Tifsa mbamin''izay rehetra tao hatramin''ny sisin-taniny; fa tsy namoha vavahady azy Tifsa, ka dia nasiany, ary izay bevohoka rehetra tao notatahany.'
+  verse_text: 'Tamin''izany Menahema dia niala tany Tirza ka namely an''i Tifsa mbamin''izay rehetra tao hatramin''ny sisin-taniny; fa tsy namoha vavahady azy Tifsa, ka dia nasiany, ary izay bevohoka rehetra tao notatahany*. [*Dikany araka ny hebreo: norovitiny ny kibony]'
 mg1865::mg_12::15::17:
   verse_version: mg1865
   verse_book: mg_12
@@ -4125,7 +4125,7 @@ mg1865::mg_12::18::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa moa haitraitro va izao niakarako izao? Tsia, fa Jehovah no naniraka ahy handrava ity tany ity ka nanao hoe: Miakara hamely ity tany ity, ka ravao izy.'
+  verse_text: 'Koa moa haitraitro* va izao niakarako izao? Tsia, fa Jehovah no naniraka ahy handrava ity tany ity ka nanao hoe: Miakara hamely ity tany ity, ka ravao izy. [*Dikany araka ny hebreo: tsy nahazo baiko tamin''i Jehovah, araka ny sitrapoko fotsiny]'
 mg1865::mg_12::18::26:
   verse_version: mg1865
   verse_book: mg_12
@@ -4277,7 +4277,7 @@ mg1865::mg_12::19::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa, indro, Izaho efa hanisy fanahy ao anatiny, ary hahare siosio izy ka hiverina ho any amin''ny taniny, dia hataoko lavon-tsabatra any an-taniny izy.'
+  verse_text: 'Fa, indro, Izaho efa hanisy fanahy ao anatiny, ary hahare siosio* izy ka hiverina ho any amin''ny taniny, dia hataoko lavon-tsabatra any an-taniny izy. [*Dikany araka ny hebreo: tsaho, vaovao bitsika]'
 mg1865::mg_12::19::8:
   verse_version: mg1865
   verse_book: mg_12
@@ -4405,7 +4405,7 @@ mg1865::mg_12::19::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny irakao no nihaikanao ny Tompo hoe: Tamin''ny kalesiko maro no niakarako tany an-tampon''ny tendrombohitra, tao afovoan''i Libanona, ary hokapaiko ny sedera avo sy ny kypreso voafantina; dia hiditra any amin''ny faran''ny azo iakarana ao aho sy any amin''ny alany midokadoka.'
+  verse_text: 'Ny irakao no nihaikanao ny Tompo hoe: Tamin''ny kalesiko maro no niakarako tany an-tampon''ny tendrombohitra, tao afovoan''i Libanona, ary hokapaiko ny sedera avo sy ny kypreso voafantina; dia hiditra any amin''ny faran''ny azo iakarana ao aho sy any amin''ny alany midokadoka*. [*Dikany araka ny hebreo: matevina, mikitroka]'
 mg1865::mg_12::19::24:
   verse_version: mg1865
   verse_book: mg_12
@@ -4445,7 +4445,7 @@ mg1865::mg_12::19::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Satria efa tezitra amiko ianao, ary efa tonga ato an-tsofiko ny fireharehanao, dia hasiako ny masom-biko ny oronao, ary hasiako ny lamboridiko ny vavanao, ary hampivereniko amin''ny lalana izay nihavianao ianao.'
+  verse_text: 'Satria efa tezitra amiko ianao, ary efa tonga ato an-tsofiko ny fireharehanao, dia hasiako ny masom-biko ny oronao, ary hasiako ny lamboridiko* ny vavanao, ary hampivereniko amin''ny lalana izay nihavianao ianao. [*Dikany araka ny hebreo: fehim-bava (fr. bride)]'
 mg1865::mg_12::19::29:
   verse_version: mg1865
   verse_book: mg_12

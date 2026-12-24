@@ -29,7 +29,7 @@ mg1865::mg_17::1::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nasehony andro maro, dia valo-polo amby zato andro, ny harena amam-boninahitry ny fanjakany ary ny tabiha sy rehareha momba ny fahalehibiazany.'
+  verse_text: 'ary nasehony andro maro, dia valo-polo amby zato andro, ny harena amam-boninahitry ny fanjakany ary ny tabiha* sy rehareha momba ny fahalehibiazany. [*Dikany araka ny hebreo: ny haja sy ny voninahitra]'
 mg1865::mg_17::1::5:
   verse_version: mg1865
   verse_book: mg_17
@@ -141,7 +141,7 @@ mg1865::mg_17::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary na dia amin''izao andro izao aza ny andriambavin''i Persia sy Media, izay mandre ny nataon''ny vadin''ny mpanjaka, dia samy hilaza izany amin''ny mpanapaka rehetra voatendrin''ny mpanjaka; ka dia ho loza loatra ny famingavingana sy ny faniratsirana.'
+  verse_text: 'Ary na dia amin''izao andro izao aza ny andriambavin''i Persia sy Media, izay mandre ny nataon''ny vadin''ny mpanjaka, dia samy hilaza izany amin''ny mpanapaka rehetra voatendrin''ny mpanjaka; ka dia ho loza loatra ny famingavingana* sy ny faniratsirana. [*Dikany araka ny hebreo: fanamavoana]'
 mg1865::mg_17::1::19:
   verse_version: mg1865
   verse_book: mg_17
@@ -869,7 +869,7 @@ mg1865::mg_17::7::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa namidy izahay, dia izaho sy ny fireneko, mba haringana sy hovonoina ary haripaka; fa raha tahìny namidy ho andevolahy sy ho andevovavy izahay, dia ho nangina ihany aho; kanefa anie tsy mahonitra ny fatiantoky ny mpanjaka tsinona ilay fahavalo e.'
+  verse_text: 'fa namidy izahay, dia izaho sy ny fireneko, mba haringana sy hovonoina ary haripaka; fa raha tahìny namidy ho andevolahy sy ho andevovavy izahay, dia ho nangina ihany aho; kanefa anie tsy mahonitra* ny fatiantoky ny mpanjaka tsinona ilay fahavalo e. [*Dikany araka ny hebreo: tsy ho ampy hanonerana ny fatiantoky ny mpanjaka]'
 mg1865::mg_17::7::5:
   verse_version: mg1865
   verse_book: mg_17
@@ -877,7 +877,7 @@ mg1865::mg_17::7::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia namaly Ahasoerosy mpanjaka ka nanao tamin''i Estera, vadin''ny mpanjaka, hoe: Iza moa izany, ary aiza no hisy hasesiky ny fony hanao izany akory?'
+  verse_text: 'Dia namaly Ahasoerosy mpanjaka ka nanao tamin''i Estera, vadin''ny mpanjaka, hoe: Iza moa izany, ary aiza no hisy hasesiky* ny fony hanao izany akory? [*Dikany araka ny hebreo: nahasahy]'
 mg1865::mg_17::7::6:
   verse_version: mg1865
   verse_book: mg_17

@@ -53,7 +53,7 @@ mg1865::mg_25::1::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsaroan''i Jerosalema amin''ny andro fahoriany sy fanjenjenany ny zava-tsoa rehetra izay nananany hatry ny ela; Fa nony naripaky ny fahavalo ny olony, ka tsy nisy namonjy azy, dia nahita azy ny fahavalo ka nihomehy ny faharavany*. [*Hebreo: fitsaharany]'
+  verse_text: 'Tsaroan''i Jerosalema amin''ny andro fahoriany sy fanjenjenany** ny zava-tsoa rehetra izay nananany hatry ny ela; Fa nony naripaky ny fahavalo ny olony, ka tsy nisy namonjy azy, dia nahita azy ny fahavalo ka nihomehy ny faharavany*. [*Hebreo: fitsaharany] [**Dikany araka ny hebreo: ny fahoriany sy ny fivezivezeny]'
 mg1865::mg_25::1::8:
   verse_version: mg1865
   verse_book: mg_25
@@ -61,7 +61,7 @@ mg1865::mg_25::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa nanota dia nanota Jerosalema, ka izany no nahatonga azy ho fahavetavetana; izay rehetra nanaja azy dia mamingavinga azy, satria efa nahita ny fitanjahany ireny; Eny, na ny tenany aza dia miferinaina sady miamboho.'
+  verse_text: 'Efa nanota dia nanota Jerosalema, ka izany no nahatonga azy ho fahavetavetana; izay rehetra nanaja azy dia mamingavinga azy, satria efa nahita ny fitanjahany ireny; Eny, na ny tenany aza dia miferinaina* sady miamboho. [*Dikany araka ny hebreo: misento]'
 mg1865::mg_25::1::9:
   verse_version: mg1865
   verse_book: mg_25
@@ -109,7 +109,7 @@ mg1865::mg_25::1::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny ziogan''ny fahotako nofehezin''ny tanany; Voaolana ireny ka tonga eo an-katoko; noketrahiny ny heriko; Natolotry ny Tompo ho eo an-tanan''izay tsy leoko aho.'
+  verse_text: 'Ny ziogan''ny fahotako nofehezin''ny tanany; Voaolana ireny ka tonga eo an-katoko; noketrahiny* ny heriko; Natolotry ny Tompo ho eo an-tanan''izay tsy leoko aho. [*Dikany araka ny hebreo: nampihena]'
 mg1865::mg_25::1::15:
   verse_version: mg1865
   verse_book: mg_25
@@ -469,7 +469,7 @@ mg1865::mg_25::3::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Novokisany zava-mangidy aho ary nobobohany zava-mahafaty.'
+  verse_text: 'Novokisany zava-mangidy aho ary nobobohany* zava-mahafaty. [*Dikany araka ny hebreo: nampamamoiny]'
 mg1865::mg_25::3::16:
   verse_version: mg1865
   verse_book: mg_25
@@ -477,7 +477,7 @@ mg1865::mg_25::3::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: VAO
-  verse_text: 'Ary notorotoroiny tamin''ny sila-bato ny nifiko, sady natsinkasinkasiny tamin''ny lavenona aho.'
+  verse_text: 'Ary notorotoroiny tamin''ny sila-bato ny nifiko, sady natsinkasinkasiny* tamin''ny lavenona aho. [*Dikany araka ny hebreo: natsindriny tao anatin''ny]'
 mg1865::mg_25::3::17:
   verse_version: mg1865
   verse_book: mg_25
@@ -501,7 +501,7 @@ mg1865::mg_25::3::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: ZAINA
-  verse_text: 'Tsarovy ny fahoriako sy ny fanjenjenako, dia ny zava-mahafaty sy ny rano mangidy.'
+  verse_text: 'Tsarovy ny fahoriako sy ny fanjenjenako*, dia ny zava-mahafaty sy ny rano mangidy. [*Dikany araka ny hebreo: ny fahoriako sy ny fivezivezeko]'
 mg1865::mg_25::3::20:
   verse_version: mg1865
   verse_book: mg_25
@@ -917,7 +917,7 @@ mg1865::mg_25::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay nihinana zava-py dia mahantra eny an-dalambe; Izay notezaina tamin''ny jaky dia mandamaka eny amin''ny zezika.'
+  verse_text: 'Izay nihinana zava-py dia mahantra eny an-dalambe; Izay notezaina tamin''ny jaky dia mandamaka* eny amin''ny zezika. [*Dikany araka ny hebreo: mandry eo amin''ny]'
 mg1865::mg_25::4::6:
   verse_version: mg1865
   verse_book: mg_25
@@ -989,7 +989,7 @@ mg1865::mg_25::4::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Niraparapa toy ny jamba teny an-dalambe izy, sady voahosin-drà ny tenany, ka tsy nisy sahy nikasika ny akanjony.'
+  verse_text: 'Niraparapa* toy ny jamba teny an-dalambe izy, sady voahosin-drà ny tenany, ka tsy nisy sahy nikasika ny akanjony. [*Dikany araka ny hebreo: nirenireny]'
 mg1865::mg_25::4::15:
   verse_version: mg1865
   verse_book: mg_25
@@ -1029,7 +1029,7 @@ mg1865::mg_25::4::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny mpanenjika anay dia haingam-pandeha noho ny voromahery eny amin''ny lanitra, ka miolomay manenjika anay any an-tendrombohitra ary manotrika anay any an''efitra izy.'
+  verse_text: 'Ny mpanenjika anay dia haingam-pandeha noho ny voromahery eny amin''ny lanitra, ka miolomay* manenjika anay any an-tendrombohitra ary manotrika anay any an''efitra izy. [*Dikany araka ny hebreo: manenjika mafy]'
 mg1865::mg_25::4::20:
   verse_version: mg1865
   verse_book: mg_25

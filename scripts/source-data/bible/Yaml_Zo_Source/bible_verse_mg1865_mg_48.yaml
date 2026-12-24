@@ -805,7 +805,7 @@ mg1865::mg_48::4::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa voasoratra hoe: Mifalia, ramomba, izay tsy miteraka; Miantsoa sy minanananà, ianao izay tsy mbola mihetsi-jaza; Fa ny zanaky ny mpitondratena dia maro noho ny an''ny manam-bady (Isaia 54:1).'
+  verse_text: 'Fa voasoratra hoe: Mifalia, ramomba*, izay tsy miteraka; Miantsoa sy minanananà**, ianao izay tsy mbola mihetsi-jaza; Fa ny zanaky ny mpitondratena dia maro noho ny an''ny manam-bady (Isaia 54:1). [*Dikany araka ny grika: ilay vehivavy tsy miteraka] [**Dikany araka ny grika: mihobia]'
 mg1865::mg_48::4::28:
   verse_version: mg1865
   verse_book: mg_48
@@ -1045,7 +1045,7 @@ mg1865::mg_48::5::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka isika tsy handrani-tena foana ka hifampihaika sy hifampialona.'
+  verse_text: 'Aoka isika tsy handrani-tena foana ka hifampihaika* sy hifampialona. [*Dikany araka ny grika: hifanakorana, hifanaitra]'
 mg1865::mg_48::6::1:
   verse_version: mg1865
   verse_book: mg_48

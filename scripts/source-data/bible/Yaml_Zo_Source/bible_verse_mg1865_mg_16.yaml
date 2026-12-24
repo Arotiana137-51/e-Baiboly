@@ -29,7 +29,7 @@ mg1865::mg_16::1::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nandre izany teny izany aho, dia nipetraka nitomany sady niferinaina andro maro ary nifady hanina sy nivavaka teo anatrehan''Andriamanitry ny lanitra'
+  verse_text: 'Ary rehefa nandre izany teny izany aho, dia nipetraka nitomany sady niferinaina* andro maro ary nifady hanina sy nivavaka teo anatrehan''Andriamanitry ny lanitra [*Dikany araka ny hebreo: nalahelo mafy]'
 mg1865::mg_16::1::5:
   verse_version: mg1865
   verse_book: mg_16
@@ -789,7 +789,7 @@ mg1865::mg_16::5::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sady nanakopaka ny lambako teo am-pofoako aho ka nanao hoe: Ho tahaka izany anie no hanakopahan''Andriamanitra ny olona rehetra izay tsy mahatanteraka izany teny izany hiala amin''ny tranony sy ny vokatry ny asany; eny, hakopaka ka hofoanana tahaka izany anie izy. Ary ny fiangonana rehetra nanao hoe: Amena; sady nidera an''i Jehovah izy. Ary dia nanao araka izany teny izany ny olona.'
+  verse_text: 'sady nanakopaka* ny lambako teo am-pofoako aho ka nanao hoe: Ho tahaka izany anie no hanakopahan''Andriamanitra ny olona rehetra izay tsy mahatanteraka izany teny izany hiala amin''ny tranony sy ny vokatry ny asany; eny, hakopaka ka hofoanana tahaka izany anie izy. Ary ny fiangonana rehetra nanao hoe: Amena; sady nidera an''i Jehovah izy. Ary dia nanao araka izany teny izany ny olona. [*Dikany araka ny hebreo: nanintsana]'
 mg1865::mg_16::5::14:
   verse_version: mg1865
   verse_book: mg_16
@@ -885,7 +885,7 @@ mg1865::mg_16::6::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'izay nisy soratra hoe: Efa mahoraka any amin''ny firenena maro izao teny izao, sady lazain''i Gasema hoe: Ianao sy ny Jiosy dia mikasa hikomy, ka izany no anaovanao ny manda, ary araka izany teny izany dia mikasa ho mpanjakany, hono, ianao,'
+  verse_text: 'izay nisy soratra hoe: Efa mahoraka* any amin''ny firenena maro izao teny izao, sady lazain''i Gasema hoe: Ianao sy ny Jiosy dia mikasa hikomy, ka izany no anaovanao ny manda, ary araka izany teny izany dia mikasa ho mpanjakany, hono, ianao, [*Dikany araka ny hebreo: miely be ny resaka]'
 mg1865::mg_16::6::7:
   verse_version: mg1865
   verse_book: mg_16
@@ -941,7 +941,7 @@ mg1865::mg_16::6::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany no nanambazany azy, mba hampitahotra ahy hanaovako izany ka hanotako, dia hahazoany teny ratsy hanaratsiany ahy.'
+  verse_text: 'Izany no nanambazany* azy, mba hampitahotra ahy hanaovako izany ka hanotako, dia hahazoany teny ratsy hanaratsiany ahy. [*Dikany araka ny hebreo: nokaramaina izy]'
 mg1865::mg_16::6::14:
   verse_version: mg1865
   verse_book: mg_16

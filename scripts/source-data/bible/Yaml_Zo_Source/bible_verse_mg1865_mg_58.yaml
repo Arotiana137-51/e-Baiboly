@@ -997,7 +997,7 @@ mg1865::mg_58::7::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa Izy kosa dia manana fisoronana tsy dimbiasana, satria maharitra mandrakizay Izy;'
+  verse_text: 'fa Izy kosa dia manana fisoronana tsy dimbiasana*, satria maharitra mandrakizay Izy; [*Dikany araka ny grika: tsy azo dimbiasana, tsy hafindra amin''ny hafa]'
 mg1865::mg_58::7::25:
   verse_version: mg1865
   verse_book: mg_58
@@ -1557,7 +1557,7 @@ mg1865::mg_58::10::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'aza mahafoy ny fiarahantsika miangona, tahaka ny fanaon''ny sasany, fa mifananara kosa, mainka satria hitanareo fa mihantomotra ny andro.'
+  verse_text: 'aza mahafoy ny fiarahantsika miangona, tahaka ny fanaon''ny sasany, fa mifananara kosa, mainka satria hitanareo fa mihantomotra* ny andro. [*Dikany araka ny grika: manakaiky]'
 mg1865::mg_58::10::26:
   verse_version: mg1865
   verse_book: mg_58
@@ -2093,7 +2093,7 @@ mg1865::mg_58::12::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary manaova lala-mahitsy halehan''ny tongotrareo, mba tsy hampipitsoka ny tongotry ny mandringa, fa ny mba hahasitrana azy kosa.'
+  verse_text: 'ary manaova lala-mahitsy halehan''ny tongotrareo, mba tsy hampipitsoka* ny tongotry ny mandringa, fa ny mba hahasitrana azy kosa. [*Dikany araka ny grika: hampitsoaka ny tonony]'
 mg1865::mg_58::12::14:
   verse_version: mg1865
   verse_book: mg_58
@@ -2357,7 +2357,7 @@ mg1865::mg_58::13::17:
   verse_number: 17
   verse_date_revised: '2022-12-17T08:40:04+0000'
   verse_title: null
-  verse_text: 'Manekè ny mpitondra anareo, ka manoava azy; fa izy miambina ny fanahinareo araka izay tokony hataon''ny olona mbola hampamoahina, mba hanaovany izany amin''ny fifaliana, fa tsy amin''ny fisentoana; fa tsy hahasoa anareo izany.'
+  verse_text: 'Manekè ny mpitondra anareo, ka manoava* azy; fa izy miambina ny fanahinareo araka izay tokony hataon''ny olona mbola hampamoahina, mba hanaovany izany amin''ny fifaliana, fa tsy amin''ny fisentoana; fa tsy hahasoa anareo izany. [*Dikany araka ny grika: maneke azy]'
 mg1865::mg_58::13::18:
   verse_version: mg1865
   verse_book: mg_58

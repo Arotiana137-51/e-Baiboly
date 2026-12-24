@@ -109,7 +109,7 @@ mg1865::mg_47::1::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'toy ny efa fantapantatrareo ihany fa voninahitrareo izahay, dia tahaka anareo kosa no voninahitray amin''ny andron''i Jesoa Tompontsika.'
+  verse_text: 'toy ny efa fantapantatrareo* ihany fa voninahitrareo izahay, dia tahaka anareo kosa no voninahitray amin''ny andron''i Jesoa Tompontsika. [*Dikany araka ny grika: fantatrareo ampahany]'
 mg1865::mg_47::1::15:
   verse_version: mg1865
   verse_book: mg_47
@@ -325,7 +325,7 @@ mg1865::mg_47::2::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy mba toy ny maro izay manatsatso ny tenin''Andriamanitra hahazoam-bola izahay; fa toy ny amin''ny fahadiovam-po kosa, dia avy amin''Andriamanitra sady eo anatrehan''Andriamanitra no itenenanay ao amin''i Kristy.'
+  verse_text: 'Fa tsy mba toy ny maro izay manatsatso* ny tenin''Andriamanitra hahazoam-bola izahay; fa toy ny amin''ny fahadiovam-po kosa, dia avy amin''Andriamanitra sady eo anatrehan''Andriamanitra no itenenanay ao amin''i Kristy. [*Dikany araka ny grika: mampiharo, manimba]'
 mg1865::mg_47::3::1:
   verse_version: mg1865
   verse_book: mg_47
@@ -365,7 +365,7 @@ mg1865::mg_47::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanefa tsy mihambo hanana fahaleovana avy aminay hihevitra na amin''inona na amin''inona izahay; fa ny fahaleovanay dia avy amin''Andriamanitra,'
+  verse_text: 'Kanefa tsy mihambo hanana fahaleovana avy aminay hihevitra na amin''inona na amin''inona izahay; fa ny fahaleovanay* dia avy amin''Andriamanitra, [*Dikany araka ny grika: ny fahaizanay]'
 mg1865::mg_47::3::6:
   verse_version: mg1865
   verse_book: mg_47
@@ -373,7 +373,7 @@ mg1865::mg_47::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay efa nampahaleo anay koa ho mpanompo amin''izay fanekena vaovao, nefa tsy amin''ny soratra, fa amin''ny Fanahy; fa ny soratra mahafaty, fa ny Fanahy no mahavelona.'
+  verse_text: 'Izay efa nampahaleo* anay koa ho mpanompo amin''izay fanekena vaovao, nefa tsy amin''ny soratra, fa amin''ny Fanahy; fa ny soratra mahafaty, fa ny Fanahy no mahavelona. [*Dikany araka ny grika: nahatonga anay ho mahay]'
 mg1865::mg_47::3::7:
   verse_version: mg1865
   verse_book: mg_47
@@ -645,7 +645,7 @@ mg1865::mg_47::5::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa isika izao amin''izao lay izao dia misento noho ny mavesatra antsika, satria tsy tiantsika ny hendahana, fa ny mba hotafiana koa, mba hatelin''ny fiainana ny mety maty.'
+  verse_text: 'Fa isika izao amin''izao lay izao dia misento noho ny mavesatra antsika, satria tsy tiantsika ny hendahana*, fa ny mba hotafiana koa, mba hatelin''ny fiainana ny mety maty. [*Dikany araka ny grika: hesorina ny akanjo]'
 mg1865::mg_47::5::5:
   verse_version: mg1865
   verse_book: mg_47
@@ -885,7 +885,7 @@ mg1865::mg_47::6::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mba ho valiny toraka izany (izaho miteny toy ny amin''ny zanako), dia mba mihalalaha kosa ianareo.'
+  verse_text: 'Ary mba ho valiny toraka izany (izaho miteny toy ny amin''ny zanako), dia mba mihalalaha* kosa ianareo. [*Dikany araka ny grika: sokafy malalaka ny fonareo]'
 mg1865::mg_47::6::14:
   verse_version: mg1865
   verse_book: mg_47
@@ -1933,7 +1933,7 @@ mg1865::mg_47::12::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa matahotra aho, fandrao, rehefa tonga aho, dia hahita anareo ho toy izay tsy tiako, ary ho hitanareo aho ho toy izay tsy tianareo; fandrao hisy fifandirana, fialonana, fiafonafonana, fifampiandaniana, fanaratsiana, fibitsibitsihana, fieboeboana, fikotranana, -'
+  verse_text: 'Fa matahotra aho, fandrao, rehefa tonga aho, dia hahita anareo ho toy izay tsy tiako, ary ho hitanareo aho ho toy izay tsy tianareo; fandrao hisy fifandirana, fialonana, fiafonafonana**, fifampiandaniana, fanaratsiana, fibitsibitsihana, fieboeboana*, fikotranana, - [*Dikany araka ny grika: fireharehana] [**Dikany araka ny grika: fahatezerana]'
 mg1865::mg_47::12::21:
   verse_version: mg1865
   verse_book: mg_47

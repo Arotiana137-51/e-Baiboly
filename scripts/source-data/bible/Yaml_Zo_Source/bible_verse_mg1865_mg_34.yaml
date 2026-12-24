@@ -37,7 +37,7 @@ mg1865::mg_34::1::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihorohoro eo anatrehany ny tendrombohitra, Sady miempo ny havoana, Ary mientanentana eo anatrehany ny tany, Dia ny tany onenana sy ny mponina rehetra ao aminy.'
+  verse_text: 'Mihorohoro eo anatrehany ny tendrombohitra, Sady miempo ny havoana, Ary mientanentana* eo anatrehany ny tany, Dia ny tany onenana sy ny mponina rehetra ao aminy. [*Dikany araka ny hebreo: mihozongozona]'
 mg1865::mg_34::1::6:
   verse_version: mg1865
   verse_book: mg_34
@@ -77,7 +77,7 @@ mg1865::mg_34::1::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa na dia miforiporitra toy ny tsilo aza ireny Sady vonton''ny divay mahery fibobohany, Dia ho levona tokoa toy ny vodivary maina* izy. [*Na: dia ho levona toy ny vodivary karankaina]'
+  verse_text: 'Fa na dia miforiporitra toy ny tsilo aza ireny Sady vonton''ny divay mahery fibobohany**, Dia ho levona tokoa toy ny vodivary maina* izy. [*Na: dia ho levona toy ny vodivary karankaina] [**Dikany araka ny hebreo: mamo toy ny mpisotro toaka]'
 mg1865::mg_34::1::11:
   verse_version: mg1865
   verse_book: mg_34
@@ -237,7 +237,7 @@ mg1865::mg_34::3::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Injany! ny fifiopioky ny karavasy! Ny fikorodondrodon''ny kodia! Ny fikatrokatroky ny soavaly! Ary ny fitraitraiky ny kalesy!'
+  verse_text: 'Injany! ny fifiopioky ny karavasy*! Ny fikorodondrodon''ny kodia! Ny fikatrokatroky ny soavaly! Ary ny fitraitraiky ny kalesy! [*Dikany araka ny hebreo: tady fikapohana soavaly (fr. fouet)]'
 mg1865::mg_34::3::3:
   verse_version: mg1865
   verse_book: mg_34
@@ -261,7 +261,7 @@ mg1865::mg_34::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, hamely anao Aho, hoy Jehovah, Tompon''ny maro; Ary haingaiko ho amin''ny tavanao ny moron-tongotr''akanjonao, Ka hasehoko amin''ny firenena ny fitanjahanao Sy amin''ny fanjakana ny fahamenaranao.'
+  verse_text: 'Indro, hamely anao Aho, hoy Jehovah, Tompon''ny maro; Ary haingaiko* ho amin''ny tavanao ny moron-tongotr''akanjonao, Ka hasehoko amin''ny firenena ny fitanjahanao Sy amin''ny fanjakana ny fahamenaranao. [*Dikany araka ny hebreo: hampiakariko]'
 mg1865::mg_34::3::6:
   verse_version: mg1865
   verse_book: mg_34

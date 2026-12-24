@@ -2445,7 +2445,7 @@ mg1865::mg_2::12::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia makà hysopa iray fihina, ka atsobohy amin''ny rà izay ao anatin''ny bakoly ary ny rà izay ao anatin''ny bakoly dia anenteno amin''ny tataom-baravarana sy ny tolana roa; ary aza misy mivoaka eo am-baravaran''ny tranonareo avy ianareo ambara-pahamarain''ny andro.'
+  verse_text: 'Dia makà hysopa iray fihina, ka atsobohy amin''ny rà izay ao anatin''ny bakoly ary ny rà izay ao anatin''ny bakoly dia anenteno* amin''ny tataom-baravarana sy ny tolana roa; ary aza misy mivoaka eo am-baravaran''ny tranonareo avy ianareo ambara-pahamarain''ny andro. [*Dikany araka ny hebreo: hosory amin''ny]'
 mg1865::mg_2::12::23:
   verse_version: mg1865
   verse_book: mg_2
@@ -4557,7 +4557,7 @@ mg1865::mg_2::21::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'may solon''ny may, ratra solon''ny ratra, mivatra solon''ny mivatra.'
+  verse_text: 'may solon''ny may, ratra solon''ny ratra, mivatra solon''ny mivatra*. [*Dikany araka ny hebreo: dian-kapoka (ratra mivonto)]'
 mg1865::mg_2::21::26:
   verse_version: mg1865
   verse_book: mg_2
@@ -4933,7 +4933,7 @@ mg1865::mg_2::23::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha hitanao ny borikin''izay mankahala anao mihonaka ao ambanin''ny entany, dia aza malaina hamonjy azy ianao, fa manampia ny namanao hamaha azy tokoa.'
+  verse_text: 'Raha hitanao ny borikin''izay mankahala anao mihonaka* ao ambanin''ny entany, dia aza malaina hamonjy azy ianao, fa manampia ny namanao hamaha azy tokoa. [*Dikany araka ny hebreo: lavo sy tsy mahazaka ny entany]'
 mg1865::mg_2::23::6:
   verse_version: mg1865
   verse_book: mg_2
@@ -5941,7 +5941,7 @@ mg1865::mg_2::27::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary manaova ny vilaniny fandraofan-davenona handraofana ny lavenony ary ny sotron''afony sy ny loviany famafazana ary ny fitrebiny sy ny fitondran''afony; varahina no hanaovanao ny fanaka rehetra momba azy.'
+  verse_text: 'Ary manaova ny vilaniny fandraofan-davenona handraofana ny lavenony ary ny sotron''afony sy ny loviany famafazana ary ny fitrebiny* sy ny fitondran''afony; varahina no hanaovanao ny fanaka rehetra momba azy. [*Dikany araka ny hebreo: fitrebika fanintonana hena]'
 mg1865::mg_2::27::4:
   verse_version: mg1865
   verse_book: mg_2
@@ -5981,7 +5981,7 @@ mg1865::mg_2::27::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hazo fisaka no arafeto ho alitara, ka ataovy hobokaty; araka izay naseho taminao tao an-tendrombohitra no hanaovana azy.'
+  verse_text: 'Hazo fisaka no arafeto ho alitara, ka ataovy hobokaty*; araka izay naseho taminao tao an-tendrombohitra no hanaovana azy. [*Dikany araka ny hebreo: poakaty, banga ao anatiny]'
 mg1865::mg_2::27::9:
   verse_version: mg1865
   verse_book: mg_2
@@ -6525,7 +6525,7 @@ mg1865::mg_2::29::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary analao ny ran''ny vantotr''ombilahy, dia atenteno eo amin''ny tandroky ny alitara amin''ny fanondronao, ary ny rà sisa rehetra dia aidino eo am-bodin''ny alitara;'
+  verse_text: 'ary analao ny ran''ny vantotr''ombilahy, dia atenteno* eo amin''ny tandroky ny alitara amin''ny fanondronao, ary ny rà sisa rehetra dia aidino eo am-bodin''ny alitara; [*Dikany araka ny hebreo: hosory]'
 mg1865::mg_2::29::13:
   verse_version: mg1865
   verse_book: mg_2
@@ -7269,7 +7269,7 @@ mg1865::mg_2::32::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny olona rehetra dia nandrombotra ny kavim-bolamena izay teny amin''ny sofiny ka nitondra azy ho eo amin''i Arona.'
+  verse_text: 'Ary ny olona rehetra dia nandrombotra* ny kavim-bolamena izay teny amin''ny sofiny ka nitondra azy ho eo amin''i Arona. [*Dikany araka ny hebreo: nanala, nanatsoaka]'
 mg1865::mg_2::32::4:
   verse_version: mg1865
   verse_book: mg_2
@@ -7437,7 +7437,7 @@ mg1865::mg_2::32::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izaho taminy: Na zovy na zovy manam-bolamena, aoka handrombotra izany izy, ka dia nomeny ahy; ary natsipiko tao anaty afo izany, ka io ombilahy kely io no nivoaka.'
+  verse_text: 'Ary hoy izaho taminy: Na zovy na zovy manam-bolamena, aoka handrombotra* izany izy, ka dia nomeny ahy; ary natsipiko tao anaty afo izany, ka io ombilahy kely io no nivoaka. [*Dikany araka ny hebreo: hanala, hanatsoaka]'
 mg1865::mg_2::32::25:
   verse_version: mg1865
   verse_book: mg_2
@@ -7557,7 +7557,7 @@ mg1865::mg_2::33::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa ren''ny olona izany teny mampahory izany, dia nanjoretra izy, ka tsy nisy olona niravaka intsony.'
+  verse_text: 'Ary rehefa ren''ny olona izany teny mampahory izany, dia nanjoretra* izy, ka tsy nisy olona niravaka intsony. [*Dikany araka ny hebreo: nalahelo]'
 mg1865::mg_2::33::5:
   verse_version: mg1865
   verse_book: mg_2
@@ -8165,7 +8165,7 @@ mg1865::mg_2::35::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanatona ny lehilahy mbamin''ny vehivavy rehetra izay namporisihin''ny fony, ka nitondra fisisika sy kavina sy peratra sy voa volamena, dia izay firavaka volamena samy hafa rehetra, dia ny olona rehetra izay efa nanatitra volamena ho fanatitra ho an''i Jehovah.'
+  verse_text: 'Dia nanatona ny lehilahy mbamin''ny vehivavy rehetra izay namporisihin''ny fony, ka nitondra fisisika* sy kavina sy peratra sy voa volamena, dia izay firavaka volamena samy hafa rehetra, dia ny olona rehetra izay efa nanatitra volamena ho fanatitra ho an''i Jehovah. [*Dikany araka ny hebreo: firavaka atsindrona amin''ny akanjo]'
 mg1865::mg_2::35::23:
   verse_version: mg1865
   verse_book: mg_2
@@ -8189,7 +8189,7 @@ mg1865::mg_2::35::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny vehivavy rehetra izay hendry dia namoly tamin''ny tanany ka nitondra izay nofolesiny, dia ny manga sy volomparasy sy mena ary ny rongony fotsy madinika.'
+  verse_text: 'Ary ny vehivavy rehetra izay hendry dia namoly* tamin''ny tanany ka nitondra izay nofolesiny, dia ny manga sy volomparasy sy mena ary ny rongony fotsy madinika. [*Dikany araka ny hebreo: nanodina kofehy]'
 mg1865::mg_2::35::26:
   verse_version: mg1865
   verse_book: mg_2
@@ -8837,7 +8837,7 @@ mg1865::mg_2::38::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao makarakara varahina tahaka ny harato ho eo amin''ny alitara izy, dia eo ambanin''ny sikiny, hatreo ambodin''ny alitara ka hatreo amin''ny fisasahany.'
+  verse_text: 'Ary nanao makarakara varahina tahaka ny harato ho eo amin''ny alitara izy, dia eo ambanin''ny sikiny*, hatreo ambodin''ny alitara ka hatreo amin''ny fisasahany. [*Dikany araka ny hebreo: ny sisiny manodidina]'
 mg1865::mg_2::38::5:
   verse_version: mg1865
   verse_book: mg_2

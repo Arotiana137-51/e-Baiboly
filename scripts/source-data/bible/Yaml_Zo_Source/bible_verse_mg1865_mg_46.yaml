@@ -1317,7 +1317,7 @@ mg1865::mg_46::8::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny hena izay efa natao fanatitra tamin''ny sampy'
-  verse_text: 'Ary ny amin''ny hena aterina amin''ny sampy, dia fantatsika fa manana fahalalana isika rehetra. Ny fahalalana mampieboebo; fa ny fitiavana no mampandroso.'
+  verse_text: 'Ary ny amin''ny hena aterina amin''ny sampy, dia fantatsika fa manana fahalalana isika rehetra. Ny fahalalana mampieboebo*; fa ny fitiavana no mampandroso. [*Dikany araka ny grika: mampirehareha]'
 mg1865::mg_46::8::2:
   verse_version: mg1865
   verse_book: mg_46
@@ -1533,7 +1533,7 @@ mg1865::mg_46::9::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa tsy nahavatra izany zavatra izany na dia kely akory aza aho; ary tsy manoratra izany aho mba hanaovana izany amiko; fa aleoko maty toy izay hisy hahafoana ny reharehako.'
+  verse_text: 'Nefa tsy nahavatra* izany zavatra izany na dia kely akory aza aho; ary tsy manoratra izany aho mba hanaovana izany amiko; fa aleoko maty toy izay hisy hahafoana ny reharehako. [*Dikany araka ny grika: tsy nampiasa]'
 mg1865::mg_46::9::16:
   verse_version: mg1865
   verse_book: mg_46
@@ -2733,7 +2733,7 @@ mg1865::mg_46::14::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha misy miteny amin''ny fiteny tsy fantatra, dia avelao ho roa na telo, fa aza atao mihoatra noho izany, ka ampifanarakarahina; ary avelao hisy iray mandika teny.'
+  verse_text: 'Raha misy miteny amin''ny fiteny tsy fantatra, dia avelao ho roa na telo, fa aza atao mihoatra noho izany, ka ampifanarakarahina*; ary avelao hisy iray mandika teny. [*Dikany araka ny grika: mifandimby]'
 mg1865::mg_46::14::28:
   verse_version: mg1865
   verse_book: mg_46

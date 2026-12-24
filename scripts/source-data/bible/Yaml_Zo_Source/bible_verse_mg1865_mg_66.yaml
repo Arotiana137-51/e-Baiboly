@@ -1477,7 +1477,7 @@ mg1865::mg_66::11::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mponina ambonin''ny tany mifaly azy ka ravoravo, ary hifanati-javatra izy, satria nampangirifiry ny mponina ambonin''ny tany ireo mpaminany roa ireo.'
+  verse_text: 'Ary ny mponina ambonin''ny tany mifaly azy ka ravoravo, ary hifanati-javatra izy, satria nampangirifiry* ny mponina ambonin''ny tany ireo mpaminany roa ireo. [*Dikany araka ny grika: nampijaly]'
 mg1865::mg_66::11::11:
   verse_version: mg1865
   verse_book: mg_66
@@ -1989,7 +1989,7 @@ mg1865::mg_66::14::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary voahitsaka teny ivelan''ny tanàna ny famiazana, ary avy tao amin''ny famiazana dia nisy rà nahadifotra hatramin''ny lamboridin-tsoavaly ka lasa hatramin''ny enin-jato amby arivo stadio.'
+  verse_text: 'Ary voahitsaka teny ivelan''ny tanàna ny famiazana, ary avy tao amin''ny famiazana dia nisy rà nahadifotra* hatramin''ny lamboridin-tsoavaly ka lasa hatramin''ny enin-jato amby arivo stadio. [*Dikany araka ny grika: niakatra hatramin''ny fehim-bavan''ny soavaly]'
 mg1865::mg_66::15::1:
   verse_version: mg1865
   verse_book: mg_66

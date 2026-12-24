@@ -2093,7 +2093,7 @@ mg1865::mg_6::11::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Jehovah tamin''i Josoa: Aza matahotra azy; fa rahampitso toy izao Izaho dia hanolotra azy rehetra ho faty eo anatrehan''ny Isiraely; traingoy ny soavaliny, ary dory amin''ny afo ny kalesiny.'
+  verse_text: 'Dia hoy Jehovah tamin''i Josoa: Aza matahotra azy; fa rahampitso toy izao Izaho dia hanolotra azy rehetra ho faty eo anatrehan''ny Isiraely; traingoy* ny soavaliny, ary dory amin''ny afo ny kalesiny. [*Dikany araka ny hebreo: tapaho ny ozatry ny tongony]'
 mg1865::mg_6::11::7:
   verse_version: mg1865
   verse_book: mg_6
@@ -2117,7 +2117,7 @@ mg1865::mg_6::11::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Josoa dia nanao taminy araka izay efa nandidian''i Jehovah azy: ny soavalin''ireny notraingoiny ary ny kalesiny nodorany tamin''ny afo.'
+  verse_text: 'Ary Josoa dia nanao taminy araka izay efa nandidian''i Jehovah azy: ny soavalin''ireny notraingoiny* ary ny kalesiny nodorany tamin''ny afo. [*Dikany araka ny hebreo: notapahiny ny ozatry ny tongony]'
 mg1865::mg_6::11::10:
   verse_version: mg1865
   verse_book: mg_6
@@ -2949,7 +2949,7 @@ mg1865::mg_6::15::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa voampakatra ravehivavy, dia nanome vava ny lahy hangataka saha tamin-drainy; dia niala faingana tamin''ny borikiny ravehivavy, ka hoy Kaleba taminy: Inona no ilainao?'
+  verse_text: 'Ary rehefa voampakatra* ravehivavy, dia nanome vava ny lahy hangataka saha tamin-drainy; dia niala faingana tamin''ny borikiny ravehivavy, ka hoy Kaleba taminy: Inona no ilainao? [*Dikany araka ny hebreo: rehefa nentina tany amin''ny vadiny]'
 mg1865::mg_6::15::19:
   verse_version: mg1865
   verse_book: mg_6
@@ -3549,7 +3549,7 @@ mg1865::mg_6::18::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Josoa tamin''ny Zanak''Isiraely: Mandra-pahoviana no hiahotrahoranareo tsy hiditra handova ny tany, izay omen''i Jehovah, Andriamanitry ny razanareo, anareo?'
+  verse_text: 'Dia hoy Josoa tamin''ny Zanak''Isiraely: Mandra-pahoviana no hiahotrahoranareo* tsy hiditra handova ny tany, izay omen''i Jehovah, Andriamanitry ny razanareo, anareo? [*Dikany araka ny hebreo: hisalasala sy ho kamo ianareo]'
 mg1865::mg_6::18::4:
   verse_version: mg1865
   verse_book: mg_6

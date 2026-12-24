@@ -205,7 +205,7 @@ mg1865::mg_45::1::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany no nanoloran''Andriamanitra azy ho amin''ny filan-dratsy mahavoafady; fa ny vehivavy tao aminy nanova ny fanaony ho amin''izay tsy fanaony;'
+  verse_text: 'Izany no nanoloran''Andriamanitra azy ho amin''ny filan-dratsy mahavoafady*; fa ny vehivavy tao aminy nanova ny fanaony ho amin''izay tsy fanaony; [*Dikany araka ny grika: mahamenatra]'
 mg1865::mg_45::1::27:
   verse_version: mg1865
   verse_book: mg_45
@@ -293,7 +293,7 @@ mg1865::mg_45::2::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny ditranao sy ny fonao tsy mibebaka no irakatenao fahatezerana ho anao amin''ny andro fahatezerana sy fampisehoana ny fitsarana marin''Andriamanitra,'
+  verse_text: 'Fa ny ditranao sy ny fonao tsy mibebaka no irakatenao* fahatezerana ho anao amin''ny andro fahatezerana sy fampisehoana ny fitsarana marin''Andriamanitra, [*Dikany araka ny grika: angoninao ho anao]'
 mg1865::mg_45::2::6:
   verse_version: mg1865
   verse_book: mg_45
@@ -549,7 +549,7 @@ mg1865::mg_45::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nahoana no tsy hanao ratsy hihavian''ny soa isika,- araka ny anendrikendrehana anay sy ny filazan''ny sasany anay. Marina ny fanamelohana ireny.'
+  verse_text: 'Ary nahoana no tsy hanao ratsy hihavian''ny soa isika,- araka ny anendrikendrehana* anay sy ny filazan''ny sasany anay. Marina ny fanamelohana ireny. [*Dikany araka ny grika: fanaratsiana]'
 mg1865::mg_45::3::9:
   verse_version: mg1865
   verse_book: mg_45
@@ -2309,7 +2309,7 @@ mg1865::mg_45::11::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka ny masony ho jamba tsy hahita, Ary aoka hamokoka mandrakariva izy (Salamo 69:22-23).'
+  verse_text: 'Aoka ny masony ho jamba tsy hahita, Ary aoka hamokoka* mandrakariva izy (Salamo 69:22-23). [*Dikany araka ny grika: hiforitra ny lamosiny]'
 mg1865::mg_45::11::11:
   verse_version: mg1865
   verse_book: mg_45

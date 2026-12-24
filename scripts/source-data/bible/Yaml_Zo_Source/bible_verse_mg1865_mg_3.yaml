@@ -125,7 +125,7 @@ mg1865::mg_3::1::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary hesoriny ny takorobabony sy ny ao anatiny, ka hariany eo atsinanan''ny alitara, dia eo amin''ny fitoeran-davenona;'
+  verse_text: 'ary hesoriny ny takorobabony* sy ny ao anatiny, ka hariany eo atsinanan''ny alitara, dia eo amin''ny fitoeran-davenona; [*Dikany araka ny hebreo: ny kibom-borona (fr. jabot)]'
 mg1865::mg_3::1::17:
   verse_version: mg1865
   verse_book: mg_3
@@ -133,7 +133,7 @@ mg1865::mg_3::1::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary hosamahany amin''ny elany no fameraka azy, fa tsy hohenteriny; ary ny mpisorona handoro azy ho fofona eo ambonin''ny alitara, ambonin''ny kitay izay eo amin''ny afo; fanatitra dorana izany, dia fanatitra atao amin''ny afo ho hanitra ankasitrahana ho an''i Jehovah.'
+  verse_text: 'ary hosamahany amin''ny elany no fameraka azy, fa tsy hohenteriny*; ary ny mpisorona handoro azy ho fofona eo ambonin''ny alitara, ambonin''ny kitay izay eo amin''ny afo; fanatitra dorana izany, dia fanatitra atao amin''ny afo ho hanitra ankasitrahana ho an''i Jehovah. [*Dikany araka ny hebreo: tsy hosarahiny roa tanteraka]'
 mg1865::mg_3::2::1:
   verse_version: mg1865
   verse_book: mg_3
@@ -909,7 +909,7 @@ mg1865::mg_3::6::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hiakanjoan''ny mpisorona ny akanjony rongony fotsy, ary ny kalisaoniny rongony fotsy dia hataony manolo-koditra, dia handraoka ny lavenona avy amin''ny fanatitra dorana izay nolevonin''ny afo teo ambonin''ny alitara izy ka hametraka azy eo anilan''ny alitara.'
+  verse_text: 'Ary hiakanjoan''ny mpisorona ny akanjony rongony fotsy, ary ny kalisaoniny* rongony fotsy dia hataony manolo-koditra, dia handraoka ny lavenona avy amin''ny fanatitra dorana izay nolevonin''ny afo teo ambonin''ny alitara izy ka hametraka azy eo anilan''ny alitara. [*Dikany araka ny hebreo: pataloha fohy (fr. caleçon)]'
 mg1865::mg_3::6::4:
   verse_version: mg1865
   verse_book: mg_3
@@ -1765,7 +1765,7 @@ mg1865::mg_3::9::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny fanatitra dorana mbamin''ny lohany dia natolotr''ireo azy tsirairay araka ny nandrasàna azy ka nodorany ho fofona teo ambonin''ny alitara.'
+  verse_text: 'Ary ny fanatitra dorana mbamin''ny lohany dia natolotr''ireo azy tsirairay araka ny nandrasàna* azy ka nodorany ho fofona teo ambonin''ny alitara. [*Dikany araka ny hebreo: araka ny nanapahana azy ho ampahany]'
 mg1865::mg_3::9::14:
   verse_version: mg1865
   verse_book: mg_3
@@ -1901,7 +1901,7 @@ mg1865::mg_3::10::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Mosesy tamin''i Arona ary tamin''i Eleazara sy Itamara, zananilahy: Aza mirakaraka volo, na mandriatra ny akanjonareo, fandrao mba maty koa ianareo, sady hisy fahatezerana hahatratra ny olona rehetra; fa aoka ny rahalahinareo, dia ny taranak''Isiraely rehetra, no hitomany noho ny fahamaizana izay narehitr''i Jehovah.'
+  verse_text: 'Ary hoy Mosesy tamin''i Arona ary tamin''i Eleazara sy Itamara, zananilahy: Aza mirakaraka volo*, na mandriatra ny akanjonareo, fandrao mba maty koa ianareo, sady hisy fahatezerana hahatratra ny olona rehetra; fa aoka ny rahalahinareo, dia ny taranak''Isiraely rehetra, no hitomany noho ny fahamaizana izay narehitr''i Jehovah. [*Dikany araka ny hebreo: mamela ny volo tsy voavoatra]'
 mg1865::mg_3::10::7:
   verse_version: mg1865
   verse_book: mg_3
@@ -2813,7 +2813,7 @@ mg1865::mg_3::13::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny amin''izay efa boka mihitsy, dia lamba triatra no ho fitafiany, ary hirakaraka ny volony, dia hisarom-bava izy sady hiantsoantso hoe: Maloto e! maloto e!'
+  verse_text: 'Ary ny amin''izay efa boka mihitsy, dia lamba triatra no ho fitafiany, ary hirakaraka* ny volony, dia hisarom-bava izy sady hiantsoantso hoe: Maloto e! maloto e! [*Dikany araka ny hebreo: havela tsy voavoatra ny volony]'
 mg1865::mg_3::13::46:
   verse_version: mg1865
   verse_book: mg_3
@@ -4501,7 +4501,7 @@ mg1865::mg_3::19::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza manety ny sisim-bolon-dohanareo, ary aza manaratra ny vaokanao.'
+  verse_text: 'Aza manety ny sisim-bolon-dohanareo, ary aza manaratra ny vaokanao*. [*Dikany araka ny hebreo: ny sisin''ny somotrao]'
 mg1865::mg_3::19::28:
   verse_version: mg1865
   verse_book: mg_3
@@ -4837,7 +4837,7 @@ mg1865::mg_3::21::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy hanasola ny lohany izy, na hanaratra ny vaokany, na hitetika ny tenany.'
+  verse_text: 'Tsy hanasola ny lohany izy, na hanaratra ny vaokany*, na hitetika ny tenany. [*Dikany araka ny hebreo: ny sisin''ny somony]'
 mg1865::mg_3::21::6:
   verse_version: mg1865
   verse_book: mg_3
@@ -4877,7 +4877,7 @@ mg1865::mg_3::21::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpisoronabe, izay nalaina tamin''ny rahalahiny, ka nanidinana ny diloilo fanosorana ny lohany, sady natokana hitafy ny fitafiana, dia aoka tsy hirakaraka volo, na handriatra ny fitafiany.'
+  verse_text: 'Ary ny mpisoronabe, izay nalaina tamin''ny rahalahiny, ka nanidinana ny diloilo fanosorana ny lohany, sady natokana hitafy ny fitafiana, dia aoka tsy hirakaraka volo*, na handriatra ny fitafiany. [*Dikany araka ny hebreo: hamela ny volony tsy voavoatra]'
 mg1865::mg_3::21::11:
   verse_version: mg1865
   verse_book: mg_3

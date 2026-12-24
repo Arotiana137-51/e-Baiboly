@@ -461,7 +461,7 @@ mg1865::mg_14::4::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao tavin-drano folo koa izy hanasana, ny dimy nataony tamin''ny ankavanana, ary ny dimy tamin''ny ankavia; ary ny zavatra hatao fanatitra dorana dia nakobaka teo; fa ny tavin-drano lehibe* kosa dia fisasan''ny mpisorona. [*Hebreo: ranomasina]'
+  verse_text: 'Ary nanao tavin-drano folo koa izy hanasana, ny dimy nataony tamin''ny ankavanana, ary ny dimy tamin''ny ankavia; ary ny zavatra hatao fanatitra dorana dia nakobaka** teo; fa ny tavin-drano lehibe* kosa dia fisasan''ny mpisorona. [*Hebreo: ranomasina] [**Dikany araka ny hebreo: nosasana]'
 mg1865::mg_14::4::7:
   verse_version: mg1865
   verse_book: mg_14
@@ -1501,7 +1501,7 @@ mg1865::mg_14::9::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nisy ambaratonga enina amin''ny seza fiandrianana sy fitoeran-tongotra volamena, izay naraikitra tamin''ny seza fiandrianana, ary nisy fitehenana teo an-daniny roa tamin''ny fipetrahana ary nisy sarin-diona roa teo an-danin''ny fitehenan-tanana;'
+  verse_text: 'Nisy ambaratonga enina amin''ny seza fiandrianana sy fitoeran-tongotra volamena, izay naraikitra tamin''ny seza fiandrianana, ary nisy fitehenana* teo an-daniny roa tamin''ny fipetrahana ary nisy sarin-diona roa teo an-danin''ny fitehenan-tanana; [*Dikany araka ny hebreo: fiankinana sandry]'
 mg1865::mg_14::9::19:
   verse_version: mg1865
   verse_book: mg_14
@@ -2109,7 +2109,7 @@ mg1865::mg_14::13::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Moa tsy tokony ho fantatrareo va fa nomen''i Jehovah, Andriamanitry ny Isiraely, ho an''i Davida mandrakizay ny fanjakan''ny Isiraely? dia ho azy sy ny taranany amin''ny fanekena nasiantsira.'
+  verse_text: 'Moa tsy tokony ho fantatrareo va fa nomen''i Jehovah, Andriamanitry ny Isiraely, ho an''i Davida mandrakizay ny fanjakan''ny Isiraely? dia ho azy sy ny taranany amin''ny fanekena nasiantsira*. [*Dikany araka ny hebreo: fanekena tsy azo ivadihana (fanekena misy sira)]'
 mg1865::mg_14::13::6:
   verse_version: mg1865
   verse_book: mg_14
@@ -5045,7 +5045,7 @@ mg1865::mg_14::29::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa vitsy loatra ny mpisorona ka tsy nahendaka ny fanatitra dorana rehetra, ka dia nanampy azy ny Levita rahalahiny mandra-pahavitan''ny raharaha sy ny nanamasinan''ny mpisorona sasany ny tenany koa; fa ny Levita nahitsy fo kokoa hanamasina ny tenany noho ny mpisorona.'
+  verse_text: 'Fa vitsy loatra ny mpisorona ka tsy nahendaka* ny fanatitra dorana rehetra, ka dia nanampy azy ny Levita rahalahiny mandra-pahavitan''ny raharaha sy ny nanamasinan''ny mpisorona sasany ny tenany koa; fa ny Levita nahitsy fo kokoa hanamasina ny tenany noho ny mpisorona. [*Dikany araka ny hebreo: nahahoditra, nahala ny hodiny]'
 mg1865::mg_14::29::35:
   verse_version: mg1865
   verse_book: mg_14
@@ -5325,7 +5325,7 @@ mg1865::mg_14::31::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny Isiraely sy ny Joda, izay nonina tany an-tanànan''ny Joda, nitondra ny fahafolon-karena koa, dia omby sy ondry aman''osy, ary ny fahafolon''ny zavatra masina izay nohamasinina ho an''i Jehovah Andriamaniny, ary navosainy nitokotoko maro ireny.'
+  verse_text: 'Ary ny Isiraely sy ny Joda, izay nonina tany an-tanànan''ny Joda, nitondra ny fahafolon-karena koa, dia omby sy ondry aman''osy, ary ny fahafolon''ny zavatra masina izay nohamasinina ho an''i Jehovah Andriamaniny, ary navosainy* nitokotoko maro ireny. [*Dikany araka ny hebreo: natambany ho antontany maro]'
 mg1865::mg_14::31::7:
   verse_version: mg1865
   verse_book: mg_14
@@ -5533,7 +5533,7 @@ mg1865::mg_14::32::11:
   verse_number: 11
   verse_date_revised: '2022-06-09T11:37:03+0000'
   verse_title: null
-  verse_text: 'Tsy Hezekia ihany va no manambosy anareo hanolo-tena ho faty mosary sy hetaheta ka manao hoe: Jehovah Andriamanitsika hamonjy antsika amin''ny tanan''ny mpanjakan''i Asyria?'
+  verse_text: 'Tsy Hezekia ihany va no manambosy* anareo hanolo-tena ho faty mosary sy hetaheta ka manao hoe: Jehovah Andriamanitsika hamonjy antsika amin''ny tanan''ny mpanjakan''i Asyria? [*Dikany araka ny hebreo: mamitaka anareo]'
 mg1865::mg_14::32::12:
   verse_version: mg1865
   verse_book: mg_14
@@ -6277,7 +6277,7 @@ mg1865::mg_14::35::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny Paska natsatsika tamin''ny afo araka ny fanao; fa ny zava-masina kosa nandrahoiny tao anaty vilany sy vilanibe ary kasiteronina, dia nozarainy faingana tamin''ny olona rehetra izany.'
+  verse_text: 'Ary ny Paska natsatsika tamin''ny afo araka ny fanao; fa ny zava-masina kosa nandrahoiny tao anaty vilany sy vilanibe ary kasiteronina*, dia nozarainy faingana tamin''ny olona rehetra izany. [*Dikany araka ny hebreo: vilany fisaka (fr. casserole)]'
 mg1865::mg_14::35::14:
   verse_version: mg1865
   verse_book: mg_14
@@ -6517,7 +6517,7 @@ mg1865::mg_14::36::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanjo ny olona nihomehy ireny irak''Andriamanitra ireny sady nanazimba ny teniny sy namazivazy ny mpaminaniny mandra-pihatry ny fahatezeran''i Jehovah taminy, ka tsy nisy nahavonjy azy.'
+  verse_text: 'Kanjo ny olona nihomehy ireny irak''Andriamanitra ireny sady nanazimba* ny teniny sy namazivazy ny mpaminaniny mandra-pihatry ny fahatezeran''i Jehovah taminy, ka tsy nisy nahavonjy azy. [*Dikany araka ny hebreo: nanamavo]'
 mg1865::mg_14::36::17:
   verse_version: mg1865
   verse_book: mg_14
