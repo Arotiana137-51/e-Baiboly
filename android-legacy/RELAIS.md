@@ -116,8 +116,10 @@ fichier est le témoin qu'on se passe.
   20261225). La lecture de nuit est finie (nuit du 23 déc.) et a préparé p024 à p045. Le 24 déc.,
   toutes leurs corrections nettes sont appliquées et publiées (patchs Bible 20261232 à 20261234,
   cantiques 20261226 et 20261227). Les écarts sont notés dans `text-check/portions/appliquees.md`,
-  et les 114 choix de langue restants dans `text-check/portions/a-choisir-nuit.md` (15 autres, des
-  portions de jour, dans `a-choisir-jour.md`). Lot 3 des nets (165, `nets-003.md`) publié en
+  et les choix de langue restants dans `text-check/portions/` : `a-choisir-cantiques.md` (49, le
+  mainteneur les vérifie un par un) et `a-choisir-bible.md` (29 : mots rares, texte imprimé). Règle
+  du mainteneur pour la Bible (24 déc.) : prendre le sens de l'hébreu ou du grec et choisir ce qui
+  le rend en malgache dans le contexte ; 42 passages tranchés ainsi (`bible-tranche.md`, Bible 20261236). Lot 3 des nets (165, `nets-003.md`) publié en
   Bible 20261235 ; les 3 « apply » que `merge.js` montre encore sont voulus (« an'efitra » gardé
   deux fois, Obadia 1:12 en « ; » comme 1:13). Une version de
   base peut dépasser le calendrier (20261232) : c'est un entier croissant, et les deux applis
