@@ -134,6 +134,20 @@ fichier est le témoin qu'on se passe.
   - Le résultat est écrit sous chaque réponse (« Fait ») dans les deux listes.
   - La ligne de l'écran « Momba » sur l'étude du sens (RN `AboutScreen.tsx`, Ancien
     `AboutActivity.java`) partira avec la prochaine version des applis.
+  Notes « Dikany » sur les autres mots obscurs (24 déc., demande du mainteneur), publiées :
+  - Lot 2, Bible 20261238 (commit 99123c9) : 107 notes sur les mots rares que la lecture de
+    nuit avait marqués « doute ».
+  - Lot 3, Bible 20261239 (commit a195d71) : 568 notes. Ce sont les mots rares de la Bible dont
+    même la racine n'apparaît plus dans Wikipédia en malgache (19 M de mots). Le dictionnaire
+    `Rohan29-AN/rakibolana_malagasy` (GitHub) a servi à comprendre, pas à copier. 1 748
+    candidats ont été lus ; les noms, les formes transparentes et les objets du culte sont
+    laissés sans note.
+  - Pas encore couverts : les mots composés à trait d'union et les formes élidées (« -n' »),
+    écartés du tri ; les cantiques.
+  - Le test `lifeSituations` limite à 250 caractères les versets du widget, note comprise :
+    Salamo 139:16 et Isaia 54:4 ont des notes courtes pour cette raison.
+  - Tout est listé dans `text-check/portions/notes-dikany.md` pour la relecture du mainteneur.
+    Outils (scratchpad) : `rare.py`, `obscure2.py`, `ctx.py`, `dikany2.py`, `dec-lot*.py`.
   Le texte imprimé reste à voir pour les fins de versets perdues ou rétablies (Mpitsara 11:27,
   Genesisy 41:56, Nomery 7:86, 8:22, 18:9, 18:15, I Samoela 25:21, II Samoela 17:22, 17:27,
   Josoa 13:6, II Mpanjaka 7:18, Deoteronomia 28:65), et le recueil imprimé pour FFPM 655:3 et
