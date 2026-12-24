@@ -17,4 +17,4 @@
  */
 
 export const BIBLE_DB_VERSION = 20261231;
-export const HYMNS_DB_VERSION = 20261224;
+export const HYMNS_DB_VERSION = 20261225;

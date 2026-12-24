@@ -1,0 +1,622 @@
+{
+  "version": 20261225,
+  "appliesTo": "hymns",
+  "hymns": [
+    {
+      "id": "ffpm_630",
+      "number": 630,
+      "category": "ffpm",
+      "title": "Ry Jesosy mba tantano",
+      "title_plain": "ry jesosy mba tantano",
+      "authors": null,
+      "authors_plain": "",
+      "note": null
+    },
+    {
+      "id": "fifo_234",
+      "number": 234,
+      "category": "fifo",
+      "title": "Mbola matory hianao ve ry mpiasa ?",
+      "title_plain": "mbola matory hianao ve ry mpiasa",
+      "authors": null,
+      "authors_plain": "",
+      "note": null
+    },
+    {
+      "id": "fifo_282",
+      "number": 282,
+      "category": "fifo",
+      "title": "Fikambanana no hery!",
+      "title_plain": "fikambanana no hery",
+      "authors": null,
+      "authors_plain": "",
+      "note": null
+    }
+  ],
+  "hymnVerses": [
+    {
+      "hymn_id": "ffpm_3",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Isaorana anie Andriamanitsika\nFa fitahiam-be omeny ho antsika\nHatreo ambohoka\nKa mandraka antitra,\nIsika henika\nNy soan'ny lanitra",
+      "text_plain": "isaorana anie andriamanitsika fa fitahiam be omeny ho antsika hatreo ambohoka ka mandraka antitra isika henika ny soan ny lanitra",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_14",
+      "verse_number": 2,
+      "heading": null,
+      "text": "He, Jehovah miantra \nantsika izao,\nKa dia manolotra\nantsika indray\nNy endriny mbamin’ny\naina vaovao ;\nEny, Izy manaiky\ntokoa ho Ray\nDera, laza, ..sns.",
+      "text_plain": "he jehovah miantra antsika izao ka dia manolotra antsika indray ny endriny mbamin ny aina vaovao eny izy manaiky tokoa ho ray dera laza sns",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_20",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Tsaroanay tokoa izao\nNy soa be noraisinay\nTsy tapaka avy taminao\nRy Andriananaharinay !",
+      "text_plain": "tsaroanay tokoa izao ny soa be noraisinay tsy tapaka avy taminao ry andriananaharinay",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_21",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Derao Andriamanitra\nRy vazan-tany efatra,\nFa Izy no mamindra fo,\nKa mety manome ny zo,\nNaniraka ny Zanany\nHanavotra ny olony !\nNy sandriny tsy toha re,\nFa manan-kery lehibe.\nMalaza ny Anarany,\nFa lehibe ny asany.",
+      "text_plain": "derao andriamanitra ry vazan tany efatra fa izy no mamindra fo ka mety manome ny zo naniraka ny zanany hanavotra ny olony ny sandriny tsy toha re fa manan kery lehibe malaza ny anarany fa lehibe ny asany",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_24",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Ny andro aman'alina,\n:,: Milaza aminay\nFa hendry Andriamanitra,\nJehovah Tomponay. (in-3)",
+      "text_plain": "ny andro aman alina milaza aminay fa hendry andriamanitra jehovah tomponay in 3",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_41",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Indro Jeso mandondona\nEo am-baravaram-po,\nInjao ny feony mifona\nMba haneho indrafo,\nAoka Izy hovohàna,\nFa mitondra famelàna\nHampahery sy hitana\nNy fanahinao sy fo",
+      "text_plain": "indro jeso mandondona eo am baravaram po injao ny feony mifona mba haneho indrafo aoka izy hovohana fa mitondra famelana hampahery sy hitana ny fanahinao sy fo",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_42",
+      "verse_number": 6,
+      "heading": null,
+      "text": "Sokafanay ny fo izao,\nRy Jeso, mba hidiranao,\nNy fahasoavanao anie\nHananay harena be.",
+      "text_plain": "sokafanay ny fo izao ry jeso mba hidiranao ny fahasoavanao anie hananay harena be",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_61",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Zaza tsy nanota Izy,\nNefa Zaza toa anao ;\nKoa raisonao, rankizy,\nMba ho tena havanao ;\nAry mba arahonao\nIzay fanaony hitanao !",
+      "text_plain": "zaza tsy nanota izy nefa zaza toa anao koa raisonao rankizy mba ho tena havanao ary mba arahonao izay fanaony hitanao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_65",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Rankizy hendry sy madio\nTsarovy Kristy izao\nFa Izy tonga atý anio,\nMba ho Mpamonjinao.\nNa misy aza ny manjo,\nIzao Noely izao\nNo saino fatratra ao am-po\nHampionona anao !",
+      "text_plain": "rankizy hendry sy madio tsarovy kristy izao fa izy tonga aty anio mba ho mpamonjinao na misy aza ny manjo izao noely izao no saino fatratra ao am po hampionona anao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_91",
+      "verse_number": 8,
+      "heading": null,
+      "text": "Ry Jeso, amboarinao\nNy fonay ho fonenanao,\nKa Hianao ho tianay\nIzao sy ho mandrakizay.",
+      "text_plain": "ry jeso amboarinao ny fonay ho fonenanao ka hianao ho tianay izao sy ho mandrakizay",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_167",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Midera ny Anaranao\n‘Zahay, ry Tompo ô !\nKa hira no ventesinay\nHoe : haja, saotra, hery,\nMba raiso ho Anao.",
+      "text_plain": "midera ny anaranao zahay ry tompo o ka hira no ventesinay hoe haja saotra hery mba raiso ho anao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_186",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Fanahy, Mpanavao anay,\nSimban’ny ota izahay,\nKa amboarinao indray,\nHavaozy ny fanahinay !",
+      "text_plain": "fanahy mpanavao anay simban ny ota izahay ka amboarinao indray havaozy ny fanahinay",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_189",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Ry Afom-pitiavana ô !\nMba levoninao ny lolom-po,\nAmpiraiso dia\nIreto ondry vitsy\nMba hifankatia\nHo iray mihitsy.\nMiantrà, ry Tompo ô !",
+      "text_plain": "ry afom pitiavana o mba levoninao ny lolom po ampiraiso dia ireto ondry vitsy mba hifankatia ho iray mihitsy miantra ry tompo o",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_196",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Ry Rainay ao an-danitra ô,\nIzay mendrika ho deraina,\nMahery sy be indrafo,\nTsy takatry ny saina,\nIzahay dia tonga zanakao,\nKa faly manana Anao :\nMihoby sy miravo.",
+      "text_plain": "ry rainay ao an danitra o izay mendrika ho deraina mahery sy be indrafo tsy takatry ny saina izahay dia tonga zanakao ka faly manana anao mihoby sy miravo",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_204",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Mamy ny fitaomanao,\nRy Fanahy Masina ô !\nNy fanahinay ovay\nHankatò ny anatrao.",
+      "text_plain": "mamy ny fitaomanao ry fanahy masina o ny fanahinay ovay hankato ny anatrao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_223",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Mba avia, malakia,\nRy mangetaheta ô !\nTeny tsara no ambara,\nKa henoy eram-po,\nFa Jesosy ranon’aina\nNo torina sy lazaina.",
+      "text_plain": "mba avia malakia ry mangetaheta o teny tsara no ambara ka henoy eram po fa jesosy ranon aina no torina sy lazaina",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_245",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Zanak’Andriamanitra ô !\nMba henoy ny hatakay,\nTrotroinao ny zanakay\nTaomy ho mpanomponao.",
+      "text_plain": "zanak andriamanitra o mba henoy ny hatakay trotroinao ny zanakay taomy ho mpanomponao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_256",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Fanahy be ahina,\nAvia misotro ao,\nFa io no mampangina\nNy alahelonao ;\nFanahy ô, hatòny\nIty ony soa ity,\nFa io no mahatòny\nNy faniriana atý.",
+      "text_plain": "fanahy be ahina avia misotro ao fa io no mampangina ny alahelonao fanahy o hatony ity ony soa ity fa io no mahatony ny faniriana aty",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_261",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Ry Jeso ô ! miandry izahay\nNy fiavian’ny voninahitrao,\nHo toy ny andro vao miposaka\nHo toy ny rano mahavelona.",
+      "text_plain": "ry jeso o miandry izahay ny fiavian ny voninahitrao ho toy ny andro vao miposaka ho toy ny rano mahavelona",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_300",
+      "verse_number": 6,
+      "heading": null,
+      "text": "Ry vazan-tany efatra !\nRy Nosy tanindrazanay !\nMba raiso Ilay Mpanavotra\nHo Tomponao mandrakizay !",
+      "text_plain": "ry vazan tany efatra ry nosy tanindrazanay mba raiso ilay mpanavotra ho tomponao mandrakizay",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_321",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Aoka ny Anaranao\nMba hohamasininao ;\nAoka ny Fanahinao,\nMba ho tonga hanavao\nNy mpanota marobe,\nDia ho voavonjy re !",
+      "text_plain": "aoka ny anaranao mba hohamasininao aoka ny fanahinao mba ho tonga hanavao ny mpanota marobe dia ho voavonjy re",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_336",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Ampodio izahay, Jehovah,\nAmin’ny fitianao ;\nNa aiza na aiza no haleha\nAoka ho vimbininao :\n:,: O, ambino :,:\nIzahay mpanomponao.",
+      "text_plain": "ampodio izahay jehovah amin ny fitianao na aiza na aiza no haleha aoka ho vimbininao o ambino izahay mpanomponao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_367",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Mamiratra jerena\nNy lalan-tsitrapo\nFa ankoso-bolamena\nMamitaka ny fo ;\nNy sitrapon’ny tena\nMamery ny ainao,\nArio ka miverena,\nModia re !",
+      "text_plain": "mamiratra jerena ny lalan tsitrapo fa ankoso bolamena mamitaka ny fo ny sitrapon ny tena mamery ny ainao ario ka miverena modia re",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_397",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Jesosy Mpamonjy mitondra\nny teny\nIzay hahavelona mandrakizay ;\nKa dia henoy ny toky nomeny,\nRy olo-maniry ho amin’ny\nRay !\nFaingàna tokoa, ry efa mifoha\nFa indro ny lanitra efa mivoha,\nKa faly indrindra ny Tompo\nTsitoha\nHitsena ny zanany velona\nindray.",
+      "text_plain": "jesosy mpamonjy mitondra ny teny izay hahavelona mandrakizay ka dia henoy ny toky nomeny ry olo maniry ho amin ny ray faingana tokoa ry efa mifoha fa indro ny lanitra efa mivoha ka faly indrindra ny tompo tsitoha hitsena ny zanany velona indray",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_419",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Ry Raiko ô ! Ry Raiko ô !\nHo olom-baovao itý zanakao\nRaha tonga eo akaikinao\nFa hosasan’i Jeso Tompo tia\nTsy tapitra ny antranao,\nFa manana amby ampy\nDia manantena aho izao\nKa mamelà, mamelà,\nRaiko ô !",
+      "text_plain": "ry raiko o ry raiko o ho olom baovao ity zanakao raha tonga eo akaikinao fa hosasan i jeso tompo tia tsy tapitra ny antranao fa manana amby ampy dia manantena aho izao ka mamela mamela raiko o",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_427",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Ho vavolombelonao\nEran-tany raha ilaina\nToy ny loharano vao\nIzay mamelombelona aina\nHanasoa ny tany hay\nEfa mihamaina taho\n( mihamaina )\nTompo ô, inty indray\nAlefaso, vonona aho.",
+      "text_plain": "ho vavolombelonao eran tany raha ilaina toy ny loharano vao izay mamelombelona aina hanasoa ny tany hay efa mihamaina taho mihamaina tompo o inty indray alefaso vonona aho",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_427",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Ho vavolombelonao\nAo anaty fitsapana,\nKa hijoro ho Anao,\nNa fefena, na rarana,\nTsy hiahotra ny dia :\nFa Hianao naniraka ahy\n( naniraka ahy )\nTsy hiahotra aho satria\nAmiko Hianao Mpitahy.",
+      "text_plain": "ho vavolombelonao ao anaty fitsapana ka hijoro ho anao na fefena na rarana tsy hiahotra ny dia fa hianao naniraka ahy naniraka ahy tsy hiahotra aho satria amiko hianao mpitahy",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_443",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Tsy harindriko ny foko,\nFa vohako ho Anao ;\nKa midira atý am-poko,\nManjakà irery ao :\n:,: Eny, Tompo !\nRaiso aho ho Anao :,:",
+      "text_plain": "tsy harindriko ny foko fa vohako ho anao ka midira aty am poko manjaka irery ao eny tompo raiso aho ho anao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_454",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Veloma no apetrako,\nFa tapaka ny hevitro,\nHandao ny fahazarako,\nFa Kristy no harahiko.\nVeloma hianao,\nRy izao tontolo izao !\nIzaho tsy tamana atý,\nVeloma Hianao !",
+      "text_plain": "veloma no apetrako fa tapaka ny hevitro handao ny fahazarako fa kristy no harahiko veloma hianao ry izao tontolo izao izaho tsy tamana aty veloma hianao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_481",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Fa raha izaho irery\nVoasakan-tsitrapo,\nMandeha manirery,\nKa maro no manjo ;\nIzany no ilàko\nHiaraka aminao,\nVimbino aho, Raiko !\nHo eo an-tananao.",
+      "text_plain": "fa raha izaho irery voasakan tsitrapo mandeha manirery ka maro no manjo izany no ilako hiaraka aminao vimbino aho raiko ho eo an tananao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_493",
+      "verse_number": 6,
+      "heading": null,
+      "text": "Izaho tsy matoky tena,\nNa ny fahamarinako ;\nJesosy foto-pamonjena\nNo tena itokiako,\nNy Raiko no isaorako,\nFa Izy no be indrafo.",
+      "text_plain": "izaho tsy matoky tena na ny fahamarinako jesosy foto pamonjena no tena itokiako ny raiko no isaorako fa izy no be indrafo",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_493",
+      "verse_number": 7,
+      "heading": null,
+      "text": "Izay sitraky ny Ray malala\nNo aoka mba ho sitrako,\nFa Izy tena mahalala\nHametraka izay anjarako ;\nIzay ataony tiako,\nFa hitako ny indrafo.",
+      "text_plain": "izay sitraky ny ray malala no aoka mba ho sitrako fa izy tena mahalala hametraka izay anjarako izay ataony tiako fa hitako ny indrafo",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_500",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Malemy, tsinontsinona,\nFa mora resy isika ;\nFa misy voahasina\nMiady ho antsika ;\nJesosy re izay,\nIlay iraky ny Ray,\nMpitarika mahay,\nMpamonjy hatrizay\nSy Tompom-pandresena.",
+      "text_plain": "malemy tsinontsinona fa mora resy isika fa misy voahasina miady ho antsika jesosy re izay ilay iraky ny ray mpitarika mahay mpamonjy hatrizay sy tompom pandresena",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_529",
+      "verse_number": 5,
+      "heading": null,
+      "text": "Mifankatiava ary mifanaova soa ; Mifandefera tsy hiavona am-po ;\nVonoy re ny lolompo sy fosa koa, Ka aoka ho tso-po.",
+      "text_plain": "mifankatiava ary mifanaova soa mifandefera tsy hiavona am po vonoy re ny lolompo sy fosa koa ka aoka ho tso po",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_630",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Ry Jesosy mba tantano,\nHo tafita soa arý\nKa ambeno sy sakano\nIzay rehetra loza atý.\nRano be mangeniheny\nIzao alehako izao,\nKa aoka Hianao hiteny\nMba ho tokiko hatrao.",
+      "text_plain": "ry jesosy mba tantano ho tafita soa ary ka ambeno sy sakano izay rehetra loza aty rano be mangeniheny izao alehako izao ka aoka hianao hiteny mba ho tokiko hatrao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_633",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Izaho tsy mba mahalala\nIzay hiainako atý ;\nAnio angaha dia hiala\nKa hodimandry ho arý !\nNy ran'i Kristy, Raiko ô,\nNo amelanao ny heloko.",
+      "text_plain": "izaho tsy mba mahalala izay hiainako aty anio angaha dia hiala ka hodimandry ho ary ny ran i kristy raiko o no amelanao ny heloko",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_639",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Aza miamboho na miherika,\nAo an-tratranao ny fiarovana ;\nAza mba matahotra, fa\nsahia, fandrao\nRaha tsy mandresy, dia ho\nresy hianao ;\nRy miaramila ! ..sns.",
+      "text_plain": "aza miamboho na miherika ao an tratranao ny fiarovana aza mba matahotra fa sahia fandrao raha tsy mandresy dia ho resy hianao ry miaramila sns",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_672",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Feno ota ny tany atý ;\nTsy mba misy izany arý,\nTena masina ireo mponina ao,\nKa mifaly mijery Anao.\nRaiko ô, mba vohay, ..sns.",
+      "text_plain": "feno ota ny tany aty tsy mba misy izany ary tena masina ireo mponina ao ka mifaly mijery anao raiko o mba vohay sns",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_683",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Olo-masina maro no tsinjoko\n‘ndreo\nAo mihira sy mitafy vao ;\nHe iriko indrindra ho isan’ireo\nKa tantano, Jeso aho, ho ao.\nNy masoandrony ..sns.",
+      "text_plain": "olo masina maro no tsinjoko ndreo ao mihira sy mitafy vao he iriko indrindra ho isan ireo ka tantano jeso aho ho ao ny masoandrony sns",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_695",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Raha misy loza etý,\nJereo ny Tomponao ;\nFa Izy raha tetý\nNitondra toy izao.\nIreo fahoriana atý\nOdio tsy hita re,\nHandraisantsika arý\nNy fiadanam-be.",
+      "text_plain": "raha misy loza ety jereo ny tomponao fa izy raha tety nitondra toy izao ireo fahoriana aty odio tsy hita re handraisantsika ary ny fiadanam be",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_712",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Raha tsy Jehovah\nNo manao ny trano,\nDia miasa foana\nNy mpanorina.\nRaha tsy Jehovah\nNo miambina azy,\nMiari-tory foana\nNy mpiambina.",
+      "text_plain": "raha tsy jehovah no manao ny trano dia miasa foana ny mpanorina raha tsy jehovah no miambina azy miari tory foana ny mpiambina",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_757",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Tohero, ry zatovo,\nIzay mamitaka,\nSatana ta hamono\nNy tsy miambina\nNy nofo mitsikilo\nNy voninahitrao ;\nMamono ny fanilo\nIzao tontolo izao\nKa raiso ny ampinga\nAlao ny sabatra,\nIzany mahakinga\nNy te ho sambatra.",
+      "text_plain": "tohero ry zatovo izay mamitaka satana ta hamono ny tsy miambina ny nofo mitsikilo ny voninahitrao mamono ny fanilo izao tontolo izao ka raiso ny ampinga alao ny sabatra izany mahakinga ny te ho sambatra",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_765",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Henoy ny antson’ny Tompo ;\n« Iza no ho irakay,\nVonon-kandeha sy hanompo,\nHiasa an-tanihay ? »\nAdidy sarotra hefaina\nAsa mangetana re,\nMety handritra ny aina,\nIza no vonona e!",
+      "text_plain": "henoy ny antson ny tompo iza no ho irakay vonon kandeha sy hanompo hiasa an tanihay adidy sarotra hefaina asa mangetana re mety handritra ny aina iza no vonona e",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_779",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Jeso Kristy, Tomponay !\nJeso Kristy, Avotray !\nAvy mba hidera Anao\nIzahay mpianatrao,\n:,: Mihainoa, ry Jeso \nTompo ô ! :,:\nFa ny fonay, fa ny fonay\nEntinay midera Anao.",
+      "text_plain": "jeso kristy tomponay jeso kristy avotray avy mba hidera anao izahay mpianatrao mihainoa ry jeso tompo o fa ny fonay fa ny fonay entinay midera anao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ffpm_783",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Manetry tena Izy,\nKa saotra no atao;\nIsika mbola ankizy\nMatoky Azy izao,\nKa andeha, ..sns.",
+      "text_plain": "manetry tena izy ka saotra no atao isika mbola ankizy matoky azy izao ka andeha sns",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ff_40",
+      "verse_number": 3,
+      "heading": null,
+      "text": "C'était la nuit du salut\nOn s'en souvient à présent\nDes pécheurs innombrables\nHéritent la belle vie\nCette nuit réconciliante\nÉtait porteuse de la paix.",
+      "text_plain": "c etait la nuit du salut on s en souvient a present des pecheurs innombrables heritent la belle vie cette nuit reconciliante etait porteuse de la paix",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ff_50",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Mitsangàna,\nmandrosoa hiasa e !\nFa malalaka ny saha\nizay omena anao\nDia meteza koa hanaiky\nhanome\nHarena herim-po\nilaina aminao\nAza ketraka,\nmatokia izao\n'Lay hery 'zay manohana\nNy fiezahanao\nKa mitondra soa,\nmanova mba ho vao\nNy vokatry ny asa\nizay nanasatr'anao.",
+      "text_plain": "mitsangana mandrosoa hiasa e fa malalaka ny saha izay omena anao dia meteza koa hanaiky hanome harena herim po ilaina aminao aza ketraka matokia izao lay hery zay manohana ny fiezahanao ka mitondra soa manova mba ho vao ny vokatry ny asa izay nanasatr anao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ff_73",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Mihobia ho an'i Jehovah, ry tany rehetra;\nManompoa an'i Jehovah amin'ny fifaliana;\nManatòna ny anatrehany amin'ny fihobiana.",
+      "text_plain": "mihobia ho an i jehovah ry tany rehetra manompoa an i jehovah amin ny fifaliana manatona ny anatrehany amin ny fihobiana",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ff_74",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Mireharehà amin'ny anarany masina;\nAoka hifaly ny fon'izay mitady an'i Jehovah.",
+      "text_plain": "mirehareha amin ny anarany masina aoka hifaly ny fon izay mitady an i jehovah",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "ff_80",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Tafatoetra ny foko, Andriamanitra ô!\nEny tafatoetra ny foko.\nTafatoetra ny foko, Andriamanitra ô!\nHihira sy hidera Anao aho.\nMifohaza, mifohaza ry voninahitro,\nMifohaza, mifohaza ry valiha sy lokanga.\nMifohaza maraina koa aho.",
+      "text_plain": "tafatoetra ny foko andriamanitra o eny tafatoetra ny foko tafatoetra ny foko andriamanitra o hihira sy hidera anao aho mifohaza mifohaza ry voninahitro mifohaza mifohaza ry valiha sy lokanga mifohaza maraina koa aho",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_1",
+      "verse_number": 2,
+      "heading": null,
+      "text": "« Fa Izy no namindra fo\nSy nanome ny to, \nHanafaka ny olon'ory\nSy hamonjy izay very;\nDerao Andriamanitra !\nDerao ny Zanany »",
+      "text_plain": "fa izy no namindra fo sy nanome ny to hanafaka ny olon ory sy hamonjy izay very derao andriamanitra derao ny zanany",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_27",
+      "verse_number": 1,
+      "heading": null,
+      "text": "- « Samia mihoby mafy\nIsika ankehitrio, \nfa resy ilay mpandrafy;\nVenteso ka hobio !\nNy ziongan'i satana\nNamatotra taty\nTsy maintsy hovahana\nAmin'ny andro Jobily » -",
+      "text_plain": "samia mihoby mafy isika ankehitrio fa resy ilay mpandrafy venteso ka hobio ny ziongan i satana namatotra taty tsy maintsy hovahana amin ny andro jobily",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_27",
+      "verse_number": 2,
+      "heading": null,
+      "text": "- « Hobio\nHobio ry manan'aina\nJeso Mpanjaka soa\nIlay mendrika hoderaina\nFa tonga aty tokoa\nJereo ny tranon'omby, \nKintana iray iry !\nAnjely no mihoby\nManakoako ery » -",
+      "text_plain": "hobio hobio ry manan aina jeso mpanjaka soa ilay mendrika hoderaina fa tonga aty tokoa jereo ny tranon omby kintana iray iry anjely no mihoby manakoako ery",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_27",
+      "verse_number": 6,
+      "heading": null,
+      "text": "- « Hobio\nHobio ry manan'aina\nJeso Mpanjaka soa, \nIlay mendrika hoderaina, \nFa tonga aty tokoa.\nJereo ny tranon'omby, \nKintana iray iry, \nAnjely no mihoby\nManakoako ery. » -",
+      "text_plain": "hobio hobio ry manan aina jeso mpanjaka soa ilay mendrika hoderaina fa tonga aty tokoa jereo ny tranon omby kintana iray iry anjely no mihoby manakoako ery",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_124",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Ny lanitra ery mba tazano, \nHo lovako mandrakizay, \nTariho izahay sy tantano, \nAnio sy ho mandrakizay!",
+      "text_plain": "ny lanitra ery mba tazano ho lovako mandrakizay tariho izahay sy tantano anio sy ho mandrakizay",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_180",
+      "verse_number": 5,
+      "heading": null,
+      "text": "- « O! ry Mofon'aina ô!\nSy ry Tompon'aina :\nRaha miantso aho mba valionao;\nRaha mandona mba vohainao »",
+      "text_plain": "o ry mofon aina o sy ry tompon aina raha miantso aho mba valionao raha mandona mba vohainao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_187",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Koa hahita an'iza raha alina\nRaha sendra misy manjo?\nFa ny anjely manidina\nHiambina ahy tokoa\nFa ny anjely manidina\nHiambina ahy tokoa",
+      "text_plain": "koa hahita an iza raha alina raha sendra misy manjo fa ny anjely manidina hiambina ahy tokoa fa ny anjely manidina hiambina ahy tokoa",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_192",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Mamindra fo, Zanahary,\nMamelà ny helokay;\nAza manisa heloka\n'Ndrao very izahay».\n« Ny ràn'i Kristy\nNo ifonànay izao;\nNy ràn'i Kristy\nNo ifonànay izao »",
+      "text_plain": "mamindra fo zanahary mamela ny helokay aza manisa heloka ndrao very izahay ny ran i kristy no ifonanay izao ny ran i kristy no ifonanay izao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_198",
+      "verse_number": 2,
+      "heading": null,
+      "text": "- « Ny orana be mamonto tany,\nHafanàna mampaniry zava-maniry\nHafanàna\nAvy Aminao izao, ry Ray »",
+      "text_plain": "ny orana be mamonto tany hafanana mampaniry zava maniry hafanana avy aminao izao ry ray",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_209",
+      "verse_number": 2,
+      "heading": null,
+      "text": "- « Ny aizina manodidina, \nNy aizim-pito, \nNy aizina manarona ny tany, \nNy aizim-pito, ny firenena, \nFa Aminao no iposahan'\nny mazava\nFa aminao no isehoan'ny voninahiny »",
+      "text_plain": "ny aizina manodidina ny aizim pito ny aizina manarona ny tany ny aizim pito ny firenena fa aminao no iposahan ny mazava fa aminao no isehoan ny voninahiny",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_213",
+      "verse_number": 3,
+      "heading": null,
+      "text": "Matokia tokoa, mpivahiny izao.\nFa manana-kiahy hianao!\nMpiaro mahery, hiaro anao\nHo velona mandrakizay »",
+      "text_plain": "matokia tokoa mpivahiny izao fa manana kiahy hianao mpiaro mahery hiaro anao ho velona mandrakizay",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_231",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Ny masoandronao miposaka\nKa hararaoty sao milentika, \nAdidy maro no miandry ao, \navia re! avia mba tontosao.",
+      "text_plain": "ny masoandronao miposaka ka hararaoty sao milentika adidy maro no miandry ao avia re avia mba tontosao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_234",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Mbola matory hianao ve ry mpiasa ?\nO! mifohaza fa ny andro maraina!\nIsaorako indrindra fa velona ny aina, \nIzaho hiezaka\nFaran'ny aina.",
+      "text_plain": "mbola matory hianao ve ry mpiasa o mifohaza fa ny andro maraina isaorako indrindra fa velona ny aina izaho hiezaka faran ny aina",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_239",
+      "verse_number": 4,
+      "heading": null,
+      "text": "Mifohaza ry tanora o!\nMba hendre fa manan-tsaina\nAza mba manara-tsitrapo\nAza mba ataman-daolao.",
+      "text_plain": "mifohaza ry tanora o mba hendre fa manan tsaina aza mba manara tsitrapo aza mba ataman daolao",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_246",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Ry notahian'ny Tompo Jehovah, \nRy zanaky ny andro mazava, \nToloran-kafatra hampisava\nNy aizim-be manodidina.",
+      "text_plain": "ry notahian ny tompo jehovah ry zanaky ny andro mazava toloran kafatra hampisava ny aizim be manodidina",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_248",
+      "verse_number": 6,
+      "heading": null,
+      "text": "Jesosy, tohano ireo mpiasanao :\nRaha noana sy reraka fahanonao;\nTolory ny hanin-tshaza azy ireo, \nHatanjaka tsara sy hahaleo.",
+      "text_plain": "jesosy tohano ireo mpiasanao raha noana sy reraka fahanonao tolory ny hanin tshaza azy ireo hatanjaka tsara sy hahaleo",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_251",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Moa inona ange no mba vitako e !\nHatrizay nahaveloman'izay, \nSao dia laniko foana ny androko va, \nTsy mba nahavitana asa soa ?",
+      "text_plain": "moa inona ange no mba vitako e hatrizay nahaveloman izay sao dia laniko foana ny androko va tsy mba nahavitana asa soa",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_273",
+      "verse_number": 5,
+      "heading": null,
+      "text": "Telo ambin'ny folo no tao fahizay, \nTena nikambana ho fo anankiray, \nTsy mba nitoko na niavakavaka, \nTanteraka tsara ny fon'ny mpivavaka.",
+      "text_plain": "telo ambin ny folo no tao fahizay tena nikambana ho fo anankiray tsy mba nitoko na niavakavaka tanteraka tsara ny fon ny mpivavaka",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_275",
+      "verse_number": 2,
+      "heading": null,
+      "text": "Nefa tsy mba vola akory\nNo haren'i SOATANANA.\nF'izy kosa no mpitory\nNy idealin'i Kanàna.\nVohi-tsoa, tsara hasina, \nFa mitaiza ireo mpitory, \n'Zay mitondra teny masina, \nMampifaly ny olon'ory.\nDidin'ny Filazantsara\nNo iainana ao an-Toby\nFoana ny tsinjarazara, \nFa miray sy miara-mihoby.\n\n- « Tontosaina lalandava, \nFivavahan-tsamy irery, \nKa ny saina miha-mazava\nNy finoana mihamahery",
+      "text_plain": "nefa tsy mba vola akory no haren i soatanana f izy kosa no mpitory ny idealin i kanana vohi tsoa tsara hasina fa mitaiza ireo mpitory zay mitondra teny masina mampifaly ny olon ory didin ny filazantsara no iainana ao an toby foana ny tsinjarazara fa miray sy miara mihoby tontosaina lalandava fivavahan tsamy irery ka ny saina miha mazava ny finoana mihamahery",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_282",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Fikambanana no hery!\nIndreo, firaisan-kina tsara\nHampiverina ny very, \nMba ho tsara fiafara.",
+      "text_plain": "fikambanana no hery indreo firaisan kina tsara hampiverina ny very mba ho tsara fiafara",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_290",
+      "verse_number": 1,
+      "heading": null,
+      "text": "Mahagaga ny sain'i Jehovah, \nFa voalahatra tsara ny olony;\nNy antokon'ny zaza dia hita, \nFa mitombo isan-taona.",
+      "text_plain": "mahagaga ny sain i jehovah fa voalahatra tsara ny olony ny antokon ny zaza dia hita fa mitombo isan taona",
+      "is_chorus": 0
+    },
+    {
+      "hymn_id": "fifo_304",
+      "verse_number": 0,
+      "heading": null,
+      "text": "Veloma re ry havanay\nVeloma re no asandratray zanakareo.",
+      "text_plain": "veloma re ry havanay veloma re no asandratray zanakareo",
+      "is_chorus": 1
+    },
+    {
+      "hymn_id": "fifo_311",
+      "verse_number": 2,
+      "heading": null,
+      "text": "'Zay nianaranay taminao\nMba ho fandrosoanay\nHitozoanay Anao, \nAmin'ny finoana",
+      "text_plain": "zay nianaranay taminao mba ho fandrosoanay hitozoanay anao amin ny finoana",
+      "is_chorus": 0
+    }
+  ]
+}
