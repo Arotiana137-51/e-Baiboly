@@ -142,12 +142,21 @@ fichier est le témoin qu'on se passe.
     `Rohan29-AN/rakibolana_malagasy` (GitHub) a servi à comprendre, pas à copier. 1 748
     candidats ont été lus ; les noms, les formes transparentes et les objets du culte sont
     laissés sans note.
-  - Pas encore couverts : les mots composés à trait d'union et les formes élidées (« -n' »),
-    écartés du tri ; les cantiques.
+  - Lot 4, Bible 20261240 (commit a2ba08b, `main` 3c06f87) : 144 notes sur les mots composés
+    à trait d'union et les formes élidées (« -n' », « -k' »). Chaque partie est ramenée à sa
+    forme pleine (fin -na/-ka/-tra, mutation défaite) avant la recherche dans Wikipédia ;
+    363 candidats lus. Les familles très fréquentes restent sans note (« maninjitra » 70 fois,
+    « mitataovovonana » 19, « sondrian-tory » 12). Erreur du lot 3 corrigée : en II Mpanjaka 4:20,
+    la note « antoandro be » était sur « nampofoiny », elle suit maintenant
+    « mandra-pitataovovonan'ny andro ». Les 675 paires mot/note des lots 2 et 3 ont été relues :
+    pas d'autre erreur de ce genre trouvée.
+  - Pas encore couverts : les cantiques.
   - Le test `lifeSituations` limite à 250 caractères les versets du widget, note comprise :
-    Salamo 139:16 et Isaia 54:4 ont des notes courtes pour cette raison.
+    Salamo 139:16 et Isaia 54:4 ont des notes courtes pour cette raison. `widgetcheck.py` le
+    vérifie avant le cycle (et regarde aussi les versets du jour).
   - Tout est listé dans `text-check/portions/notes-dikany.md` pour la relecture du mainteneur.
-    Outils (scratchpad) : `rare.py`, `obscure2.py`, `ctx.py`, `dikany2.py`, `dec-lot*.py`.
+    Outils (scratchpad) : `rare.py`, `obscure2.py`, `obscure4.py` (composés et élidés), `ctx.py`,
+    `ctx4.py`, `dikany2.py`, `dec-lot*.py`, `widgetcheck.py`.
   Le texte imprimé reste à voir pour les fins de versets perdues ou rétablies (Mpitsara 11:27,
   Genesisy 41:56, Nomery 7:86, 8:22, 18:9, 18:15, I Samoela 25:21, II Samoela 17:22, 17:27,
   Josoa 13:6, II Mpanjaka 7:18, Deoteronomia 28:65), et le recueil imprimé pour FFPM 655:3 et
