@@ -1597,8 +1597,8 @@ TEXT	19.119.114	jesosy	Salamo 119:114	Fiereko sy ampingako Ianao; Ny teninao no 
 TEXT	19.119.114	jesoa	Salamo 119:114	Fiereko sy ampingako Ianao; Ny teninao no andrasako.
 TEXT	19.119.165	jesosy	Salamo 119:165	Be fiadanana izay tia ny lalànao, Ary tsy misy mahatafintohina azy.
 TEXT	19.119.165	jesoa	Salamo 119:165	Be fiadanana izay tia ny lalànao, Ary tsy misy mahatafintohina azy.
-TEXT	23.5.20	jesosy	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary na tsara ho ratsy! Izay manao ny maizina ho mazava ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
-TEXT	23.5.20	jesoa	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary na tsara ho ratsy! Izay manao ny maizina ho mazava ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
+TEXT	23.5.20	jesosy	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary ny tsara ho ratsy! Izay manao ny maizina ho mazava ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
+TEXT	23.5.20	jesoa	Isaia 5:20	Lozan'izay milaza ny ratsy ho tsara ary ny tsara ho ratsy! Izay manao ny maizina ho mazava ary ny mazava ho maizina! Izay manao ny mangidy ho mamy ary ny mamy ho mangidy!
 TEXT	40.21.9	jesosy	Matio 21:9	Ary ny vahoaka izay nialoha Azy sy izay nanaraka dia niantso hoe: Hosana ho an'ny Zanak'i Davida! Isaorana anie Izay avy amin'ny anaran'i Jehovah! Hosana any amin'ny avo indrindra.
 TEXT	40.21.9	jesoa	Matio 21:9	Ary ny vahoaka izay nialoha Azy sy izay nanaraka dia niantso hoe: Hosana ho an'ny Zanak'i Davida! Isaorana anie Izay avy amin'ny anaran'i Jehovah! Hosana any amin'ny avo indrindra.
 TEXT	43.12.24	jesosy	Jaona 12:24	Lazaiko aminareo marina dia marina tokoa: Raha tsy latsaka ao amin'ny tany ny voambary ka maty, dia mitoetra foana izy; fa raha maty kosa izy, dia hahavokatra be.

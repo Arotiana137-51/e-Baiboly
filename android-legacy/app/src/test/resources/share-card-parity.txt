@@ -50,9 +50,9 @@ L	#84CC16	#84CC16	#1B1B1B	#1B1B1B	0
 L	#22C55E	#22C55E	#1B1B1B	#1B1B1B	0
 L	#10B981	#10B981	#FFFFFF	#FFFFFF	1
 L	#64748B	#64748B	#FFFFFF	#FFFFFF	0
-T	Ny hazo nijalianao,\nRy Jeso Tomponay !\nManeho ny fitianao.\nDia iankinanay, (in-3) *\nManeho ny fitianao.	Ny hazo nijalianao,\nRy Jeso Tomponay !\nManeho ny fitianao.\nDia iankinanay, (in-3)\nManeho ny fitianao.
-T	Mitazana ny masonay,\nMangoraka ny fo ;\nNa meloka aza izahay.\nNy teninao ho to. (in-3) *\nNa meloka aza izahay.	Mitazana ny masonay,\nMangoraka ny fo ;\nNa meloka aza izahay.\nNy teninao ho to. (in-3)\nNa meloka aza izahay.
-T	Ny avotr’aina vitanao\nNo itokianay ;\nNy entanay voaesotrao.\nKa afaka izahay. (in-3) *\nNy entanay voaesotrao.	Ny avotr’aina vitanao\nNo itokianay ;\nNy entanay voaesotrao.\nKa afaka izahay. (in-3)\nNy entanay voaesotrao.
+T	Ny hazo nijalianao,\nRy Jeso Tomponay !\nManeho ny fitianao,\nDia iankinanay, (in-3) *\nManeho ny fitianao.	Ny hazo nijalianao,\nRy Jeso Tomponay !\nManeho ny fitianao,\nDia iankinanay, (in-3)\nManeho ny fitianao.
+T	Mitazana ny masonay,\nMangoraka ny fo ;\nNa meloka aza izahay,\nNy teninao ho to. (in-3) *\nNa meloka aza izahay.	Mitazana ny masonay,\nMangoraka ny fo ;\nNa meloka aza izahay,\nNy teninao ho to. (in-3)\nNa meloka aza izahay.
+T	Ny avotr’aina vitanao\nNo itokianay ;\nNy entanay voaesotrao,\nKa afaka izahay. (in-3) *\nNy entanay voaesotrao.	Ny avotr’aina vitanao\nNo itokianay ;\nNy entanay voaesotrao,\nKa afaka izahay. (in-3)\nNy entanay voaesotrao.
 T	Ny hazo nihomboanao\nDia voninahitray;\nNy nanalam-baraka Anao\nNo isandratanay ! (in-3) *\nNy nanalam-baraka Anao.\n\n*) Ho an’ny feony (1) ihany	Ny hazo nihomboanao\nDia voninahitray;\nNy nanalam-baraka Anao\nNo isandratanay ! (in-3)\nNy nanalam-baraka Anao.
 T	Hosana ! (in-3) *\nHosana ho Anao anie,\nRy Kristy Tomponay !\nFa avy Hianao tokoa\nHanjaka aminay !\nHosana no atolotray, ..sns.	Hosana ! (in-3)\nHosana ho Anao anie,\nRy Kristy Tomponay !\nFa avy Hianao tokoa\nHanjaka aminay !\nHosana no atolotray, ..sns.
 T	Hosana ! (in-3) *\nHosana ! fa ho sambatra\nIzay mpanomponao ;\nTsy hisy fahoriana\nEtý an-taninao !\nHosana no atolotray, ..sns.	Hosana ! (in-3)\nHosana ! fa ho sambatra\nIzay mpanomponao ;\nTsy hisy fahoriana\nEtý an-taninao !\nHosana no atolotray, ..sns.
