@@ -124,11 +124,22 @@ fichier est le témoin qu'on se passe.
   deux fois, Obadia 1:12 en « ; » comme 1:13). Une version de
   base peut dépasser le calendrier (20261232) : c'est un entier croissant, et les deux applis
   acceptent 20000000 à 99999999. Avec la lecture finie, les nuits du mercredi et du vendredi
-  n'ont plus rien à faire tant qu'on ne leur donne pas une autre tâche. Le texte imprimé reste à
-  voir pour les fins de versets perdues (Mpitsara 11:27, Genesisy 41:56, Nomery 7:86, 8:22,
-  18:9, 18:15, 33:55, I Samoela 25:21, II Samoela 17:22, 17:27, Josoa 13:6, II Mpanjaka 7:18,
-  Levitikosy 26:31, Deoteronomia 28:57, 28:65). Outils de plus (scratchpad) : night.py (liste à
-  appliquer depuis une portion de nuit), review.py, next.sh.
+  n'ont plus rien à faire tant qu'on ne leur donne pas une autre tâche.
+  Réponses du mainteneur aux deux listes (24 déc., commit 62dfd24), publiées :
+  - Bible 20261237 : 19 notes « Dikany » (`[*Dikany araka ny hebreo: …]`, liste dans
+    `text-check/portions/notes-dikany.md`). I Samoela 25:21 et Josoa 13:6 sont rétablis avec les
+    mots de MG1865.
+  - Cantiques 20261228 : 23 corrections. Pour FF et FFPM, la copie FJKM en diapositives (dépôt
+    GitHub `tonymushah/A_Baiboly_Sy_Fihirana`) a servi de troisième copie.
+  - Le résultat est écrit sous chaque réponse (« Fait ») dans les deux listes.
+  - La ligne de l'écran « Momba » sur l'étude du sens (RN `AboutScreen.tsx`, Ancien
+    `AboutActivity.java`) partira avec la prochaine version des applis.
+  Le texte imprimé reste à voir pour les fins de versets perdues ou rétablies (Mpitsara 11:27,
+  Genesisy 41:56, Nomery 7:86, 8:22, 18:9, 18:15, I Samoela 25:21, II Samoela 17:22, 17:27,
+  Josoa 13:6, II Mpanjaka 7:18, Deoteronomia 28:65), et le recueil imprimé pour FFPM 655:3 et
+  825:4. Outils de plus (scratchpad) : night.py (liste à appliquer depuis une portion de nuit),
+  review.py, next.sh, hy.js (un cantique avec ses autres copies), pptxt.py (texte des diapositives
+  FJKM).
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :
