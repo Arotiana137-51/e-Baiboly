@@ -189,7 +189,7 @@ mg1865::mg_33::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Vao omaly no omaly no nitsanganan''ny oloko ho fahavalo; Hendahanareo hiala eo amin''ny lamba ny kapotin''izay mandeha tsy manana ahiahy, Dia izay tsy tia ady.'
+  verse_text: 'Vao omaly no nitsanganan''ny oloko ho fahavalo; Hendahanareo hiala eo amin''ny lamba ny kapotin''izay mandeha tsy manana ahiahy, Dia izay tsy tia ady.'
 mg1865::mg_33::2::9:
   verse_version: mg1865
   verse_book: mg_33
@@ -541,7 +541,7 @@ mg1865::mg_33::5::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hongotako tsy ho eo aminao ny Aserahanao*; Ary horavako koa ny tanànanao*. [*Anaran''andriamani-tsy-izy, na ny sariny, Na: haringako koa ny fahavalonao]'
+  verse_text: 'Hongotako tsy ho eo aminao ny Aserahanao*; Ary horavako koa ny tanànanao**. [*Anaran''andriamani-tsy-izy, na ny sariny] [**Na: haringako koa ny fahavalonao]'
 mg1865::mg_33::5::14:
   verse_version: mg1865
   verse_book: mg_33

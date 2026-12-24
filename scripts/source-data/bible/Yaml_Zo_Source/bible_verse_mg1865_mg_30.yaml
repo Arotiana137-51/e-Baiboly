@@ -133,7 +133,7 @@ mg1865::mg_30::2::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hataoko afo ao Moaba, ka handevona ny tranoben''i Kiriota izany; Ary Moaba ho faty amin''ny tabataba sy amin''ny akora ary ny fanenon''ny anjomara;'
+  verse_text: 'Fa haterako afo ao Moaba, ka handevona ny tranoben''i Kiriota izany; Ary Moaba ho faty amin''ny tabataba sy amin''ny akora ary ny fanenon''ny anjomara;'
 mg1865::mg_30::2::3:
   verse_version: mg1865
   verse_book: mg_30
@@ -389,7 +389,7 @@ mg1865::mg_30::4::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary avy eo amin''ny banga no hivoahanareo, samy amin''izay hitsiny avy; Ary horoahina ho any Harmona* ianareo**, hoy Jehovah. [*Na: an-tranobe, Na: ary harianareo ny fahefana (?)]'
+  verse_text: 'Ary avy eo amin''ny banga no hivoahanareo, samy amin''izay hitsiny avy; Ary horoahina ho any Harmona* ianareo**, hoy Jehovah. [*Na: an-tranobe] [**Na: ary harianareo ny fahefana (?)]'
 mg1865::mg_30::4::4:
   verse_version: mg1865
   verse_book: mg_30
@@ -549,7 +549,7 @@ mg1865::mg_30::5::10:
   verse_number: 10
   verse_date_revised: '2022-08-04T05:29:35+0000'
   verse_title: null
-  verse_text: 'Halàny eo am-bavahady izay mananatra, ary ataony ho fahavetavetana izay miteny ny marina. [*Na: Halany izay mananatra eo am-bavahady]'
+  verse_text: 'Halàny eo am-bavahady izay mananatra*, ary ataony ho fahavetavetana izay miteny ny marina. [*Na: Halany izay mananatra eo am-bavahady]'
 mg1865::mg_30::5::11:
   verse_version: mg1865
   verse_book: mg_30

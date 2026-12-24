@@ -1487,8 +1487,8 @@ TEXT	40.5.14	jesosy	Matio 5:14	Ianareo no fahazavan'izao tontolo izao. Tsy azo a
 TEXT	40.5.14	jesoa	Matio 5:14	Ianareo no fahazavan'izao tontolo izao. Tsy azo afenina izay tanàna miorina eo an-tampon-tendrombohitra.
 TEXT	42.11.13	jesosy	Lioka 11:13	Koa raha ianareo, na dia ratsy aza, mahalala hanome zava-tsoa ho an'ny zanakareo, tsy mainka va ny Ray, Izay any an-danitra, no hanome ny Fanahy Masina ho an'izay mangataka aminy?
 TEXT	42.11.13	jesoa	Lioka 11:13	Koa raha ianareo, na dia ratsy aza, mahalala hanome zava-tsoa ho an'ny zanakareo, tsy mainka va ny Ray, Izay any an-danitra, no hanome ny Fanahy Masina ho an'izay mangataka aminy?
-TEXT	20.15.1	jesosy	Ohabolana 15:1	Ny famaliana mora dia mampianina ny fahatezerana mafy; Fa ny teny maharary mahatonga fahasosorana.
-TEXT	20.15.1	jesoa	Ohabolana 15:1	Ny famaliana mora dia mampianina ny fahatezerana mafy; Fa ny teny maharary mahatonga fahasosorana.
+TEXT	20.15.1	jesosy	Ohabolana 15:1	Ny famaliana mora dia mampionona ny fahatezerana mafy; Fa ny teny maharary mahatonga fahasosorana.
+TEXT	20.15.1	jesoa	Ohabolana 15:1	Ny famaliana mora dia mampionona ny fahatezerana mafy; Fa ny teny maharary mahatonga fahasosorana.
 TEXT	43.10.11	jesosy	Jaona 10:11	Izaho no Mpiandry Tsara; ny Mpiandry Tsara manolotra ny ainy hamonjy ny ondry.
 TEXT	43.10.11	jesoa	Jaona 10:11	Izaho no Mpiandry Tsara; ny Mpiandry Tsara manolotra ny ainy hamonjy ny ondry.
 TEXT	45.8.26	jesosy	Romana 8:26	Ary toy izany koa, ny Fanahy no mamonjy ny fahalementsika: fa tsy fantatsika izay vavaka tokony hataontsika; fa ny Fanahy no mifona amin'ny fitarainana tsy azo tononina.
@@ -1861,8 +1861,8 @@ TEXT	19.91.11	jesosy	Salamo 91:11	Fa Izy handidy ny anjeliny ny aminao Mba hiaro
 TEXT	19.91.11	jesoa	Salamo 91:11	Fa Izy handidy ny anjeliny ny aminao Mba hiaro anao eny amin'izay rehetra halehanao.
 TEXT	19.34.7	jesosy	Salamo 34:7	Ny Anjelin'i Jehovah mitoby manodidina izay matahotra Azy ka mamonjy azy.
 TEXT	19.34.7	jesoa	Salamo 34:7	Ny Anjelin'i Jehovah mitoby manodidina izay matahotra Azy ka mamonjy azy.
-TEXT	19.3.5	jesosy	Salamo 3:5	Izaho nandry ka natory; nifoha aho, satria Jehovah no manohana ahy. [Sela.]
-TEXT	19.3.5	jesoa	Salamo 3:5	Izaho nandry ka natory; nifoha aho, satria Jehovah no manohana ahy. [Sela.]
+TEXT	19.3.5	jesosy	Salamo 3:5	Izaho nandry ka natory; nifoha aho, satria Jehovah no manohana ahy.
+TEXT	19.3.5	jesoa	Salamo 3:5	Izaho nandry ka natory; nifoha aho, satria Jehovah no manohana ahy.
 TEXT	19.3.6	jesosy	Salamo 3:6	Tsy hatahotra olona alinalina aho, izay milahatra manodidina hamely ahy.
 TEXT	19.3.6	jesoa	Salamo 3:6	Tsy hatahotra olona alinalina aho, izay milahatra manodidina hamely ahy.
 TEXT	19.62.6	jesosy	Salamo 62:6	Izy tokoa no vatolampiko sy famonjena ahy, dia fiarovana avo ho ahy, ka tsy mba hangozohozo aho.
