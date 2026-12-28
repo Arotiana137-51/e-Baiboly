@@ -76,6 +76,8 @@ public class MainActivity extends Activity implements Menu.Host {
     /** Highlights of the chapter or hymn shown (Marks), under marksKey; their offsets count in marksText. */
     private List<Marks.Mark> marks = new ArrayList<Marks.Mark>();
     private String marksKey, marksText = "";
+    /** The same text verse by verse, for the marks to follow their words when it changes. */
+    private List<Realign.Verse> marksVerses = new ArrayList<Realign.Verse>();
     private Highlighter highlighter;
     private int hymnGroups, chorusBase = -1;
     private final java.util.Map<Integer, Integer> stanzaBase = new java.util.HashMap<Integer, Integer>();
@@ -547,7 +549,7 @@ public class MainActivity extends Activity implements Menu.Host {
 
             public void marksChanged(List<Marks.Mark> next) {
                 marks = next;
-                Marks.save(MainActivity.this, marksKey, next);
+                Marks.save(MainActivity.this, marksKey, next, marksVerses);
                 refreshKeepingPlace();
             }
 
@@ -788,6 +790,7 @@ public class MainActivity extends Activity implements Menu.Host {
                         + " WHERE book_id = ? AND chapter = ? ORDER BY verse_number",
                 new String[]{String.valueOf(book), String.valueOf(chapter)});
         StringBuilder all = new StringBuilder();
+        marksVerses = new ArrayList<Realign.Verse>();
         try {
             while (c.moveToNext()) {
                 String rawTitle = c.isNull(2) ? null : c.getString(2);
@@ -796,6 +799,7 @@ public class MainActivity extends Activity implements Menu.Host {
                 if (all.length() > 0) all.append('\n');
                 verses.add(new Object[]{Integer.valueOf(c.getInt(0)), c.getString(1), rawTitle,
                         Integer.valueOf(c.getInt(3)), d, Integer.valueOf(all.length())});
+                marksVerses.add(new Realign.Verse(c.getInt(0), all.length(), d.text));
                 all.append(d.text);
             }
         } finally {
@@ -803,7 +807,7 @@ public class MainActivity extends Activity implements Menu.Host {
         }
         marksText = all.toString();
         marksKey = Marks.chapterKey(book, chapter);
-        marks = Marks.load(this, marksKey);
+        marks = Marks.load(this, marksKey, marksVerses);
         int watermark = p.dark ? 0xFF7A7A80 : 0xFF7C6B56;
         {
             for (Object[] row : verses) {
@@ -1036,6 +1040,7 @@ public class MainActivity extends Activity implements Menu.Host {
         List<String[]> stanzas = new ArrayList<String[]>();
         // buildHymnDisplay: every row's trimmed text, joined by "\n", for the marks' offsets.
         StringBuilder all = new StringBuilder();
+        marksVerses = new ArrayList<Realign.Verse>();
         stanzaBase.clear();
         stanzaNotes.clear();
         chorusNotes = new ArrayList<String>();
@@ -1048,7 +1053,9 @@ public class MainActivity extends Activity implements Menu.Host {
                 if (c.getPosition() > 0) all.append('\n');
                 int base = all.length();
                 HymnNotes hn = HymnNotes.split(c.getString(2));
-                all.append(VerseText.trim(hn.text));
+                String stanza = VerseText.trim(hn.text);
+                marksVerses.add(new Realign.Verse(c.getInt(0), base, stanza));
+                all.append(stanza);
                 if (c.getInt(3) != 0) {
                     if (chorus == null) {
                         chorus = hn.text;
@@ -1069,7 +1076,7 @@ public class MainActivity extends Activity implements Menu.Host {
         }
         marksText = all.toString();
         marksKey = Marks.hymnKey(hymnId);
-        marks = Marks.load(this, marksKey);
+        marks = Marks.load(this, marksKey, marksVerses);
         for (int i = 0; i < stanzas.size(); i++) {
             int number = numbers.get(i).intValue();
             if (bubble != null && bubble.draft.stanza != null && bubble.draft.stanza.intValue() == number) {

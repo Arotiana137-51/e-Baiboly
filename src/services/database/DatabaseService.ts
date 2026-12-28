@@ -11,6 +11,7 @@ import {
 import * as FileSystem from 'react-native-fs';
 import { BIBLE_DB_VERSION, HYMNS_DB_VERSION } from './dbVersions';
 import { normalizeForFtsContent } from '../../utils/searchNormalize';
+import { keepMarkedTexts } from '../marksStorage';
 
 type QueryResult<T = any> = {
   rows?: { _array: T[]; length: number };
@@ -23,6 +24,8 @@ type QuickSQLiteDatabase = ReturnType<typeof open>;
 // Database configuration
 type DatabaseServiceConfig = {
   dbName: string;
+  /** Whose highlights count in this database's texts (marksStorage.ts). */
+  marks: 'bible' | 'hymns';
   /**
    * Bundled content version (YYYYMMDD) stamped into the asset DB via
    * `PRAGMA user_version` at build time. The writable copy is replaced
@@ -34,11 +37,13 @@ type DatabaseServiceConfig = {
 class DatabaseService {
   private db: QuickSQLiteDatabase | null = null;
   private dbName: string;
+  private marks: 'bible' | 'hymns';
   private contentVersion: number;
   private initPromise: Promise<void> | null = null;
 
   constructor(config: DatabaseServiceConfig) {
     this.dbName = config.dbName;
+    this.marks = config.marks;
     this.contentVersion = config.contentVersion;
   }
 
@@ -120,6 +125,19 @@ class DatabaseService {
           console.warn(`[${this.dbName}] truncated writable copy; refreshing from assets`);
           await this.deleteWritableDb(dbPath);
           exists = false;
+        }
+
+        // Before this copy is replaced or patched: the highlights made on it
+        // need its words to be found again in the next one.
+        if (exists) {
+          await keepMarkedTexts(this.marks, async readFrom => {
+            const probe = open({ name: this.dbName, location: 'default' });
+            try {
+              await readFrom((sql, params) => probe.execute(sql, params).rows?._array ?? []);
+            } finally {
+              probe.close();
+            }
+          });
         }
 
         // If a writable copy already exists, check whether the bundled asset
@@ -439,10 +457,12 @@ class DatabaseService {
 
 export const bibleDatabaseService = new DatabaseService({
   dbName: 'BibleMG65.db',
+  marks: 'bible',
   contentVersion: BIBLE_DB_VERSION,
 });
 
 export const hymnsDatabaseService = new DatabaseService({
   dbName: 'Hymns.db',
+  marks: 'hymns',
   contentVersion: HYMNS_DB_VERSION,
 });

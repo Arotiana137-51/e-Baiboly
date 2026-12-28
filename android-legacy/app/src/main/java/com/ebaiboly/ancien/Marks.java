@@ -46,7 +46,26 @@ final class Marks {
 
     // ---- Storage (useChapterMarks: old "note" marks are hidden, and kept) ----
 
-    static List<Mark> load(android.content.Context c, String key) {
+    /** marksStorage.ts: the verses the marks touch, as they read when the marks were last right. */
+    private static final String TEXT_PREFIX = "marksText:";
+
+    /** The marks on the verses shown, moved with their words when the text changed since (Realign). */
+    static List<Mark> load(android.content.Context c, String key, List<Realign.Verse> shown) {
+        List<Mark> marks = load(c, key);
+        if (marks.isEmpty()) return marks;
+        List<Realign.Verse> before = new ArrayList<Realign.Verse>();
+        org.json.JSONArray a = Store.list(c, TEXT_PREFIX + key);
+        for (int i = 0; i < a.length(); i++) {
+            org.json.JSONArray v = a.optJSONArray(i);
+            if (v != null) before.add(new Realign.Verse(v.optInt(0), v.optInt(1), v.optString(2)));
+        }
+        List<Mark> moved = before.isEmpty() ? marks : Realign.move(marks, before, shown);
+        if (moved == null) return marks;
+        save(c, key, moved, shown);
+        return moved;
+    }
+
+    private static List<Mark> load(android.content.Context c, String key) {
         List<Mark> out = new ArrayList<Mark>();
         org.json.JSONArray a = Store.list(c, key);
         for (int i = 0; i < a.length(); i++) {
@@ -61,7 +80,7 @@ final class Marks {
         return out;
     }
 
-    static void save(android.content.Context c, String key, List<Mark> marks) {
+    static void save(android.content.Context c, String key, List<Mark> marks, List<Realign.Verse> shown) {
         org.json.JSONArray kept = new org.json.JSONArray();
         org.json.JSONArray old = Store.list(c, key);
         try {
@@ -85,8 +104,15 @@ final class Marks {
         }
         android.content.SharedPreferences.Editor e = c.getSharedPreferences(Palette.PREFS,
                 android.content.Context.MODE_PRIVATE).edit();
-        if (kept.length() == 0) e.remove(key);
-        else e.putString(key, kept.toString());
+        if (kept.length() == 0) {
+            e.remove(key).remove(TEXT_PREFIX + key);
+        } else {
+            org.json.JSONArray text = new org.json.JSONArray();
+            for (Realign.Verse v : Realign.marked(marks, shown)) {
+                text.put(new org.json.JSONArray().put(v.number).put(v.start).put(v.text));
+            }
+            e.putString(key, kept.toString()).putString(TEXT_PREFIX + key, text.toString());
+        }
         e.commit();
     }
 

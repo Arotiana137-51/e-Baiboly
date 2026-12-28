@@ -165,10 +165,14 @@ fichier est le témoin qu'on se passe.
     le prochain correctif cantiques portera ce `minBaseline`, les téléphones restés sur une
     ancienne version de l'appli attendront la mise à jour. Les notes arrivent avec la prochaine
     version des applis (base des cantiques incluse).
-  - À savoir : les surlignages de la Bible sont des positions dans le chapitre, sans recalage.
-    Chaque astérisque de note ajouté au milieu d'un verset décale d'un caractère les
-    surlignages qui le suivent dans le chapitre (les corrections de texte font de même).
-    Les notes des cantiques n'ont pas d'astérisque dans le texte, pour cette raison.
+  - Surlignages (28 déc., accord du mainteneur) : ils suivent maintenant leurs mots quand le
+    texte change (correctif, nouvelle base, Jesosy / Jesoa). Sous `marksText:<clé>`, l'appli
+    garde le texte des versets surlignés ; à l'ouverture du chapitre, s'il a changé, les
+    positions sont recalées. Code : `src/utils/realignMarks.ts`, `src/services/marksStorage.ts`
+    (RN), `Realign.java`, `Marks.java` (Ancien) ; tests `realignMarks.test.ts`, `RealignTest`
+    (fixture `scripts/realignMarksFixtures.mjs`). Vu sur émulateur API 34 pour l'Ancien
+    seulement. Arrive avec la prochaine version des applis : jusque-là, les correctifs décalent
+    encore, et ce qui est déjà décalé le reste (l'ancien texte n'a pas été gardé).
   - Le test `lifeSituations` limite à 250 caractères les versets du widget, note comprise :
     Salamo 139:16 et Isaia 54:4 ont des notes courtes pour cette raison. `widgetcheck.py` le
     vérifie avant le cycle (et regarde aussi les versets du jour).

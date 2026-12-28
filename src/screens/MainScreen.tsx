@@ -270,10 +270,13 @@ const MainScreen = ({navigation}: MainScreenProps) => {
   const {marks: chapterMarks, setAllMarks} = useChapterMarks(
     currentBook?.id ?? null,
     currentChapter ?? null,
+    verses,
+    transformText,
   );
   // Same editor and mark model as the Bible, stored per hymn.
   const {marks: hymnMarks, setAllMarks: setAllHymnMarks} = useHymnMarks(
     mode === 'hymnal' ? currentHymnId : null,
+    hymnVerses,
   );
 
   // Hymn action popover state

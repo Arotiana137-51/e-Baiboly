@@ -98,8 +98,12 @@ test('delete then undo brings the same note back', async () => {
 // --- highlight storage keeps old note marks until the migration moves them ---
 
 let marksApi: ReturnType<typeof useChapterMarks>;
+const verses = [
+  {id: 1, book_id: 43, chapter: 3, verse_number: 1, text: 'Ary nisy lehilahy anankiray tamin\'ny Fariseo'},
+];
+const sameText = (text: string) => text;
 const MarksCapture = () => {
-  marksApi = useChapterMarks(43, 3);
+  marksApi = useChapterMarks(43, 3, verses, sameText);
   return null;
 };
 
