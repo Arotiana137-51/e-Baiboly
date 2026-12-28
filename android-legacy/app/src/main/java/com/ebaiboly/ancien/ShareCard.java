@@ -107,7 +107,7 @@ final class ShareCard {
         try {
             while (cur.moveToNext()) {
                 int n = cur.getInt(0);
-                String text = clean(VerseText.trim(cur.getString(1)));
+                String text = clean(VerseText.trim(HymnNotes.split(cur.getString(1)).text));
                 if (n == 0) chorus = new String[]{Hymnals.CHORUS, text};
                 else if (n >= stanza) card.items.add(new String[]{String.valueOf(n), text});
             }

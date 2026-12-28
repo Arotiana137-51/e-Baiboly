@@ -24,9 +24,12 @@ const to = utils.indexOf('const renderInlineItalicSegments');
 if (from < 0 || to < 0) throw new Error('bibleTextUtils.tsx changed: update readerTextFixtures.mjs');
 const dir = mkdtempSync(join(tmpdir(), 'reader-text-'));
 writeFileSync(join(dir, 'bibleTextUtils.ts'), utils.slice(from, to));
+writeFileSync(join(dir, 'hymnNotes.ts'), readFileSync(join(root, 'src/utils/hymnNotes.ts'), 'utf8'));
 writeFileSync(
   join(dir, 'chapterMarks.ts'),
-  readFileSync(join(root, 'src/utils/chapterMarks.ts'), 'utf8').replace("from './bibleTextUtils'", "from './bibleTextUtils.ts'"),
+  readFileSync(join(root, 'src/utils/chapterMarks.ts'), 'utf8')
+    .replace("from './bibleTextUtils'", "from './bibleTextUtils.ts'")
+    .replace("from './hymnNotes'", "from './hymnNotes.ts'"),
 );
 const M = await import(pathToFileURL(join(dir, 'chapterMarks.ts')).href);
 

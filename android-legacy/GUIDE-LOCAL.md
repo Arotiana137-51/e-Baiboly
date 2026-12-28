@@ -253,6 +253,11 @@ Restes connus (aussi listés dans `docs/legacy-parity.md`) :
   (18ee3af, d828603), page de comparaison pour le mainteneur :
   https://claude.ai/artifact/Hzwph4Yeq2M2yevTMk8HY4 (privée).
 - QR codes sur la page de téléchargement.
+- 28 décembre 2026 : notes de sens dans les cantiques. `HymnNotes.java` sort les
+  `[*Dikany: …]` de la fin des strophes (même règle que `src/utils/hymnNotes.ts`,
+  fixture `scripts/hymnNotesFixtures.mjs`, test `HymnNotesTest`), le lecteur les
+  écrit sous la strophe. Le texte gardé est la strophe d'avant : les surlignages
+  ne bougent pas. Notes, recherche et partage reçoivent la strophe sans notes.
 
 Lots suivants : **9** mode culte ; **10** dictionnaire et références
 croisées (et références cliquables dans le texte) ; **11** Teny ho anao,

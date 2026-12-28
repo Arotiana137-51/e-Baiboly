@@ -79,6 +79,9 @@ public class MainActivity extends Activity implements Menu.Host {
     private Highlighter highlighter;
     private int hymnGroups, chorusBase = -1;
     private final java.util.Map<Integer, Integer> stanzaBase = new java.util.HashMap<Integer, Integer>();
+    // HymnNotes: the meaning notes of each stanza (and of the chorus), shown under its text.
+    private final java.util.Map<Integer, List<String>> stanzaNotes = new java.util.HashMap<Integer, List<String>>();
+    private List<String> chorusNotes = new ArrayList<String>();
 
     @Override
     protected void onCreate(Bundle state) {
@@ -1034,6 +1037,8 @@ public class MainActivity extends Activity implements Menu.Host {
         // buildHymnDisplay: every row's trimmed text, joined by "\n", for the marks' offsets.
         StringBuilder all = new StringBuilder();
         stanzaBase.clear();
+        stanzaNotes.clear();
+        chorusNotes = new ArrayList<String>();
         chorusBase = -1;
         hymnGroups = 0;
         Cursor c = db.rawQuery("SELECT verse_number, heading, text, is_chorus FROM HymnVerses"
@@ -1042,18 +1047,21 @@ public class MainActivity extends Activity implements Menu.Host {
             while (c.moveToNext()) {
                 if (c.getPosition() > 0) all.append('\n');
                 int base = all.length();
-                all.append(VerseText.trim(c.getString(2)));
+                HymnNotes hn = HymnNotes.split(c.getString(2));
+                all.append(VerseText.trim(hn.text));
                 if (c.getInt(3) != 0) {
                     if (chorus == null) {
-                        chorus = c.getString(2);
+                        chorus = hn.text;
+                        chorusNotes = hn.notes;
                         chorusBase = base;
                     }
                 } else {
                     if (!stanzaBase.containsKey(Integer.valueOf(c.getInt(0)))) {
                         stanzaBase.put(Integer.valueOf(c.getInt(0)), Integer.valueOf(base));
                     }
+                    if (!hn.notes.isEmpty()) stanzaNotes.put(Integer.valueOf(c.getInt(0)), hn.notes);
                     numbers.add(Integer.valueOf(c.getInt(0)));
-                    stanzas.add(new String[]{c.isNull(1) ? null : c.getString(1), c.getString(2)});
+                    stanzas.add(new String[]{c.isNull(1) ? null : c.getString(1), hn.text});
                 }
             }
         } finally {
@@ -1109,6 +1117,17 @@ public class MainActivity extends Activity implements Menu.Host {
      * padding 10) and, under it, the chorus card when the hymn has one.
      * number 0 = a hymn that is only a chorus.
      */
+    /** HymnReaderView meaningNotes: each note under the text, as the Bible reader writes its footnotes. */
+    private void addMeaningNotes(LinearLayout parent, List<String> list) {
+        if (list == null) return;
+        for (String note : list) {
+            TextView tv = Ui.text(this, "[*" + note + "]", 18 * 0.88f * fontScale, p.textSecondary, false);
+            tv.setTypeface(Typeface.DEFAULT, Typeface.ITALIC);
+            tv.setPadding(0, Ui.dp(this, 6), 0, 0);
+            parent.addView(tv, wrap());
+        }
+    }
+
     private View stanzaBlock(int number, String heading, String text, String chorus, boolean first) {
         LinearLayout block = new LinearLayout(this);
         block.setOrientation(LinearLayout.VERTICAL);
@@ -1147,6 +1166,7 @@ public class MainActivity extends Activity implements Menu.Host {
             }
             Integer base = stanzaBase.get(Integer.valueOf(number));
             col.addView(lines(text, false, base == null ? -1 : base.intValue()));
+            addMeaningNotes(col, stanzaNotes.get(Integer.valueOf(number)));
             if (note != null) col.addView(notePreview(note));
             card.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
             stanzaTaps(card, number, text);
@@ -1179,6 +1199,7 @@ public class MainActivity extends Activity implements Menu.Host {
             View body = lines(chorus, true, chorusBase);
             body.setPadding(Ui.dp(this, 8), 0, 0, 0);
             card.addView(body);
+            if (first) addMeaningNotes(card, chorusNotes); // the chorus repeats; its notes show once
             if (note != null && first) {
                 View pv = notePreview(note);
                 pv.setPadding(Ui.dp(this, 8), pv.getPaddingTop(), 0, pv.getPaddingBottom());

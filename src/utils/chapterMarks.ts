@@ -5,6 +5,7 @@ import {
   flattenBibleTextForReader,
   processBibleTextWithMetadataForReader,
 } from './bibleTextUtils';
+import {splitHymnNotes} from './hymnNotes';
 
 const ITALIC_START = '\u0002';
 const ITALIC_END = '\u0003';
@@ -371,7 +372,9 @@ export const buildHymnDisplay = (
   const ordered = [...hymnVerses].sort((a, b) => a.verse_number - b.verse_number);
   for (let i = 0; i < ordered.length; i += 1) {
     const v = ordered[i];
-    const displayText = v.text.trim();
+    // Meaning notes stay out of the text the marks count in.
+    const {text, notes} = splitHymnNotes(v.text);
+    const displayText = text.trim();
     verses.push({
       verseId: v.id,
       verseNumber: v.verse_number,
@@ -379,7 +382,7 @@ export const buildHymnDisplay = (
       lines: displayText.split('\n'),
       italicLines: new Set(),
       title: v.is_chorus ? chorusLabel : v.heading || null,
-      footnotes: [],
+      footnotes: v.notes ?? notes,
     });
     const end = cursor + displayText.length;
     verseSpans.push({verseId: v.id, verseNumber: v.verse_number, start: cursor, end});

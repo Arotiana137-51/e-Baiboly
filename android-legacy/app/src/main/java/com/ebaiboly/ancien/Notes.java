@@ -308,7 +308,7 @@ final class Notes {
                         + " ORDER BY verse_number", new String[]{n.hymnId, String.valueOf(n.stanza)});
                 StringBuilder q = new StringBuilder();
                 try {
-                    while (s.moveToNext()) q.append(q.length() > 0 ? " / " : "").append(s.getString(0).trim());
+                    while (s.moveToNext()) q.append(q.length() > 0 ? " / " : "").append(HymnNotes.split(s.getString(0)).text.trim());
                 } finally {
                     s.close();
                 }

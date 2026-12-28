@@ -965,7 +965,7 @@ final class Search {
         Rows r = db.query("SELECT text FROM HymnVerses WHERE hymn_id = ? AND verse_number = ?",
                 new String[]{h.id, String.valueOf(h.verse)});
         try {
-            return r.next() ? r.text(0) : "";
+            return r.next() ? HymnNotes.split(r.text(0)).text : ""; // the snippet goes without the meaning notes
         } finally {
             r.close();
         }

@@ -3,6 +3,7 @@ import {bibleDatabaseService, hymnsDatabaseService} from '../services/database/D
 import {useJesusName} from '../contexts/JesusNameContext';
 import {getBibleBookShortName} from '../utils/bibleBookNames';
 import {HYMN_CHORUS_LABEL} from '../utils/chapterMarks';
+import {splitHymnNotes} from '../utils/hymnNotes';
 import type {Note} from '../types/notes';
 
 export type NoteDetails = {
@@ -100,7 +101,7 @@ export const useNoteDetails = (notes: Note[]) => {
                 ? ''
                 : hymn.stanzas
                     .filter(s => s.verse_number === a.stanza)
-                    .map(s => s.text.trim())
+                    .map(s => splitHymnNotes(s.text).text.trim())
                     .join(' / '),
           });
         }

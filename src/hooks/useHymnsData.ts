@@ -1,6 +1,7 @@
 ﻿// src/hooks/useHymnsData.ts
 import {useCallback, useEffect, useState} from 'react';
 import { hymnsDatabaseService } from '../services/database/DatabaseService';
+import {splitHymnNotes} from '../utils/hymnNotes';
 
 export interface Hymn {
   id: string;
@@ -20,6 +21,8 @@ export interface HymnVerse {
   heading?: string | null;
   text: string;
   is_chorus: boolean;
+  // Meaning notes taken out of `text` (src/utils/hymnNotes.ts), shown under the stanza.
+  notes?: string[];
 }
 
 export const useHymnsData = () => {
@@ -66,7 +69,7 @@ export const useHymnsData = () => {
         [hymnId]
       );
 
-      const versesList: HymnVerse[] = rows;
+      const versesList: HymnVerse[] = rows.map(row => ({...row, ...splitHymnNotes(row.text)}));
 
       setVerses(versesList);
       return versesList;

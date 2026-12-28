@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react';
 import { hymnsDatabaseService } from '../services/database/DatabaseService';
 import {t} from '../i18n/strings';
+import {splitHymnNotes} from '../utils/hymnNotes';
 import {
   normalizeForFtsQuery,
   normalizeForFtsContent,
@@ -220,7 +221,9 @@ export const useHymnSearch = () => {
             const best = new Map<string, {row: any; score: number}>();
             for (const row of rows) {
               if (found.has(row.id)) continue;
-              const score = trigramOverlapScore(queryTrigrams, normalizeForFtsContent(row.matched_verse ?? row.title ?? ''));
+              // Scored on the stanza without its meaning notes, as it is shown.
+              const verse = typeof row.matched_verse === 'string' ? splitHymnNotes(row.matched_verse).text : row.matched_verse;
+              const score = trigramOverlapScore(queryTrigrams, normalizeForFtsContent(verse ?? row.title ?? ''));
               if (score >= NEAR_MIN_SCORE && score > (best.get(row.id)?.score ?? 0)) best.set(row.id, {row, score});
             }
             const near = [...best.values()].sort((a, b) => b.score - a.score).slice(0, NEAR_MAX);
@@ -239,6 +242,10 @@ export const useHymnSearch = () => {
       const byHymn = new Map<string, HymnSearchResult>();
 
       for (const row of resultRows) {
+        // A stanza's meaning notes stay out of the snippet.
+        if (typeof row.matched_verse === 'string') {
+          row.matched_verse = splitHymnNotes(row.matched_verse).text;
+        }
         const existing = byHymn.get(row.id);
         const hasVerse =
           row.matched_verse !== null && row.matched_verse !== undefined;

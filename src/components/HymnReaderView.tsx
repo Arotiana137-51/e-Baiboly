@@ -252,12 +252,23 @@ const HymnStanzaItem = React.memo<HymnStanzaItemProps>(({
     () => chorusLines.map(line => line.text).join('\n').trim(),
     [chorusLines],
   );
+  // Meaning notes taken from the end of the stanza (src/utils/hymnNotes.ts).
+  const stanzaNotes = useMemo(() => item.lines.flatMap(line => line.notes ?? []), [item.lines]);
+  const chorusNotes = useMemo(() => chorusLines.flatMap(line => line.notes ?? []), [chorusLines]);
   const lineHeight = Math.round(
     styles.hymnText.fontSize * fontScale * HYMN_LINE_HEIGHT_MULTIPLIER,
   );
   const lineFontSize = styles.hymnText.fontSize * fontScale;
   const lineStyle = [styles.hymnText, {fontSize: lineFontSize, lineHeight, color: readerText}];
   const labelStyle = [styles.label, {fontSize: styles.label.fontSize * fontScale, color: labelColor}];
+  // Under the text, written as the Bible reader writes its footnotes.
+  const meaningNoteStyle = [styles.meaningNote, {fontSize: lineFontSize * 0.88, color: labelColor}];
+  const meaningNotes = (notes: string[]) =>
+    notes.map((note, i) => (
+      <Text key={`mn-${i}`} maxFontSizeMultiplier={1.3} style={meaningNoteStyle}>
+        {`[*${note}]`}
+      </Text>
+    ));
 
   // With native selection the long-press selects words (the highlight
   // bubble); the app's double-tap stays. Each copy of the chorus is its own
@@ -417,6 +428,7 @@ const HymnStanzaItem = React.memo<HymnStanzaItemProps>(({
               keyPrefix={`stanza-${item.verseNumber}`}
             />
           )}
+          {meaningNotes(stanzaNotes)}
           {notePreview(stanzaNote)}
         </View>
       </Pressable>
@@ -490,7 +502,8 @@ const HymnStanzaItem = React.memo<HymnStanzaItemProps>(({
                 keyPrefix={`chorus-${item.verseNumber}`}
               />
             )}
-            {/* The chorus repeats after every stanza; its preview shows once. */}
+            {/* The chorus repeats after every stanza; its notes and preview show once. */}
+            {showChorusPreview ? meaningNotes(chorusNotes) : null}
             {showChorusPreview ? notePreview(chorusNote) : null}
           </View>
         </Pressable>
@@ -1132,6 +1145,10 @@ const styles = StyleSheet.create({
   notePreviewText: {
     flexShrink: 1,
     fontStyle: 'italic',
+  },
+  meaningNote: {
+    fontStyle: 'italic',
+    marginTop: 6,
   },
   headerNotePreview: {
     marginTop: 10,
