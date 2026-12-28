@@ -7,6 +7,7 @@
 module.exports = {
   // Dictionary table (and the concordance's 20261016).
   bible: 20261021,
-  // New FFPM/Fanampiny rows, FFPM 815-819 renumbered.
-  hymns: 20261028,
+  // Meaning notes ([*Dikany: ...]) at the end of stanzas: apps older than the
+  // code that shows them would print them raw, so they come with the APK.
+  hymns: 20261229,
 };

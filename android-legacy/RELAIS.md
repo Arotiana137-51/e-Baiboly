@@ -150,7 +150,25 @@ fichier est le témoin qu'on se passe.
     la note « antoandro be » était sur « nampofoiny », elle suit maintenant
     « mandra-pitataovovonan'ny andro ». Les 675 paires mot/note des lots 2 et 3 ont été relues :
     pas d'autre erreur de ce genre trouvée.
-  - Pas encore couverts : les cantiques.
+  - Lot 5, Bible 20261241 (commit ec0fd03) puis 20261242 (68503fa) : 459 notes sur les
+    familles fréquentes (« efoda », « androtrizay », « sabora », « mitataovovonana »,
+    « ampongabendanitra », « famoloana », « mipaoka »…), une par chapitre, sur la première
+    occurrence, sauf si le chapitre explique déjà le mot. 20261242 retire la note mise par
+    erreur sur le nom propre Efoda (Nomery 34:23). Outils : `obscure5.py`, `dec-lot5.py`
+    (règles par famille), `dec-lot5-frozen.json` (les décisions telles qu'appliquées).
+  - Cantiques (28 déc.) : 129 notes `[*Dikany: « mot » : …]` à la fin des strophes (FFPM, FF,
+    Antema ; pas Fifohazana, trop de dialecte). Code : `src/utils/hymnNotes.ts` (RN) et
+    `HymnNotes.java` (Ancien) sortent les notes du texte, le lecteur les écrit sous la strophe ;
+    tests `hymnNotes.test.ts`, `HymnNotesTest` (fixture `scripts/hymnNotesFixtures.mjs`).
+    **Pas de correctif Internet pour ces notes** : les applis installées les afficheraient
+    brutes. Le plancher des cantiques est relevé à 20261229 (`scripts/utils/patchFloors.js`) :
+    le prochain correctif cantiques portera ce `minBaseline`, les téléphones restés sur une
+    ancienne version de l'appli attendront la mise à jour. Les notes arrivent avec la prochaine
+    version des applis (base des cantiques incluse).
+  - À savoir : les surlignages de la Bible sont des positions dans le chapitre, sans recalage.
+    Chaque astérisque de note ajouté au milieu d'un verset décale d'un caractère les
+    surlignages qui le suivent dans le chapitre (les corrections de texte font de même).
+    Les notes des cantiques n'ont pas d'astérisque dans le texte, pour cette raison.
   - Le test `lifeSituations` limite à 250 caractères les versets du widget, note comprise :
     Salamo 139:16 et Isaia 54:4 ont des notes courtes pour cette raison. `widgetcheck.py` le
     vérifie avant le cycle (et regarde aussi les versets du jour).
