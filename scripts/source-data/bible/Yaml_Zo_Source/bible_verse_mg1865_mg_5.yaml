@@ -1909,7 +1909,7 @@ mg1865::mg_5::7::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hatolotr''i Jehovah Andriamanitrao eo anoloanao izy ka hataony mifanaritaka be ihany mandra-pahalany ritrany.'
+  verse_text: 'Fa hatolotr''i Jehovah Andriamanitrao eo anoloanao izy ka hataony mifanaritaka* be ihany mandra-pahalany ritrany. [*Dikany araka ny hebreo: mikorontana be]'
 mg1865::mg_5::7::24:
   verse_version: mg1865
   verse_book: mg_5
@@ -1997,7 +1997,7 @@ mg1865::mg_5::8::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tany misy vary tritika sy vary hordea sy voaloboka sy aviavy ary ampongaben-danitra, tany misy hazo oliva sy tantely,'
+  verse_text: 'tany misy vary tritika sy vary hordea sy voaloboka sy aviavy ary ampongaben-danitra*, tany misy hazo oliva sy tantely, [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_5::8::9:
   verse_version: mg1865
   verse_book: mg_5
@@ -3061,7 +3061,7 @@ mg1865::mg_5::13::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha mitaona anao mangingina ny rahalahinao, zanaky ny reninao, na ny zanakaolahy, na ny zanakao-vavy, na ny vady andefimandrinao na ny sakaizanao izay toy ny ainao, ka manao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrao, na ny razanao,'
+  verse_text: 'Raha mitaona anao mangingina ny rahalahinao, zanaky ny reninao, na ny zanakaolahy**, na ny zanakao-vavy, na ny vady andefimandrinao* na ny sakaizanao izay toy ny ainao, ka manao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrao, na ny razanao, [*Dikany araka ny hebreo: vady malala indrindra (mpiara-mandry aminao)] [**Dikany araka ny hebreo: zanako lahy]'
 mg1865::mg_5::13::8:
   verse_version: mg1865
   verse_book: mg_5
@@ -3501,7 +3501,7 @@ mg1865::mg_5::15::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa hisy hampitondrainao azy avy amin''ny ondry aman''osinao ary avy amin''ny famoloanao sy ny famiazanao: araka izay efa nitahian''i Jehovah Andriamanitrao anao no hanomezanao azy.'
+  verse_text: 'fa hisy hampitondrainao azy avy amin''ny ondry aman''osinao ary avy amin''ny famoloanao* sy ny famiazanao: araka izay efa nitahian''i Jehovah Andriamanitrao anao no hanomezanao azy. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_5::15::15:
   verse_version: mg1865
   verse_book: mg_5
@@ -3677,7 +3677,7 @@ mg1865::mg_5::16::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tandremo hafitoana ny andro firavoravoana fitoerana amin''ny trano rantsan-kazo, rehefa nangoninao ny avy amin''ny famoloanao sy ny famiazanao.'
+  verse_text: 'Tandremo hafitoana ny andro firavoravoana fitoerana amin''ny trano rantsan-kazo, rehefa nangoninao ny avy amin''ny famoloanao* sy ny famiazanao. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_5::16::14:
   verse_version: mg1865
   verse_book: mg_5
@@ -3989,7 +3989,7 @@ mg1865::mg_5::18::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka tsy hisy eo aminao izay mampandeha ny zananilahy na ny zananivavy hamaky ny afo, na mpanao fankatovana, na mpanandro, na mpanao sikidy, na mpanana ody,'
+  verse_text: 'Aoka tsy hisy eo aminao izay mampandeha ny zananilahy na ny zananivavy hamaky ny afo, na mpanao fankatovana*, na mpanandro, na mpanao sikidy, na mpanana ody, [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_5::18::11:
   verse_version: mg1865
   verse_book: mg_5
@@ -4693,7 +4693,7 @@ mg1865::mg_5::22::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Asio somotraviaviny ny zorony efatra amin''ny lambanao izay itafianao.'
+  verse_text: 'Asio somotraviaviny* ny zorony efatra amin''ny lambanao izay itafianao. [*Dikany araka ny hebreo: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_5::22::13:
   verse_version: mg1865
   verse_book: mg_5
@@ -5197,7 +5197,7 @@ mg1865::mg_5::24::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha manintsana ny hazo olivanao ianao, dia aza miverina hitsimpona izay sisa; fa aoka ho an''ny vahiny sy ny kamboty ary ny mpitondratena izany.'
+  verse_text: 'Raha manintsana* ny hazo olivanao ianao, dia aza miverina hitsimpona izay sisa; fa aoka ho an''ny vahiny sy ny kamboty ary ny mpitondratena izany. [*Dikany araka ny hebreo: mampihintsana ny voany]'
 mg1865::mg_5::24::21:
   verse_version: mg1865
   verse_book: mg_5
@@ -5957,7 +5957,7 @@ mg1865::mg_5::28::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hitsapatsapa ianao na dia amin''ny mitatao-vovonana aza tahaka ny fitsapatsapan''ny jamba ao amin''ny aizim-pito ka tsy ho tonga amin''izay halehanao; dia hampahorin''ny sasany sy hobaboiny mandrakariva ianao, fa tsy hisy hamonjy.'
+  verse_text: 'Dia hitsapatsapa ianao na dia amin''ny mitatao-vovonana* aza tahaka ny fitsapatsapan''ny jamba ao amin''ny aizim-pito ka tsy ho tonga amin''izay halehanao; dia hampahorin''ny sasany sy hobaboiny mandrakariva ianao, fa tsy hisy hamonjy. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_5::28::30:
   verse_version: mg1865
   verse_book: mg_5
@@ -6021,7 +6021,7 @@ mg1865::mg_5::28::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia ho figagana sy ohabolana ary ho ambentinteny ianao any amin''ny firenena rehetra izay hitondran''i Jehovah anao.'
+  verse_text: 'Dia ho figagana sy ohabolana ary ho ambentinteny* ianao any amin''ny firenena rehetra izay hitondran''i Jehovah anao. [*Dikany araka ny hebreo: ohabolana iresahana sy anesoana]'
 mg1865::mg_5::28::38:
   verse_version: mg1865
   verse_book: mg_5
@@ -6837,7 +6837,7 @@ mg1865::mg_5::31::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nosoratan''i Mosesy androtrizay ihany izao fihirana izao ka nampianariny ny Zanak''Isiraely.'
+  verse_text: 'Dia nosoratan''i Mosesy androtrizay* ihany izao fihirana izao ka nampianariny ny Zanak''Isiraely. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_5::31::23:
   verse_version: mg1865
   verse_book: mg_5
@@ -7205,7 +7205,7 @@ mg1865::mg_5::32::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay nihinana ny saboran''ny fanatiny Ary nisotro ny divain''ny fanatitra aidiny? Aoka ireny no hitsangana ka hamonjy anareo Ary ho fierena ho anareo.'
+  verse_text: 'Izay nihinana ny saboran''ny fanatiny* Ary nisotro ny divain''ny fanatitra aidiny? Aoka ireny no hitsangana ka hamonjy anareo Ary ho fierena ho anareo. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_5::32::39:
   verse_version: mg1865
   verse_book: mg_5
@@ -7285,7 +7285,7 @@ mg1865::mg_5::32::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jehovah niteny tamin''i Mosesy androtrizay indrindra ka nanao hoe:'
+  verse_text: 'Ary Jehovah niteny tamin''i Mosesy androtrizay* indrindra ka nanao hoe: [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_5::32::49:
   verse_version: mg1865
   verse_book: mg_5

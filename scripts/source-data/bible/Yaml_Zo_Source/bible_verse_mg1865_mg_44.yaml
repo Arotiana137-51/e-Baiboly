@@ -1125,7 +1125,7 @@ mg1865::mg_44::5::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Ananiasy, nony nandre izany teny izany, dia nikarapoka, ka afaka ny ainy; dia raiki-tahotra loatra izay rehetra nandre izany.'
+  verse_text: 'Ary Ananiasy, nony nandre izany teny izany, dia nikarapoka*, ka afaka ny ainy; dia raiki-tahotra loatra izay rehetra nandre izany. [*Dikany araka ny grika: lavo mianjera mafy]'
 mg1865::mg_44::5::6:
   verse_version: mg1865
   verse_book: mg_44
@@ -2533,7 +2533,7 @@ mg1865::mg_44::9::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'nefa fantatr''i Saoly ny fihendreny. Ary izy ireo niambina ny vavahady andro aman''alina hamonoany azy.'
+  verse_text: 'nefa fantatr''i Saoly ny fihendreny*. Ary izy ireo niambina ny vavahady andro aman''alina hamonoany azy. [*Dikany araka ny grika: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_44::9::25:
   verse_version: mg1865
   verse_book: mg_44
@@ -3453,7 +3453,7 @@ mg1865::mg_44::12::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nazava ny andro, dia nifanaritaka be ihany ny miaramila ka nanao hoe: Nankaiza Petera?'
+  verse_text: 'Ary rehefa nazava ny andro, dia nifanaritaka* be ihany ny miaramila ka nanao hoe: Nankaiza Petera? [*Dikany araka ny grika: nikorontana be]'
 mg1865::mg_44::12::19:
   verse_version: mg1865
   verse_book: mg_44
@@ -5693,7 +5693,7 @@ mg1865::mg_44::20::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy zatovo anankiray atao hoe Eotyka nipetraka teo am-baravarankely ka sondrian-tory; ary raha naharitra ela ny toritenin''i Paoly, dia niraika noho ny torimaso ilay zatovo ka nianjera tamin''ny tany avy eny amin''ny rihana intelo mifanongoa, ary nony narenina izy, dia indro fa efa maty.'
+  verse_text: 'Ary nisy zatovo anankiray atao hoe Eotyka nipetraka teo am-baravarankely ka sondrian-tory*; ary raha naharitra ela ny toritenin''i Paoly, dia niraika noho ny torimaso ilay zatovo ka nianjera tamin''ny tany avy eny amin''ny rihana intelo mifanongoa, ary nony narenina izy, dia indro fa efa maty. [*Dikany araka ny grika: torimaso lalina be]'
 mg1865::mg_44::20::10:
   verse_version: mg1865
   verse_book: mg_44
@@ -6165,7 +6165,7 @@ mg1865::mg_44::21::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifanaritaka be ihany ny tao an-tanàna rehetra, ka nihazakazaka nivory ny olona; ary Paoly dia nosamboriny ka nosarihany hiala eo an-kianjan''ny tempoly; ary niaraka tamin''izay dia narindrina ny vavahady.'
+  verse_text: 'Dia nifanaritaka* be ihany ny tao an-tanàna rehetra, ka nihazakazaka nivory ny olona; ary Paoly dia nosamboriny ka nosarihany hiala eo an-kianjan''ny tempoly; ary niaraka tamin''izay dia narindrina ny vavahady. [*Dikany araka ny grika: nikorontana be]'
 mg1865::mg_44::21::31:
   verse_version: mg1865
   verse_book: mg_44
@@ -7301,7 +7301,7 @@ mg1865::mg_44::26::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'koa nony ilay nitatao-vovonana iny ny andro, ry mpanjaka o, dia hitako teny an-dàlana fa, indro, nisy mazava avy tany an-danitra nanelatrelatra manodidina ahy mbamin''izay niaraka tamiko mihoatra noho ny famirapiratry ny masoandro.'
+  verse_text: 'koa nony ilay nitatao-vovonana* iny ny andro, ry mpanjaka o, dia hitako teny an-dàlana fa, indro, nisy mazava avy tany an-danitra nanelatrelatra manodidina ahy mbamin''izay niaraka tamiko mihoatra noho ny famirapiratry ny masoandro. [*Dikany araka ny grika: antoandro be]'
 mg1865::mg_44::26::14:
   verse_version: mg1865
   verse_book: mg_44
@@ -7573,7 +7573,7 @@ mg1865::mg_44::27::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nopaohin''ny rivotra ny sambo ka tsy nahatoha azy, dia navelanay haveziveziny izy.'
+  verse_text: 'Ary raha nopaohin''ny rivotra* ny sambo ka tsy nahatoha azy, dia navelanay haveziveziny izy. [*Dikany araka ny grika: nentin''ny rivotra]'
 mg1865::mg_44::27::16:
   verse_version: mg1865
   verse_book: mg_44
@@ -7853,7 +7853,7 @@ mg1865::mg_44::28::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny olona kosa nanampo azy hivonto, na hikarapoka ho faty tampoka; fa rehefa niandry ela izy ka nahita fa tsy nisy na inona na inona nanjo an''i Paoly, dia niova saina izy ka nanao hoe: andriamanitra io.'
+  verse_text: 'Ary ny olona kosa nanampo azy hivonto, na hikarapoka* ho faty tampoka; fa rehefa niandry ela izy ka nahita fa tsy nisy na inona na inona nanjo an''i Paoly, dia niova saina izy ka nanao hoe: andriamanitra io. [*Dikany araka ny grika: lavo mianjera mafy]'
 mg1865::mg_44::28::7:
   verse_version: mg1865
   verse_book: mg_44

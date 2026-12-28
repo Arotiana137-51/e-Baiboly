@@ -45,7 +45,7 @@ mg1865::mg_17::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nisy lamba fotsy sy misoratsoratra sy manga nifehy tamin''ny kofehy rongony fotsy sy volomparasy tamin''ny masom-bolafotsy sy tsangantsangany vato marmora fotsy; ary nisy farafara volamena sy volafotsy teo amin''ny lampivato alabastara sy marmora fotsy sy hara ary marmora mainty.'
+  verse_text: 'ary nisy lamba fotsy sy misoratsoratra sy manga nifehy tamin''ny kofehy rongony fotsy sy volomparasy tamin''ny masom-bolafotsy sy tsangantsangany vato marmora fotsy; ary nisy farafara volamena sy volafotsy teo amin''ny lampivato alabastara* sy marmora fotsy sy hara ary marmora mainty. [*Dikany araka ny hebreo: vato fotsy malama (fr. albâtre)]'
 mg1865::mg_17::1::7:
   verse_version: mg1865
   verse_book: mg_17
@@ -1141,7 +1141,7 @@ mg1865::mg_17::9::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Androtrizay ihany dia nambara tamin''ny mpanjaka ny isan''ny voavono tany Sosana renivohitra.'
+  verse_text: 'Androtrizay* ihany dia nambara tamin''ny mpanjaka ny isan''ny voavono tany Sosana renivohitra. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_17::9::12:
   verse_version: mg1865
   verse_book: mg_17

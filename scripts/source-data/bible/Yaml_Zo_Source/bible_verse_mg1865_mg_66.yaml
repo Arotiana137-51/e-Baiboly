@@ -869,7 +869,7 @@ mg1865::mg_66::6::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny kintana tamin''ny lanitra dia niraraka tamin''ny tany, toy ny aviavy manintsana ny voany manta, raha hozongozonin''ny rivotra mahery izy.'
+  verse_text: 'Ary ny kintana tamin''ny lanitra dia niraraka tamin''ny tany, toy ny aviavy manintsana* ny voany manta, raha hozongozonin''ny rivotra mahery izy. [*Dikany araka ny grika: mampihintsana ny voany]'
 mg1865::mg_66::6::14:
   verse_version: mg1865
   verse_book: mg_66
@@ -2253,7 +2253,7 @@ mg1865::mg_66::17::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ravehivavy dia nitafy lamba volomparasy sy jaky ary niravaka volamena sy vato soa ary perila sady nitana kapoaka volamena teny an-tanany, feno zava-betaveta, dia ny zava-maloto momba ny fijangajangany;'
+  verse_text: 'Ary ravehivavy dia nitafy lamba volomparasy sy jaky ary niravaka volamena sy vato soa ary perila* sady nitana kapoaka volamena teny an-tanany, feno zava-betaveta, dia ny zava-maloto momba ny fijangajangany; [*Dikany araka ny grika: voahangy (fr. perles)]'
 mg1865::mg_66::17::5:
   verse_version: mg1865
   verse_book: mg_66
@@ -2461,7 +2461,7 @@ mg1865::mg_66::18::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia entana volamena sy volafotsy sy vato soa sy perila sy rongony fotsy madinika sy lamba volomparasy sy landy sy jaky sy hazo mani-pofona, sy ny fanaka ivory rehetra mbamin''ny fanaka rehetra amin''ny hazo saro-bidy indrindra sy varahina sy vy ary vato sanga,'
+  verse_text: 'dia entana volamena sy volafotsy sy vato soa sy perila* sy rongony fotsy madinika sy lamba volomparasy sy landy sy jaky sy hazo mani-pofona, sy ny fanaka ivory rehetra mbamin''ny fanaka rehetra amin''ny hazo saro-bidy indrindra sy varahina sy vy ary vato sanga, [*Dikany araka ny grika: voahangy (fr. perles)]'
 mg1865::mg_66::18::13:
   verse_version: mg1865
   verse_book: mg_66
@@ -3013,7 +3013,7 @@ mg1865::mg_66::21::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny vavahady roa ambin''ny folo dia perila roa ambin''ny folo; perila iray avy ny isam-bavahady; ary ny lalambe teo an-tanàna dia tena volamena, toy ny fitaratra manganohano.'
+  verse_text: 'Ary ny vavahady roa ambin''ny folo dia perila* roa ambin''ny folo; perila iray avy ny isam-bavahady; ary ny lalambe teo an-tanàna dia tena volamena, toy ny fitaratra manganohano. [*Dikany araka ny grika: voahangy (fr. perles)]'
 mg1865::mg_66::21::22:
   verse_version: mg1865
   verse_book: mg_66

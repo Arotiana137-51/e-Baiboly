@@ -173,7 +173,7 @@ mg1865::mg_36::2::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hafoy Gaza, Ary ho lao Askelona; Horoahiny mitataovovonana Asdoda, Ary hofongorana Ekrona.'
+  verse_text: 'Fa hafoy Gaza, Ary ho lao Askelona; Horoahiny mitataovovonana* Asdoda, Ary hofongorana Ekrona. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_36::2::5:
   verse_version: mg1865
   verse_book: mg_36
@@ -237,7 +237,7 @@ mg1865::mg_36::2::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ianareo Etiopiana koa, Ho voatrabaky ny sabatro ianareo*. [*Hebreo: izy]'
+  verse_text: 'Ianareo Etiopiana koa, Ho voatrabaky** ny sabatro ianareo*. [*Hebreo: izy] [**Dikany araka ny hebreo: voatsatoka (voatrobaka) ka maty]'
 mg1865::mg_36::2::13:
   verse_version: mg1865
   verse_book: mg_36

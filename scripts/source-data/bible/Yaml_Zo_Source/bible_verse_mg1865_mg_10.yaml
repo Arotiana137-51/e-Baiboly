@@ -229,7 +229,7 @@ mg1865::mg_10::2::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niakatra nankany Davida mbamin''ny vadiny roa, dia Ahinoama Jezirelita sy Abigaila, ilay novinadin''i Nabala Karmelita.'
+  verse_text: 'Dia niakatra nankany Davida mbamin''ny vadiny roa, dia Ahinoama Jezirelita sy Abigaila, ilay novinadin''i Nabala* Karmelita. [*Dikany araka ny hebreo: ilay efa vadin''i Nabala (maty i Nabala)]'
 mg1865::mg_10::2::3:
   verse_version: mg1865
   verse_book: mg_10
@@ -341,7 +341,7 @@ mg1865::mg_10::2::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy rehetra samy nifanavika nifampihazon-doha ka nifandefon-tehezana tamin''ny sabatra, dia niara-nikarapoka; koa izany no nanaovana izany fitoerana ao Gibeona izany hoe Helkata-hazorima*. [*Helkata-hazorima = Tamin''ny sabatra maranitra]'
+  verse_text: 'Ary izy rehetra samy nifanavika nifampihazon-doha ka nifandefon-tehezana tamin''ny sabatra, dia niara-nikarapoka**; koa izany no nanaovana izany fitoerana ao Gibeona izany hoe Helkata-hazorima*. [*Helkata-hazorima = Tamin''ny sabatra maranitra] [**Dikany araka ny hebreo: lavo mianjera mafy]'
 mg1865::mg_10::2::17:
   verse_version: mg1865
   verse_book: mg_10
@@ -493,7 +493,7 @@ mg1865::mg_10::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary Kileaba, tamin''i Abigaila, ilay novinadin''i Nabala Karmelita, no lahiaivo; ary ny fahatelo dia Absaloma, zanak''i Maka, zanakavavin''i Talmay, mpanjakan''i Gesora;'
+  verse_text: 'ary Kileaba, tamin''i Abigaila, ilay novinadin''i Nabala* Karmelita, no lahiaivo; ary ny fahatelo dia Absaloma, zanak''i Maka, zanakavavin''i Talmay, mpanjakan''i Gesora; [*Dikany araka ny hebreo: ilay efa vadin''i Nabala (maty i Nabala)]'
 mg1865::mg_10::3::4:
   verse_version: mg1865
   verse_book: mg_10
@@ -741,7 +741,7 @@ mg1865::mg_10::3::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tananao tsy nifatotra, ary ny tongotrao tsy nigadra; Fa tahaka ny fikarapok''izay asian''ny olon-dratsy no nikarapohanao. Ary ny vahoaka rehetra dia mbola nitomany azy indray.'
+  verse_text: 'Ny tananao tsy nifatotra, ary ny tongotrao tsy nigadra; Fa tahaka ny fikarapok''izay* asian''ny olon-dratsy no nikarapohanao. Ary ny vahoaka rehetra dia mbola nitomany azy indray. [*Dikany araka ny hebreo: lavo mianjera mafy]'
 mg1865::mg_10::3::35:
   verse_version: mg1865
   verse_book: mg_10
@@ -1117,7 +1117,7 @@ mg1865::mg_10::6::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Davida sy ny taranak''Isiraely rehetra nitsinjaka teo anatrehan''i Jehovah tamin''ny karazan''ny zava-maneno rehetra natao tamin''ny hazo kypreso, dia tamin''ny lokanga sy ny valiha sy ny ampongatapaka sy ny korintsana ary ny kipantsona.'
+  verse_text: 'Ary Davida sy ny taranak''Isiraely rehetra nitsinjaka* teo anatrehan''i Jehovah tamin''ny karazan''ny zava-maneno rehetra natao tamin''ny hazo kypreso, dia tamin''ny lokanga sy ny valiha sy ny ampongatapaka sy ny korintsana ary ny kipantsona. [*Dikany araka ny hebreo: nandihy]'
 mg1865::mg_10::6::6:
   verse_version: mg1865
   verse_book: mg_10
@@ -1125,7 +1125,7 @@ mg1865::mg_10::6::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tonga teo amin''ny famoloan''i Nakona izy, dia naninjitra ny tanany tamin''ny fiaran''Andriamanitra Oza ka nihazona azy, satria nazeran''ny omby ny fiara.'
+  verse_text: 'Ary nony tonga teo amin''ny famoloan''i Nakona* izy, dia naninjitra ny tanany tamin''ny fiaran''Andriamanitra Oza ka nihazona azy, satria nazeran''ny omby ny fiara. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_10::6::7:
   verse_version: mg1865
   verse_book: mg_10
@@ -1189,7 +1189,7 @@ mg1865::mg_10::6::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Davida nitsinjaka mafy dia mafy teo anatrehan''i Jehovah sady nisalotra efoda rongony fotsy.'
+  verse_text: 'Ary Davida nitsinjaka mafy dia mafy teo anatrehan''i Jehovah sady nisalotra efoda* rongony fotsy. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_10::6::15:
   verse_version: mg1865
   verse_book: mg_10
@@ -1229,7 +1229,7 @@ mg1865::mg_10::6::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nomeny mofo iray sy hena iray didy* ary ampempam-boaloboka iray avy ny olona rehetra, dia ny Isiraely rehetra, na lahy na vavy. Ary dia samy nody tany an-tranony avy ny olona rehetra. [*Na: divay eran''ny kapoaka]'
+  verse_text: 'Dia nomeny mofo iray sy hena iray didy* ary ampempam-boaloboka** iray avy ny olona rehetra, dia ny Isiraely rehetra, na lahy na vavy. Ary dia samy nody tany an-tranony avy ny olona rehetra. [*Na: divay eran''ny kapoaka] [**Dikany araka ny hebreo: voaloboka maina voatambatra (fr. gâteau de raisins)]'
 mg1865::mg_10::6::20:
   verse_version: mg1865
   verse_book: mg_10
@@ -1717,7 +1717,7 @@ mg1865::mg_10::9::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa ianao sy ny zanakaolahy ary ny mpanomponao no hiasa ny tany ho azy ka hanatitra hanin-kohanina ho an''ny zanakalahin''ny tomponao; fa Mefiboseta, zanakalahin''ny tomponao, hihinana eo amin''ny latabatro mandrakariva. Ary Ziba nanana zanakalahy dimy ambin''ny folo sy mpanompo roa-polo.'
+  verse_text: 'Koa ianao sy ny zanakaolahy* ary ny mpanomponao no hiasa ny tany ho azy ka hanatitra hanin-kohanina ho an''ny zanakalahin''ny tomponao; fa Mefiboseta, zanakalahin''ny tomponao, hihinana eo amin''ny latabatro mandrakariva. Ary Ziba nanana zanakalahy dimy ambin''ny folo sy mpanompo roa-polo. [*Dikany araka ny hebreo: zanako lahy]'
 mg1865::mg_10::9::11:
   verse_version: mg1865
   verse_book: mg_10
@@ -1989,7 +1989,7 @@ mg1865::mg_10::11::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''i Oria: Mitoera ihany ary aty anio, fa rahampitso dia halefako ianao. Dia nitoetra tany Jerosalema androtrizay sy ny ampitson''iny Oria.'
+  verse_text: 'Ary hoy Davida tamin''i Oria: Mitoera ihany ary aty anio, fa rahampitso dia halefako ianao. Dia nitoetra tany Jerosalema androtrizay* sy ny ampitson''iny Oria. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_10::11::13:
   verse_version: mg1865
   verse_book: mg_10
@@ -2013,7 +2013,7 @@ mg1865::mg_10::11::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izao no soratra nataony tao amin''ny taratasy: Arosoinareo amin''ny ady mafy Oria; dia ilaozy izy mba hasiany ho faty.'
+  verse_text: 'Ary izao no soratra nataony tao amin''ny taratasy: Arosoinareo amin''ny ady mafy Oria; dia ilaozy* izy mba hasiany ho faty. [*Dikany araka ny hebreo: avelao, ialao]'
 mg1865::mg_10::11::16:
   verse_version: mg1865
   verse_book: mg_10
@@ -2173,7 +2173,7 @@ mg1865::mg_10::12::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nomeko anao ny tranon''ny tomponao sy ny vadin''ny tomponao ho andefimandrinao, ary nomeko anao koa ny firenen''Isiraely sy Joda; ary raha mbola tsy ampy ho anao izany, dia ho nomeko bebe kokoa ianao;'
+  verse_text: 'ary nomeko anao ny tranon''ny tomponao sy ny vadin''ny tomponao ho andefimandrinao*, ary nomeko anao koa ny firenen''Isiraely sy Joda; ary raha mbola tsy ampy ho anao izany, dia ho nomeko bebe kokoa ianao; [*Dikany araka ny hebreo: vady malala indrindra (mpiara-mandry aminao)]'
 mg1865::mg_10::12::9:
   verse_version: mg1865
   verse_book: mg_10
@@ -2429,7 +2429,7 @@ mg1865::mg_10::13::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia noraisiny ny fanendasana, ka narosony teo anoloany; fa tsy nety nihinana izy. Ary hoy Amnona: Avoahy ny olona rehetra. Dia nivoaka ny olona rehetra.'
+  verse_text: 'Dia noraisiny ny fanendasana*, ka narosony teo anoloany; fa tsy nety nihinana izy. Ary hoy Amnona: Avoahy ny olona rehetra. Dia nivoaka ny olona rehetra. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_10::13::10:
   verse_version: mg1865
   verse_book: mg_10
@@ -3701,7 +3701,7 @@ mg1865::mg_10::18::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary resy tao ny lehilahy amin''ny Isiraely teo anoloan''ny mpanompon''i Davida, ka be dia be no ringana androtrizay, dia olona roa alina.'
+  verse_text: 'ary resy tao ny lehilahy amin''ny Isiraely teo anoloan''ny mpanompon''i Davida, ka be dia be no ringana androtrizay*, dia olona roa alina. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_10::18::8:
   verse_version: mg1865
   verse_book: mg_10
@@ -3925,7 +3925,7 @@ mg1865::mg_10::19::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny famonjena dia tonga fisaonana tamin''ny vahoaka rehetra androtrizay, satria ren''ny vahoaka tamin''izany andro izany hoe: Malahelo ny zanany ny mpanjaka.'
+  verse_text: 'Ary ny famonjena dia tonga fisaonana tamin''ny vahoaka rehetra androtrizay*, satria ren''ny vahoaka tamin''izany andro izany hoe: Malahelo ny zanany ny mpanjaka. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_10::19::4:
   verse_version: mg1865
   verse_book: mg_10
@@ -4757,7 +4757,7 @@ mg1865::mg_10::22::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nandefa zana-tsipïka Izy ka nampiely ny fahavaloko, ary nampandeha helatra ka nampifanaritaka azy.'
+  verse_text: 'Dia nandefa zana-tsipïka Izy ka nampiely ny fahavaloko, ary nampandeha helatra ka nampifanaritaka* azy. [*Dikany araka ny hebreo: nampikorontana sy nampiparitaka]'
 mg1865::mg_10::22::16:
   verse_version: mg1865
   verse_book: mg_10
@@ -4909,7 +4909,7 @@ mg1865::mg_10::22::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary manao ny tongony ho tahaka ny an''ny dieravavy Izy; Mampitoetra ahy eo amin''ny fitoerako avo Izy.'
+  verse_text: 'Ary manao ny tongony ho tahaka ny an''ny dieravavy* Izy; Mampitoetra ahy eo amin''ny fitoerako avo Izy. [*Dikany araka ny hebreo: diera vavy (fr. biche)]'
 mg1865::mg_10::22::35:
   verse_version: mg1865
   verse_book: mg_10
@@ -5485,7 +5485,7 @@ mg1865::mg_10::24::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary naninjitra ny tanany tany Jerosalema Ilay Anjely handringana ny any; fa Jehovah nanenina ny amin''ny loza ka nanao tamin''ilay Anjely Izay nandringana ny olona hoe: Aoka izay, atsaharo ny tananao ankehitriny. Ary Ilay Anjelin''i Jehovah dia teo amin''ny famoloan''i Araona Jebosita.'
+  verse_text: 'Ary naninjitra ny tanany tany Jerosalema Ilay Anjely handringana ny any; fa Jehovah nanenina ny amin''ny loza ka nanao tamin''ilay Anjely Izay nandringana ny olona hoe: Aoka izay, atsaharo ny tananao ankehitriny. Ary Ilay Anjelin''i Jehovah dia teo amin''ny famoloan''i Araona* Jebosita. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_10::24::17:
   verse_version: mg1865
   verse_book: mg_10

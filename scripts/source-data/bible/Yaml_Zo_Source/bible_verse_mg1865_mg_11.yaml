@@ -133,7 +133,7 @@ mg1865::mg_11::1::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy izy taminy: Tompokolahy o, Jehovah Andriamanitrao no nianiananao tamiko mpanompovavinao hoe: Solomona zanakaolahy no hanjaka handimby ahy tokoa, ary izy no hipetraka eo amin''ny seza fiandrianako.'
+  verse_text: 'Dia hoy izy taminy: Tompokolahy o, Jehovah Andriamanitrao no nianiananao tamiko mpanompovavinao hoe: Solomona zanakaolahy* no hanjaka handimby ahy tokoa, ary izy no hipetraka eo amin''ny seza fiandrianako. [*Dikany araka ny hebreo: zanako lahy]'
 mg1865::mg_11::1::18:
   verse_version: mg1865
   verse_book: mg_11
@@ -1869,7 +1869,7 @@ mg1865::mg_11::7::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary harato sy fesitona miolana amin''ny kapitaly izay teo amin''ny tampon''ny andry avy: fito amin''ny kapitaly iray, ary fito koa amin''ny kapitaly iray.'
+  verse_text: 'ary harato sy fesitona* miolana amin''ny kapitaly izay teo amin''ny tampon''ny andry avy: fito amin''ny kapitaly iray, ary fito koa amin''ny kapitaly iray. [*Dikany araka ny hebreo: haingo miendrika tady mihantona (fr. festons)]'
 mg1865::mg_11::7::18:
   verse_version: mg1865
   verse_book: mg_11
@@ -1893,7 +1893,7 @@ mg1865::mg_11::7::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny kapitaly teo an-tampon''ny andry roa dia teo ambony koa, teo akaikin''ny kibony izay anatin''ny harato; ary nisy sarin''ampongabendanitra roan-jato nifanandalana nanodidina ny kapitaly avy.'
+  verse_text: 'ary ny kapitaly teo an-tampon''ny andry roa dia teo ambony koa, teo akaikin''ny kibony izay anatin''ny harato; ary nisy sarin''ampongabendanitra* roan-jato nifanandalana nanodidina ny kapitaly avy. [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_11::7::21:
   verse_version: mg1865
   verse_book: mg_11
@@ -2653,7 +2653,7 @@ mg1865::mg_11::8::64:
   verse_number: 64
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary androtr''io ihany no nanamasinan''ny mpanjaka ny afovoan''ny kianja izay teo anoloan''ny tranon''i Jehovah; fa teo no nanaterany fanatitra dorana sy fanatitra hohanina ary ny saboran''ny fanati-pihavanana; fa kely loatra ny alitara varahina izay teo anatrehan''i Jehovah ka tsy omby ny fanatitra dorana sy ny fanatitra hohanina ary ny saboran''ny fanati-pihavanana.'
+  verse_text: 'Ary androtr''io ihany no nanamasinan''ny mpanjaka ny afovoan''ny kianja izay teo anoloan''ny tranon''i Jehovah; fa teo no nanaterany fanatitra dorana sy fanatitra hohanina ary ny saboran''ny fanati-pihavanana*; fa kely loatra ny alitara varahina izay teo anatrehan''i Jehovah ka tsy omby ny fanatitra dorana sy ny fanatitra hohanina ary ny saboran''ny fanati-pihavanana. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_11::8::65:
   verse_version: mg1865
   verse_book: mg_11
@@ -2725,7 +2725,7 @@ mg1865::mg_11::9::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hofongorako tsy ho amin''ny tany izay nomeko azy ny Isiraely; ary ity trano izay nohamasiniko ho an''ny anarako ity dia hofongorako tsy ho eo imasoko; ary ny Isiraely ho tonga ohabolana sy ambentinteny any amin''ny firenena rehetra;'
+  verse_text: 'dia hofongorako tsy ho amin''ny tany izay nomeko azy ny Isiraely; ary ity trano izay nohamasiniko ho an''ny anarako ity dia hofongorako tsy ho eo imasoko; ary ny Isiraely ho tonga ohabolana sy ambentinteny* any amin''ny firenena rehetra; [*Dikany araka ny hebreo: ohabolana iresahana sy anesoana]'
 mg1865::mg_11::9::8:
   verse_version: mg1865
   verse_book: mg_11
@@ -2981,7 +2981,7 @@ mg1865::mg_11::10::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny sambon''i Hirama koa, izay naka volamena avy any Ofira, dia nitondra hazo almoga be indrindra sy vato soa avy any Ofira.'
+  verse_text: 'Ary ny sambon''i Hirama koa, izay naka volamena avy any Ofira, dia nitondra hazo almoga* be indrindra sy vato soa avy any Ofira. [*Dikany araka ny hebreo: karazan-kazo tsara sady sarobidy]'
 mg1865::mg_11::10::12:
   verse_version: mg1865
   verse_book: mg_11
@@ -3557,7 +3557,7 @@ mg1865::mg_11::12::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'koa raha nampitondra zioga mavesatra anareo ny raiko, izaho kosa dia mainka hanampy ny zioga ho entinareo; kotopia no namaizan''ny raiko anareo, fa maingoka fikapohana kosa no hamaizako anareo.'
+  verse_text: 'koa raha nampitondra zioga mavesatra anareo ny raiko, izaho kosa dia mainka hanampy ny zioga ho entinareo; kotopia* no namaizan''ny raiko anareo, fa maingoka fikapohana kosa no hamaizako anareo. [*Dikany araka ny hebreo: tady fikapohana (fr. fouet)]'
 mg1865::mg_11::12::12:
   verse_version: mg1865
   verse_book: mg_11
@@ -3757,7 +3757,7 @@ mg1865::mg_11::13::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary naneho fahagagana androtrizay izy nanao hoe: Izao no fahagagana izay nolazain''i Jehovah: Indro, hitresaka ny alitara, ka hikorotsaka ny lavenona izay eo amboniny.'
+  verse_text: 'Ary naneho fahagagana androtrizay* izy nanao hoe: Izao no fahagagana izay nolazain''i Jehovah: Indro, hitresaka ny alitara, ka hikorotsaka ny lavenona izay eo amboniny. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_11::13::4:
   verse_version: mg1865
   verse_book: mg_11
@@ -3789,7 +3789,7 @@ mg1865::mg_11::13::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny mpanjaka tamin''ilay lehilahin''Andriamanitra: Andeha hiaraka amiko ho any an-trano ianao mba hanao ody am-bavafo kely, sady homeko zavatra ianao.'
+  verse_text: 'Ary hoy ny mpanjaka tamin''ilay lehilahin''Andriamanitra: Andeha hiaraka amiko ho any an-trano ianao mba hanao ody am-bavafo* kely, sady homeko zavatra ianao. [*Dikany araka ny hebreo: zavatra kely hohanina hanomezan-kery]'
 mg1865::mg_11::13::8:
   verse_version: mg1865
   verse_book: mg_11
@@ -4653,7 +4653,7 @@ mg1865::mg_11::16::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny olona izay nitoby teo dia nandre hoe: Efa nikomy Zimry sady efa namono ny mpanjaka koa; ary ny Isiraely rehetra tany an-tobiny nampanjaka an''i Omry, komandin''ny miaramila, androtrizay ihany ho mpanjakan''ny Isiraely.'
+  verse_text: 'Ary ny olona izay nitoby teo dia nandre hoe: Efa nikomy Zimry sady efa namono ny mpanjaka koa; ary ny Isiraely rehetra tany an-tobiny nampanjaka an''i Omry, komandin''ny miaramila, androtrizay* ihany ho mpanjakan''ny Isiraely. [*Dikany araka ny hebreo: tamin''io andro io ihany]'
 mg1865::mg_11::16::17:
   verse_version: mg1865
   verse_book: mg_11
@@ -5205,7 +5205,7 @@ mg1865::mg_11::18::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nitataovovonana* ny andro, dia nanesoeso azy Elia ka nanao hoe: Miantsoa mafy ihany, fa andriamanitra izy; angamba sondrian-dresaka izy, na miavela, na nisy nalehany, na matory angaha izy ka tsy maintsy hofohazina. [*Dikany araka ny hebreo: nony antoandro be]'
+  verse_text: 'Ary nony nitataovovonana* ny andro, dia nanesoeso azy Elia ka nanao hoe: Miantsoa mafy ihany, fa andriamanitra izy; angamba sondrian-dresaka** izy, na miavela, na nisy nalehany, na matory angaha izy ka tsy maintsy hofohazina. [*Dikany araka ny hebreo: nony antoandro be] [**Dikany araka ny hebreo: variana amin''ny resaka]'
 mg1865::mg_11::18::28:
   verse_version: mg1865
   verse_book: mg_11
@@ -5461,7 +5461,7 @@ mg1865::mg_11::19::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha ren''i Elia izany, dia nosaronany ny kapotiny ny tavany, ary nivoaka izy ka nijanona teo am-bava-zohy. Ary, indro, nisy feo nankao aminy nanao hoe: Manao inona aty ianao ry Elia?'
+  verse_text: 'Ary raha ren''i Elia izany, dia nosaronany ny kapotiny* ny tavany, ary nivoaka izy ka nijanona teo am-bava-zohy. Ary, indro, nisy feo nankao aminy nanao hoe: Manao inona aty ianao ry Elia? [*Dikany araka ny hebreo: akanjo lava ivelany (fr. manteau)]'
 mg1865::mg_11::19::14:
   verse_version: mg1865
   verse_book: mg_11
@@ -5653,7 +5653,7 @@ mg1865::mg_11::20::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nivoaka izy nony nitataovovonana ny andro. Fa Beni-hadada nisotro ho mamo tao an-trano rantsan-kazo, dia izy sy ireo mpanjaka roa amby telo-polo izay nanampy azy.'
+  verse_text: 'Ary nivoaka izy nony nitataovovonana* ny andro. Fa Beni-hadada nisotro ho mamo tao an-trano rantsan-kazo, dia izy sy ireo mpanjaka roa amby telo-polo izay nanampy azy. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_11::20::17:
   verse_version: mg1865
   verse_book: mg_11
@@ -6181,7 +6181,7 @@ mg1865::mg_11::22::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpanjakan''ny Isiraely sy Josafata, mpanjakan''ny Joda, samy nipetraka teo amin''ny seza fiandrianany avy teo amin''ny famoloana eo anoloan''ny vavahadin''i Samaria sady samy efa niakanjo ny akanjony avy; ary ny mpaminany rehetra naminany teo matrehany.'
+  verse_text: 'Ary ny mpanjakan''ny Isiraely sy Josafata, mpanjakan''ny Joda, samy nipetraka teo amin''ny seza fiandrianany avy teo amin''ny famoloana* eo anoloan''ny vavahadin''i Samaria sady samy efa niakanjo ny akanjony avy; ary ny mpaminany rehetra naminany teo matrehany. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_11::22::11:
   verse_version: mg1865
   verse_book: mg_11

@@ -277,7 +277,7 @@ mg1865::mg_28::3::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny vehivavy janga anankiray, izay natao tandindon''ny Isiraely'
-  verse_text: 'Dia hoy Jehovah tamiko: Mandehana indray, tiava vehivavy izay tian''ny vadiny nefa* mijangajanga, dia tahaka ny fitiavan''i Jehovah ny Zanak''Isiraely, nefa ireo kosa dia mihodina ho amin''izay andriamani-kafa sady tia ampempam-boaloboka. [*Na: tian''ny sakaizany sady]'
+  verse_text: 'Dia hoy Jehovah tamiko: Mandehana indray, tiava vehivavy izay tian''ny vadiny nefa* mijangajanga, dia tahaka ny fitiavan''i Jehovah ny Zanak''Isiraely, nefa ireo kosa dia mihodina ho amin''izay andriamani-kafa sady tia ampempam-boaloboka**. [*Na: tian''ny sakaizany sady] [**Dikany araka ny hebreo: voaloboka maina voatambatra (fr. gâteau de raisins)]'
 mg1865::mg_28::3::2:
   verse_version: mg1865
   verse_book: mg_28
@@ -301,7 +301,7 @@ mg1865::mg_28::3::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa andro maro no hitoeran''ny Zanak''Isiraely tsy hanana mpanjaka, na mpanapaka, na fanatitra, na tsangam-bato, na efoda, na terafima.'
+  verse_text: 'Fa andro maro no hitoeran''ny Zanak''Isiraely tsy hanana mpanjaka, na mpanapaka, na fanatitra, na tsangam-bato, na efoda*, na terafima**. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)] [**Dikany araka ny hebreo: sampy kely fivavahana ao an-trano (fr. téraphim)]'
 mg1865::mg_28::3::5:
   verse_version: mg1865
   verse_book: mg_28
@@ -309,7 +309,7 @@ mg1865::mg_28::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa afaka izany, dia hiverina ny Zanak''Isiraely ka hitady an''i Jehovah Andriamaniny sy Davida mpanjakany; ary handeha amin-kovitra hanatona an''i Jehovah sy ny fahasoavany izy, raha mby any amparany.'
+  verse_text: 'Rehefa afaka izany, dia hiverina ny Zanak''Isiraely ka hitady an''i Jehovah Andriamaniny sy Davida mpanjakany; ary handeha amin-kovitra hanatona an''i Jehovah sy ny fahasoavany izy, raha mby any amparany*. [*Dikany araka ny hebreo: any amin''ny farany (amin''ny andro farany)]'
 mg1865::mg_28::4::1:
   verse_version: mg1865
   verse_book: mg_28
@@ -805,7 +805,7 @@ mg1865::mg_28::8::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny loza hanjo ny Isiraely noho ny nivadihany'
-  verse_text: 'Ataovy eo am-bavanao* ny anjomara! Fa hisy toy ny voromahery hipaoka ny tranon''i Jehovah, satria efa nivadika ny fanekeko sy nandika ny lalàko ireo. [*Hebreo: lanilaninao]'
+  verse_text: 'Ataovy eo am-bavanao* ny anjomara! Fa hisy toy ny voromahery hipaoka** ny tranon''i Jehovah, satria efa nivadika ny fanekeko sy nandika ny lalàko ireo. [*Hebreo: lanilaninao] [**Dikany araka ny hebreo: hidina haingana hanafika]'
 mg1865::mg_28::8::2:
   verse_version: mg1865
   verse_book: mg_28
@@ -925,7 +925,7 @@ mg1865::mg_28::9::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny famoloana sy ny fanantazana tsy hahavelona azy, ary hahadiso fanantenana azy ny ranom-boaloboka.'
+  verse_text: 'Ny famoloana* sy ny fanantazana tsy hahavelona azy, ary hahadiso fanantenana azy ny ranom-boaloboka. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_28::9::3:
   verse_version: mg1865
   verse_book: mg_28
@@ -1285,7 +1285,7 @@ mg1865::mg_28::12::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fony mbola tany am-bohoka dia nihazona ny ombelahin-tongotry ny rahalahiny izy, ary rehefa lehibe izy, dia nitolona tamin''Andriamanitra;'
+  verse_text: 'Fony mbola tany am-bohoka dia nihazona ny ombelahin-tongotry* ny rahalahiny izy, ary rehefa lehibe izy, dia nitolona tamin''Andriamanitra; [*Dikany araka ny hebreo: ny voditongotra (fr. talon)]'
 mg1865::mg_28::12::5:
   verse_version: mg1865
   verse_book: mg_28
@@ -1397,7 +1397,7 @@ mg1865::mg_28::13::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa ho toy ny rahona maraina izy sy ho toy ny ando izay levona, raha mbola maraina ny andro, sy ho toy ny akofa izay paohin''ny rivotra hiala amin''ny famoloana, ary ho toy ny setroka avy amin''ny varavarana makarakara.'
+  verse_text: 'Koa ho toy ny rahona maraina izy sy ho toy ny ando izay levona, raha mbola maraina ny andro, sy ho toy ny akofa izay paohin''ny rivotra* hiala amin''ny famoloana**, ary ho toy ny setroka avy amin''ny varavarana makarakara. [*Dikany araka ny hebreo: entin''ny rivotra ho lasa] [**Dikany araka ny hebreo: entin''ny rivotra ho lasa]'
 mg1865::mg_28::13::4:
   verse_version: mg1865
   verse_book: mg_28

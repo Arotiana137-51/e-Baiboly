@@ -93,7 +93,7 @@ mg1865::mg_29::1::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Maina ny voaloboka, malazo ny aviavy, ary malazo koa ny ampongaben-danitra sy ny rofia* ary ny poma aza, dia ny hazo rehetra any an-tsaha; Eny, malazo ny fifalian''ny zanak''olombelona. [*palma]'
+  verse_text: 'Maina ny voaloboka, malazo ny aviavy, ary malazo koa ny ampongaben-danitra** sy ny rofia* ary ny poma aza, dia ny hazo rehetra any an-tsaha; Eny, malazo ny fifalian''ny zanak''olombelona. [*palma] [**Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_29::1::13:
   verse_version: mg1865
   verse_book: mg_29
@@ -349,7 +349,7 @@ mg1865::mg_29::2::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia ho feno vary ny famoloana, ary hihoatra ny vata fanantazana ny divay sy ny diloilo.'
+  verse_text: 'Dia ho feno vary ny famoloana*, ary hihoatra ny vata fanantazana ny divay sy ny diloilo. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_29::2::25:
   verse_version: mg1865
   verse_book: mg_29

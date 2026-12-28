@@ -149,7 +149,7 @@ mg1865::mg_6::2::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanirahana ny mpisafo-tany roa lahy'
-  verse_text: 'Ary Josoa, zanak''i Nona, dia naniraka mpisafo roa lahy mangingina avy tany Sitima ka niteny taminy hoe: Mandehana, izahao ny tany, indrindra fa Jeriko. Dia niainga izy roa lahy ary niditra tao an-tranon''ny vehivavy janga anankiray atao hoe Rahaba, ka nandry tao.'
+  verse_text: 'Ary Josoa, zanak''i Nona, dia naniraka mpisafo* roa lahy mangingina avy tany Sitima ka niteny taminy hoe: Mandehana, izahao ny tany, indrindra fa Jeriko. Dia niainga izy roa lahy ary niditra tao an-tranon''ny vehivavy janga anankiray atao hoe Rahaba, ka nandry tao. [*Dikany araka ny hebreo: mpitsikilo (fr. espions)]'
 mg1865::mg_6::2::2:
   verse_version: mg1865
   verse_book: mg_6
@@ -1165,7 +1165,7 @@ mg1865::mg_6::7::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nahita kapoty tsara avy any Babylona aho sy sekely volafotsy roanjato ary anja-bolamena, lanjan-tsekely dimam-polo, tamin''ny babo, dia nitsiriritra ireny aho ka naka; ary, indreo, voàfina ao ambanin''ny tany ao amin''ny laiko ireny, ary ny volafotsy ao ambaniny.'
+  verse_text: 'Nahita kapoty* tsara avy any Babylona aho sy sekely volafotsy roanjato ary anja-bolamena, lanjan-tsekely dimam-polo, tamin''ny babo, dia nitsiriritra ireny aho ka naka; ary, indreo, voàfina ao ambanin''ny tany ao amin''ny laiko ireny, ary ny volafotsy ao ambaniny. [*Dikany araka ny hebreo: akanjo lava ivelany (fr. manteau)]'
 mg1865::mg_6::7::22:
   verse_version: mg1865
   verse_book: mg_6
@@ -1261,7 +1261,7 @@ mg1865::mg_6::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia hiroatra avy ao amin''ny fanotrehana kosa ianareo, ka ho azonareo ny tanàna; fa atolotr''i Jehovah Andriamanitrareo eo an-tananareo izy.'
+  verse_text: 'Ary dia hiroatra* avy ao amin''ny fanotrehana kosa ianareo, ka ho azonareo ny tanàna; fa atolotr''i Jehovah Andriamanitrareo eo an-tananareo izy. [*Dikany araka ny hebreo: hirohotra]'
 mg1865::mg_6::8::8:
   verse_version: mg1865
   verse_book: mg_6
@@ -1781,7 +1781,7 @@ mg1865::mg_6::10::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jehovah nampifanaritaka ireo teo anoloan''ny Isiraely; ary namely ireo tany Gibeona izy ka nahafaty maro be, sady nanenjika azy tamin''ny fiakarana mankany Beti-horona izy ka namely azy hatrany Azeka ka hatrany Makeda.'
+  verse_text: 'Ary Jehovah nampifanaritaka* ireo teo anoloan''ny Isiraely; ary namely ireo tany Gibeona izy ka nahafaty maro be, sady nanenjika azy tamin''ny fiakarana mankany Beti-horona izy ka namely azy hatrany Azeka ka hatrany Makeda. [*Dikany araka ny hebreo: nampikorontana sy nampiparitaka]'
 mg1865::mg_6::10::11:
   verse_version: mg1865
   verse_book: mg_6
@@ -2597,7 +2597,7 @@ mg1865::mg_6::13::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Balama, mpanao fankatovana, zanak''i Beora, dia novonoin''ny Zanak''Isiraely tamin''ny sabatra niaraka tamin''izay novonoiny.'
+  verse_text: 'Ary Balama, mpanao fankatovana*, zanak''i Beora, dia novonoin''ny Zanak''Isiraely tamin''ny sabatra niaraka tamin''izay novonoiny. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_6::13::23:
   verse_version: mg1865
   verse_book: mg_6

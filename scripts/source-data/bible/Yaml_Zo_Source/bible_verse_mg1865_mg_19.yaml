@@ -829,7 +829,7 @@ mg1865::mg_19::10::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny fireharehan''ny ratsy fanahy dia enjehina mafy ny malahelo*; azon''ny fihendrena nataony izy ireny. [*Na: miolomay manenjika ny malahelo izy]'
+  verse_text: 'Noho ny fireharehan''ny ratsy fanahy dia enjehina mafy ny malahelo*; azon''ny fihendrena** nataony izy ireny. [*Na: miolomay manenjika ny malahelo izy] [**Dikany araka ny hebreo: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_19::10::3:
   verse_version: mg1865
   verse_book: mg_19
@@ -1541,7 +1541,7 @@ mg1865::mg_19::18::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nandefa ny zana-tsipïkany Izy ka nampiely ny fahavaloko. Ary nampandeha helatra be ka nampifanaritaka azy.'
+  verse_text: 'Dia nandefa ny zana-tsipïkany Izy ka nampiely ny fahavaloko. Ary nampandeha helatra be ka nampifanaritaka* azy. [*Dikany araka ny hebreo: nampikorontana sy nampiparitaka]'
 mg1865::mg_19::18::15:
   verse_version: mg1865
   verse_book: mg_19
@@ -1693,7 +1693,7 @@ mg1865::mg_19::18::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Manao ny tongotro ho tahaka ny an''ny dieravavy Izy ka mampitoetra ahy eo amin''ny fitoerako avo.'
+  verse_text: 'Manao ny tongotro ho tahaka ny an''ny dieravavy* Izy ka mampitoetra ahy eo amin''ny fitoerako avo. [*Dikany araka ny hebreo: diera vavy (fr. biche)]'
 mg1865::mg_19::18::34:
   verse_version: mg1865
   verse_book: mg_19
@@ -2173,7 +2173,7 @@ mg1865::mg_19::22::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay rehetra mahita ahy dia manaraby ahy; manondro molotra izy sady mihifikifi-doha ka manao hoe:'
+  verse_text: 'Izay rehetra mahita ahy dia manaraby ahy; manondro molotra izy sady mihifikifi-doha* ka manao hoe: [*Dikany araka ny hebreo: manetsiketsika ny loha ho fanesoana]'
 mg1865::mg_19::22::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -3021,7 +3021,7 @@ mg1865::mg_19::29::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny feon''i Jehovah mampiteraka ny dieravavy, ary mivofy ny ala be; ary ny ao an-tempoliny samy manao hoe: Voninahitra e!'
+  verse_text: 'Ny feon''i Jehovah mampiteraka ny dieravavy*, ary mivofy ny ala be; ary ny ao an-tempoliny samy manao hoe: Voninahitra e! [*Dikany araka ny hebreo: diera vavy (fr. biche)]'
 mg1865::mg_19::29::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -3397,7 +3397,7 @@ mg1865::mg_19::32::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza manahaka ny soavaly na ny ampondra tsy manan-tsaina; vy sy lamboridy no haingo hihazonana azy, fa tsy mety manakaiky anao izy.'
+  verse_text: 'Aza manahaka ny soavaly na ny ampondra tsy manan-tsaina; vy sy lamboridy* no haingo hihazonana azy, fa tsy mety manakaiky anao izy. [*Dikany araka ny hebreo: fehim-bava (fr. bride)]'
 mg1865::mg_19::32::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -4133,7 +4133,7 @@ mg1865::mg_19::37::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hampiseho ny fahamarinanao tahaka ny mazava Izy, ary ny rariny ho anao tahaka ny mitataovovonana.'
+  verse_text: 'Ary hampiseho ny fahamarinanao tahaka ny mazava Izy, ary ny rariny ho anao tahaka ny mitataovovonana*. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_19::37::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -4197,7 +4197,7 @@ mg1865::mg_19::37::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny ratsy fanahy nampitsoaka ny sabany ka nanenjana ny tsipïkany mba hampikarapoka ny ory sy ny malahelo, ary hamono ny mahitsy lalana.'
+  verse_text: 'Ny ratsy fanahy nampitsoaka ny sabany ka nanenjana ny tsipïkany mba hampikarapoka* ny ory sy ny malahelo, ary hamono ny mahitsy lalana. [*Dikany araka ny hebreo: lavo mianjera mafy]'
 mg1865::mg_19::37::15:
   verse_version: mg1865
   verse_book: mg_19
@@ -4453,7 +4453,7 @@ mg1865::mg_19::38::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitanondrika sy mijoretra indrindra aho, ary misaona mandrakariva.'
+  verse_text: 'Mitanondrika sy mijoretra* indrindra aho, ary misaona mandrakariva. [*Dikany araka ny hebreo: mandeha mitanondrika sady malahelo]'
 mg1865::mg_19::38::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -4893,7 +4893,7 @@ mg1865::mg_19::41::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Eny, ny sakaizako, izay maha-toky ahy sady nihinana ny haniko, no nanangana ny ombelahin-tongony hamely ahy.'
+  verse_text: 'Eny, ny sakaizako, izay maha-toky ahy sady nihinana ny haniko, no nanangana ny ombelahin-tongony* hamely ahy. [*Dikany araka ny hebreo: ny voditongotra (fr. talon)]'
 mg1865::mg_19::41::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -4997,7 +4997,7 @@ mg1865::mg_19::42::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hoy izaho amin''Andriamanitra Vatolampiko: nahoana no nanadino ahy Ianao? nahoana no mandeha mijoretra aho noho ny fampahorian''ny fahavaloko?'
+  verse_text: 'Hoy izaho amin''Andriamanitra Vatolampiko: nahoana no nanadino ahy Ianao? nahoana no mandeha mijoretra* aho noho ny fampahorian''ny fahavaloko? [*Dikany araka ny hebreo: mandeha mitanondrika sady malahelo]'
 mg1865::mg_19::42::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -5029,7 +5029,7 @@ mg1865::mg_19::43::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Ianao no Andriamanitry ny heriko; Nahoana no manary ahy Ianao? Nahoana no mandeha mijoretra aho noho ny fampahorian''ny fahavaloko?'
+  verse_text: 'Fa Ianao no Andriamanitry ny heriko; Nahoana no manary ahy Ianao? Nahoana no mandeha mijoretra* aho noho ny fampahorian''ny fahavaloko? [*Dikany araka ny hebreo: mandeha mitanondrika sady malahelo]'
 mg1865::mg_19::43::3:
   verse_version: mg1865
   verse_book: mg_19
@@ -5165,7 +5165,7 @@ mg1865::mg_19::44::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ataonao ho ambentinteny amin''ny firenen-tsamy hafa izahay, dia fihifikifihan-doha amin''ny olona maro.'
+  verse_text: 'Ataonao ho ambentinteny* amin''ny firenen-tsamy hafa izahay, dia fihifikifihan-doha** amin''ny olona maro. [*Dikany araka ny hebreo: ohabolana iresahana sy anesoana] [**Dikany araka ny hebreo: fanetsiketsehana loha ho fanesoana]'
 mg1865::mg_19::44::15:
   verse_version: mg1865
   verse_book: mg_19
@@ -8053,7 +8053,7 @@ mg1865::mg_19::69::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lamba fisaonana no nataoko fitafiako, dia efa ambentin-teny tamin''ireny aho.'
+  verse_text: 'Lamba fisaonana no nataoko fitafiako, dia efa ambentin-teny* tamin''ireny aho. [*Dikany araka ny hebreo: ohabolana iresahana sy anesoana]'
 mg1865::mg_19::69::12:
   verse_version: mg1865
   verse_book: mg_19
@@ -9181,7 +9181,7 @@ mg1865::mg_19::76::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny teny mafy nataonao, ry Andriamanitr''i Jakoba, dia sondrian-tory ny kalesy sy ny soavaly.'
+  verse_text: 'Noho ny teny mafy nataonao, ry Andriamanitr''i Jakoba, dia sondrian-tory* ny kalesy sy ny soavaly. [*Dikany araka ny hebreo: torimaso lalina be]'
 mg1865::mg_19::76::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -11693,7 +11693,7 @@ mg1865::mg_19::91::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Na ny areti-mandringana mandeha amin''ny maizina, Na ny fandringanana mandripaka amin''ny mitataovovonana.'
+  verse_text: 'Na ny areti-mandringana mandeha amin''ny maizina, Na ny fandringanana mandripaka amin''ny mitataovovonana*. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_19::91::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -13141,7 +13141,7 @@ mg1865::mg_19::104::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka isotroan''ny bibi-dia rehetra, Sy analan''ny boriki-dia ny hetahetany;'
+  verse_text: 'Ka isotroan''ny bibi-dia rehetra, Sy analan''ny boriki-dia* ny hetahetany; [*Dikany araka ny hebreo: boriky an''ala, tsy fiompy (fr. âne sauvage)]'
 mg1865::mg_19::104::12:
   verse_version: mg1865
   verse_book: mg_19
@@ -14725,7 +14725,7 @@ mg1865::mg_19::109::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izaho dia tonga fandatsan''ireny; Mijery ahy izy ka mihifikifi-doha.'
+  verse_text: 'Ary izaho dia tonga fandatsan''ireny; Mijery ahy izy ka mihifikifi-doha*. [*Dikany araka ny hebreo: manetsiketsika ny loha ho fanesoana]'
 mg1865::mg_19::109::26:
   verse_version: mg1865
   verse_book: mg_19

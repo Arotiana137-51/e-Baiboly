@@ -2709,7 +2709,7 @@ mg1865::mg_42::7::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary, indro, nisy vehivavy mpanota tao an-tanàna, ka rehefa fantany fa Jesoa nipetraka nihinana tao an-tranon''ilay Fariseo, dia nitondra tavoara alabastara feno menaka manitra izy;'
+  verse_text: 'Ary, indro, nisy vehivavy mpanota tao an-tanàna, ka rehefa fantany fa Jesoa nipetraka nihinana tao an-tranon''ilay Fariseo, dia nitondra tavoara alabastara* feno menaka manitra izy; [*Dikany araka ny grika: vato fotsy malama (fr. albâtre)]'
 mg1865::mg_42::7::38:
   verse_version: mg1865
   verse_book: mg_42
@@ -3165,7 +3165,7 @@ mg1865::mg_42::8::44:
   verse_number: 44
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nankao ivohon''i Jesoa ravehivavy ka nanendry ny somotraviavin-dambany, ary niaraka tamin''izay dia nijanona ny aretiny*. [*Grika: fandehanan''ny ràny]'
+  verse_text: 'Dia nankao ivohon''i Jesoa ravehivavy ka nanendry ny somotraviavin-dambany**, ary niaraka tamin''izay dia nijanona ny aretiny*. [*Grika: fandehanan''ny ràny] [**Dikany araka ny grika: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_42::8::45:
   verse_version: mg1865
   verse_book: mg_42
@@ -7269,7 +7269,7 @@ mg1865::mg_42::20::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Jesoa nahafantatra ny fihendreny ka nanao taminy hoe:'
+  verse_text: 'Fa Jesoa nahafantatra ny fihendreny* ka nanao taminy hoe: [*Dikany araka ny grika: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_42::20::24:
   verse_version: mg1865
   verse_book: mg_42
@@ -7477,7 +7477,7 @@ mg1865::mg_42::21::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nahita mpitondratena malahelo anankiray koa mandatsaka farantsakely roa* teo Izy. [*Grika: lepta roa, dia farantsakely varahina izany = kodranta iray, tokony ho variroaventy]'
+  verse_text: 'ary nahita mpitondratena malahelo anankiray koa mandatsaka farantsakely** roa* teo Izy. [*Grika: lepta roa, dia farantsakely varahina izany = kodranta iray, tokony ho variroaventy] [**Dikany araka ny grika: ilay vola fandoavana hetra (denaria, vola romana)]'
 mg1865::mg_42::21::3:
   verse_version: mg1865
   verse_book: mg_42

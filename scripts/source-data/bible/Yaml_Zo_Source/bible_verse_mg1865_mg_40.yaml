@@ -1029,7 +1029,7 @@ mg1865::mg_40::5::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Izaho kosa milaza aminareo hoe: Aza manohitra izay manisy ratsy anareo; fa na zovy na zovy no mamely tahamaina ny takolakao ankavanana, atolory azy koa ny anankiray.'
+  verse_text: 'Fa Izaho kosa milaza aminareo hoe: Aza manohitra izay manisy ratsy anareo; fa na zovy na zovy no mamely tahamaina* ny takolakao ankavanana, atolory azy koa ny anankiray. [*Dikany araka ny grika: mamely amin''ny felatanana (manaly tehamaina)]'
 mg1865::mg_40::5::40:
   verse_version: mg1865
   verse_book: mg_40
@@ -2037,7 +2037,7 @@ mg1865::mg_40::9::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary, indro, nisy vehivavy anankiray, izay efa narary* roa ambin''ny folo taona, nankeo ivohony ka nanendry ny somotraviavin-dambany. [*Grika: narary nandeha rà]'
+  verse_text: 'Ary, indro, nisy vehivavy anankiray, izay efa narary* roa ambin''ny folo taona, nankeo ivohony ka nanendry ny somotraviavin-dambany**. [*Grika: narary nandeha rà] [**Dikany araka ny grika: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_40::9::21:
   verse_version: mg1865
   verse_book: mg_40
@@ -3909,7 +3909,7 @@ mg1865::mg_40::14::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nangataka taminy ireo mba hamela azy hanendry na dia ny somotraviavin-dambany ihany aza; koa na iza na iza no nanendry dia sitrana tokoa.'
+  verse_text: 'Ary nangataka taminy ireo mba hamela azy hanendry na dia ny somotraviavin-dambany* ihany aza; koa na iza na iza no nanendry dia sitrana tokoa. [*Dikany araka ny grika: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_40::15::1:
   verse_version: mg1865
   verse_book: mg_40
@@ -5973,7 +5973,7 @@ mg1865::mg_40::22::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Asehoy Ahy ny farantsakely fandoa amin''ny hetra. Dia nitondrany denaria Izy.'
+  verse_text: 'Asehoy Ahy ny farantsakely* fandoa amin''ny hetra. Dia nitondrany denaria Izy. [*Dikany araka ny grika: ilay vola fandoavana hetra (denaria, vola romana)]'
 mg1865::mg_40::22::20:
   verse_version: mg1865
   verse_book: mg_40
@@ -6229,7 +6229,7 @@ mg1865::mg_40::23::5:
   verse_number: 5
   verse_date_revised: '2022-07-26T09:35:46+0000'
   verse_title: null
-  verse_text: 'Ary ny asany rehetra dia ataony mba ho hitan''ny olona; fa ataony lehibe ny filakiterany, ary ataony vaventy ny somotraviaviny.'
+  verse_text: 'Ary ny asany rehetra dia ataony mba ho hitan''ny olona; fa ataony lehibe ny filakiterany, ary ataony vaventy ny somotraviaviny*. [*Dikany araka ny grika: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_40::23::6:
   verse_version: mg1865
   verse_book: mg_40
@@ -7333,7 +7333,7 @@ mg1865::mg_40::26::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nanatona Azy ny vehivavy anankiray nitondra tavoara alabastara feno menaka manitra saro-bidy loatra, ka naidiny tamin''ny lohany izany, raha nipetraka nihinana Izy.'
+  verse_text: 'dia nanatona Azy ny vehivavy anankiray nitondra tavoara alabastara* feno menaka manitra saro-bidy loatra, ka naidiny tamin''ny lohany izany, raha nipetraka nihinana Izy. [*Dikany araka ny grika: vato fotsy malama (fr. albâtre)]'
 mg1865::mg_40::26::8:
   verse_version: mg1865
   verse_book: mg_40
@@ -7813,7 +7813,7 @@ mg1865::mg_40::26::67:
   verse_number: 67
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nororany ny tavany, ka nasiany totohondry Izy; ary ny sasany namely tahamaina Azy.'
+  verse_text: 'Dia nororany ny tavany, ka nasiany totohondry Izy; ary ny sasany namely tahamaina* Azy. [*Dikany araka ny grika: mamely amin''ny felatanana (manaly tehamaina)]'
 mg1865::mg_40::26::68:
   verse_version: mg1865
   verse_book: mg_40
@@ -8189,7 +8189,7 @@ mg1865::mg_40::27::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izay nandalo dia niteny ratsy* Azy, sady nihifikifi-doha [*Grika: nanao blasfemia; izahao Matio 9:3]'
+  verse_text: 'Ary izay nandalo dia niteny ratsy* Azy, sady nihifikifi-doha** [*Grika: nanao blasfemia; izahao Matio 9:3] [**Dikany araka ny grika: manetsiketsika ny loha ho fanesoana]'
 mg1865::mg_40::27::40:
   verse_version: mg1865
   verse_book: mg_40

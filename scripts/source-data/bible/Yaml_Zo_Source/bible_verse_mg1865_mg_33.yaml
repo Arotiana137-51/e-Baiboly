@@ -189,7 +189,7 @@ mg1865::mg_33::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Vao omaly no nitsanganan''ny oloko ho fahavalo; Hendahanareo hiala eo amin''ny lamba ny kapotin''izay mandeha tsy manana ahiahy, Dia izay tsy tia ady.'
+  verse_text: 'Vao omaly no nitsanganan''ny oloko ho fahavalo; Hendahanareo hiala eo amin''ny lamba ny kapotin''izay* mandeha tsy manana ahiahy, Dia izay tsy tia ady. [*Dikany araka ny hebreo: akanjo lava ivelany (fr. manteau)]'
 mg1865::mg_33::2::9:
   verse_version: mg1865
   verse_book: mg_33
@@ -253,7 +253,7 @@ mg1865::mg_33::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Eny, ianareo izay homana ny nofon''ny oloko koa Sady manendaka ny hodiny Ary mamakivaky ny taolany; Eny, mitetika azy toy ny hatao am-bilany izy, Ary toy ny hena ao anatin''ny fahandroan-kena.'
+  verse_text: 'Eny, ianareo izay homana ny nofon''ny oloko koa Sady manendaka ny hodiny Ary mamakivaky ny taolany; Eny, mitetika azy toy ny hatao am-bilany izy, Ary toy ny hena ao anatin''ny fahandroan-kena*. [*Dikany araka ny hebreo: vilany lehibe fandrahoana (fr. chaudron)]'
 mg1865::mg_33::3::4:
   verse_version: mg1865
   verse_book: mg_33
@@ -277,7 +277,7 @@ mg1865::mg_33::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa izany no hisian''ny alina aminareo, ka tsy hisy fahitana, Ary ny maizina aminareo, ka tsy hisy fankatovana; Fa hilentika tsy hanazava ny mpaminany ny masoandro, Ary ho maizina aminy ny andro,'
+  verse_text: 'Koa izany no hisian''ny alina aminareo, ka tsy hisy fahitana, Ary ny maizina aminareo, ka tsy hisy fankatovana*; Fa hilentika tsy hanazava ny mpaminany ny masoandro, Ary ho maizina aminy ny andro, [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_33::3::7:
   verse_version: mg1865
   verse_book: mg_33
@@ -333,7 +333,7 @@ mg1865::mg_33::4::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny hampodian''i Jehovah ny voninahitr''i Ziona, rehefa avy nampahorina izy'
-  verse_text: 'Ary izao no ho tonga any am-parany: Ny tendrombohitra misy ny tranon''i Jehovah dia haorina eo an-tampon''ny tendrombohitra Ary hasandratra ho avo noho ny havoana; Ary ny firenena hitanjozotra hankany.'
+  verse_text: 'Ary izao no ho tonga any am-parany: Ny tendrombohitra misy ny tranon''i Jehovah dia haorina eo an-tampon''ny tendrombohitra Ary hasandratra ho avo noho ny havoana; Ary ny firenena hitanjozotra* hankany. [*Dikany araka ny hebreo: hirohotra hankany toy ny renirano mikoriana]'
 mg1865::mg_33::4::2:
   verse_version: mg1865
   verse_book: mg_33
@@ -525,7 +525,7 @@ mg1865::mg_33::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hofoanako tsy hisy amin''ny tananao ny fankatovanao, Ary tsy hanana mpanandro intsony ianao.'
+  verse_text: 'Hofoanako tsy hisy amin''ny tananao ny fankatovanao*, Ary tsy hanana mpanandro intsony ianao. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_33::5::12:
   verse_version: mg1865
   verse_book: mg_33
@@ -717,7 +717,7 @@ mg1865::mg_33::7::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza matoky namana ianareo, Aza mahazo am-po izay sakaiza mahazatra; Fa ambeno ny varavaran''ny vavanao na dia amin''izay andefimandrinao aza.'
+  verse_text: 'Aza matoky namana ianareo, Aza mahazo am-po izay sakaiza mahazatra; Fa ambeno ny varavaran''ny vavanao na dia amin''izay andefimandrinao* aza. [*Dikany araka ny hebreo: vady malala indrindra (mpiara-mandry aminao)]'
 mg1865::mg_33::7::6:
   verse_version: mg1865
   verse_book: mg_33

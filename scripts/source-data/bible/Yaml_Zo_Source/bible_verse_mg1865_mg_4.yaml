@@ -1701,7 +1701,7 @@ mg1865::mg_4::5::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia halain''ny mpisorona eo an-tanan-dravehivavy ny fanatitra noho ny ahiahy; ary hahevahevany eo anatrehan''i Jehovah izany ka hateriny eo amin''ny alitara.'
+  verse_text: 'Dia halain''ny mpisorona eo an-tanan-dravehivavy ny fanatitra noho ny ahiahy; ary hahevahevany* eo anatrehan''i Jehovah izany ka hateriny eo amin''ny alitara. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_4::5::26:
   verse_version: mg1865
   verse_book: mg_4
@@ -1773,7 +1773,7 @@ mg1865::mg_4::6::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hifady divay sy toaka izy; tsy hisotro divay efa maharikivy na toaka efa maharikivy izy, ary tsy hisotro ranom-boaloboka izy, na hihinana voaloboka akory, na ny lena, na ny maina.'
+  verse_text: 'dia hifady divay sy toaka izy; tsy hisotro divay efa maharikivy* na toaka efa maharikivy izy, ary tsy hisotro ranom-boaloboka izy, na hihinana voaloboka akory, na ny lena, na ny maina. [*Dikany araka ny hebreo: marikivy, mbola tsy masaka (mampangaingaina nify)]'
 mg1865::mg_4::6::4:
   verse_version: mg1865
   verse_book: mg_4
@@ -1909,7 +1909,7 @@ mg1865::mg_4::6::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hahevahevan''ny mpisorona ireo ho fanatitra ahevaheva eo anatrehan''i Jehovah; ho masina izany ho an''ny mpisorona ho fanampin''ny tratra ahevaheva sy ny soroka asandratra; ary rehefa afaka izany, dia vao mahazo misotro divay ny Nazirita.'
+  verse_text: 'Dia hahevahevan''ny mpisorona* ireo ho fanatitra ahevaheva eo anatrehan''i Jehovah; ho masina izany ho an''ny mpisorona ho fanampin''ny tratra ahevaheva sy ny soroka asandratra; ary rehefa afaka izany, dia vao mahazo misotro divay ny Nazirita. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_4::6::21:
   verse_version: mg1865
   verse_book: mg_4
@@ -2765,7 +2765,7 @@ mg1865::mg_4::8::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary Arona dia hanatitra ny Levita eo anatrehan''i Jehovah ho fanatitra ahevaheva avy amin''ny Zanak''Isiraely, mba hanao ny fanompoana an''i Jehovah izy.'
+  verse_text: 'ary Arona dia hanatitra ny Levita eo anatrehan''i Jehovah ho fanatitra ahevaheva* avy amin''ny Zanak''Isiraely, mba hanao ny fanompoana an''i Jehovah izy. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_4::8::12:
   verse_version: mg1865
   verse_book: mg_4
@@ -3949,7 +3949,7 @@ mg1865::mg_4::13::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nankany amin''ny lohasaha Eskola izy ka nanapaka sampam-boaloboka teo izay nisy sampahony iray ihany, ary nolanjain-droa lahy tamin''ny hazo izany; ary ny ampongaben-danitra sy ny aviavy dia nitondrany koa.'
+  verse_text: 'Dia nankany amin''ny lohasaha Eskola izy ka nanapaka sampam-boaloboka teo izay nisy sampahony iray ihany, ary nolanjain-droa lahy tamin''ny hazo izany; ary ny ampongaben-danitra* sy ny aviavy dia nitondrany koa. [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_4::13::24:
   verse_version: mg1865
   verse_book: mg_4
@@ -4549,7 +4549,7 @@ mg1865::mg_4::15::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hanokana mofo iray izay hatao amin''ny voalohan''ny kobanareo voafetafeta ianareo; tahaka izay atokana avy eo amin''ny famoloana no hanokananareo izany.'
+  verse_text: 'Hanokana mofo iray izay hatao amin''ny voalohan''ny kobanareo voafetafeta ianareo; tahaka izay atokana avy eo amin''ny famoloana* no hanokananareo izany. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_4::15::21:
   verse_version: mg1865
   verse_book: mg_4
@@ -5309,7 +5309,7 @@ mg1865::mg_4::18::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izao koa no ho anao: ny zavatra omeny ho fanatitra, dia ny fanatitra ahevaheva rehetra aterin''ny Zanak''Isiraely; efa nomeko ho anao sy ny zanakao-lahy ary ny zanakao-vavy koa izany ho anjara mandrakizay; izay rehetra madio amin''ny ankohonanao no mahazo mihinana izany.'
+  verse_text: 'Ary izao koa no ho anao: ny zavatra omeny ho fanatitra, dia ny fanatitra ahevaheva* rehetra aterin''ny Zanak''Isiraely; efa nomeko ho anao sy ny zanakao-lahy ary ny zanakao-vavy koa izany ho anjara mandrakizay; izay rehetra madio amin''ny ankohonanao no mahazo mihinana izany. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_4::18::12:
   verse_version: mg1865
   verse_book: mg_4
@@ -5357,7 +5357,7 @@ mg1865::mg_4::18::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny voalohan-teraky ny omby, na ny voalohan-teraky ny ondry, na ny voalohan-teraky ny osy kosa tsy mba havotanao, fa masina ireny; ny ràny dia hatopinao amin''ny alitara, ary ny saborany hodoranao ho fofona, ho fanatitra atao amin''ny afo, ho hanitra ankasitrahana ho an''i Jehovah.'
+  verse_text: 'Fa ny voalohan-teraky ny omby, na ny voalohan-teraky ny ondry, na ny voalohan-teraky ny osy kosa tsy mba havotanao, fa masina ireny; ny ràny dia hatopinao amin''ny alitara, ary ny saborany* hodoranao ho fofona, ho fanatitra atao amin''ny afo, ho hanitra ankasitrahana ho an''i Jehovah. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_4::18::18:
   verse_version: mg1865
   verse_book: mg_4
@@ -5517,7 +5517,7 @@ mg1865::mg_4::19::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hodorana eo imasony ilay vantotr''ombivavy: ny hodiny sy ny henany ary ny ràny mbamin''ny tain-drorohany dia hodorana avokoa.'
+  verse_text: 'Dia hodorana eo imasony ilay vantotr''ombivavy: ny hodiny sy ny henany ary ny ràny mbamin''ny tain-drorohany* dia hodorana avokoa. [*Dikany araka ny hebreo: ny tay ao amin''ny tsinainy]'
 mg1865::mg_4::19::6:
   verse_version: mg1865
   verse_book: mg_4
@@ -5693,7 +5693,7 @@ mg1865::mg_4::20::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nahoana no nitondra anay niakatra avy tany Egypta ianareo, hampiditra anay ho amin''ity tany ratsy ity, izay tsy misy voan-javatra, na aviavy, na voaloboka, na ampongaben-danitra akory, sady tsy misy rano hosotroina?'
+  verse_text: 'Ary nahoana no nitondra anay niakatra avy tany Egypta ianareo, hampiditra anay ho amin''ity tany ratsy ity, izay tsy misy voan-javatra, na aviavy, na voaloboka, na ampongaben-danitra* akory, sady tsy misy rano hosotroina? [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_4::20::6:
   verse_version: mg1865
   verse_book: mg_4
@@ -5925,7 +5925,7 @@ mg1865::mg_4::21::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niteny nanome tsiny an''Andriamanitra sy Mosesy ny olona ka nanao hoe: Nahoana no nentinao niakatra avy tany Egypta amin''ny lalan''ny mpisafo-tany izahay ho faty aty an''efitra? fa tsy misy mofo na rano aty ary mahamonamonaina ny fanahinay itony mofomofo foana itony.'
+  verse_text: 'Ary niteny nanome tsiny an''Andriamanitra sy Mosesy ny olona ka nanao hoe: Nahoana no nentinao niakatra avy tany Egypta amin''ny lalan''ny mpisafo-tany* izahay ho faty aty an''efitra? fa tsy misy mofo na rano aty ary mahamonamonaina ny fanahinay itony mofomofo foana itony. [*Dikany araka ny hebreo: mpitsikilo (fr. espions)]'
 mg1865::mg_4::21::6:
   verse_version: mg1865
   verse_book: mg_4
@@ -6221,7 +6221,7 @@ mg1865::mg_4::22::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nandeha ny loholon''ny Moabita sy ny loholon''ny Midianita nitondra ny saran''ny fankatovana teny an-tanany; dia nankany amin''i Balama izy ka nilaza taminy izay tenin''i Balaka.'
+  verse_text: 'Dia nandeha ny loholon''ny Moabita sy ny loholon''ny Midianita nitondra ny saran''ny fankatovana* teny an-tanany; dia nankany amin''i Balama izy ka nilaza taminy izay tenin''i Balaka. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_4::22::8:
   verse_version: mg1865
   verse_book: mg_4
@@ -6677,7 +6677,7 @@ mg1865::mg_4::23::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy misy fisikidianana eo amin''i Jakoba, ary tsy misy fankatovana eo amin''Isiraely. Fa amin''ny fotoana no hilazana amin''i Jakoba sy Isiraely izay efa nataon''i Jehovah.'
+  verse_text: 'Fa tsy misy fisikidianana eo amin''i Jakoba, ary tsy misy fankatovana* eo amin''Isiraely. Fa amin''ny fotoana no hilazana amin''i Jakoba sy Isiraely izay efa nataon''i Jehovah. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_4::23::24:
   verse_version: mg1865
   verse_book: mg_4
@@ -9877,7 +9877,7 @@ mg1865::mg_4::34::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny avy amin''ny taranak''i Josefa: ny lohan''ny firenena taranak''i Manase dia Haniela, zanak''i Efoda;'
+  verse_text: 'ary ny avy amin''ny taranak''i Josefa: ny lohan''ny firenena taranak''i Manase dia Haniela, zanak''i Efoda*; [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_4::34::24:
   verse_version: mg1865
   verse_book: mg_4

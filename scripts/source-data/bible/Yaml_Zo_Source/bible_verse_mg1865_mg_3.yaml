@@ -61,7 +61,7 @@ mg1865::mg_3::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ireo mpisorona, zanak''i Arona, dia handahatra ny voarasa mbamin''ny lohany sy ny saborany eo ambonin''ny kitay eo amin''ny afo izay eo ambonin''ny alitara;'
+  verse_text: 'Ary ireo mpisorona, zanak''i Arona, dia handahatra ny voarasa mbamin''ny lohany sy ny saborany* eo ambonin''ny kitay eo amin''ny afo izay eo ambonin''ny alitara; [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_3::1::9:
   verse_version: mg1865
   verse_book: mg_3
@@ -165,7 +165,7 @@ mg1865::mg_3::2::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha manatitra fanatitra hohanina voaendy amin''ny fanendasa-mofo ianao, dia aoka ho mofo tsy misy masirasira atao amin''ny koba tsara toto sady voaharo diloilo sy mofo manify tsy misy masirasira sady voahoso-diloilo.'
+  verse_text: 'Ary raha manatitra fanatitra hohanina voaendy amin''ny fanendasa-mofo* ianao, dia aoka ho mofo tsy misy masirasira atao amin''ny koba tsara toto sady voaharo diloilo sy mofo manify tsy misy masirasira sady voahoso-diloilo. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_3::2::5:
   verse_version: mg1865
   verse_book: mg_3
@@ -285,7 +285,7 @@ mg1865::mg_3::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hangalan''ny mpisorona ny fanati-pihavanana, ka hateriny ho fanatitra atao amin''ny afo ho an''i Jehovah, dia ny safodrorohany sy ny saboran-tsinainy'
+  verse_text: 'Dia hangalan''ny mpisorona ny fanati-pihavanana, ka hateriny ho fanatitra atao amin''ny afo ho an''i Jehovah, dia ny safodrorohany** sy ny saboran-tsinainy* [*Dikany araka ny hebreo: ny tavy amin''ny tsinainy] [**Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_3::3::4:
   verse_version: mg1865
   verse_book: mg_3
@@ -461,7 +461,7 @@ mg1865::mg_3::4::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary halainy avokoa ny saborany rehetra amin''ny vantotr''ombilahy izay atao fanatitra noho ny ota, dia ny safodrorohany sy ny saboran-tsinainy,'
+  verse_text: 'Ary halainy avokoa ny saborany* rehetra amin''ny vantotr''ombilahy izay atao fanatitra noho ny ota, dia ny safodrorohany** sy ny saboran-tsinainy, [*Dikany araka ny hebreo: ny tavy] [**Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_3::4::9:
   verse_version: mg1865
   verse_book: mg_3
@@ -485,7 +485,7 @@ mg1865::mg_3::4::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny hoditry ny vantotr''ombilahy sy ny henany rehetra mbamin''ny lohany sy ny tongony ary ny taovany sy ny tain-drorohany,'
+  verse_text: 'Fa ny hoditry ny vantotr''ombilahy sy ny henany rehetra mbamin''ny lohany sy ny tongony ary ny taovany sy ny tain-drorohany*, [*Dikany araka ny hebreo: ny tay ao amin''ny tsinainy]'
 mg1865::mg_3::4::12:
   verse_version: mg1865
   verse_book: mg_3
@@ -925,7 +925,7 @@ mg1865::mg_3::6::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny afo eo ambonin''ny alitara hirehitra eo ka tsy havela ho faty, fa hotohofan''ny mpisorona* kitay hazo isa-maraina; ary ny fanatitra dorana halahany eo amboniny ka hodorany ho fofona eo ambonin''ny saboran''ny fanati-pihavanana. [*Dikany araka ny hebreo: hampian''ny mpisorona kitay]'
+  verse_text: 'Ary ny afo eo ambonin''ny alitara hirehitra eo ka tsy havela ho faty, fa hotohofan''ny mpisorona* kitay hazo isa-maraina; ary ny fanatitra dorana halahany eo amboniny ka hodorany ho fofona eo ambonin''ny saboran''ny fanati-pihavanana**. [*Dikany araka ny hebreo: hampian''ny mpisorona kitay] [**Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_3::6::6:
   verse_version: mg1865
   verse_book: mg_3
@@ -1093,7 +1093,7 @@ mg1865::mg_3::7::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia hateriny avokoa ny hofany sy ny saborany rehetra, dia ny safodrorohany sy ny saboran-tsinainy'
+  verse_text: 'Ary dia hateriny avokoa ny hofany sy ny saborany* rehetra, dia ny safodrorohany** sy ny saboran-tsinainy [*Dikany araka ny hebreo: ny tavy] [**Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_3::7::4:
   verse_version: mg1865
   verse_book: mg_3
@@ -1141,7 +1141,7 @@ mg1865::mg_3::7::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny fanatitra hohanina rehetra izay voaendy amin''ny fanendasa-mofo sy izay rehetra atao amin''ny vilany fandrahoana, na amin''ny lapoely, dia ho an''ilay mpisorona manatitra azy.'
+  verse_text: 'Ary ny fanatitra hohanina rehetra izay voaendy amin''ny fanendasa-mofo* sy izay rehetra atao amin''ny vilany fandrahoana, na amin''ny lapoely, dia ho an''ilay mpisorona manatitra azy. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_3::7::10:
   verse_version: mg1865
   verse_book: mg_3
@@ -1309,7 +1309,7 @@ mg1865::mg_3::7::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tanany ihany no hitondra ny fanatitra atao amin''ny afo ho an''i Jehovah; ny saborany mbamin''ny tratrany no ho entiny, ka ny tratrany dia hahevaheva ho fanatitra ahevaheva eo anatrehan''i Jehovah.'
+  verse_text: 'Ny tanany ihany no hitondra ny fanatitra atao amin''ny afo ho an''i Jehovah; ny saborany mbamin''ny tratrany no ho entiny, ka ny tratrany dia hahevaheva* ho fanatitra ahevaheva eo anatrehan''i Jehovah. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_3::7::31:
   verse_version: mg1865
   verse_book: mg_3
@@ -1429,7 +1429,7 @@ mg1865::mg_3::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nampiakanjoiny ny akanjo lava izy ary nasiany ny fehin-kibo, dia nampiakanjoiny ny akanjo ivelany izy, ary ny efoda dia nataony taminy, dia nasiany ny fehin-kibo momba ny efoda izy, ka nataony fehin''ny efoda taminy izany.'
+  verse_text: 'Dia nampiakanjoiny ny akanjo lava izy ary nasiany ny fehin-kibo, dia nampiakanjoiny ny akanjo ivelany izy, ary ny efoda* dia nataony taminy, dia nasiany ny fehin-kibo momba ny efoda izy, ka nataony fehin''ny efoda taminy izany. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_3::8::8:
   verse_version: mg1865
   verse_book: mg_3
@@ -1501,7 +1501,7 @@ mg1865::mg_3::8::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nalainy ny saboran-tsinainy rehetra sy ny ila-atiny lehibe sy ny voany mbamin''ny fonom-boany, ka nodoran''i Mosesy ho fofona teo ambonin''ny alitara ireo.'
+  verse_text: 'Dia nalainy ny saboran-tsinainy* rehetra sy ny ila-atiny lehibe sy ny voany mbamin''ny fonom-boany, ka nodoran''i Mosesy ho fofona teo ambonin''ny alitara ireo. [*Dikany araka ny hebreo: ny tavy amin''ny tsinainy]'
 mg1865::mg_3::8::17:
   verse_version: mg1865
   verse_book: mg_3
@@ -1509,7 +1509,7 @@ mg1865::mg_3::8::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny hoditry ny vantotr''ombilahy sy ny henany ary ny tain-drorohany kosa dia nodorany tamin''ny afo teny ivelan''ny toby, araka izay efa nandidian''i Jehovah an''i Mosesy.'
+  verse_text: 'Fa ny hoditry ny vantotr''ombilahy sy ny henany ary ny tain-drorohany* kosa dia nodorany tamin''ny afo teny ivelan''ny toby, araka izay efa nandidian''i Jehovah an''i Mosesy. [*Dikany araka ny hebreo: ny tay ao amin''ny tsinainy]'
 mg1865::mg_3::8::18:
   verse_version: mg1865
   verse_book: mg_3
@@ -1573,7 +1573,7 @@ mg1865::mg_3::8::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nalainy ny hofany sy ny saborany, dia ny safodrorohany sy ny ila-atiny lehibe sy ny voany roa mbamin''ny fonom-boany ary ny sorony ankavanana.'
+  verse_text: 'Ary nalainy ny hofany sy ny saborany, dia ny safodrorohany* sy ny ila-atiny lehibe sy ny voany roa mbamin''ny fonom-boany ary ny sorony ankavanana. [*Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_3::8::26:
   verse_version: mg1865
   verse_book: mg_3
@@ -1589,7 +1589,7 @@ mg1865::mg_3::8::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia napetrany teo amin''ny tanan''i Arona sy ny zanany ireo rehetra ireo ka nahevahevany ho fanatitra ahevaheva eo anatrehan''i Jehovah.'
+  verse_text: 'Dia napetrany teo amin''ny tanan''i Arona sy ny zanany ireo rehetra ireo ka nahevahevany* ho fanatitra ahevaheva eo anatrehan''i Jehovah. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_3::8::28:
   verse_version: mg1865
   verse_book: mg_3
@@ -1741,7 +1741,7 @@ mg1865::mg_3::9::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa ny saborany sy ny voany roa ary ny ila-atiny lehibe avy tamin''ny fanatitra noho ny ota dia nodorany ho fofona teo ambonin''ny alitara, araka izay nandidian''i Jehovah an''i Mosesy;'
+  verse_text: 'fa ny saborany* sy ny voany roa ary ny ila-atiny lehibe avy tamin''ny fanatitra noho ny ota dia nodorany ho fofona teo ambonin''ny alitara, araka izay nandidian''i Jehovah an''i Mosesy; [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_3::9::11:
   verse_version: mg1865
   verse_book: mg_3
@@ -1813,7 +1813,7 @@ mg1865::mg_3::9::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary natolony azy koa ny saboran''ny omby sy ny hofaky ny ondrilahy mbamin''ny safodrorohany ary ny voany roa sy ny ila-atiny lehibe,'
+  verse_text: 'Ary natolony azy koa ny saboran''ny omby sy ny hofaky ny ondrilahy mbamin''ny safodrorohany* ary ny voany roa sy ny ila-atiny lehibe, [*Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
 mg1865::mg_3::9::20:
   verse_version: mg1865
   verse_book: mg_3
@@ -1965,7 +1965,7 @@ mg1865::mg_3::10::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny tratrany ahevaheva sy ny sorony asandratra hohaninareo eo amin''izay fitoerana madio, dia ianao mbamin''ny zanakao-lahy sy ny zanakao-vavy koa; fa nomena ho anjaranao sy ny zanakao ireo avy amin''ny fanati-pihavanana aterin''ny Zanak''Isiraely.'
+  verse_text: 'Ary ny tratrany ahevaheva* sy ny sorony asandratra hohaninareo eo amin''izay fitoerana madio, dia ianao mbamin''ny zanakao-lahy sy ny zanakao-vavy koa; fa nomena ho anjaranao sy ny zanakao ireo avy amin''ny fanati-pihavanana aterin''ny Zanak''Isiraely. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_3::10::15:
   verse_version: mg1865
   verse_book: mg_3
@@ -1973,7 +1973,7 @@ mg1865::mg_3::10::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny sorony asandratra sy ny tratrany ahevaheva mbamin''ny saborany izay fanatitra atao amin''ny afo dia ho entiny mba hahevaheva ho fanatitra ahevaheva eo anatrehan''i Jehovah; dia ho anao sy ny zanakao koa ireo, ho anjaranareo mandrakizay, araka izay nandidian''i Jehovah.'
+  verse_text: 'Ny sorony asandratra sy ny tratrany ahevaheva mbamin''ny saborany* izay fanatitra atao amin''ny afo dia ho entiny mba hahevaheva ho fanatitra ahevaheva eo anatrehan''i Jehovah; dia ho anao sy ny zanakao koa ireo, ho anjaranareo mandrakizay, araka izay nandidian''i Jehovah. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_3::10::16:
   verse_version: mg1865
   verse_book: mg_3
@@ -2293,7 +2293,7 @@ mg1865::mg_3::11::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary haloto izay zavatra rehetra ilatsahan''ny fatin''ireo, na fanendasana, na vilany mirakotra, dia hovakivakina izany; fa maloto ireny, ary ho zava-maloto aminareo.'
+  verse_text: 'Ary haloto izay zavatra rehetra ilatsahan''ny fatin''ireo, na fanendasana*, na vilany mirakotra, dia hovakivakina izany; fa maloto ireny, ary ho zava-maloto aminareo. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_3::11::36:
   verse_version: mg1865
   verse_book: mg_3
@@ -2781,7 +2781,7 @@ mg1865::mg_3::13::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha mihintsana ny volony eo ambonin''ny handriny, dia mazavaray ihany izy ka madio.'
+  verse_text: 'Ary raha mihintsana ny volony eo ambonin''ny handriny, dia mazavaray* ihany izy ka madio. [*Dikany araka ny hebreo: sola eo amin''ny handrina]'
 mg1865::mg_3::13::42:
   verse_version: mg1865
   verse_book: mg_3
@@ -3021,7 +3021,7 @@ mg1865::mg_3::14::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia haka ny zanak''ondrilahy iray ny mpisorona ka hanatitra azy ho fanati-panonerana mbamin''ny diloilo iray loga ka hahevahevany ho fanatitra ahevaheva eo anatrehan''i Jehovah.'
+  verse_text: 'dia haka ny zanak''ondrilahy iray ny mpisorona ka hanatitra azy ho fanati-panonerana mbamin''ny diloilo iray loga ka hahevahevany* ho fanatitra ahevaheva eo anatrehan''i Jehovah. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_3::14::13:
   verse_version: mg1865
   verse_book: mg_3
@@ -3677,7 +3677,7 @@ mg1865::mg_3::16::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Akanjo lava masina rongony fotsy no hiakanjoany, ary kalisaona rongony fotsy no hataony manolo-koditra, ary fehin-kibo rongony fotsy no hifehezany, ary hamama rongony fotsy no hisatrohany: fitafiana masina ireo, ka handro amin''ny rano izy vao hiakanjo azy.'
+  verse_text: 'Akanjo lava masina rongony fotsy no hiakanjoany, ary kalisaona* rongony fotsy no hataony manolo-koditra, ary fehin-kibo rongony fotsy no hifehezany, ary hamama rongony fotsy no hisatrohany: fitafiana masina ireo, ka handro amin''ny rano izy vao hiakanjo azy. [*Dikany araka ny hebreo: pataloha fohy (fr. caleçon)]'
 mg1865::mg_3::16::5:
   verse_version: mg1865
   verse_book: mg_3
@@ -3845,7 +3845,7 @@ mg1865::mg_3::16::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny saboran''ny fanatitra noho ny ota dia hodorany ho fofona eo ambonin''ny alitara.'
+  verse_text: 'Ary ny saboran''ny fanatitra* noho ny ota dia hodorany ho fofona eo ambonin''ny alitara. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_3::16::26:
   verse_version: mg1865
   verse_book: mg_3
@@ -3861,7 +3861,7 @@ mg1865::mg_3::16::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny vantotr''ombilahy natao fanatitra noho ny ota sy ny osilahy natao fanatitra noho ny ota, izay efa nampidirina tao amin''ny fitoerana masina ny ràny hatao fanavotana, dia ho entina mivoaka ho eny ivelan''ny toby; ary hodorana amin''ny afo ny hodiny sy ny henany ary ny tain-drorohany.'
+  verse_text: 'Ary ny vantotr''ombilahy natao fanatitra noho ny ota sy ny osilahy natao fanatitra noho ny ota, izay efa nampidirina tao amin''ny fitoerana masina ny ràny hatao fanavotana, dia ho entina mivoaka ho eny ivelan''ny toby; ary hodorana amin''ny afo ny hodiny sy ny henany ary ny tain-drorohany*. [*Dikany araka ny hebreo: ny tay ao amin''ny tsinainy]'
 mg1865::mg_3::16::28:
   verse_version: mg1865
   verse_book: mg_3
@@ -3965,7 +3965,7 @@ mg1865::mg_3::17::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpisorona hanopy ny rà amin''ny alitaran''i Jehovah eo anoloan''ny varavaran''ny trano-lay fihaonana ka handoro ny saborany ho fofona ho hanitra ankasitrahana ho an''i Jehovah.'
+  verse_text: 'Ary ny mpisorona hanopy ny rà amin''ny alitaran''i Jehovah eo anoloan''ny varavaran''ny trano-lay fihaonana ka handoro ny saborany* ho fofona ho hanitra ankasitrahana ho an''i Jehovah. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_3::17::7:
   verse_version: mg1865
   verse_book: mg_3
@@ -5373,7 +5373,7 @@ mg1865::mg_3::23::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary manisà ho anareo hatramin''ny ampitson''ny Sabata, dia hatramin''izay andro itondranareo ny amboara ho fanatitra ahevaheva, dia fito herinandro mipaka.'
+  verse_text: 'Ary manisà ho anareo hatramin''ny ampitson''ny Sabata, dia hatramin''izay andro itondranareo ny amboara ho fanatitra ahevaheva*, dia fito herinandro mipaka. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_3::23::16:
   verse_version: mg1865
   verse_book: mg_3
@@ -5989,7 +5989,7 @@ mg1865::mg_3::25::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tàhiny mihamalahelo ny rahalahinao, ka nivarotany ny taniny, dia ho avy ny havany akaiky ka hanavotra izay namidin''ny rahalahiny.'
+  verse_text: 'Raha tàhiny mihamalahelo* ny rahalahinao, ka nivarotany ny taniny, dia ho avy ny havany akaiky ka hanavotra izay namidin''ny rahalahiny. [*Dikany araka ny hebreo: mihamahantra (ny hoe malahelo eto dia mahantra)]'
 mg1865::mg_3::25::26:
   verse_version: mg1865
   verse_book: mg_3
@@ -6437,7 +6437,7 @@ mg1865::mg_3::26::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tapahiko ny vary, izay tohan''ainareo, dia fanendasa-mofo iray ihany no hanendasan''ny vehivavy folo ny mofonareo, ary an-danjany no hizarany azy, dia hihinana ianareo, fa tsy ho voky.'
+  verse_text: 'Raha tapahiko ny vary, izay tohan''ainareo, dia fanendasa-mofo* iray ihany no hanendasan''ny vehivavy folo ny mofonareo, ary an-danjany no hizarany azy, dia hihinana ianareo, fa tsy ho voky. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_3::26::27:
   verse_version: mg1865
   verse_book: mg_3
@@ -6517,7 +6517,7 @@ mg1865::mg_3::26::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny amin''ny sisa aminareo any amin''ny tanin''ny fahavalony, dia hampiditra faharerahana ao am-pony Aho, ka na dia ny feon''ny ravin-kazo voapaoka aza dia hampandositra azy; ary handositra tahaka ny mandosi-tsabatra izy ka ho lavo, na dia tsy misy manenjika aza.'
+  verse_text: 'Ary ny amin''ny sisa aminareo any amin''ny tanin''ny fahavalony, dia hampiditra faharerahana ao am-pony Aho, ka na dia ny feon''ny ravin-kazo voapaoka* aza dia hampandositra azy; ary handositra tahaka ny mandosi-tsabatra izy ka ho lavo, na dia tsy misy manenjika aza. [*Dikany araka ny hebreo: entin''ny rivotra]'
 mg1865::mg_3::26::37:
   verse_version: mg1865
   verse_book: mg_3

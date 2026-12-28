@@ -269,7 +269,7 @@ mg1865::mg_16::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny vavahadin-kazandrano dia narafitry ny zanak''i Hasena, izy no nandatsaka ny rairainy sy ny lela-vavahadiny mbamin''ny hidiny sy ny vavombiny.'
+  verse_text: 'Ary ny vavahadin-kazandrano dia narafitry ny zanak''i Hasena, izy no nandatsaka ny rairainy sy ny lela-vavahadiny mbamin''ny hidiny sy ny vavombiny*. [*Dikany araka ny hebreo: ny hazo fanidiana ny vavahady (fr. barre)]'
 mg1865::mg_16::3::4:
   verse_version: mg1865
   verse_book: mg_16
@@ -1597,7 +1597,7 @@ mg1865::mg_16::8::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia novakina teo an-kalalahana teo anoloan''ny vavahadin-drano izy hatramin''ny vao maraina koa ka ambara-pitataovovonan''ny andro, dia teo anatrehan''ny lehilahy sy ny vehivavy mbamin''izay efa mahahaino; ary ny olona rehetra dia nampandry sofina hihaino ny bokin''ny lalàna.'
+  verse_text: 'Dia novakina teo an-kalalahana teo anoloan''ny vavahadin-drano izy hatramin''ny vao maraina koa ka ambara-pitataovovonan''ny andro*, dia teo anatrehan''ny lehilahy sy ny vehivavy mbamin''izay efa mahahaino; ary ny olona rehetra dia nampandry sofina hihaino ny bokin''ny lalàna. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_16::8::4:
   verse_version: mg1865
   verse_book: mg_16

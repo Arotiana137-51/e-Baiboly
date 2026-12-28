@@ -205,7 +205,7 @@ mg1865::mg_12::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Elia nandray ny kapotiny ka namalona azy, dia nikapoka ny rano, ary nisaraka roa ny rano, ka dia nita tamin''ny tany maina izy roa lahy.'
+  verse_text: 'Ary Elia nandray ny kapotiny* ka namalona azy, dia nikapoka ny rano, ary nisaraka roa ny rano, ka dia nita tamin''ny tany maina izy roa lahy. [*Dikany araka ny hebreo: akanjo lava ivelany (fr. manteau)]'
 mg1865::mg_12::2::9:
   verse_version: mg1865
   verse_book: mg_12
@@ -717,7 +717,7 @@ mg1865::mg_12::4::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia notrotroin''ilay zatovo izy ka nentiny ho any amin-dreniny, ary nampofoiny izy mandra-pitataovovonan''ny andro*, dia maty. [*Dikany araka ny hebreo: antoandro be]'
+  verse_text: 'Dia notrotroin''ilay zatovo izy ka nentiny ho any amin-dreniny, ary nampofoiny** izy mandra-pitataovovonan''ny andro*, dia maty. [*Dikany araka ny hebreo: antoandro be] [**Dikany araka ny hebreo: notazomin''ny reniny teo ambonin''ny lohaliny]'
 mg1865::mg_12::4::21:
   verse_version: mg1865
   verse_book: mg_12
@@ -1341,7 +1341,7 @@ mg1865::mg_12::6::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny mpanjaka: Raha tsy vonjen''i Jehovah ianao, aiza no hamonjeko anao? Amin''ny famoloana va, sa amin''ny famiazam-boaloboka?'
+  verse_text: 'Ary hoy ny mpanjaka: Raha tsy vonjen''i Jehovah ianao, aiza no hamonjeko anao? Amin''ny famoloana* va, sa amin''ny famiazam-boaloboka? [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_12::6::28:
   verse_version: mg1865
   verse_book: mg_12
@@ -1957,7 +1957,7 @@ mg1865::mg_12::9::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jorama, nony nahita an''i Jeho, dia nanao hoe: Fihavanana va, ry Jeho? Fa izy namaly hoe: Aiza no hisy fihavanana, raha mbola ao ihany ny fijangajangan''i Jezebela reninao sy ny fankatovana betsaka ataony?'
+  verse_text: 'Ary Jorama, nony nahita an''i Jeho, dia nanao hoe: Fihavanana va, ry Jeho? Fa izy namaly hoe: Aiza no hisy fihavanana, raha mbola ao ihany ny fijangajangan''i Jezebela reninao sy ny fankatovana* betsaka ataony? [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_12::9::23:
   verse_version: mg1865
   verse_book: mg_12
@@ -2229,7 +2229,7 @@ mg1865::mg_12::10::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa ankehitriny vorio ho aty amiko ny mpaminanin''i Bala rehetra, ny mpanompony rehetra sy ny mpisorony rehetra; aza avela hisy tsy ho tonga na dia iray akory aza; fa hamono zavatra betsaka ho fanatitra ho an''i Bala aho; koa na iza na iza tsy ho tonga, dia tsy hovelomina izy. Kanjo Jeho nanao izany ho fihendrena handringanany ny mpanompon''i Bala.'
+  verse_text: 'Koa ankehitriny vorio ho aty amiko ny mpaminanin''i Bala rehetra, ny mpanompony rehetra sy ny mpisorony rehetra; aza avela hisy tsy ho tonga na dia iray akory aza; fa hamono zavatra betsaka ho fanatitra ho an''i Bala aho; koa na iza na iza tsy ho tonga, dia tsy hovelomina izy. Kanjo Jeho nanao izany ho fihendrena* handringanany ny mpanompon''i Bala. [*Dikany araka ny hebreo: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_12::10::20:
   verse_version: mg1865
   verse_book: mg_12
@@ -3733,7 +3733,7 @@ mg1865::mg_12::17::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nampandeha ny zananilahy sy ny zananivavy hamaky ny afo izy, sady nanao fankatovana sy sikidy ary nivaro-tena hanao izay ratsy eo imason''i Jehovah ka nampahatezitra Azy.'
+  verse_text: 'Ary nampandeha ny zananilahy sy ny zananivavy hamaky ny afo izy, sady nanao fankatovana* sy sikidy ary nivaro-tena hanao izay ratsy eo imason''i Jehovah ka nampahatezitra Azy. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_12::17::18:
   verse_version: mg1865
   verse_book: mg_12
@@ -4093,7 +4093,7 @@ mg1865::mg_12::18::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa, indro, ianao matoky io tehina volotara torotoro io, dia Egypta, nefa raha itehenan''olona iny, dia manindrona ny tanany miboroaka; tahaka izany Farao, mpanjakan''i Egypta, amin''izay rehetra matoky azy.'
+  verse_text: 'Fa, indro, ianao matoky io tehina volotara torotoro io, dia Egypta, nefa raha itehenan''olona iny, dia manindrona ny tanany miboroaka*; tahaka izany Farao, mpanjakan''i Egypta, amin''izay rehetra matoky azy. [*Dikany araka ny hebreo: mamakivaky ka mivoaka]'
 mg1865::mg_12::18::22:
   verse_version: mg1865
   verse_book: mg_12
@@ -4389,7 +4389,7 @@ mg1865::mg_12::19::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa izao no teny nolazain''i Jehovah ny amin''i Sankeriba: Manao tsinontsinona sy mandatsalatsa anao Ziona, zanakavavy virijina: Mihifikifi-doha mahita anao mandositra Jerosalema zanakavavy.'
+  verse_text: 'Koa izao no teny nolazain''i Jehovah ny amin''i Sankeriba: Manao tsinontsinona sy mandatsalatsa anao Ziona, zanakavavy virijina: Mihifikifi-doha* mahita anao mandositra Jerosalema zanakavavy. [*Dikany araka ny hebreo: manetsiketsika ny loha ho fanesoana]'
 mg1865::mg_12::19::22:
   verse_version: mg1865
   verse_book: mg_12
@@ -4573,7 +4573,7 @@ mg1865::mg_12::20::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Isaia: Makà ampempan''aviavy. Ary dia nalainy ka napetany tamin''ny vay, dia sitrana izy.'
+  verse_text: 'Ary hoy Isaia: Makà ampempan''aviavy*. Ary dia nalainy ka napetany tamin''ny vay, dia sitrana izy. [*Dikany araka ny hebreo: aviavy maina voatambatra (fr. gâteau de figues)]'
 mg1865::mg_12::20::8:
   verse_version: mg1865
   verse_book: mg_12
@@ -5245,7 +5245,7 @@ mg1865::mg_12::23::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny nanao azy ho tsindrian-javatra sy ny mpanao hatsarana sy ny terafima sy ny sampy ary ny fahavetavetana rehetra izay hita tany amin''ny tany Joda sy tany Jerosalema dia nesorin''i Josia koa, mba hanatanterahana ny tenin''ny lalàna voasoratra ao amin''ilay boky hitan''i Hilkia mpisorona tao an-tranon''i Jehovah.'
+  verse_text: 'Ary ny nanao azy ho tsindrian-javatra sy ny mpanao hatsarana sy ny terafima* sy ny sampy ary ny fahavetavetana rehetra izay hita tany amin''ny tany Joda sy tany Jerosalema dia nesorin''i Josia koa, mba hanatanterahana ny tenin''ny lalàna voasoratra ao amin''ilay boky hitan''i Hilkia mpisorona tao an-tranon''i Jehovah. [*Dikany araka ny hebreo: sampy kely fivavahana ao an-trano (fr. téraphim)]'
 mg1865::mg_12::23::25:
   verse_version: mg1865
   verse_book: mg_12
@@ -5645,7 +5645,7 @@ mg1865::mg_12::25::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Valo ambin''ny folo hakiho ny hahavon''ny andry iray, ary varahina ny kapitaliny sady telo hakiho ny hahavony; ary varahina avokoa ny harato sy ny ampongabendanitra amin''ny kapitaliny manodidina; ary tahaka izany koa ny andry faharoa mbamin''ny harato.'
+  verse_text: 'Valo ambin''ny folo hakiho ny hahavon''ny andry iray, ary varahina ny kapitaliny sady telo hakiho ny hahavony; ary varahina avokoa ny harato sy ny ampongabendanitra* amin''ny kapitaliny manodidina; ary tahaka izany koa ny andry faharoa mbamin''ny harato. [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_12::25::18:
   verse_version: mg1865
   verse_book: mg_12

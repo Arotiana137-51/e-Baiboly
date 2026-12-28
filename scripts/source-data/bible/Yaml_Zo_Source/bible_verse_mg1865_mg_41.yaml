@@ -1141,7 +1141,7 @@ mg1865::mg_41::4::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: 'Ny nampitsaharan''i Jesoa ny tafio-drivotra.'
-  verse_text: 'Ary androtrizay ihany, rehefa hariva ny andro, dia hoy Izy taminy: Andeha isika hita ho eny am-pita.'
+  verse_text: 'Ary androtrizay* ihany, rehefa hariva ny andro, dia hoy Izy taminy: Andeha isika hita ho eny am-pita. [*Dikany araka ny grika: tamin''io andro io ihany]'
 mg1865::mg_41::4::36:
   verse_version: mg1865
   verse_book: mg_41
@@ -1981,7 +1981,7 @@ mg1865::mg_41::6::56:
   verse_number: 56
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary na taiza na taiza no nidiran''i Jesoa, na tao amin''ny vohitra, na tao an-tanàna, na tany an-tsaha, dia napetraka teo an-kianja ny marary, ary ny olona nangataka hanendry na dia ny somotraviavin-dambany ihany aza; ary sitrana* izay rehetra nanendry Azy. [*Grika: voavonjy]'
+  verse_text: 'Ary na taiza na taiza no nidiran''i Jesoa, na tao amin''ny vohitra, na tao an-tanàna, na tany an-tsaha, dia napetraka teo an-kianja ny marary, ary ny olona nangataka hanendry na dia ny somotraviavin-dambany** ihany aza; ary sitrana* izay rehetra nanendry Azy. [*Grika: voavonjy] [**Dikany araka ny grika: rambony haingo amin''ny sisin''ny akanjo (fr. franges)]'
 mg1865::mg_41::7::1:
   verse_version: mg1865
   verse_book: mg_41
@@ -4333,7 +4333,7 @@ mg1865::mg_41::14::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: 'Ny nanosoran-dravehivavy an''i Jesoa tao an-tranon''i Simona boka.'
-  verse_text: 'Ary nony tany Betania Jesoa tao an-tranon''i Simona boka ka nipetraka nihinana, dia avy ny vehivavy anankiray nitondra tavoara alabastara feno menaka manitra nisy narda saro-bidy indrindra; dia novakiny ny tavoara, ka naidiny tamin''ny lohan''i Jesoa ny menaka.'
+  verse_text: 'Ary nony tany Betania Jesoa tao an-tranon''i Simona boka ka nipetraka nihinana, dia avy ny vehivavy anankiray nitondra tavoara alabastara* feno menaka manitra nisy narda saro-bidy indrindra; dia novakiny ny tavoara, ka naidiny tamin''ny lohan''i Jesoa ny menaka. [*Dikany araka ny grika: vato fotsy malama (fr. albâtre)]'
 mg1865::mg_41::14::4:
   verse_version: mg1865
   verse_book: mg_41
@@ -5117,7 +5117,7 @@ mg1865::mg_41::15::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izay nandalo niteny ratsy Azy sady nihifikifi-doha ka nanao hoe: Hià! ry Ilay maharava ny tempoly sy mahatsangana azy amin''ny hateloana,'
+  verse_text: 'Ary izay nandalo niteny ratsy Azy sady nihifikifi-doha* ka nanao hoe: Hià! ry Ilay maharava ny tempoly sy mahatsangana azy amin''ny hateloana, [*Dikany araka ny grika: manetsiketsika ny loha ho fanesoana]'
 mg1865::mg_41::15::30:
   verse_version: mg1865
   verse_book: mg_41

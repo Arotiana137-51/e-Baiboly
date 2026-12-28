@@ -173,7 +173,7 @@ mg1865::mg_22::2::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hatanjaho amin''ampempam-boaloboka aho, ary velombelomy amin''ny poma aho, fa mararim-pitia.'
+  verse_text: 'Hatanjaho amin''ampempam-boaloboka* aho, ary velombelomy amin''ny poma aho, fa mararim-pitia. [*Dikany araka ny hebreo: voaloboka maina voatambatra (fr. gâteau de raisins)]'
 mg1865::mg_22::2::6:
   verse_version: mg1865
   verse_book: mg_22
@@ -189,7 +189,7 @@ mg1865::mg_22::2::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mampianiana anareo amin''ny gazela* na amin''ny dieravavy any an-tsaha aho, ry zanakavavin''i Jerosalema: Aza manaitra na mamoha ny fitiavana raha tsy efa sitrapony. [*Anaram-biby haingan-tongotra]'
+  verse_text: 'Mampianiana anareo amin''ny gazela* na amin''ny dieravavy** any an-tsaha aho, ry zanakavavin''i Jerosalema: Aza manaitra na mamoha ny fitiavana raha tsy efa sitrapony. [*Anaram-biby haingan-tongotra] [**Dikany araka ny hebreo: diera vavy (fr. biche)]'
 mg1865::mg_22::2::8:
   verse_version: mg1865
   verse_book: mg_22
@@ -381,7 +381,7 @@ mg1865::mg_22::4::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tahaka ny kofehy jaky ny molotrao, ary mahafinaritra ny vavanao*; Tahaka ny hasin''ampongaben-danitra ny takolakao eo amin''ny fisalobonanao**, [*Hebreo: fitenenanao] [**Na: volonao milantolanto]'
+  verse_text: 'Tahaka ny kofehy jaky ny molotrao, ary mahafinaritra ny vavanao*; Tahaka ny hasin''ampongaben-danitra*** ny takolakao eo amin''ny fisalobonanao**, [*Hebreo: fitenenanao] [**Na: volonao milantolanto] [***Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_22::4::4:
   verse_version: mg1865
   verse_book: mg_22
@@ -669,7 +669,7 @@ mg1865::mg_22::6::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tahaka ny hasin''ampongaben-danitra ny takolakao eo amin''ny fisalobonanao*. [*Na: ny volonao milantolanto]'
+  verse_text: 'Tahaka ny hasin''ampongaben-danitra** ny takolakao eo amin''ny fisalobonanao*. [*Na: ny volonao milantolanto] [**Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_22::6::8:
   verse_version: mg1865
   verse_book: mg_22
@@ -813,7 +813,7 @@ mg1865::mg_22::7::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia aoka hifoha maraina koa ho any an-tanim-boaloboka isika; Aoka hizahantsika raha mitsimoka ny voaloboka, sy mivelatra ny voniny, ary mamony ny ampongaben-danitra any no hanehoako ny fitiavako anao.'
+  verse_text: 'Dia aoka hifoha maraina koa ho any an-tanim-boaloboka isika; Aoka hizahantsika raha mitsimoka ny voaloboka, sy mivelatra ny voniny, ary mamony ny ampongaben-danitra* any no hanehoako ny fitiavako anao. [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_22::7::14:
   verse_version: mg1865
   verse_book: mg_22
@@ -837,7 +837,7 @@ mg1865::mg_22::8::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia ho entiko ka hampidiriko ho ao an-tranon''ineny ianao, ary hampianarinao aho; Hampisotroiko divay noharoharoan-java-manitra mbamin''ny ranon''ampongaben-danitro ianao.'
+  verse_text: 'Dia ho entiko ka hampidiriko ho ao an-tranon''ineny ianao, ary hampianarinao aho; Hampisotroiko divay noharoharoan-java-manitra mbamin''ny ranon''ampongaben-danitro* ianao. [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_22::8::3:
   verse_version: mg1865
   verse_book: mg_22
@@ -877,7 +877,7 @@ mg1865::mg_22::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Na dia ny ony maro aza tsy mahavono ny afon''ny fitiavana, ary ny renirano tsy mahapaoka azy; Na dia misy olona manome ny fananany rehetra ao an-tranony aza hamidy fitiavana, dia hatao tsinontsinona izy.'
+  verse_text: 'Na dia ny ony maro aza tsy mahavono ny afon''ny fitiavana, ary ny renirano tsy mahapaoka* azy; Na dia misy olona manome ny fananany rehetra ao an-tranony aza hamidy fitiavana, dia hatao tsinontsinona izy. [*Dikany araka ny hebreo: mahatondra azy ho lasa]'
 mg1865::mg_22::8::8:
   verse_version: mg1865
   verse_book: mg_22

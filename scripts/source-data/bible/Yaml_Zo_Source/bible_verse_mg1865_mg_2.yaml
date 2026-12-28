@@ -893,7 +893,7 @@ mg1865::mg_2::5::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niely eran''ny tany Egypta rehetra ny olona mba hifako vodivary ho solon''ny mololo.'
+  verse_text: 'Dia niely eran''ny tany Egypta rehetra ny olona mba hifako vodivary* ho solon''ny mololo. [*Dikany araka ny hebreo: ny vodin''ny tahom-bary sisa tavela rehefa voajinja (fr. chaume)]'
 mg1865::mg_2::5::13:
   verse_version: mg1865
   verse_book: mg_2
@@ -1309,7 +1309,7 @@ mg1865::mg_2::7::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nampanalain''i Farao ny olon-kendry sy ny mpanana ody; ary ireo ombiasy teo Egypta ireo dia nanao toy izany tamin''ny fankatovany.'
+  verse_text: 'Dia nampanalain''i Farao ny olon-kendry sy ny mpanana ody; ary ireo ombiasy teo Egypta ireo dia nanao toy izany tamin''ny fankatovany*. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_2::7::12:
   verse_version: mg1865
   verse_book: mg_2
@@ -1445,7 +1445,7 @@ mg1865::mg_2::7::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hisy sahona betsaka any Neily, ary hiakatra ireny ka hankao amin''ny tranonao sy ny trano fandrianao sy eny ambonin''ny farafaranao sy any amin''ny tranon''ny mpanomponao sy amin''ny vahoakanao ary eny amin''ny fanendasa-mofonao sy eny amin''ny vilia fanaova-mofonao.'
+  verse_text: 'dia hisy sahona betsaka any Neily, ary hiakatra ireny ka hankao amin''ny tranonao sy ny trano fandrianao sy eny ambonin''ny farafaranao sy any amin''ny tranon''ny mpanomponao sy amin''ny vahoakanao ary eny amin''ny fanendasa-mofonao* sy eny amin''ny vilia fanaova-mofonao. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_2::7::29:
   verse_version: mg1865
   verse_book: mg_2
@@ -1477,7 +1477,7 @@ mg1865::mg_2::8::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny ombiasy mba nanao toy izany koa tamin''ny fankatovany ka nampiakatra ny sahona ho eny amin''ny tany Egypta.'
+  verse_text: 'Ary ny ombiasy mba nanao toy izany koa tamin''ny fankatovany* ka nampiakatra ny sahona ho eny amin''ny tany Egypta. [*Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_2::8::4:
   verse_version: mg1865
   verse_book: mg_2
@@ -3045,7 +3045,7 @@ mg1865::mg_2::14::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny fiambenana maraina dia nijery ny tobin''ny Egyptiana tao amin''ny andri-afo sy ny rahona Jehovah ka nampifanaritaka ny tobin''ny Egyptiana.'
+  verse_text: 'Ary tamin''ny fiambenana maraina dia nijery ny tobin''ny Egyptiana tao amin''ny andri-afo sy ny rahona Jehovah ka nampifanaritaka* ny tobin''ny Egyptiana. [*Dikany araka ny hebreo: nampikorontana sy nampiparitaka]'
 mg1865::mg_2::14::25:
   verse_version: mg1865
   verse_book: mg_2
@@ -3341,7 +3341,7 @@ mg1865::mg_2::16::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao taminy hoe: Inay anie izahay mba matin''ny tanan''i Jehovah tany amin''ny tany Egypta, raha nipetraka teo anilan''ny fahandroan-kena ka nihinan-kanina ho voky; fa nitondra anay nivoaka ho aty an''efitra ianareo hahafaty mosary izao fiangonana rehetra izao.'
+  verse_text: 'ka nanao taminy hoe: Inay anie izahay mba matin''ny tanan''i Jehovah tany amin''ny tany Egypta, raha nipetraka teo anilan''ny fahandroan-kena* ka nihinan-kanina ho voky; fa nitondra anay nivoaka ho aty an''efitra ianareo hahafaty mosary izao fiangonana rehetra izao. [*Dikany araka ny hebreo: vilany lehibe fandrahoana (fr. chaudron)]'
 mg1865::mg_2::16::4:
   verse_version: mg1865
   verse_book: mg_2
@@ -5037,7 +5037,7 @@ mg1865::mg_2::23::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza manatitra ny ran''ny zavatra vonoina hatao fanatitra ho Ahy ianao, raha mbola misy masirasira ao aminao; ary aza avela ho tra-maraina ny saboran''ny zavatra vonoina amin''ny andro firavoravoana ho Ahy.'
+  verse_text: 'Aza manatitra ny ran''ny zavatra vonoina hatao fanatitra ho Ahy ianao, raha mbola misy masirasira ao aminao; ary aza avela ho tra-maraina ny saboran''ny zavatra* vonoina amin''ny andro firavoravoana ho Ahy. [*Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_2::23::19:
   verse_version: mg1865
   verse_book: mg_2
@@ -5109,7 +5109,7 @@ mg1865::mg_2::23::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hampandeha ny fahatahorana Ahy eo alohanao Aho ka hampifanaritaka ny firenena rehetra izay alehanao, ary hampiamboho ny fahavalonao rehetra anao Aho.'
+  verse_text: 'Hampandeha ny fahatahorana Ahy eo alohanao Aho ka hampifanaritaka* ny firenena rehetra izay alehanao, ary hampiamboho ny fahavalonao rehetra anao Aho. [*Dikany araka ny hebreo: hampikorontana sy hampiparitaka]'
 mg1865::mg_2::23::28:
   verse_version: mg1865
   verse_book: mg_2
@@ -5357,7 +5357,7 @@ mg1865::mg_2::25::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy vato beryla sy vato halatsaka an-tranontranony amin''ny efoda sy amin''ny saron-tratra.'
+  verse_text: 'sy vato beryla sy vato halatsaka an-tranontranony amin''ny efoda* sy amin''ny saron-tratra. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_2::25::8:
   verse_version: mg1865
   verse_book: mg_2
@@ -5389,7 +5389,7 @@ mg1865::mg_2::25::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary petaho takela-bolamena tsara izy: ny atiny sy ny ivelany dia samy hopetahanao takela-bolamena avokoa; ary asio koronosy volamena manodidina eo amboniny.'
+  verse_text: 'Ary petaho takela-bolamena tsara izy: ny atiny sy ny ivelany dia samy hopetahanao takela-bolamena avokoa; ary asio koronosy* volamena manodidina eo amboniny. [*Dikany araka ny hebreo: haingo manodidina ny sisiny (fr. bordure)]'
 mg1865::mg_2::25::12:
   verse_version: mg1865
   verse_book: mg_2
@@ -6117,7 +6117,7 @@ mg1865::mg_2::28::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izao no fitafiana izay hataony: saron-tratra sy efoda sy akanjo ivelany sy akanjo lava tenom-boaroy sy hamama ary fehin-kibo; dia hanao fitafiana masina ho an''i Arona rahalahinao izy, sy ho an''ny zanany, mba ho mpisorona ho Ahy izy.'
+  verse_text: 'Ary izao no fitafiana izay hataony: saron-tratra sy efoda* sy akanjo ivelany sy akanjo lava tenom-boaroy sy hamama ary fehin-kibo; dia hanao fitafiana masina ho an''i Arona rahalahinao izy, sy ho an''ny zanany, mba ho mpisorona ho Ahy izy. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_2::28::5:
   verse_version: mg1865
   verse_book: mg_2
@@ -6349,7 +6349,7 @@ mg1865::mg_2::28::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary asio sarin''ampongaben-danitra manga sy volomparasy sy mena manodidina eny amin''ny moron-tongony, ary famohamandry volamena kosa eo anelanelany manodidina:'
+  verse_text: 'Ary asio sarin''ampongaben-danitra* manga sy volomparasy sy mena manodidina eny amin''ny moron-tongony, ary famohamandry** volamena kosa eo anelanelany manodidina: [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)] [**Dikany araka ny hebreo: lakolosy kely (fr. clochettes)]'
 mg1865::mg_2::28::34:
   verse_version: mg1865
   verse_book: mg_2
@@ -6421,7 +6421,7 @@ mg1865::mg_2::28::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary manaova kalisaona fohy rongony fotsy ho azy hanarona ny fitanjahany; hatramin''ny valahany ka hatramin''ny feny no hisy azy.'
+  verse_text: 'Ary manaova kalisaona* fohy rongony fotsy ho azy hanarona ny fitanjahany; hatramin''ny valahany ka hatramin''ny feny no hisy azy. [*Dikany araka ny hebreo: pataloha fohy (fr. caleçon)]'
 mg1865::mg_2::28::43:
   verse_version: mg1865
   verse_book: mg_2
@@ -6469,7 +6469,7 @@ mg1865::mg_2::29::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary alao ny fitafiana ka ampiakanjoy an''i Arona ny akanjo lava sy ny akanjo ivelany misy ny efoda ary ny efoda sy ny saron-tratra ary fehezo amin''ny fehin-kibo momba ny efoda izy;'
+  verse_text: 'Ary alao ny fitafiana ka ampiakanjoy an''i Arona ny akanjo lava sy ny akanjo ivelany misy ny efoda* ary ny efoda sy ny saron-tratra ary fehezo amin''ny fehin-kibo momba ny efoda izy; [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_2::29::6:
   verse_version: mg1865
   verse_book: mg_2
@@ -6541,7 +6541,7 @@ mg1865::mg_2::29::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa ny henan''ny vantotr''ombilahy sy ny hodiny ary ny tain-drorohany dia dory amin''ny afo eny ivelan''ny toby; fanatitra noho ny ota izany.'
+  verse_text: 'fa ny henan''ny vantotr''ombilahy sy ny hodiny ary ny tain-drorohany* dia dory amin''ny afo eny ivelan''ny toby; fanatitra noho ny ota izany. [*Dikany araka ny hebreo: ny tay ao amin''ny tsinainy]'
 mg1865::mg_2::29::15:
   verse_version: mg1865
   verse_book: mg_2
@@ -6605,7 +6605,7 @@ mg1865::mg_2::29::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary alao ny saboran''ny ondrilahy sy ny hofany sy ny safo-drorohany* sy ny ila-atiny lehibe sy ny voany roa mbamin''ny fonom-boany ary ny soroka ankavanana; fa ondrilahy fanokanana izy; [*Dikany araka ny hebreo: ny tavy manarona ny tsinainy]'
+  verse_text: 'Ary alao ny saboran''ny ondrilahy** sy ny hofany sy ny safo-drorohany* sy ny ila-atiny lehibe sy ny voany roa mbamin''ny fonom-boany ary ny soroka ankavanana; fa ondrilahy fanokanana izy; [*Dikany araka ny hebreo: ny tavy manarona ny tsinainy] [**Dikany araka ny hebreo: ny tavy]'
 mg1865::mg_2::29::23:
   verse_version: mg1865
   verse_book: mg_2
@@ -6621,7 +6621,7 @@ mg1865::mg_2::29::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ataovy eo an-tanan''i Arona sy eo an-tanan''ny zanany izy rehetra, ka ahevahevao izy ho fanatitra ahevaheva eo anatrehan''i Jehovah.'
+  verse_text: 'ary ataovy eo an-tanan''i Arona sy eo an-tanan''ny zanany izy rehetra, ka ahevahevao* izy ho fanatitra ahevaheva eo anatrehan''i Jehovah. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_2::29::25:
   verse_version: mg1865
   verse_book: mg_2
@@ -6821,7 +6821,7 @@ mg1865::mg_2::30::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary petaho takela-bolamena tsara izy, dia ny tampony sy ny lafiny manodidina ary ny tandrony; ary asio koronosy volamena manodidina.'
+  verse_text: 'Ary petaho takela-bolamena tsara izy, dia ny tampony sy ny lafiny manodidina ary ny tandrony; ary asio koronosy* volamena manodidina. [*Dikany araka ny hebreo: haingo manodidina ny sisiny (fr. bordure)]'
 mg1865::mg_2::30::4:
   verse_version: mg1865
   verse_book: mg_2
@@ -7973,7 +7973,7 @@ mg1865::mg_2::34::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa vita ny teny nataon''i Mosesy taminy, dia nasiany fisalobonana ny tavany.'
+  verse_text: 'Ary rehefa vita ny teny nataon''i Mosesy taminy, dia nasiany fisalobonana* ny tavany. [*Dikany araka ny hebreo: fisaron-tava (fr. voile)]'
 mg1865::mg_2::34::34:
   verse_version: mg1865
   verse_book: mg_2
@@ -8061,7 +8061,7 @@ mg1865::mg_2::35::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary vato beryla sy vato halatsaka an-tranontranony ho amin''ny efoda sy ho amin''ny saron-tratra.'
+  verse_text: 'ary vato beryla sy vato halatsaka an-tranontranony ho amin''ny efoda* sy ho amin''ny saron-tratra. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_2::35::10:
   verse_version: mg1865
   verse_book: mg_2
@@ -8589,7 +8589,7 @@ mg1865::mg_2::37::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nopetahany takela-bolamena tsara tao anatiny sy teo ivelany; ary nasiany koronosy volamena manodidina.'
+  verse_text: 'ary nopetahany takela-bolamena tsara tao anatiny sy teo ivelany; ary nasiany koronosy* volamena manodidina. [*Dikany araka ny hebreo: haingo manodidina ny sisiny (fr. bordure)]'
 mg1865::mg_2::37::3:
   verse_version: mg1865
   verse_book: mg_2
@@ -8997,7 +8997,7 @@ mg1865::mg_2::38::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Talenta sivy amby roa-polo, ary sekely telo-polo amby fiton-jato, araka ny sekely masina, ny volamena rehetra izay lany tamin''ny asa rehetra tamin''ny fitoerana masina, dia ny volamena izay natao fanatitra ahevaheva.'
+  verse_text: 'Talenta sivy amby roa-polo, ary sekely telo-polo amby fiton-jato, araka ny sekely masina, ny volamena rehetra izay lany tamin''ny asa rehetra tamin''ny fitoerana masina, dia ny volamena izay natao fanatitra ahevaheva*. [*Dikany araka ny hebreo: ahetsiketsika eo an-tanana eo anatrehan''i Jehovah, ho fanolorana Azy]'
 mg1865::mg_2::38::25:
   verse_version: mg1865
   verse_book: mg_2
@@ -9069,7 +9069,7 @@ mg1865::mg_2::39::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao ny efoda tamin''ny volamena sy manga sy volomparasy sy mena ary rongony fotsy madinika voahasina izy.'
+  verse_text: 'Ary nanao ny efoda* tamin''ny volamena sy manga sy volomparasy sy mena ary rongony fotsy madinika voahasina izy. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_2::39::3:
   verse_version: mg1865
   verse_book: mg_2
@@ -9245,7 +9245,7 @@ mg1865::mg_2::39::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary teo amin''ny moron-tongotry ny akanjo ivelany dia nasiany sarin''ampongaben-danitra manga sy volomparasy sy mena voahasina;'
+  verse_text: 'Ary teo amin''ny moron-tongotry ny akanjo ivelany dia nasiany sarin''ampongaben-danitra* manga sy volomparasy sy mena voahasina; [*Dikany araka ny hebreo: voankazo mena feno voa madinika (fr. grenade)]'
 mg1865::mg_2::39::25:
   verse_version: mg1865
   verse_book: mg_2
@@ -9253,7 +9253,7 @@ mg1865::mg_2::39::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nanao famohamandry volamena tsara izy, ary ny famohamandry dia nataony teo anelanelan''ny ampongaben-danitra tamin''ny moron-tongotry ny akanjo ivelany manodidina (dia teo anelanelan''ny ampongaben-danitra):'
+  verse_text: 'ary nanao famohamandry* volamena tsara izy, ary ny famohamandry dia nataony teo anelanelan''ny ampongaben-danitra tamin''ny moron-tongotry ny akanjo ivelany manodidina (dia teo anelanelan''ny ampongaben-danitra): [*Dikany araka ny hebreo: lakolosy kely (fr. clochettes)]'
 mg1865::mg_2::39::26:
   verse_version: mg1865
   verse_book: mg_2
@@ -9277,7 +9277,7 @@ mg1865::mg_2::39::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny hamama dia nataony rongony fotsy madinika, ary ny satroka tsara tarehy nataony rongony fotsy madinika; ary ny kalisaona fohy dia nataony rongony fotsy madinika voahasina.'
+  verse_text: 'Ary ny hamama dia nataony rongony fotsy madinika, ary ny satroka tsara tarehy nataony rongony fotsy madinika; ary ny kalisaona* fohy dia nataony rongony fotsy madinika voahasina. [*Dikany araka ny hebreo: pataloha fohy (fr. caleçon)]'
 mg1865::mg_2::39::29:
   verse_version: mg1865
   verse_book: mg_2

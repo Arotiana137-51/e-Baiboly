@@ -3149,7 +3149,7 @@ mg1865::mg_13::9::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Matatia, anankiray tamin''ny Levita, lahimatoan''i Saloma Koraita, no tonian''ny zavatra izay natao tamin''ny fanendasana.'
+  verse_text: 'Ary Matatia, anankiray tamin''ny Levita, lahimatoan''i Saloma Koraita, no tonian''ny zavatra izay natao tamin''ny fanendasana*. [*Dikany araka ny hebreo: fitaovana na lafaoro fanendasana mofo]'
 mg1865::mg_13::9::32:
   verse_version: mg1865
   verse_book: mg_13
@@ -3285,7 +3285,7 @@ mg1865::mg_13::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka hoy Saoly tamin''ny mpitondra ny fiadiany: Tsoahy ny sabatrao, ka tsatohy miboroaka aho; fandrao avy ireny tsy mifora ireny ka hanao ahy ho fihomehezana. Nefa tsy nety ny mpitondra ny fiadiany, fa natahotra loatra izy. Dia nalain''i Saoly ny sabatra ka nianjerany.'
+  verse_text: 'Ka hoy Saoly tamin''ny mpitondra ny fiadiany: Tsoahy ny sabatrao, ka tsatohy miboroaka* aho; fandrao avy ireny tsy mifora ireny ka hanao ahy ho fihomehezana. Nefa tsy nety ny mpitondra ny fiadiany, fa natahotra loatra izy. Dia nalain''i Saoly ny sabatra ka nianjerany. [*Dikany araka ny hebreo: mamakivaky ka mivoaka]'
 mg1865::mg_13::10::5:
   verse_version: mg1865
   verse_book: mg_13
@@ -4061,7 +4061,7 @@ mg1865::mg_13::12::40:
   verse_number: 40
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izay teo akaikiny koa hatramin''ny Isakara sy ny Zebolona ary ny Naftaly dia samy nampitondra hanina samy hafa nentin''ny boriky sy rameva sy ampondra ary omby, dia koba sy ampempan''aviavy sy voaloboka maina sy divay sy diloilo, ary omby sy ondry aman''osy betsaka koa; fa nisy fifaliana tamin''ny Isiraely.'
+  verse_text: 'Ary izay teo akaikiny koa hatramin''ny Isakara sy ny Zebolona ary ny Naftaly dia samy nampitondra hanina samy hafa nentin''ny boriky sy rameva sy ampondra ary omby, dia koba sy ampempan''aviavy* sy voaloboka maina sy divay sy diloilo, ary omby sy ondry aman''osy betsaka koa; fa nisy fifaliana tamin''ny Isiraely. [*Dikany araka ny hebreo: aviavy maina voatambatra (fr. gâteau de figues)]'
 mg1865::mg_13::13::1:
   verse_version: mg1865
   verse_book: mg_13
@@ -4125,7 +4125,7 @@ mg1865::mg_13::13::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Davida sy ny Isiraely rehetra dia nitsinjaka fatratra teo anatrehan''Andriamanitra tamin''ny hira sy ny lokanga sy ny valiha sy ny ampongatapaka sy ny kipantsona ary ny trompetra.'
+  verse_text: 'Ary Davida sy ny Isiraely rehetra dia nitsinjaka* fatratra teo anatrehan''Andriamanitra tamin''ny hira sy ny lokanga sy ny valiha sy ny ampongatapaka sy ny kipantsona ary ny trompetra. [*Dikany araka ny hebreo: nandihy]'
 mg1865::mg_13::13::9:
   verse_version: mg1865
   verse_book: mg_13
@@ -4133,7 +4133,7 @@ mg1865::mg_13::13::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tonga teo amin''ny famoloan''i Kidona izy, dia naninjitra ny tanany hihazona ny fiara Oza, satria nazeran''ny omby izany.'
+  verse_text: 'Ary nony tonga teo amin''ny famoloan''i Kidona* izy, dia naninjitra ny tanany hihazona ny fiara Oza, satria nazeran''ny omby izany. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_13::13::10:
   verse_version: mg1865
   verse_book: mg_13
@@ -4525,7 +4525,7 @@ mg1865::mg_13::15::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niakanjo akanjo rongony fotsy madinika Davida, ary niakanjo toy izany koa ny Levita rehetra izay nitondra ny fiara ary ny mpihira sy Kenania, tonian''ny fitondrana, mbamin''ny mpihira; ary Davida nisalotra efoda rongony fotsy koa.'
+  verse_text: 'Ary niakanjo akanjo rongony fotsy madinika Davida, ary niakanjo toy izany koa ny Levita rehetra izay nitondra ny fiara ary ny mpihira sy Kenania, tonian''ny fitondrana, mbamin''ny mpihira; ary Davida nisalotra efoda* rongony fotsy koa. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_13::15::28:
   verse_version: mg1865
   verse_book: mg_13
@@ -4541,7 +4541,7 @@ mg1865::mg_13::15::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tonga tao an-Tanànan''i Davida ny fiaran''ny faneken''i Jehovah, dia nitsirika teo am-baravarankely Mikala, zanakavavin''i Saoly, ka nahita an''i Davida mpanjaka nibitaka sy nitsinjaka; ka dia nikizaka azy tao am-pony izy.'
+  verse_text: 'Ary nony tonga tao an-Tanànan''i Davida ny fiaran''ny faneken''i Jehovah, dia nitsirika teo am-baravarankely Mikala, zanakavavin''i Saoly, ka nahita an''i Davida mpanjaka nibitaka sy nitsinjaka*; ka dia nikizaka azy tao am-pony izy. [*Dikany araka ny hebreo: nandihy]'
 mg1865::mg_13::16::1:
   verse_version: mg1865
   verse_book: mg_13
@@ -4565,7 +4565,7 @@ mg1865::mg_13::16::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nizara mofo iray avy sy hena iray didy* ary ampempam-boaloboka ho an''ny Isiraely rehetra na lahy na vavy izy. [*Na: divay eran''ny kapoaka]'
+  verse_text: 'Dia nizara mofo iray avy sy hena iray didy* ary ampempam-boaloboka** ho an''ny Isiraely rehetra na lahy na vavy izy. [*Na: divay eran''ny kapoaka] [**Dikany araka ny hebreo: voaloboka maina voatambatra (fr. gâteau de raisins)]'
 mg1865::mg_13::16::4:
   verse_version: mg1865
   verse_book: mg_13
@@ -5573,7 +5573,7 @@ mg1865::mg_13::21::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Andriamanitra naniraka Anjely hankany Jerosalema handrava azy; ary raha ilay mbola nandrava iny Izy, dia nijery Jehovah ka nanenina ny amin''ny loza ka nanao tamin''Ilay Anjely nandrava hoe: Aoka izay! Atsaharo ny tananao ankehitriny. Ary Ilay Anjelin''i Jehovah nitsangana teo anilan''ny famoloan''i Araona Jebosita.'
+  verse_text: 'Ary Andriamanitra naniraka Anjely hankany Jerosalema handrava azy; ary raha ilay mbola nandrava iny Izy, dia nijery Jehovah ka nanenina ny amin''ny loza ka nanao tamin''Ilay Anjely nandrava hoe: Aoka izay! Atsaharo ny tananao ankehitriny. Ary Ilay Anjelin''i Jehovah nitsangana teo anilan''ny famoloan''i Araona* Jebosita. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_13::21::16:
   verse_version: mg1865
   verse_book: mg_13
@@ -7253,7 +7253,7 @@ mg1865::mg_13::28::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny amin''ny fitrebika sy ny lovia famafazana ary ny fitoeran-divay, izay samy volamena tsara, ary ny amin''ny kapoaka misarona, na ny volamena, na ny volafotsy, araka ny lanjany avy,'
+  verse_text: 'ary ny amin''ny fitrebika* sy ny lovia famafazana ary ny fitoeran-divay, izay samy volamena tsara, ary ny amin''ny kapoaka misarona, na ny volamena, na ny volafotsy, araka ny lanjany avy, [*Dikany araka ny hebreo: tsimpona lehibe fanintonana hena (fr. fourchette)]'
 mg1865::mg_13::28::18:
   verse_version: mg1865
   verse_book: mg_13

@@ -149,7 +149,7 @@ mg1865::mg_20::1::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Toy izany no iafaran''izay rehetra fatra-pila harena; Fa hipaoka ny ain''izay fatra-pila azy izany.'
+  verse_text: 'Toy izany no iafaran''izay rehetra fatra-pila harena; Fa hipaoka* ny ain''izay fatra-pila azy izany. [*Dikany araka ny hebreo: haka an-keriny ny ainy]'
 mg1865::mg_20::1::20:
   verse_version: mg1865
   verse_book: mg_20
@@ -245,7 +245,7 @@ mg1865::mg_20::1::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hihinana ny vokatry ny alehany izy Ka ho voky ny fihendreny.'
+  verse_text: 'Dia hihinana ny vokatry ny alehany izy Ka ho voky ny fihendreny*. [*Dikany araka ny hebreo: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_20::1::32:
   verse_version: mg1865
   verse_book: mg_20
@@ -861,7 +861,7 @@ mg1865::mg_20::4::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny lalan''ny marina dia toy ny fipoak''andro maraina, Izay mihamazava mandra-pitataovovonan''ny andro.'
+  verse_text: 'Fa ny lalan''ny marina dia toy ny fipoak''andro maraina, Izay mihamazava mandra-pitataovovonan''ny andro*. [*Dikany araka ny hebreo: antoandro be]'
 mg1865::mg_20::4::19:
   verse_version: mg1865
   verse_book: mg_20
@@ -1085,7 +1085,7 @@ mg1865::mg_20::5::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa dieravavy mahate-ho-tia sy osi-dia tsara bika izy, Dia aoka ny tratrany no hahafeno fifaliana anao mandrakariva, Ary aoka ho feno faharavoravoana lalandava amin''ny fitiavany ianao.'
+  verse_text: 'Fa dieravavy* mahate-ho-tia sy osi-dia tsara bika izy, Dia aoka ny tratrany no hahafeno fifaliana anao mandrakariva, Ary aoka ho feno faharavoravoana lalandava amin''ny fitiavany ianao. [*Dikany araka ny hebreo: diera vavy (fr. biche)]'
 mg1865::mg_20::5::20:
   verse_version: mg1865
   verse_book: mg_20
@@ -1581,7 +1581,7 @@ mg1865::mg_20::7::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ambara-piboroaky ny lefom-pohy amin''ny atiny, Ary tahaka ny vorona mipaoka ny fandrika, Fa tsy fantany hahafaty ny ainy izany.'
+  verse_text: 'Ambara-piboroaky* ny lefom-pohy amin''ny atiny, Ary tahaka ny vorona mipaoka** ny fandrika, Fa tsy fantany hahafaty ny ainy izany. [*Dikany araka ny hebreo: mirohotra ho any amin''ny fandrika] [**Dikany araka ny hebreo: mirohotra ho any amin''ny fandrika]'
 mg1865::mg_20::7::24:
   verse_version: mg1865
   verse_book: mg_20
@@ -1949,7 +1949,7 @@ mg1865::mg_20::9::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ilaozy ny* kely saina, dia ho velona ianao, Ary mizora amin''ny lalan''ny fahalalana. [*Na: Mitsahara, ry]'
+  verse_text: 'Ilaozy** ny* kely saina, dia ho velona ianao, Ary mizora amin''ny lalan''ny fahalalana. [*Na: Mitsahara, ry] [**Dikany araka ny hebreo: avelao, ialao]'
 mg1865::mg_20::9::7:
   verse_version: mg1865
   verse_book: mg_20
@@ -2085,7 +2085,7 @@ mg1865::mg_20::10::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay manangona amin''ny fararano no zanaka hendry; Fa izay sondrian-tory amin''ny taom-pijinjana no zanaka mampahamenatra.'
+  verse_text: 'Izay manangona amin''ny fararano no zanaka hendry; Fa izay sondrian-tory* amin''ny taom-pijinjana no zanaka mampahamenatra. [*Dikany araka ny hebreo: torimaso lalina be]'
 mg1865::mg_20::10::6:
   verse_version: mg1865
   verse_book: mg_20
@@ -2245,7 +2245,7 @@ mg1865::mg_20::10::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa mipaoka ny tafio-drivotra, dia tsy ao intsony ny ratsy fanahy; Fa ny marina voaorina ho mandrakizay.'
+  verse_text: 'Rehefa mipaoka* ny tafio-drivotra, dia tsy ao intsony ny ratsy fanahy; Fa ny marina voaorina ho mandrakizay. [*Dikany araka ny hebreo: mandalo]'
 mg1865::mg_20::10::26:
   verse_version: mg1865
   verse_book: mg_20
@@ -2869,7 +2869,7 @@ mg1865::mg_20::13::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fanantenana tsy azo vetivety dia mankarary am-bavafo; Fa hazon''aina ny faniriana tanteraka.'
+  verse_text: 'Ny fanantenana tsy azo vetivety dia mankarary am-bavafo*; Fa hazon''aina ny faniriana tanteraka. [*Dikany araka ny hebreo: zavatra kely hohanina hanomezan-kery]'
 mg1865::mg_20::13::13:
   verse_version: mg1865
   verse_book: mg_20
@@ -3781,7 +3781,7 @@ mg1865::mg_20::16::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny filokana dia atsipy ao am-pofoany; Fa avy amin''i Jehovah ihany no isehoan''ny fitsarany.'
+  verse_text: 'Ny filokana dia atsipy ao am-pofoany*; Fa avy amin''i Jehovah ihany no isehoan''ny fitsarany. [*Dikany araka ny hebreo: ao amin''ny valan-damba eo ambonin''ny fe]'
 mg1865::mg_20::17::1:
   verse_version: mg1865
   verse_book: mg_20
@@ -3893,7 +3893,7 @@ mg1865::mg_20::17::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fiandohan''ny ady dia toy ny manata-drano, Koa ilaozy ny fifandirana, dieny tsy mbola mifandramatra*. [*Dikany araka ny hebreo: tsy mbola mipoaka ny ady]'
+  verse_text: 'Ny fiandohan''ny ady dia toy ny manata-drano, Koa ilaozy** ny fifandirana, dieny tsy mbola mifandramatra*. [*Dikany araka ny hebreo: tsy mbola mipoaka ny ady] [**Dikany araka ny hebreo: avelao, ialao]'
 mg1865::mg_20::17::15:
   verse_version: mg1865
   verse_book: mg_20
@@ -4317,7 +4317,7 @@ mg1865::mg_20::19::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny hakamoana mahasondrian-tory, Ary ho mosarena ny olona malaina.'
+  verse_text: 'Ny hakamoana mahasondrian-tory*, Ary ho mosarena ny olona malaina. [*Dikany araka ny hebreo: mampatory lalina be]'
 mg1865::mg_20::19::16:
   verse_version: mg1865
   verse_book: mg_20
@@ -5677,7 +5677,7 @@ mg1865::mg_20::24::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary, indro, feno sampivato izy Sady voasaron''ny amiana, Ary nirodana ny ampiantany vatony.'
+  verse_text: 'Ary, indro, feno sampivato* izy Sady voasaron''ny amiana, Ary nirodana ny ampiantany vatony. [*Dikany araka ny hebreo: kirihitra misy tsilo]'
 mg1865::mg_20::24::32:
   verse_version: mg1865
   verse_book: mg_20
@@ -5949,7 +5949,7 @@ mg1865::mg_20::26::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny karavasy ho amin''ny soavaly, ny lamboridy ho amin''ny boriky, Ary ny tsorakazo kosa ho amin''ny lamosin''ny adala.'
+  verse_text: 'Ny karavasy ho amin''ny soavaly, ny lamboridy* ho amin''ny boriky, Ary ny tsorakazo kosa ho amin''ny lamosin''ny adala. [*Dikany araka ny hebreo: fehim-bava (fr. bride)]'
 mg1865::mg_20::26::4:
   verse_version: mg1865
   verse_book: mg_20

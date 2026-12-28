@@ -189,7 +189,7 @@ mg1865::mg_7::1::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nahita lehilahy anankiray nivoaka avy tao an-tanàna ny mpisafo ka nanao taminy hoe: Mba atoroy kely anay ny fidirana mankao an-tanàna, dia hamindra fo aminao izahay.'
+  verse_text: 'ary nahita lehilahy anankiray nivoaka avy tao an-tanàna ny mpisafo* ka nanao taminy hoe: Mba atoroy kely anay ny fidirana mankao an-tanàna, dia hamindra fo aminao izahay. [*Dikany araka ny hebreo: mpitsikilo (fr. espions)]'
 mg1865::mg_7::1::25:
   verse_version: mg1865
   verse_book: mg_7
@@ -1077,7 +1077,7 @@ mg1865::mg_7::5::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny ony Kisona nipaoka azy, Izany ony ela* izany, dia ny ony Kisona. Mandrosoa amin-kery ianao, ry fanahiko! [*Na: ony be ady]'
+  verse_text: 'Ny ony Kisona nipaoka** azy, Izany ony ela* izany, dia ny ony Kisona. Mandrosoa amin-kery ianao, ry fanahiko! [*Na: ony be ady] [**Dikany araka ny hebreo: nitondra azy ho lasa]'
 mg1865::mg_7::5::22:
   verse_version: mg1865
   verse_book: mg_7
@@ -1453,7 +1453,7 @@ mg1865::mg_7::6::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'indro, hapetrako eo amin''ny famoloana ity volon''ondry iray manontolo ity, ka raha ny volon''ondry ihany no lenan''ny ando, fa maina ny tany rehetra, dia ho fantatro fa ny tanako no hamonjenao ny Isiraely araka izay efa nolazainao.'
+  verse_text: 'indro, hapetrako eo amin''ny famoloana* ity volon''ondry iray manontolo ity, ka raha ny volon''ondry ihany no lenan''ny ando, fa maina ny tany rehetra, dia ho fantatro fa ny tanako no hamonjenao ny Isiraely araka izay efa nolazainao. [*Dikany araka ny hebreo: toerana idisana ny vary hanalana ny voany (fr. aire de battage)]'
 mg1865::mg_7::6::38:
   verse_version: mg1865
   verse_book: mg_7
@@ -1733,7 +1733,7 @@ mg1865::mg_7::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Gideona: Rehefa voatolotr''i Jehovah eo an-tanako Zebaha sy Zalmona, dia handalasiko** amin''ny tsilo avy any an''efitra sy ny sampivato ny tenanareo*. [*Hebreo: nofonareo] [**Dikany araka ny hebreo: hokapohiko sy horovitiko]'
+  verse_text: 'Dia hoy Gideona: Rehefa voatolotr''i Jehovah eo an-tanako Zebaha sy Zalmona, dia handalasiko** amin''ny tsilo avy any an''efitra sy ny sampivato*** ny tenanareo*. [*Hebreo: nofonareo] [**Dikany araka ny hebreo: hokapohiko sy horovitiko] [***Dikany araka ny hebreo: kirihitra misy tsilo]'
 mg1865::mg_7::8::8:
   verse_version: mg1865
   verse_book: mg_7
@@ -1893,7 +1893,7 @@ mg1865::mg_7::8::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nataon''i Gideona efoda ireo, ka nataony tao an-tanànany, dia tao Ofra; ary ny Isiraely rehetra nankany nijangajanga nanaraka izany efoda izany; ary tonga fandrika tamin''i Gideona sy ny ankohonany izany.'
+  verse_text: 'Dia nataon''i Gideona efoda* ireo, ka nataony tao an-tanànany, dia tao Ofra; ary ny Isiraely rehetra nankany nijangajanga nanaraka izany efoda izany; ary tonga fandrika tamin''i Gideona sy ny ankohonany izany. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)]'
 mg1865::mg_7::8::28:
   verse_version: mg1865
   verse_book: mg_7
@@ -2237,7 +2237,7 @@ mg1865::mg_7::9::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivoaka Gala, zanak''i Ebeda, ka nijanona teo anoloan''ny vavahadin''ny tanàna; dia niroatra avy tao am-panotrehana* Abimeleka sy ny vahoaka teo aminy. [*Dikany araka ny hebreo: fiafenana andrasana olona hotafihina]'
+  verse_text: 'Dia nivoaka Gala, zanak''i Ebeda, ka nijanona teo anoloan''ny vavahadin''ny tanàna; dia niroatra** avy tao am-panotrehana* Abimeleka sy ny vahoaka teo aminy. [*Dikany araka ny hebreo: fiafenana andrasana olona hotafihina] [**Dikany araka ny hebreo: nirohotra]'
 mg1865::mg_7::9::36:
   verse_version: mg1865
   verse_book: mg_7
@@ -2389,7 +2389,7 @@ mg1865::mg_7::9::54:
   verse_number: 54
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nantsoin''i Abimeleka faingana ny zatovo, mpitondra ny fiadiany, ka hoy izy taminy: Tsoahy ny sabatrao, ka vonoy aho, mba tsy hanaovan''ny olona ahy hoe: Vehivavy no nahafaty azy. Dia namely azy miboroaka ilay zatovo, ka maty izy.'
+  verse_text: 'Dia nantsoin''i Abimeleka faingana ny zatovo, mpitondra ny fiadiany, ka hoy izy taminy: Tsoahy ny sabatrao, ka vonoy aho, mba tsy hanaovan''ny olona ahy hoe: Vehivavy no nahafaty azy. Dia namely azy miboroaka* ilay zatovo, ka maty izy. [*Dikany araka ny hebreo: mamakivaky ka mivoaka]'
 mg1865::mg_7::9::55:
   verse_version: mg1865
   verse_book: mg_7
@@ -3805,7 +3805,7 @@ mg1865::mg_7::17::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanana tranon''andriamanitra Mika sady efa nanao efoda sy terafima; ary ny zanany anankiray no natokany* ka tonga mpisorony. [*Hebreo: nofenoiny ny tanany]'
+  verse_text: 'Ary nanana tranon''andriamanitra Mika sady efa nanao efoda** sy terafima***; ary ny zanany anankiray no natokany* ka tonga mpisorony. [*Hebreo: nofenoiny ny tanany] [**Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)] [***Dikany araka ny hebreo: sampy kely fivavahana ao an-trano (fr. téraphim)]'
 mg1865::mg_7::17::6:
   verse_version: mg1865
   verse_book: mg_7
@@ -3981,7 +3981,7 @@ mg1865::mg_7::18::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niteny izy dimy lahy, izay nandeha hisafo ny tany Laisy, ka nanao tamin''ny rahalahiny hoe: Fantatrareo va fa ato amin''ireto trano ireto misy efoda sy terafima ary sarin-javatra voasokitra sy sarin-javatra an-idina? koa hevero izay hataonareo.'
+  verse_text: 'Ary niteny izy dimy lahy, izay nandeha hisafo ny tany Laisy, ka nanao tamin''ny rahalahiny hoe: Fantatrareo va fa ato amin''ireto trano ireto misy efoda* sy terafima** ary sarin-javatra voasokitra sy sarin-javatra an-idina? koa hevero izay hataonareo. [*Dikany araka ny hebreo: akanjo masina ampiasain''ny mpisorona (fr. éphod)] [**Dikany araka ny hebreo: sampy kely fivavahana ao an-trano (fr. téraphim)]'
 mg1865::mg_7::18::15:
   verse_version: mg1865
   verse_book: mg_7
@@ -4157,7 +4157,7 @@ mg1865::mg_7::19::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony tamin''ny andro fahefatra, dia nifoha maraina koa izy ka niomana handeha; fa hoy ny rain-drazazavavy tamin''ny vinantony: Aoka aloha mba hanao ody am-bavafo kely ianao, ary rehefa afaka izany, dia handeha ianareo.'
+  verse_text: 'Ary nony tamin''ny andro fahefatra, dia nifoha maraina koa izy ka niomana handeha; fa hoy ny rain-drazazavavy tamin''ny vinantony: Aoka aloha mba hanao ody am-bavafo* kely ianao, ary rehefa afaka izany, dia handeha ianareo. [*Dikany araka ny hebreo: zavatra kely hohanina hanomezan-kery]'
 mg1865::mg_7::19::6:
   verse_version: mg1865
   verse_book: mg_7
@@ -4621,7 +4621,7 @@ mg1865::mg_7::20::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lehilahy rehetra amin''ny Isiraely nitsangana niala tamin''ny fitoerany ka nilahatra tany Bala-tamara; ary ny Isiraely izay nanotrika dia niroatra avy tamin''ny fitoerany, avy tao an-tsahan''i Gibea.'
+  verse_text: 'Ary ny lehilahy rehetra amin''ny Isiraely nitsangana niala tamin''ny fitoerany ka nilahatra tany Bala-tamara; ary ny Isiraely izay nanotrika dia niroatra* avy tamin''ny fitoerany, avy tao an-tsahan''i Gibea. [*Dikany araka ny hebreo: nirohotra]'
 mg1865::mg_7::20::34:
   verse_version: mg1865
   verse_book: mg_7

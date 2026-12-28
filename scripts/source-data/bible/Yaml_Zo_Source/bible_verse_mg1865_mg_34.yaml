@@ -77,7 +77,7 @@ mg1865::mg_34::1::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa na dia miforiporitra toy ny tsilo aza ireny Sady vonton''ny divay mahery fibobohany**, Dia ho levona tokoa toy ny vodivary maina* izy. [*Na: dia ho levona toy ny vodivary karankaina] [**Dikany araka ny hebreo: mamo toy ny mpisotro toaka]'
+  verse_text: 'Fa na dia miforiporitra toy ny tsilo aza ireny Sady vonton''ny divay mahery fibobohany**, Dia ho levona tokoa toy ny vodivary*** maina* izy. [*Na: dia ho levona toy ny vodivary karankaina] [**Dikany araka ny hebreo: mamo toy ny mpisotro toaka] [***Dikany araka ny hebreo: ny vodin''ny tahom-bary sisa tavela rehefa voajinja (fr. chaume)]'
 mg1865::mg_34::1::11:
   verse_version: mg1865
   verse_book: mg_34
@@ -197,7 +197,7 @@ mg1865::mg_34::2::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indrisy! foana, eny, foana sady lao! Kivy ny fo, miady ny lohalika, Manaintaina ny valahany rehetra, Mivaloarika ny tarehiny rehetra.'
+  verse_text: 'Indrisy! foana, eny, foana sady lao! Kivy ny fo, miady ny lohalika, Manaintaina ny valahany rehetra, Mivaloarika* ny tarehiny rehetra. [*Dikany araka ny hebreo: miova loko noho ny tahotra]'
 mg1865::mg_34::2::12:
   verse_version: mg1865
   verse_book: mg_34
@@ -245,7 +245,7 @@ mg1865::mg_34::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'He! ny fampiriotry ny mpitaingin-tsoavaly! Akory ny fanelatselatry ny sabatra Sy ny famirapiratry ny lefona! Indrisy ny habetsahan''ny voatrabaka sy ny hamaroan''ny voavono! Tsy hita isa ny faty, Eny, voafingampingan''ny faty ny olona,'
+  verse_text: 'He! ny fampiriotry ny mpitaingin-tsoavaly! Akory ny fanelatselatry ny sabatra Sy ny famirapiratry ny lefona! Indrisy ny habetsahan''ny voatrabaka* sy ny hamaroan''ny voavono! Tsy hita isa ny faty, Eny, voafingampingan''ny faty ny olona, [*Dikany araka ny hebreo: voatsatoka (voatrobaka) ka maty]'
 mg1865::mg_34::3::4:
   verse_version: mg1865
   verse_book: mg_34
@@ -253,7 +253,7 @@ mg1865::mg_34::3::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny habiazan''ny fijangajangan''ikala janga* tsara tarehy, Tompovavin''ny fankatovana, Izay mivarotra firenena amin''ny fijangajangany Sy fokom-pirenena amin''ny fankatovany. [*Dikany araka ny hebreo: noho ny hamaroan''ny fijangajangany]'
+  verse_text: 'Noho ny habiazan''ny fijangajangan''ikala janga* tsara tarehy, Tompovavin''ny fankatovana**, Izay mivarotra firenena amin''ny fijangajangany Sy fokom-pirenena amin''ny fankatovany. [*Dikany araka ny hebreo: noho ny hamaroan''ny fijangajangany] [**Dikany araka ny hebreo: ny fanaovana ody sy sikidy (fr. sortilèges)]'
 mg1865::mg_34::3::5:
   verse_version: mg1865
   verse_book: mg_34
@@ -341,7 +341,7 @@ mg1865::mg_34::3::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Any no handevonan''ny afo anao Sy handripahan''ny sabatra anao; Hohaniny toy ny fihinan''ny valalavao ianao; Mihamaroa toy ny valalavao, Mihabetsaha toy ny valala.'
+  verse_text: 'Any no handevonan''ny afo anao Sy handripahan''ny sabatra anao; Hohaniny toy ny fihinan''ny valalavao* ianao; Mihamaroa toy ny valalavao, Mihabetsaha toy ny valala. [*Dikany araka ny hebreo: karazana valala mpandany voly]'
 mg1865::mg_34::3::16:
   verse_version: mg1865
   verse_book: mg_34

@@ -525,7 +525,7 @@ mg1865::mg_43::2::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nanao kotopia kofehy Izy ka nandroaka azy rehetra hiala teo an-kianjan''ny tempoly, na ny ondry na ny omby, ary nararany ny volan''ny mpanakalo vola, sady nazerany ny latabatra;'
+  verse_text: 'dia nanao kotopia* kofehy Izy ka nandroaka azy rehetra hiala teo an-kianjan''ny tempoly, na ny ondry na ny omby, ary nararany ny volan''ny mpanakalo vola, sady nazerany ny latabatra; [*Dikany araka ny grika: tady fikapohana (fr. fouet)]'
 mg1865::mg_43::2::16:
   verse_version: mg1865
   verse_book: mg_43
@@ -4829,7 +4829,7 @@ mg1865::mg_43::13::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy milaza anareo rehetra Aho; fa fantatro izay nofidiko; fa mba hahatanteraka ny Soratra Masina hoe: Izay homana ny mofoko* no nanangana ny ombelahin-tongony hamely Ahy (Salamo 41:9). [*Na: miara-komana amiko]'
+  verse_text: 'Tsy milaza anareo rehetra Aho; fa fantatro izay nofidiko; fa mba hahatanteraka ny Soratra Masina hoe: Izay homana ny mofoko* no nanangana ny ombelahin-tongony** hamely Ahy (Salamo 41:9). [*Na: miara-komana amiko] [**Dikany araka ny grika: ny voditongotra (fr. talon)]'
 mg1865::mg_43::13::19:
   verse_version: mg1865
   verse_book: mg_43

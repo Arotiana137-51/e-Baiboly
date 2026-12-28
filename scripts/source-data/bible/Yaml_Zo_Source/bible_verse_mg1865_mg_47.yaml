@@ -429,7 +429,7 @@ mg1865::mg_47::3::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary tsy tahaka an''i Mosesy, izay nanarona ny tavany tamin''ny fisalobonana, mba tsy hibanjinan''ny Zanak''Isiraely ny faran''izay nihalevona;'
+  verse_text: 'ary tsy tahaka an''i Mosesy, izay nanarona ny tavany tamin''ny fisalobonana*, mba tsy hibanjinan''ny Zanak''Isiraely ny faran''izay nihalevona; [*Dikany araka ny grika: fisaron-tava (fr. voile)]'
 mg1865::mg_47::3::14:
   verse_version: mg1865
   verse_book: mg_47
@@ -485,7 +485,7 @@ mg1865::mg_47::4::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa efa nolavinay ny zavatra takona mahamenatra, ka tsy mandeha amin''ny fihendrena, na manatsatso ny tenin''Andriamanitra izahay; fa amin''ny fanehoana ny marina no ideranay tena amin''ny fieritreretan''ny olona rehetra eo imason''Andriamanitra.'
+  verse_text: 'Fa efa nolavinay ny zavatra takona mahamenatra, ka tsy mandeha amin''ny fihendrena*, na manatsatso ny tenin''Andriamanitra izahay; fa amin''ny fanehoana ny marina no ideranay tena amin''ny fieritreretan''ny olona rehetra eo imason''Andriamanitra. [*Dikany araka ny grika: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_47::4::3:
   verse_version: mg1865
   verse_book: mg_47
@@ -1533,7 +1533,7 @@ mg1865::mg_47::11::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa matahotra aho, fandrao ny sainareo ho simba hiala amin''ny fahitsiam-po sy ny fahadiovana amin''i Kristy, tahaka ny namitahan''ny menarana an''i Eva tamin''ny fihendreny.'
+  verse_text: 'Fa matahotra aho, fandrao ny sainareo ho simba hiala amin''ny fahitsiam-po sy ny fahadiovana amin''i Kristy, tahaka ny namitahan''ny menarana an''i Eva tamin''ny fihendreny*. [*Dikany araka ny grika: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_47::11::4:
   verse_version: mg1865
   verse_book: mg_47
@@ -1901,7 +1901,7 @@ mg1865::mg_47::12::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanefa, na dia izany aza, izaho tsy nahavaky tratra anareo, fa nanao saina, hono, aho, dia nahazo anareo tamin''ny fihendrena.'
+  verse_text: 'Kanefa, na dia izany aza, izaho tsy nahavaky tratra anareo, fa nanao saina, hono, aho, dia nahazo anareo tamin''ny fihendrena*. [*Dikany araka ny grika: tetika sy fetsifetsy (tsy fahendrena tsara)]'
 mg1865::mg_47::12::17:
   verse_version: mg1865
   verse_book: mg_47

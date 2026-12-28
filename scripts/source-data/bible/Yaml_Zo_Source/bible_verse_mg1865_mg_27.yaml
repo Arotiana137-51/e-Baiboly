@@ -445,7 +445,7 @@ mg1865::mg_27::2::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia niara-torotoro* ny vy sy ny tanimanga sy ny varahina sy ny volafotsy ary ny volamena ka tonga toy ny akofa eo am-pamoloana fahavaratra; ary nopaohin''ny rivotra izy, ka tsy nisy hitoerany, ary ilay vato namely ny sary dia tonga tendrombohitra lehibe nahafeno ny tany rehetra. [*Na: torotoro tamin''ny indray mamely monja]'
+  verse_text: 'Dia niara-torotoro* ny vy sy ny tanimanga sy ny varahina sy ny volafotsy ary ny volamena ka tonga toy ny akofa eo am-pamoloana fahavaratra; ary nopaohin''ny rivotra** izy, ka tsy nisy hitoerany, ary ilay vato namely ny sary dia tonga tendrombohitra lehibe nahafeno ny tany rehetra. [*Na: torotoro tamin''ny indray mamely monja] [**Dikany araka ny aramea: nentin''ny rivotra ho lasa]'
 mg1865::mg_27::2::36:
   verse_version: mg1865
   verse_book: mg_27
@@ -597,7 +597,7 @@ mg1865::mg_27::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Rehefa mandre ny fanenon''ny anjomara sy ny sobaba sy ny lokanga sy ny samboka sy ny valiha sy ny symponia ary ny zava-maneno isan-karazany ianareo, dia miankohofa, ka mivavaha amin''ny sariolona volamena izay efa natsangan''i Nebokadnezara mpanjaka,'
+  verse_text: 'Rehefa mandre ny fanenon''ny anjomara sy ny sobaba sy ny lokanga sy ny samboka* sy ny valiha sy ny symponia ary ny zava-maneno isan-karazany ianareo, dia miankohofa, ka mivavaha amin''ny sariolona volamena izay efa natsangan''i Nebokadnezara mpanjaka, [*Dikany araka ny aramea: karazana zava-maneno (fr. sambuque)]'
 mg1865::mg_27::3::6:
   verse_version: mg1865
   verse_book: mg_27
@@ -1141,7 +1141,7 @@ mg1865::mg_27::5::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivaloarika ny tarehin''ny mpanjaka, ary naharaiki-tahotra azy ny eritreriny, ka dia nivahavaha* ny valahany, sady niady ny lohaliny. [*Dikany araka ny aramea: nilefy ny tongony]'
+  verse_text: 'Dia nivaloarika** ny tarehin''ny mpanjaka, ary naharaiki-tahotra azy ny eritreriny, ka dia nivahavaha* ny valahany, sady niady ny lohaliny. [*Dikany araka ny aramea: nilefy ny tongony] [**Dikany araka ny aramea: niova loko noho ny tahotra]'
 mg1865::mg_27::5::7:
   verse_version: mg1865
   verse_book: mg_27
@@ -1261,7 +1261,7 @@ mg1865::mg_27::5::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia noroahina niala tamin''ny zanak''olombelona izy; ary ny fony natao tahaka ny an''ny biby, ary ny fonenany tany amin''ny boriki-dia, dia nampihinanina ahitra toy ny omby izy, ary kotsan''ny andon''ny lanitra ny tenany, ambara-pahafantany fa Andriamanitra Avo Indrindra no manapaka amin''ny fanjakan''ny olona, ary izay tiany no tendreny ho mpanjakany.'
+  verse_text: 'dia noroahina niala tamin''ny zanak''olombelona izy; ary ny fony natao tahaka ny an''ny biby, ary ny fonenany tany amin''ny boriki-dia*, dia nampihinanina ahitra toy ny omby izy, ary kotsan''ny andon''ny lanitra ny tenany, ambara-pahafantany fa Andriamanitra Avo Indrindra no manapaka amin''ny fanjakan''ny olona, ary izay tiany no tendreny ho mpanjakany. [*Dikany araka ny aramea: boriky an''ala, tsy fiompy (fr. âne sauvage)]'
 mg1865::mg_27::5::22:
   verse_version: mg1865
   verse_book: mg_27
@@ -1789,7 +1789,7 @@ mg1865::mg_27::7::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hatramin''izao no faran''izany zavatra izany. Ny amiko, izaho Daniela, dia naharaiki-tahotra ahy indrindra ny eritreritro, ka nivaloarika ny tarehiko, nefa notehiriziko tao am-poko ihany izany zavatra izany.'
+  verse_text: 'Hatramin''izao no faran''izany zavatra izany. Ny amiko, izaho Daniela, dia naharaiki-tahotra ahy indrindra ny eritreritro, ka nivaloarika* ny tarehiko, nefa notehiriziko tao am-poko ihany izany zavatra izany. [*Dikany araka ny aramea: niova loko noho ny tahotra]'
 mg1865::mg_27::8::1:
   verse_version: mg1865
   verse_book: mg_27
@@ -1925,7 +1925,7 @@ mg1865::mg_27::8::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia nankeo amin''ilay nitsanganako izy; ary nony tonga izy, dia raiki-tahotra aho ka nikarapoka nihohoka; nefa hoy izy tamiko: Aoka ho fantatrao, ry zanak''olona, fa io fahitana io dia milaza ny farany.'
+  verse_text: 'Ary dia nankeo amin''ilay nitsanganako izy; ary nony tonga izy, dia raiki-tahotra aho ka nikarapoka* nihohoka; nefa hoy izy tamiko: Aoka ho fantatrao, ry zanak''olona, fa io fahitana io dia milaza ny farany. [*Dikany araka ny hebreo: lavo mianjera mafy]'
 mg1865::mg_27::8::18:
   verse_version: mg1865
   verse_book: mg_27
@@ -2285,7 +2285,7 @@ mg1865::mg_27::10::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary dia nilaozana ho irery aho ary nahita izany fahitana lehibe izany, dia tsy nisy hery tafajanona tato amiko; fa nihasimba nivaloarika ny tarehiko, ary tsy nisy hery intsony tamiko.'
+  verse_text: 'Ary dia nilaozana ho irery aho ary nahita izany fahitana lehibe izany, dia tsy nisy hery tafajanona tato amiko; fa nihasimba nivaloarika* ny tarehiko, ary tsy nisy hery intsony tamiko. [*Dikany araka ny hebreo: niova loko noho ny tahotra]'
 mg1865::mg_27::10::9:
   verse_version: mg1865
   verse_book: mg_27
