@@ -45,7 +45,7 @@ mg1865::mg_16::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'aoka hihaino ny sofinao ary hihiratra ny masonao, mba hohenoinao ny vavaky ny mpanomponao, izay ataoko eo anatrehanao ankehitriny andro aman''alina ho an''ny Zanak''Isiraely mpanomponao sy izay anekeko ny fahotan''ny Zanak''Isiraely, izay efa nanotanay taminao; fa izaho sy ny mpianakavin-draiko dia samy efa nanota avokoa.'
+  verse_text: 'aoka hihaino ny sofinao ary hihiratra ny masonao, mba hohenoinao ny vavaky ny mpanomponao, izay ataoko eto anatrehanao ankehitriny andro aman''alina ho an''ny Zanak''Isiraely mpanomponao sy izay anekeko ny fahotan''ny Zanak''Isiraely, izay efa nanotanay taminao; fa izaho sy ny mpianakavin-draiko dia samy efa nanota avokoa.'
 mg1865::mg_16::1::7:
   verse_version: mg1865
   verse_book: mg_16
@@ -573,7 +573,7 @@ mg1865::mg_16::4::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivavaka tamin''Andriamanitra izahay ka nametraka mpiambina hiandry azy andro aman''alina noho ny fahatahoranay azy.'
+  verse_text: 'Dia nivavaka tamin''Andriamanitray izahay ka nametraka mpiambina hiandry azy andro aman''alina noho ny fahatahoranay azy.'
 mg1865::mg_16::4::4:
   verse_version: mg1865
   verse_book: mg_16
@@ -605,7 +605,7 @@ mg1865::mg_16::4::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia nasiako olona teo amin''ny fitoerana ambany, teo ivelan''ny manda sy teo an-karihary; eny, nalahatro ny olona araka ny fokony avy, samy nitàna sabatra sy lefona ary tsipïka.'
+  verse_text: 'dia nasiako olona teo amin''ny fitoerana ambany, teo ivelan''ny manda sy teo an-karihary; eny, nalahatro ny olona araka ny fokony avy, samy nitàna sabatra sy lefona ary tsipìka.'
 mg1865::mg_16::4::8:
   verse_version: mg1865
   verse_book: mg_16
@@ -629,7 +629,7 @@ mg1865::mg_16::4::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hatramin''izay andro izay ny antsasaky ny zatovoko dia nanao ny asa, ary ny antsasany kosa nitàna lefona aman''ampinga sy tsipïka ary akanjo fiarovan-tratra; ary ny mpanapaka dia teo ivohon''ny fianakaviana rehetra amin''ny Joda.'
+  verse_text: 'Ary hatramin''izay andro izay ny antsasaky ny zatovoko dia nanao ny asa, ary ny antsasany kosa nitàna lefona aman''ampinga sy tsipìka ary akanjo fiarovan-tratra; ary ny mpanapaka dia teo ivohon''ny fianakaviana rehetra amin''ny Joda.'
 mg1865::mg_16::4::11:
   verse_version: mg1865
   verse_book: mg_16
@@ -765,7 +765,7 @@ mg1865::mg_16::5::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izaho sy ny rahalahiko ary ny zatovoko efa nampanàna vola sy vary taminy; koa masïna ianareo, aoka re hafointsika izany trosa izany;'
+  verse_text: 'Izaho sy ny rahalahiko ary ny zatovoko efa nampanàna vola sy vary taminy; koa masìna ianareo, aoka re hafointsika izany trosa izany;'
 mg1865::mg_16::5::11:
   verse_version: mg1865
   verse_book: mg_16
@@ -773,7 +773,7 @@ mg1865::mg_16::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'eny, masïna ianareo, ampodio aminy anio ihany ny taniny sy ny tanim-boalobony sy ny tanin''olivany sy ny tranony sy ny ampahazaton''ny vola sy ny vary ary ny divay sy ny diloilo izay nampisamborinareo azy.'
+  verse_text: 'eny, masìna ianareo, ampodio aminy anio ihany ny taniny sy ny tanim-boalobony sy ny tanin''olivany sy ny tranony sy ny ampahazaton''ny vola sy ny vary ary ny divay sy ny diloilo izay nampisamborinareo azy.'
 mg1865::mg_16::5::12:
   verse_version: mg1865
   verse_book: mg_16
@@ -885,7 +885,7 @@ mg1865::mg_16::6::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'izay nisy soratra hoe: Efa mahoraka* any amin''ny firenena maro izao teny izao, sady lazain''i Gasema hoe: Ianao sy ny Jiosy dia mikasa hikomy, ka izany no anaovanao ny manda, ary araka izany teny izany dia mikasa ho mpanjakany, hono, ianao, [*Dikany araka ny hebreo: miely be ny resaka]'
+  verse_text: 'izay nisy soratra hoe: Efa makoraka* any amin''ny firenena maro izao teny izao, sady lazain''i Gasema hoe: Ianao sy ny Jiosy dia mikasa hikomy, ka izany no anaovanao ny manda, ary araka izany teny izany dia mikasa ho mpanjakany, hono, ianao, [*Dikany araka ny hebreo: miely be ny resaka]'
 mg1865::mg_16::6::7:
   verse_version: mg1865
   verse_book: mg_16
@@ -1229,7 +1229,7 @@ mg1865::mg_16::7::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ny mponina tany Rama sy Geva dia iraika amby roa-polo amby enin-jato;'
+  verse_text: 'ny mponina tany Rama sy Geba dia iraika amby roa-polo amby enin-jato;'
 mg1865::mg_16::7::31:
   verse_version: mg1865
   verse_book: mg_16
@@ -1413,7 +1413,7 @@ mg1865::mg_16::7::53:
   verse_number: 53
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ny taranak''i Bakboka, ny taranak''i Hakafa, ny taranak''i Harora,'
+  verse_text: 'ny taranak''i Bakboka, ny taranak''i Hakofa, ny taranak''i Harora,'
 mg1865::mg_16::7::54:
   verse_version: mg1865
   verse_book: mg_16
@@ -1613,7 +1613,7 @@ mg1865::mg_16::8::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nosokafan''i Ezra teo imason''ny olona rehetra ny boky (fa ambony toerana noho ny olona rehetra izy) ary rehefa nosokafany izany, dia nitsangana koa ny olona rehetra.'
+  verse_text: 'Dia nosokafan''i Ezra teo imason''ny olona rehetra ny boky (fa ambony toerana noho ny olona rehetra izy); ary rehefa nosokafany izany, dia nitsangana koa ny olona rehetra.'
 mg1865::mg_16::8::6:
   verse_version: mg1865
   verse_book: mg_16
@@ -1661,7 +1661,7 @@ mg1865::mg_16::8::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny Levita nampangina ny olona rehetra ka nanao hoe: Mangina ianareo, fa masina ity andro ity; koa aza malahelo ianareo.'
+  verse_text: 'Ary ny Levita nampangina ny olona rehetra ka nanao hoe: Mangìna ianareo, fa masina ity andro ity; koa aza malahelo ianareo.'
 mg1865::mg_16::8::12:
   verse_version: mg1865
   verse_book: mg_16
@@ -1757,7 +1757,7 @@ mg1865::mg_16::9::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny Levita, dia Jesoa sy Kadmiela sy Bany sy Hasabnia sy Serebia sy Hodia sy Sebania ary Petahia: Mitsangana, ka misaora an''i Jehovah Andriamanitrareo mandrakizay mandrakizay. Ary isaorana anie ny anaranao malaza, izay voasandratra ambonin''ny fisaorana sy ny fiderana rehetra.'
+  verse_text: 'Ary hoy ny Levita, dia Jesoa sy Kadmiela sy Bany sy Hasabnia sy Serebia sy Hodia sy Sebania ary Petahia: Mitsangàna, ka misaora an''i Jehovah Andriamanitrareo mandrakizay mandrakizay. Ary isaorana anie ny anaranao malaza, izay voasandratra ambonin''ny fisaorana sy ny fiderana rehetra.'
 mg1865::mg_16::9::6:
   verse_version: mg1865
   verse_book: mg_16
@@ -1821,7 +1821,7 @@ mg1865::mg_16::9::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa nidina tao ambonin''ny tendrombohitra Sinay Ianao, dia niteny taminy tany an-danitra ka nanome azy fitsipika mahitsy sy lalana marina ary fomba sy didy tsara.'
+  verse_text: 'Efa nidina tao ambonin''ny tendrombohitra Sinay Ianao, dia niteny taminy tany an-danitra ka nanome azy fitsipika mahitsy sy lalàna marina ary fomba sy didy tsara.'
 mg1865::mg_16::9::14:
   verse_version: mg1865
   verse_book: mg_16
@@ -1837,7 +1837,7 @@ mg1865::mg_16::9::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary mofo avy tany an-danitra no nomenao azy, raha noana izy; ary rano avy tamin''ny vatolampy no navoakanao hosotroiny, raha nangetaheta izy; ary nilaza taminy Ianao fa hiditra ka handova ny tany izay nanangananao tanàna homena azy izy.'
+  verse_text: 'ary mofo avy tany an-danitra no nomenao azy, raha noana izy; ary rano avy tamin''ny vatolampy no navoakanao hosotroiny, raha nangetaheta izy; ary nilaza taminy Ianao fa hiditra ka handova ny tany izay nanangananao tanana homena azy izy.'
 mg1865::mg_16::9::16:
   verse_version: mg1865
   verse_book: mg_16
@@ -1933,7 +1933,7 @@ mg1865::mg_16::9::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa dia natolotrao eo an-tànan''ny fahavalony izy, ka nampahory azy ireny; nefa tamin''ny andro fahoriany dia nitaraina taminao izy, ka nihaino azy tany an-danitra Ianao, ary araka ny haben''ny fiantranao dia nomenao mpamonjy izy, ka namonjy azy tamin''ny tanan''ny fahavalony ireo.'
+  verse_text: 'Koa dia natolotrao ho eo an-tànan''ny fahavalony izy, ka nampahory azy ireny; nefa tamin''ny andro fahoriany dia nitaraina taminao izy, ka nihaino azy tany an-danitra Ianao, ary araka ny haben''ny fiantranao dia nomenao mpamonjy izy, ka namonjy azy tamin''ny tanan''ny fahavalony ireo.'
 mg1865::mg_16::9::28:
   verse_version: mg1865
   verse_book: mg_16
@@ -2261,7 +2261,7 @@ mg1865::mg_16::10::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary tsy hanome ny zananivavy ho vadin''ny tompon-tany, na haka ny zananivavy ho vadin''ny zanakai-lahy;'
+  verse_text: 'ary tsy hanome ny zanakai-vavy ho vadin''ny tompon-tany, na haka ny zananivavy ho vadin''ny zanakai-lahy;'
 mg1865::mg_16::10::32:
   verse_version: mg1865
   verse_book: mg_16
@@ -2293,7 +2293,7 @@ mg1865::mg_16::10::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao filokana izahay ny amin''ny hanateran''ny mpisorona sy ny Levita sy ny olona ny kitay hazo, hitondranay azy ho ao an-tranon''Andriamanitra araka ny fianakavianay avy amin''ny fotoan''andro isan-taona, handoroana eo ambonin''ny alitaran''i Jehovah Andriamanitsika araka izay voasoratra ao amin''ny lalàna,'
+  verse_text: 'Ary nanao filokana izahay ny amin''ny hanateran''ny mpisorona sy ny Levita sy ny olona ny kitay hazo, hitondranay azy ho ao an-tranon''Andriamanitsika araka ny fianakavianay avy amin''ny fotoan''andro isan-taona, handoroana eo ambonin''ny alitaran''i Jehovah Andriamanitsika araka izay voasoratra ao amin''ny lalàna,'
 mg1865::mg_16::10::36:
   verse_version: mg1865
   verse_book: mg_16
@@ -2309,7 +2309,7 @@ mg1865::mg_16::10::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny lahimatoanay sy ny voalohan-teraky ny biby fiompinay, araka izay voasoratra ao amin''ny lalàna, ary ny voalohan-teraky ny ombinay sy ny ondry aman''osinay dia nekenay hohentina ho an-tranon''i Jehovah Andriamanitsika, ho an''ny mpisorona izay manao fanompoam-pivavahana ao an-tranon''Andriamanitsika;'
+  verse_text: 'ary ny lahimatoanay sy ny voalohan-teraky ny biby fiompinay, araka izay voasoratra ao amin''ny lalàna, ary ny voalohan-teraky ny ombinay sy ny ondry aman''osinay dia nekenay ho entina ho an-tranon''i Jehovah Andriamanitsika, ho an''ny mpisorona izay manao fanompoam-pivavahana ao an-tranon''Andriamanitsika;'
 mg1865::mg_16::10::38:
   verse_version: mg1865
   verse_book: mg_16
@@ -2693,7 +2693,7 @@ mg1865::mg_16::12::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Bakbokia sy Ony, rahalahin''ireo, dia nifanandrify tamin''ny anjara-raharahany.'
+  verse_text: 'Ary Bakbokia sy Ono, rahalahin''ireo, dia nifanandrify tamin''ny anjara-raharahany.'
 mg1865::mg_16::12::10:
   verse_version: mg1865
   verse_book: mg_16
@@ -2933,7 +2933,7 @@ mg1865::mg_16::12::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary hatreo ambonin''ny vavahadin''i Efraima ary teo ambonin''ny vavahady taloha ary teo ambonin''ny vavahadin-kazandrano sy ny tilikambo Hananela sy ny tilikambo Hamea, dia hatramin''ny vavahadin''ondry; ary nijanona teo amin''ny vavahadin-trano-maizina izy.'
+  verse_text: 'ary hatreo ambonin''ny vavahadin''i Efraima sy teo ambonin''ny vavahady taloha ary teo ambonin''ny vavahadin-kazandrano sy ny tilikambo Hananela sy ny tilikambo Hamea, dia hatramin''ny vavahadin''ondry; ary nijanona teo amin''ny vavahadin-trano-maizina izy.'
 mg1865::mg_16::12::40:
   verse_version: mg1865
   verse_book: mg_16
@@ -3229,7 +3229,7 @@ mg1865::mg_16::13::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsarovy ireo, ry Andriamanitro o, noho ny nandotoany fisoronana, eny, ny faneken''ny fisoronana sy ny Levita.'
+  verse_text: 'Tsarovy ireo, ry Andriamanitro o, noho ny nandotoany ny fisoronana, eny, ny faneken''ny fisoronana sy ny Levita.'
 mg1865::mg_16::13::30:
   verse_version: mg1865
   verse_book: mg_16

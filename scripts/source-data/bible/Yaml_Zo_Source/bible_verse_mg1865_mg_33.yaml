@@ -5,7 +5,7 @@ mg1865::mg_33::1::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny tenin''i Jehovah izay tonga tamin''i Mika Morastita tamin''ny andro nanjakan''i Jotama sy Ahaza ary Hezetia, mpanjakan''ny Joda, dia ilay hitany ny amin''i Samaria sy Jerosalema.'
+  verse_text: 'Ny tenin''i Jehovah izay tonga tamin''i Mika Morastita tamin''ny andro nanjakan''i Jotama sy Ahaza ary Hezekia, mpanjakan''ny Joda, dia ilay hitany ny amin''i Samaria sy Jerosalema.'
 mg1865::mg_33::1::2:
   verse_version: mg1865
   verse_book: mg_33
@@ -61,7 +61,7 @@ mg1865::mg_33::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa izany no hitomaniako sy hidradradradrako, Ka handeha sady horobaina no mitanjaka aho; Hikaonkaona* toy ny amboadia** aho Ary hikiakiaka*** toy ny ostritsa. [*Hebreo: hisaona] [**Na: jakala] [***Hebreo: hitomany]'
+  verse_text: 'Koa izany no hitomaniako sy hidradradradrako, Ka handeha sady norobaina no mitanjaka aho; Hikaonkaona* toy ny amboadia** aho Ary hikiakiaka*** toy ny ostritsa. [*Hebreo: hisaona] [**Na: jakala] [***Hebreo: hitomany]'
 mg1865::mg_33::1::9:
   verse_version: mg1865
   verse_book: mg_33
@@ -69,7 +69,7 @@ mg1865::mg_33::1::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy azo sitranina ny ferin''i Samaria*; Fa mihatra amin''i Joda izany, Ary mahatratra ny vavahadin''ny oloko aza, dia any Jerosalema. [*He. ny feriny]'
+  verse_text: 'Fa tsy azo sitranina ny ferin''i Samaria*; Fa mihatra amin''i Joda izany, Ary mahatratra ny vavahadin''ny oloko aza, dia any Jerosalema. [*Hebreo: ny feriny]'
 mg1865::mg_33::1::10:
   verse_version: mg1865
   verse_book: mg_33
@@ -189,7 +189,7 @@ mg1865::mg_33::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Vao omaly no nitsanganan''ny oloko ho fahavalo; Hendahanareo hiala eo amin''ny lamba ny kapotin''izay* mandeha tsy manana ahiahy, Dia izay tsy tia ady. [*Dikany araka ny hebreo: akanjo lava ivelany (fr. manteau)]'
+  verse_text: 'Vao omaly no omaly no nitsanganan''ny oloko ho fahavalo; Hendahanareo hiala eo amin''ny lamba ny kapotin''izay* mandeha tsy manana ahiahy, Dia izay tsy tia ady. [*Dikany araka ny hebreo: akanjo lava ivelany (fr. manteau)]'
 mg1865::mg_33::2::9:
   verse_version: mg1865
   verse_book: mg_33
@@ -237,7 +237,7 @@ mg1865::mg_33::3::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nahadiso ny lehiben''ny Isiraely sy ny mpaminany, ary ny handravana an''i Jerosalema'
-  verse_text: 'Ary hoy izaho: Masïna ianareo, mihainoa, ry loholon''i Jakoba, Sy ianareo mpanapaka ny taranak''Isiraely: Tsy anjara-raharahanareo va ny hahalala ny rariny?'
+  verse_text: 'Ary hoy izaho: Masìna ianareo, mihainoa, ry loholon''i Jakoba, Sy ianareo mpanapaka ny taranak''Isiraely: Tsy anjara-raharahanareo va ny hahalala ny rariny?'
 mg1865::mg_33::3::2:
   verse_version: mg1865
   verse_book: mg_33
@@ -301,7 +301,7 @@ mg1865::mg_33::3::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Masïna ianareo, mihainoa izao, Ry loholon''ny taranak''i Jakoba, Sy ry mpanapaka ny taranak''Isiraely, Dia ianareo izay manao ny rariny ho fahavetavetana Sy mamadika ny hitsiny rehetra,'
+  verse_text: 'Masìna ianareo, mihainoa izao, Ry loholon''ny taranak''i Jakoba, Sy ry mpanapaka ny taranak''Isiraely, Dia ianareo izay manao ny rariny ho fahavetavetana Sy mamadika ny hitsiny rehetra,'
 mg1865::mg_33::3::10:
   verse_version: mg1865
   verse_book: mg_33
@@ -429,7 +429,7 @@ mg1865::mg_33::4::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitsangàna, ka miveleza, ry Ziona zanakavavy, Fa ny tandrokao hataoko vy, Ary ny kitronao hataoko varahina, Ka hanorotoro firenena maro ianao; Dia hatolotrao* ho an''i Jehovah ny hareny, Ary ho an''ny Tompon''ny tany rehetra ny fananany. [*Hebreo: hataoko herema]'
+  verse_text: 'Mitsangàna, ka miveleza, ry Ziona zanakavavy, Fa ny tandrokao hataoko vy, Ary ny kitronao hataoko varahina, Ka hanorotoro firenena maro ianao; Dia hatolotro* ho an''i Jehovah ny hareny, Ary ho an''ny Tompon''ny tany rehetra ny fananany. [*Hebreo: hataoko herema]'
 mg1865::mg_33::4::14:
   verse_version: mg1865
   verse_book: mg_33
@@ -557,7 +557,7 @@ mg1865::mg_33::6::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Teny fampibebahana ny Isiraely'
-  verse_text: 'Masïna ianareo, mihainoa izay lazain''i Jehovah: Mitsangàna, mandahara eo anoloan''ny tendrombohitra, Ary aoka ho ren''ny havoana ny feonao.'
+  verse_text: 'Masìna ianareo, mihainoa izay lazain''i Jehovah: Mitsangàna, mandahara eo anoloan''ny tendrombohitra, Ary aoka ho ren''ny havoana ny feonao.'
 mg1865::mg_33::6::2:
   verse_version: mg1865
   verse_book: mg_33
@@ -773,7 +773,7 @@ mg1865::mg_33::7::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Amin''izany andro izany koa dia hanatona anao ny olona Avy any Asyria sy avy any amin''ny tanànan''i Egypta*, Eny, hatrany Egypta* ka hatramin''ny Ony**, Ary hatramin''ny ranomasina ka hatramin''ny ranomasina, Ary hatramin''ny tendrombohitra ka hatramin''ny tendrombohitra. [*Hebreo: Mazora, Eofrata]'
+  verse_text: 'Amin''izany andro izany koa dia hanatona anao ny olona Avy any Asyria sy avy any amin''ny tanànan''i Egypta*, Eny, hatrany Egypta* ka hatramin''ny Ony**, Ary hatramin''ny ranomasina ka hatramin''ny ranomasina, Ary hatramin''ny tendrombohitra ka hatramin''ny tendrombohitra. [*Hebreo: Mazora] [**Eofrata]'
 mg1865::mg_33::7::13:
   verse_version: mg1865
   verse_book: mg_33

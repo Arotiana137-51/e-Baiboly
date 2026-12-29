@@ -37,7 +37,7 @@ mg1865::mg_13::1::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zanakalahin''i Jafeta dia Gomera sy Magoga sy Maday sy Javana sy Tobala sy Maseta ary Tirasa.'
+  verse_text: 'Ny zanakalahin''i Jafeta dia Gomera sy Magoga sy Maday sy Javana sy Tobala sy Maseka ary Tirasa.'
 mg1865::mg_13::1::6:
   verse_version: mg1865
   verse_book: mg_13
@@ -229,7 +229,7 @@ mg1865::mg_13::1::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no taranany: Nebaiota, lahimatoan''Isimaela, dia Kedara sy Abdela sy Mibsama'
+  verse_text: 'Izao no taranany: Nebaiota, lahimatoan''Isimaela, dia Kedara sy Adbela sy Mibsama'
 mg1865::mg_13::1::30:
   verse_version: mg1865
   verse_book: mg_13
@@ -1101,7 +1101,7 @@ mg1865::mg_13::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Asora, razamben''ny any Tekoa, namporafy*, dia Hela sy Nara. [*Dikany araka ny hebreo: nanana vady roa]'
+  verse_text: 'Ary Asora, razamben''ny any Tekoa, nampirafy*, dia Hela sy Nara. [*Dikany araka ny hebreo: nanana vady roa]'
 mg1865::mg_13::4::6:
   verse_version: mg1865
   verse_book: mg_13
@@ -1309,7 +1309,7 @@ mg1865::mg_13::4::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy Beti-markabota sy Hazora-sosima sy Beti-biry ary Saraima. Ireo no tanàna nonenany mandra-panjakan''i Davida.'
+  verse_text: 'sy Beti-markabota sy Hazara-sosima sy Beti-biry ary Saraima. Ireo no tanàna nonenany mandra-panjakan''i Davida.'
 mg1865::mg_13::4::32:
   verse_version: mg1865
   verse_book: mg_13
@@ -1317,7 +1317,7 @@ mg1865::mg_13::4::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny zana-bohiny dia Etama sy Aina sy Rimona sy Tokena ary Asana, tanana dimy ireo,'
+  verse_text: 'Ary ny zana-bohiny dia Etama sy Aina sy Rimona sy Tokena ary Asana, tanàna dimy ireo,'
 mg1865::mg_13::4::33:
   verse_version: mg1865
   verse_book: mg_13
@@ -1365,7 +1365,7 @@ mg1865::mg_13::4::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ireo voalaza anarana ireo dia samy lohany tamin''ny fotony avy; ary efa nihamaro indrindra ny fianakaviany.'
+  verse_text: 'ireo voalaza anarana ireo dia samy lohany tamin''ny fokony avy; ary efa nihamaro indrindra ny fianakaviany.'
 mg1865::mg_13::4::39:
   verse_version: mg1865
   verse_book: mg_13
@@ -1549,7 +1549,7 @@ mg1865::mg_13::5::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny taranak''i Robena sy ny Gadita ary ny antsasaky ny firenen''i Manase, izay isan''ny lehilahy mahery, ka lehilahy mahatana ampinga sy sabatra ary mahahenjana tsipïka sady zatra ny miady, dia enim-polo amby fiton-jato amby efatra arivo sy efatra alina no isan''ny azo nalefa hanafika.'
+  verse_text: 'Ny taranak''i Robena sy ny Gadita ary ny antsasaky ny firenen''i Manase, izay isan''ny lehilahy mahery, ka lehilahy mahatana ampinga sy sabatra ary mahahenjana tsipìka sady zatra ny miady, dia enim-polo amby fiton-jato amby efatra arivo sy efatra alina no isan''ny azo nalefa hanafika.'
 mg1865::mg_13::5::19:
   verse_version: mg1865
   verse_book: mg_13
@@ -2093,7 +2093,7 @@ mg1865::mg_13::6::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary avy tamin''ny firenen''i Benjamina dia Geba sy ny tany manodidina azy ary Alemeta sy ny tany manodidina azy ary Anotata sy ny tany manodidina azy. Dia telo ambin''ny folo no isan''ny tanànan''izy mianakavy rehetra.'
+  verse_text: 'ary avy tamin''ny firenen''i Benjamina dia Geba sy ny tany manodidina azy ary Alemeta sy ny tany manodidina azy ary Anatota sy ny tany manodidina azy. Dia telo ambin''ny folo no isan''ny tanànan''izy mianakavy rehetra.'
 mg1865::mg_13::6::46:
   verse_version: mg1865
   verse_book: mg_13
@@ -2901,7 +2901,7 @@ mg1865::mg_13::8::40:
   verse_number: 40
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny zanakalahin''i Olama dia lehilahy mahery sady mpandefa zana-tsipïka, ary nanana zanakalahy sy zafy maro izy, dia dimam-polo amby zato. Ireo rehetra ireo no taranak''i Benjamina.'
+  verse_text: 'Ary ny zanakalahin''i Olama dia lehilahy mahery sady mpandefa zana-tsipìka, ary nanana zanakalahy sy zafy maro izy, dia dimam-polo amby zato. Ireo rehetra ireo no taranak''i Benjamina.'
 mg1865::mg_13::9::1:
   verse_version: mg1865
   verse_book: mg_13
@@ -2981,7 +2981,7 @@ mg1865::mg_13::9::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny mpisorona dia Jedaia sy Joiariba sy Jatina'
+  verse_text: 'Ary tamin''ny mpisorona dia Jedaia sy Joiariba sy Jakina'
 mg1865::mg_13::9::11:
   verse_version: mg1865
   verse_book: mg_13
@@ -3277,7 +3277,7 @@ mg1865::mg_13::10::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mafy ny ady tamin''i Saoly, dia nifanehatra tamin''ny mpandefa tsipïka izy; ary raiki-tahotra izy noho ny mpandefa tsipïka.'
+  verse_text: 'Ary mafy ny ady tamin''i Saoly, dia nifanehatra tamin''ny mpandefa tsipìka izy; ary raiki-tahotra izy noho ny mpandefa tsipìka.'
 mg1865::mg_13::10::4:
   verse_version: mg1865
   verse_book: mg_13
@@ -3285,7 +3285,7 @@ mg1865::mg_13::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ka hoy Saoly tamin''ny mpitondra ny fiadiany: Tsoahy ny sabatrao, ka tsatohy miboroaka* aho; fandrao avy ireny tsy mifora ireny ka hanao ahy ho fihomehezana. Nefa tsy nety ny mpitondra ny fiadiany, fa natahotra loatra izy. Dia nalain''i Saoly ny sabatra ka nianjerany. [*Dikany araka ny hebreo: mamakivaky ka mivoaka]'
+  verse_text: 'Ka hoy Saoly tamin''ny mpitondra ny fiadiany: Tsoahy ny sabatrao, ka tsatohy miboroaka* aho; fandrao avy irerỳ** tsy mifora irerỳ ka hanao ahy ho fihomehezana. Nefa tsy nety ny mpitondra ny fiadiany, fa natahotra loatra izy. Dia nalain''i Saoly ny sabatra ka nianjerany. [*Dikany araka ny hebreo: mamakivaky ka mivoaka] [**Dikany araka ny hebreo: ireny]'
 mg1865::mg_13::10::5:
   verse_version: mg1865
   verse_book: mg_13
@@ -3397,7 +3397,7 @@ mg1865::mg_13::11::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Davida sy ny Isiraely rehetra nankany Jerosalema (Jebosa izany) ary tao ny Jebosita tompon-tany.'
+  verse_text: 'Ary Davida sy ny Isiraely rehetra nankany Jerosalema (Jebosa izany); ary tao ny Jebosita tompon-tany.'
 mg1865::mg_13::11::5:
   verse_version: mg1865
   verse_book: mg_13
@@ -3677,7 +3677,7 @@ mg1865::mg_13::11::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy Zaleta Amonita sy Naharay Berotita, mpitondra ny fiadian''i Joaba, zanak''i Zeroia,'
+  verse_text: 'sy Zaleka Amonita sy Naharay Berotita, mpitondra ny fiadian''i Joaba, zanak''i Zeroia,'
 mg1865::mg_13::11::40:
   verse_version: mg1865
   verse_book: mg_13
@@ -3757,7 +3757,7 @@ mg1865::mg_13::12::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sady mpitondra tsipïka ka nahay nanavia sy nanavanana raha nitora-bato na nandefa tsipïka. Isan''ny Benjamita, rahalahin''i Saoly, ireo.'
+  verse_text: 'sady mpitondra tsipìka ka nahay nanavia sy nanavanana raha nitora-bato na nandefa tsipìka. Isan''ny Benjamita, rahalahin''i Saoly, ireo.'
 mg1865::mg_13::12::3:
   verse_version: mg1865
   verse_book: mg_13
@@ -3901,7 +3901,7 @@ mg1865::mg_13::12::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha nankany Ziklaga izy, nisy tamin''ny Manase nanatona azy, dia Adna sy Jozabada sy Jediada sy Mikaela sy Jozabada sy Eliho ary Ziletahy, mpifehy arivo tamin''ny Manase.'
+  verse_text: 'Raha nankany Ziklaga izy, nisy tamin''ny Manase nanatona azy, dia Adna sy Jozabada sy Jediaela sy Mikaela sy Jozabada sy Eliho ary Ziletahy, mpifehy arivo tamin''ny Manase.'
 mg1865::mg_13::12::21:
   verse_version: mg1865
   verse_book: mg_13
@@ -4141,7 +4141,7 @@ mg1865::mg_13::13::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nirehitra tamin''i Oza ny fahatezeran''i Jehovah, ka namely azy Izy noho ny naninjitrany ny tanany tamin''ny fiara, dia maty teo anatrehan''Andriamanitra izy.'
+  verse_text: 'Dia nirehitra tamin''i Oza ny fahatezeran''i Jehovah, ka namely azy Izy noho ny naninjirany ny tanany tamin''ny fiara, dia maty teo anatrehan''Andriamanitra izy.'
 mg1865::mg_13::13::11:
   verse_version: mg1865
   verse_book: mg_13
@@ -4229,7 +4229,7 @@ mg1865::mg_13::14::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy Elisama sy Beeliada ary Elifeleta.'
+  verse_text: 'sy Elisama sy Beliada ary Elifeleta.'
 mg1865::mg_13::14::8:
   verse_version: mg1865
   verse_book: mg_13
@@ -4613,7 +4613,7 @@ mg1865::mg_13::16::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihira ho Azy, mankalazà Azy; Saintsaino ny fahagagana rehetra ataony.'
+  verse_text: 'Mihirà ho Azy, mankalazà Azy; Saintsaino ny fahagagana rehetra ataony.'
 mg1865::mg_13::16::10:
   verse_version: mg1865
   verse_book: mg_13
@@ -4725,7 +4725,7 @@ mg1865::mg_13::16::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihira ho an''i Jehovah, ry tany rehetra; Lazao isan''andro isan''andro ny famonjeny mahafaly.'
+  verse_text: 'Mihirà ho an''i Jehovah, ry tany rehetra; Lazao isan''andro isan''andro ny famonjeny mahafaly.'
 mg1865::mg_13::16::24:
   verse_version: mg1865
   verse_book: mg_13
@@ -5789,7 +5789,7 @@ mg1865::mg_13::22::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary homen''i Jehovah saina sy fahendrena anie ianao ka hatsangany ho mpanapaka ny Isiraely, mba hitandremanao ny lalan''i Jehovah Andriamanitrao.'
+  verse_text: 'Ary homen''i Jehovah saina sy fahendrena anie ianao ka hatsangany ho mpanapaka ny Isiraely, mba hitandremanao ny lalàn''i Jehovah Andriamanitrao.'
 mg1865::mg_13::22::13:
   verse_version: mg1865
   verse_book: mg_13
@@ -5981,7 +5981,7 @@ mg1865::mg_13::23::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny zanakalahin''i Eliezera dia Rehabia no lohany (Eliezera anefa tsy nanan-janaka hafa) fa ny zanak''i Rehabia dia maro indrindra.'
+  verse_text: 'Ary tamin''ny zanakalahin''i Eliezera dia Rehabia no lohany (Eliezera anefa tsy nanan-janaka hafa); fa ny zanak''i Rehabia dia maro indrindra.'
 mg1865::mg_13::23::18:
   verse_version: mg1865
   verse_book: mg_13
@@ -6261,7 +6261,7 @@ mg1865::mg_13::24::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny taranak''i Levy sisa dia izao: Tamin''ny taranak''i Amrama dia Sobaela; tamin''ny zanak''i Sobaela dia Jedala.'
+  verse_text: 'Ary tamin''ny taranak''i Levy sisa dia izao: Tamin''ny taranak''i Amrama dia Sobaela; tamin''ny zanak''i Sobaela dia Jedaia.'
 mg1865::mg_13::24::21:
   verse_version: mg1865
   verse_book: mg_13
@@ -6853,7 +6853,7 @@ mg1865::mg_13::26::32:
   verse_number: 32
   verse_date_revised: null
   verse_title: null
-  verse_text: 'sy ny rahalahiny fiton-jato amby roa arivo, samy lehilahy mahay, lohan''ny fianakaviany avy. Ary Davida nanendry ireo ho mpifehy ny Robenita sy ny Gadita ary ny antsasaky firenen''i Manase, ny amin''ny raharahan''Andriamanitra sy ny mpanjaka.'
+  verse_text: 'sy ny rahalahiny fiton-jato amby roa arivo, samy lehilahy mahay, lohan''ny fianakaviany avy. Ary Davida nanendry ireo ho mpifehy ny Robenita sy ny Gadita ary ny antsasaky ny firenen''i Manase, ny amin''ny raharahan''Andriamanitra sy ny mpanjaka.'
 mg1865::mg_13::27::1:
   verse_version: mg1865
   verse_book: mg_13
@@ -7005,7 +7005,7 @@ mg1865::mg_13::27::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tamin''ny Zebolona dia Jismala, zanakalahin''i Obadia; tamin''ny Naftaly dia Jerimota, zanakalahin''i Azriela;'
+  verse_text: 'tamin''ny Zebolona dia Jismaia, zanakalahin''i Obadia; tamin''ny Naftaly dia Jerimota, zanakalahin''i Azriela;'
 mg1865::mg_13::27::20:
   verse_version: mg1865
   verse_book: mg_13
@@ -7093,7 +7093,7 @@ mg1865::mg_13::27::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ny tonian''ny rameva dia Obila Ismaelita; ary ny tonian''ny borikivavy dia Jedda Meronotita;'
+  verse_text: 'ary ny tonian''ny rameva dia Obila Isimaelita; ary ny tonian''ny borikivavy dia Jedeia Meronotita;'
 mg1865::mg_13::27::31:
   verse_version: mg1865
   verse_book: mg_13
@@ -7149,7 +7149,7 @@ mg1865::mg_13::28::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa kosa Jehovah, Andriamanitry ny Isiraely efa nifidy ahy tamin''ny ankohonan''ny raiko rehetra ho mpanjakan''ny Isiraely mandrakizay; fa Joda no nofidiny ho mpanjaka, ary tamin''ny taranak''i Joda indray dia ny ankohonan''ny raiko no nofidiny; ary tamin''ny ankohonan''ny raiko dia izaho kosa no nankasitrahany ka nataony mpanjaka amin''ny Isiraely rehetra.'
+  verse_text: 'Nefa kosa Jehovah, Andriamanitry ny Isiraely efa nifidy ahy tamin''ny ankohonan''ny raiko rehetra ho mpanjakan''ny Isiraely mandrakizay; fa Joda no nofidiny ho mpanapaka, ary tamin''ny taranak''i Joda indray dia ny ankohonan''ny raiko no nofidiny; ary tamin''ny ankohonan''ny raiko dia izaho kosa no nankasitrahany ka nataony mpanjaka amin''ny Isiraely rehetra.'
 mg1865::mg_13::28::5:
   verse_version: mg1865
   verse_book: mg_13
@@ -7445,7 +7445,7 @@ mg1865::mg_13::29::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Davida tamin''ny fiangonana rehetra: Masïna ianareo, misaora an''i Jehovah Andriamanitrareo. Ary ny fiangonana rehetra dia nisaotra an''i Jehovah, Andriamanitry ny razany, sady niondrika ka niankohoka teo anatrehan''i Jehovah sy ny mpanjaka.'
+  verse_text: 'Ary hoy Davida tamin''ny fiangonana rehetra: Masìna ianareo, misaora an''i Jehovah Andriamanitrareo. Ary ny fiangonana rehetra dia nisaotra an''i Jehovah, Andriamanitry ny razany, sady niondrika ka niankohoka teo anatrehan''i Jehovah sy ny mpanjaka.'
 mg1865::mg_13::29::21:
   verse_version: mg1865
   verse_book: mg_13
@@ -7525,4 +7525,4 @@ mg1865::mg_13::29::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'mbamin''ny nanjakany rehetra sy ny heriny, ary izay niseho taminy* sy tamin''ny Isiraely sy tamin''ny fanjakana rehetra tamin''ny tany. [*Hebreo: ny andro niseho taminy]'
+  verse_text: 'mbamin''ny nanjakany rehetra sy ny heriny, ary izay niseho tamin''ny androny* ary tamin''ny Isiraely sy tamin''ny fanjakana rehetra tamin''ny tany. [*Hebreo: ny andro niseho taminy]'

@@ -133,7 +133,7 @@ mg1865::mg_43::1::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny lalàna dia nomena tamin''ny alalan''i Mosesy; [*fa] ny fahasoavana sy ny fahamarinana kosa dia tonga tamin''ny alalan''i Jesoa Kristy.'
+  verse_text: 'Fa ny lalàna dia nomena tamin''ny alalan''i Mosesy; fa ny fahasoavana sy ny fahamarinana kosa dia tonga tamin''ny alalan''i Jesoa Kristy.'
 mg1865::mg_43::1::18:
   verse_version: mg1865
   verse_book: mg_43
@@ -141,7 +141,7 @@ mg1865::mg_43::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy nisy nahita an''Andriamanitra na oviana na oviana; fa ny Zanakalahy Tokana, Izay ao an-tratran''ny Ray, Izy no nanambara [*Azy].'
+  verse_text: 'Tsy nisy nahita an''Andriamanitra na oviana na oviana; fa ny Zanakalahy Tokana, Izay ao an-tratran''ny Ray, Izy no nanambara Azy.'
 mg1865::mg_43::1::19:
   verse_version: mg1865
   verse_book: mg_43
@@ -325,7 +325,7 @@ mg1865::mg_43::1::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izy no nahita an''i Simona rahalahiny aloha, dia hoy izy taminy: Efa nahita ny Mesia izahay (izay antsoina hoe, raha adika, ny Kristy).'
+  verse_text: 'Izy no nahita an''i Simona rahalahiny aloha, dia hoy izy taminy: Efa nahita ny Mesia izahay (izay atao hoe, raha adika, ny Kristy).'
 mg1865::mg_43::1::42:
   verse_version: mg1865
   verse_book: mg_43
@@ -1093,7 +1093,7 @@ mg1865::mg_43::4::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hoy ravehivavy taminy: Fantatro fa avy ny Mesia (Ilay atao hoe Kristy) ka rehefa tonga Izy, dia hambarany amintsika ny zavatra rehetra.'
+  verse_text: 'Hoy ravehivavy taminy: Fantatro fa avy ny Mesia (Ilay atao hoe Kristy); ka rehefa tonga Izy, dia hambarany amintsika ny zavatra rehetra.'
 mg1865::mg_43::4::26:
   verse_version: mg1865
   verse_book: mg_43
@@ -1389,7 +1389,7 @@ mg1865::mg_43::5::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hoy Jesoa taminy: Mitsangana, ento ny fandrianao, ka mandehana.'
+  verse_text: 'Hoy Jesoa taminy: Mitsangàna, ento ny fandrianao, ka mandehana.'
 mg1865::mg_43::5::9:
   verse_version: mg1865
   verse_book: mg_43
@@ -1653,7 +1653,7 @@ mg1865::mg_43::5::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy mandray laza avy amin''olona.'
+  verse_text: 'Tsy mandray laza avy amin''olona Aho.'
 mg1865::mg_43::5::42:
   verse_version: mg1865
   verse_book: mg_43
@@ -2037,7 +2037,7 @@ mg1865::mg_43::6::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ireo: Tsy Ilehio va no Jesoa, Zanak''i Josefa, Izay fantatsika ny rainy aman-dreniny? Ahoana no dia anaovany ankehitriny hoe: ho nidina avy tany an-danitra?'
+  verse_text: 'Dia hoy ireo: Tsy Ilehio va no Jesoa, Zanak''i Josefa, Izay fantatsika ny rainy aman-dreniny? Ahoana no dia anaovany ankehitriny hoe: Izaho nidina avy tany an-danitra?'
 mg1865::mg_43::6::43:
   verse_version: mg1865
   verse_book: mg_43
@@ -3157,7 +3157,7 @@ mg1865::mg_43::8::58:
   verse_number: 58
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hoy Jesoa taminy: Lazaiko aminareo marina tokoa: Fony tsy mbola ary Abrahama, dia Izy Aho.'
+  verse_text: 'Hoy Jesoa taminy: Lazaiko aminareo marina dia marina tokoa: Fony tsy mbola ary Abrahama, dia Izy Aho.'
 mg1865::mg_43::8::59:
   verse_version: mg1865
   verse_book: mg_43
@@ -3668,7 +3668,7 @@ mg1865::mg_43::10::22:
   verse_chapter: 10
   verse_number: 22
   verse_date_revised: null
-  verse_title: 'Ny teny nataon''i Jesoa teny Jerosalema tamin''ny andro firavoravoana noho ny nanadiovana ny tempoly, sy ny nanoheran''ny Jiosy Azy, ary ny nankanesany tany andafin''i Jordana'
+  verse_title: 'Ny teny nataon''i Jesoa tany Jerosalema tamin''ny andro firavoravoana noho ny nanadiovana ny tempoly, sy ny nanoheran''ny Jiosy Azy, ary ny nankanesany tany andafin''i Jordana'
   verse_text: 'Ary tonga ny andro firavoravoana tany Jerosalema, dia ilay atao hoe Fitokanana, ary efa ririnina ny andro.'
 mg1865::mg_43::10::23:
   verse_version: mg1865
@@ -3853,7 +3853,7 @@ mg1865::mg_43::11::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary izy mirahavavy dia naniraka tany amin''i Jesoa hanao hoe: Tompoko, marary ilay tianao.'
+  verse_text: 'Ary izy mirahavavy dia naniraka tany amin''i Jesoa hanao hoe: Tompoko, indro, marary ilay tianao.'
 mg1865::mg_43::11::4:
   verse_version: mg1865
   verse_book: mg_43

@@ -317,7 +317,7 @@ mg1865::mg_20::2::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izy mitahiry fanambinana*ho an''ny mahitsy Sady ampingan''izay mandeha tsy misy tsiny; [*Na: tena fahendrena]'
+  verse_text: 'Izy mitahiry fanambinana* ho an''ny mahitsy Sady ampingan''izay mandeha tsy misy tsiny; [*Na: tena fahendrena]'
 mg1865::mg_20::2::8:
   verse_version: mg1865
   verse_book: mg_20
@@ -413,7 +413,7 @@ mg1865::mg_20::2::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy misy afa-miverina izay mankany aminy, Na mihazona amin''ny lalan''aina,'
+  verse_text: 'Tsy misy afa-miverina izay mankany aminy, Na mihazo amin''ny lalan''aina,'
 mg1865::mg_20::2::20:
   verse_version: mg1865
   verse_book: mg_20
@@ -821,7 +821,7 @@ mg1865::mg_20::4::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tano mafy ny fananarana, ka aza avela hiala; Hazony izy, fa ainao.'
+  verse_text: 'Tano mafy ny fananarana, ka aza avela hiala; Hazòny izy, fa ainao.'
 mg1865::mg_20::4::14:
   verse_version: mg1865
   verse_book: mg_20
@@ -1557,7 +1557,7 @@ mg1865::mg_20::7::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny kitampom-bola dia nentiny any an-tanany, Ka tsy mbola hody izy mandra-pahafenon''ny volana.'
+  verse_text: 'Ny kitapom-bola dia nentiny any an-tanany, Ka tsy mbola hody izy mandra-pahafenon''ny volana.'
 mg1865::mg_20::7::21:
   verse_version: mg1865
   verse_book: mg_20
@@ -1581,7 +1581,7 @@ mg1865::mg_20::7::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ambara-piboroaky* ny lefom-pohy amin''ny atiny, Ary tahaka ny vorona mipaoka** ny fandrika, Fa tsy fantany hahafaty ny ainy izany. [*Dikany araka ny hebreo: mirohotra ho any amin''ny fandrika] [**Dikany araka ny hebreo: mirohotra ho any amin''ny fandrika]'
+  verse_text: 'Ambara-piboroaky* ny lefom-pohy amin''ny atiny, Ary tahaka ny vorona mipaoka** ny fandrika, Fa tsy fantany hahafaty ny ainy izany. [*Dikany araka ny hebreo: mandra-pamakivaky] [**Dikany araka ny hebreo: mirohotra ho any amin''ny fandrika]'
 mg1865::mg_20::7::24:
   verse_version: mg1865
   verse_book: mg_20
@@ -1829,7 +1829,7 @@ mg1865::mg_20::8::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha namorona ny lanitra Izy, dia tany aho, Raha namaritra ny hababakaka* tambonin''ny lalina Izy, [*Dikany araka ny hebreo: ny faribolana, fetra boribory]'
+  verse_text: 'Raha namorona ny lanitra Izy, dia tany aho, Raha namaritra ny habakabaka* tambonin''ny lalina Izy, [*Dikany araka ny hebreo: ny faribolana, fetra boribory]'
 mg1865::mg_20::8::28:
   verse_version: mg1865
   verse_book: mg_20
@@ -2869,7 +2869,7 @@ mg1865::mg_20::13::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fanantenana tsy azo vetivety dia mankarary am-bavafo*; Fa hazon''aina ny faniriana tanteraka. [*Dikany araka ny hebreo: zavatra kely hohanina hanomezan-kery]'
+  verse_text: 'Ny fanantenana tsy azo vetivety dia mankarary am-bavafo*; Fa hazon''aina ny faniriana tanteraka. [*Dikany araka ny hebreo: ny fo]'
 mg1865::mg_20::13::13:
   verse_version: mg1865
   verse_book: mg_20
@@ -3261,7 +3261,7 @@ mg1865::mg_20::15::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny famaliana mora dia mampionona ny fahatezerana mafy; Fa ny teny maharary mahatonga fahasosorana.'
+  verse_text: 'Ny famaliana mora dia mampianina ny fahatezerana mafy; Fa ny teny maharary mahatonga fahasosorana.'
 mg1865::mg_20::15::2:
   verse_version: mg1865
   verse_book: mg_20
@@ -5845,7 +5845,7 @@ mg1865::mg_20::25::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Langilangy sy sabatra ary zana-tsipïka maranitra Ny olona izay mitsangana ho vavolombelona mandainga hanameloka ny namany.'
+  verse_text: 'Langilangy sy sabatra ary zana-tsipìka maranitra Ny olona izay mitsangana ho vavolombelona mandainga hanameloka ny namany.'
 mg1865::mg_20::25::19:
   verse_version: mg1865
   verse_book: mg_20
@@ -6005,7 +6005,7 @@ mg1865::mg_20::26::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny mpiasa mahay dia mahavita ny zavatra isan-karazany; Fa izay manakarama ny adala dia toy ny manakarama izay sendra mandalo*. [*Na: Toy ny mpandefa zana-tsipïka mahavoa ny olona rehetra, Dia toy izany ny manakarama ny adala sy manakarama izay sendra mandalo]'
+  verse_text: 'Ny mpiasa mahay dia mahavita ny zavatra isan-karazany; Fa izay manakarama ny adala dia toy ny manakarama izay sendra mandalo*. [*Na: Toy ny mpandefa zana-tsipìka mahavoa ny olona rehetra, Dia toy izany ny manakarama ny adala sy manakarama izay sendra mandalo]'
 mg1865::mg_20::26::11:
   verse_version: mg1865
   verse_book: mg_20
@@ -6069,7 +6069,7 @@ mg1865::mg_20::26::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Toy ny adala izay manely afo sy zana-tsipïka ary fahafatesana,'
+  verse_text: 'Toy ny adala izay manely afo sy zana-tsipìka ary fahafatesana,'
 mg1865::mg_20::26::19:
   verse_version: mg1865
   verse_book: mg_20
@@ -6693,7 +6693,7 @@ mg1865::mg_20::29::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihaona ny malahelo sy ny mpampahory*; Jehovah no manazava ny mason''izy roa tonta. [*Na: mpampanana vola]'
+  verse_text: 'Mihaona ny malahelo sy ny mpampahory*; Jehovah no manazava ny mason''izy roa tonta. [*Na: mpampanàna vola]'
 mg1865::mg_20::29::14:
   verse_version: mg1865
   verse_book: mg_20

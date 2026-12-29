@@ -237,7 +237,7 @@ mg1865::mg_30::2::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay mitana tsipïka tsy hahajanona, ary ny faingan-tongotra tsy hahavonjy tena, izay mitaingin-tsoavaly tsy hahavonjy ny ainy;'
+  verse_text: 'Izay mitana tsipìka tsy hahajanona, ary ny faingan-tongotra tsy hahavonjy tena, izay mitaingin-tsoavaly tsy hahavonjy ny ainy;'
 mg1865::mg_30::2::16:
   verse_version: mg1865
   verse_book: mg_30
@@ -317,7 +317,7 @@ mg1865::mg_30::3::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ambarao ao an-tranoben''i Asdoda sy ao an-tranobe any amin''ny tany Egypta, ka ataovy hoe: Miangona any an-tendrombohitr''i Samaria ianareo, ary jereo ny tabataba be ao aminy sy ny fampahoriana* ao anatiny. [*Na: ny ampahorina]'
+  verse_text: 'Ambarao ao an-tranoben''i Asdoda sy ao an-tranobe any amin''ny tany Egypta, ka ataovy hoe: Miangòna any an-tendrombohitr''i Samaria ianareo, ary jereo ny tabataba be ao aminy sy ny fampahoriana* ao anatiny. [*Na: ny ampahorina]'
 mg1865::mg_30::3::10:
   verse_version: mg1865
   verse_book: mg_30
@@ -653,7 +653,7 @@ mg1865::mg_30::5::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Atsaharo ny finaonaonan''ny hiranareo*, fa maharenina Ahy; Fa tsy hihaino ny fanenon''ny lokanganareo* Aho. [*Hebreo: Hiranao, lokanganao]'
+  verse_text: 'Atsaharo ny finaonaonan''ny hiranareo*, fa maharenina Ahy; Fa tsy hihaino ny fanenon''ny lokanganareo** Aho. [*Hebreo: Hiranao] [**Hebreo: lokanganao]'
 mg1865::mg_30::5::24:
   verse_version: mg1865
   verse_book: mg_30
@@ -765,7 +765,7 @@ mg1865::mg_30::6::10:
   verse_number: 10
   verse_date_revised: '2022-10-24T04:42:03+0000'
   verse_title: null
-  verse_text: 'Ary ny havan''izay maty, na izay handevina* azy, dia hambeta azy ka hitondra ny faty hiala ao an-trano, dia hiteny amin''izay ao anaty trano hoe: Mbola misy ihany va ato aminao? Ary raha hoy izy: Tapitra! Dia hovaliana hoe: Mangina re! fa tsy tokony hotononina ny anaran''i Jehovah. [*Hebreo: handoro]'
+  verse_text: 'Ary ny havan''izay maty, na izay handevina* azy, dia hambeta azy ka hitondra ny faty hiala ao an-trano, dia hiteny amin''izay ao anaty trano hoe: Mbola misy ihany va ato aminao? Ary raha hoy izy: Tapitra! Dia hovaliana hoe: Mangìna re! fa tsy tokony hotononina ny anaran''i Jehovah. [*Hebreo: handoro]'
 mg1865::mg_30::6::11:
   verse_version: mg1865
   verse_book: mg_30
@@ -957,7 +957,7 @@ mg1865::mg_30::8::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ho tonga naonaona ny hira ao an-dapa* amin''izany andro izany, hoy Jehovah Tompo; Ho be ny faty, Hatraiza hatraiza no hanariany azy. Mangina re! [*Na: tempoly]'
+  verse_text: 'Ho tonga naonaona ny hira ao an-dapa* amin''izany andro izany, hoy Jehovah Tompo; Ho be ny faty, Hatraiza hatraiza no hanariany azy. Mangìna re! [*Na: tempoly]'
 mg1865::mg_30::8::4:
   verse_version: mg1865
   verse_book: mg_30
@@ -1053,7 +1053,7 @@ mg1865::mg_30::9::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny fahitana ny amin''ny handravana ny fanjakana be ota, sy ny hananganana indray ny tabernakelin''i Davida'
-  verse_text: 'Nahita ny Tompo nitsangana teo anilan''ny alitara aho, ka hoy Izy: Asio ny kapitaly hihetsiketsehan''ny tokonana, ary torotoroy hianjera amin''ny lohan''izy rehetra, ka izay sisa aminy dia hovonoiko amin''ny sabatra; Ary tsy hisy afa-mandositra izy, sady tsy hisy izay sisa ho afaka akory.'
+  verse_text: 'Nahita ny Tompo nitsangana teo anilan*''ny alitara aho, ka hoy Izy: Asio ny kapitaly hihetsiketsehan''ny tokonana, ary torotoroy hianjera amin''ny lohan''izy rehetra, ka izay sisa aminy dia hovonoiko amin''ny sabatra; Ary tsy hisy afa-mandositra izy, sady tsy hisy izay sisa ho afaka akory. [*Na: ambonin'']'
 mg1865::mg_30::9::2:
   verse_version: mg1865
   verse_book: mg_30

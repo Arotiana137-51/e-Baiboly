@@ -5,7 +5,7 @@ mg1865::mg_61::1::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fiarahabana, sy fananarana mba hitondra tena mendrika ny Kristiana'
-  verse_text: 'Simona Petera, mpanompo sy Apostolin''i Jesoa Kristy, mamangy izay efa nahazo finoana soa tahaka ny anay amin''ny fahamarinan''i Jesoa Kristy, Andriamanitsika sy Mpamonjy: [*Na: ny fahamarinan''Andriamanitra sy Jesoa Kristy, Mpamonjy antsika]'
+  verse_text: 'Simona Petera, mpanompo sy Apostolin''i Jesoa Kristy, mamangy izay efa nahazo finoana soa tahaka ny anay amin''ny fahamarinan''i Jesoa Kristy, Andriamanitsika sy Mpamonjy*: [*Na: ny fahamarinan''Andriamanitra sy Jesoa Kristy, Mpamonjy antsika]'
 mg1865::mg_61::1::2:
   verse_version: mg1865
   verse_book: mg_61
@@ -69,7 +69,7 @@ mg1865::mg_61::1::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izay tsy manana izany zavatra izany kosa dia toa jamba ka tsy mahajery lavitra, sady nanadino ny nanadiovana azy tamin''ny fahotany voalohany izy.'
+  verse_text: 'Fa izay tsy manana izany zavatra izany kosa dia toa jamba ka tsy mahajery lavitra, sady nanadino ny nanadiovana azy tamin''ny fahotany fahiny izy.'
 mg1865::mg_61::1::10:
   verse_version: mg1865
   verse_book: mg_61
@@ -245,7 +245,7 @@ mg1865::mg_61::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'indrindra fa izay mandeha araka ny fitarihan''ny nofo hila zava-mahaloto ka manamavo ny manana fahalehibiazana. Ireo efa olona sahisahy, mitompo teny fantatra sady tsy matahotra hiteny ratsy ny manana voninahitra.'
+  verse_text: 'indrindra fa izay mandeha araka ny fitarihan''ny nofo hila zava-mahaloto ka manamavo ny manana fahalehibiazana. Ireo dia olona sahisahy, mitompo teny fantatra sady tsy matahotra hiteny ratsy ny manana voninahitra.'
 mg1865::mg_61::2::11:
   verse_version: mg1865
   verse_book: mg_61
@@ -269,7 +269,7 @@ mg1865::mg_61::2::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary hiharan''ny ratsy ho valin''ny faharatsiany izy. Ataony ho zava-mahafinaritra ny velona vetivety amin''ny fy, ka be pentimpentina sy tsiny izy sady velona amin''ny fy eo amin''ny fanasam-pifankatiavany*, raha miara-mihinana aminareo, [*Na: amin''ny famitahany].'
+  verse_text: 'ary hiharan''ny ratsy ho valin''ny faharatsiany izy. Ataony ho zava-mahafinaritra ny ho velona vetivety amin''ny fy, ka be pentimpentina sy tsiny izy sady velona amin''ny fy eo amin''ny fanasam-pifankatiavany*, raha miara-mihinana aminareo, [*Na: amin''ny famitahany].'
 mg1865::mg_61::2::14:
   verse_version: mg1865
   verse_book: mg_61
@@ -277,7 +277,7 @@ mg1865::mg_61::2::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'manana maso feno fijangajangana, izay tsy mety mitsahatra amin''ny fahotana: dia mamitaka ny tsy miorina tsara izy; ary mampaharatra* ny fony amin''ny hafatratry ny fitiavany harena, dia zanaky ny fanozonana izy; [*Dikany araka ny grika: zatra amin''ny fitiavam-bola ny fony]'
+  verse_text: 'manana maso feno fijangajangana, izay tsy mety mitsahatra amin''ny fahotana: dia mamitaka ny tsy miorina tsara izy; ary mampahazatra ny fony amin''ny hafatratry ny fitiavany harena, dia zanaky ny fanozonana izy;'
 mg1865::mg_61::2::15:
   verse_version: mg1865
   verse_book: mg_61
@@ -293,7 +293,7 @@ mg1865::mg_61::2::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'nefa voanatra izy noho ny fahotany: ny boriky moana efa nanao feon''olona ka nisakana ny hadalan''ilay mpaminany.'
+  verse_text: 'nefa voanatra izy noho ny fahotany: ny boriky moana dia nanao feon''olona ka nisakana ny hadalan''ilay mpaminany.'
 mg1865::mg_61::2::17:
   verse_version: mg1865
   verse_book: mg_61
@@ -301,7 +301,7 @@ mg1865::mg_61::2::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ireo efa loharano ritra, zavona entin''ny tafio-drivotra, ka efa tehirizina ho azy ny fahamaintisan''ny maizina.'
+  verse_text: 'Ireo dia loharano ritra, zavona entin''ny tafio-drivotra, ka efa tehirizina ho azy ny fahamaintisan''ny maizina.'
 mg1865::mg_61::2::18:
   verse_version: mg1865
   verse_book: mg_61
@@ -469,7 +469,7 @@ mg1865::mg_61::3::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'tahaka ny ataony ao amin''ny epistiliny rehetra koa, fa milaza izany zavatra izany ao aminy izy; ary amin''ireo efa misy zavatra saro-pantarina, izay aolan''ny olona kely fahalalana* sady tsy miorina tsara, tahaka ny anaovany ny teny sasany amin''ny Soratra Masina koa, ka mahatonga fahaverezana ho an''ny tenany. [*Dikany araka ny grika: izay ahodin''ny olona kely fahalalana ny heviny]'
+  verse_text: 'tahaka ny ataony ao amin''ny epistiliny rehetra koa, fa milaza izany zavatra izany ao aminy izy; ary amin''ireo dia misy zavatra saro-pantarina, izay aolan''ny olona kely fahalalana* sady tsy miorina tsara, tahaka ny anaovany ny teny sasany amin''ny Soratra Masina koa, ka mahatonga fahaverezana ho an''ny tenany. [*Dikany araka ny grika: izay ahodin''ny olona kely fahalalana ny heviny]'
 mg1865::mg_61::3::17:
   verse_version: mg1865
   verse_book: mg_61

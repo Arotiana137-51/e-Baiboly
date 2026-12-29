@@ -93,7 +93,7 @@ mg1865::mg_27::1::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Masïna ianao, izahao toetra hafoloana izahay mpanomponao, ary aoka homena hanin-kotrana hohaninay sy rano hosotroinay.'
+  verse_text: 'Masìna ianao, izahao toetra hafoloana izahay mpanomponao, ary aoka homena hanin-kotrana hohaninay sy rano hosotroinay.'
 mg1865::mg_27::1::13:
   verse_version: mg1865
   verse_book: mg_27
@@ -229,7 +229,7 @@ mg1865::mg_27::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny mpanjaka namaly ka nanao hoe: Fantatro marimarina fa mandany andro foana ianareo, satria hitanareo fa efa niloa-bava aho.'
+  verse_text: 'Fa ny mpanjaka namaly ka nanao hoe: Fantatro marimarina fa mandany andro foana ianareo, satria hitanareo fa efa niloa-bava aho*. [*Na: efa hadinoko ilay nonofisiko]'
 mg1865::mg_27::2::9:
   verse_version: mg1865
   verse_book: mg_27
@@ -677,7 +677,7 @@ mg1865::mg_27::3::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ankehitriny raha miomana ianareo amin''izay handrenesanareo ny fanenon''ny anjomara sy ny samboka sy ny valiha sy ny symponia sy ny sobaba sy ny lokanga ary ny zava-maneno isan-karazany ka miankohoka sy mivavaka amin''ny sariolona izay nataoko, dia tsara izany; fa raha tsy mety mivavaka kosa ianareo, dia hatsipy miaraka amin''izay ho ao anatin''ny lafaoro misy afo mirehitra; ary iza moa izany Andriamanitra hahavonjy anareo amin''ny tanako izany?'
+  verse_text: 'Ankehitriny raha miomana ianareo amin''izay handrenesanareo ny fanenon''ny anjomara sy ny sobaba sy ny lokanga sy ny samboka sy ny valiha sy ny symponia ary ny zava-maneno isan-karazany ka miankohoka sy mivavaka amin''ny sariolona izay nataoko, dia tsara izany; fa raha tsy mety mivavaka kosa ianareo, dia hatsipy miaraka amin''izay ho ao anatin''ny lafaoro misy afo mirehitra; ary iza moa izany Andriamanitra hahavonjy anareo amin''ny tanako izany?'
 mg1865::mg_27::3::16:
   verse_version: mg1865
   verse_book: mg_27
@@ -757,7 +757,7 @@ mg1865::mg_27::3::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izy: Ka no indro aho mahita efa-dahy tsy mifatotra, mandehandeha eo anaty afo, nefa tsy maninona akory izy; ary ny fijery ilay fahefatra dia toa zanak''ireo andriamanitra.'
+  verse_text: 'Ary hoy izy: Ka no indro aho mahita efa-dahy tsy mifatotra, mandehandeha eo anaty afo, nefa tsy maninona tsy maninona akory izy; ary ny fijery ilay fahefatra dia toa zanak''ireo andriamanitra.'
 mg1865::mg_27::3::26:
   verse_version: mg1865
   verse_book: mg_27
@@ -821,7 +821,7 @@ mg1865::mg_27::3::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Akory ny halehiben''ny famantarany*! Ny fanjakany dia fanjakana mandrakizay, ary ny fanapahany dia hahatratra ny taranaka fara mandimby. [*Dikany araka ny aramea: ary akory ny herin''ny fahagagana ataony!]'
+  verse_text: 'Akory ny halehiben''ny famantarany! Ary akory ny herin''ny fahagagany! Ny fanjakany dia fanjakana mandrakizay, ary ny fanapahany dia hahatratra ny taranaka fara mandimby.'
 mg1865::mg_27::4::1:
   verse_version: mg1865
   verse_book: mg_27
@@ -1381,7 +1381,7 @@ mg1865::mg_27::6::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ireo lehilahy ireo: Tsy ho hitantsika izay hiampangantsika io Daniela io raha tsy ny amin''ny lalan''Andriamaniny no misy hitantsika hiampangana azy.'
+  verse_text: 'Dia hoy ireo lehilahy ireo: Tsy ho hitantsika izay hiampangantsika io Daniela io raha tsy ny amin''ny lalàn''Andriamaniny no misy hitantsika hiampangana azy.'
 mg1865::mg_27::6::7:
   verse_version: mg1865
   verse_book: mg_27
@@ -1549,7 +1549,7 @@ mg1865::mg_27::6::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Manao lalàna aho mba hangovitan''ny olona sy hatahorany eo anatrehan''Andriamanitr''i Daniela eran''ny fanjakako rehetra; fa Izy no Andriamanitra velona sady maharitra mandrakizay; ny fanjakany haharitra hatramin''ny farany.'
+  verse_text: 'Manao lalàna aho mba hangovitan''ny olona sy hatahorany eo anatrehan''Andriamanitr''i Daniela eran''ny fanjakako rehetra; fa Izy no Andriamanitra velona sady maharitra mandrakizay; ny fanjakany tsy ho rava, ary ny fanapahany haharitra hatramin''ny farany.'
 mg1865::mg_27::6::28:
   verse_version: mg1865
   verse_book: mg_27
@@ -2629,7 +2629,7 @@ mg1865::mg_27::11::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa ny sambon''i Kitima ho avy namely azy, ka dia ho kivy izy ka hiverina ary hisafoaka amin''ny fanekena masina ka hamely; eny, hiverina izy ka hisaina ny amin''ireo efa mahafoy ny fanekena masina.'
+  verse_text: 'fa ny sambon''i Kitima ho avy hamely azy, ka dia ho kivy izy ka hiverina ary hisafoaka amin''ny fanekena masina ka hamely; eny, hiverina izy ka hisaina ny amin''ireo efa mahafoy ny fanekena masina.'
 mg1865::mg_27::11::31:
   verse_version: mg1865
   verse_book: mg_27

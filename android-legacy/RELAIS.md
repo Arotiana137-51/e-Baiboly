@@ -179,12 +179,20 @@ fichier est le témoin qu'on se passe.
   - Tout est listé dans `text-check/portions/notes-dikany.md` pour la relecture du mainteneur.
     Outils (scratchpad) : `rare.py`, `obscure2.py`, `obscure4.py` (composés et élidés), `ctx.py`,
     `ctx4.py`, `dikany2.py`, `dec-lot*.py`, `widgetcheck.py`.
-  Le texte imprimé reste à voir pour les fins de versets perdues ou rétablies (Mpitsara 11:27,
-  Genesisy 41:56, Nomery 7:86, 8:22, 18:9, 18:15, I Samoela 25:21, II Samoela 17:22, 17:27,
-  Josoa 13:6, II Mpanjaka 7:18, Deoteronomia 28:65), et le recueil imprimé pour FFPM 655:3 et
-  825:4. Outils de plus (scratchpad) : night.py (liste à appliquer depuis une portion de nuit),
-  review.py, next.sh, hy.js (un cantique avec ses autres copies), pptxt.py (texte des diapositives
-  FJKM).
+  - Bible imprimée de 1889 (28 et 29 déc.), Bible 20261243 et cantiques 20261230 : tout le texte comparé mot
+    à mot avec le livre (domaine public, archive.org `nysoratramasinad00lond`) et la copie CrossWire. 1 077 versets
+    ou titres changés : phrases et petits mots tombés, mots échangés, notes cassées, accents qui changent le sens
+    (lalana / lalàna, tanana / tanàna, ordres), ponctuation. 38 corrections de décembre sont annulées : c'étaient
+    de vrais vieux mots. Détail, règle et outils : `text-check/portions/bible-imprimee.md` (et `.txt` pour la liste),
+    `text-check/scripts/imprime/`. Le correctif `docs/patches/bible/20261243.json` est prêt sur la branche, pas
+    encore sur `main` : à publier avec l'accord du mainteneur seulement.
+  - Cantiques 20261230 : 10 corrections (8 oubliées des portions p032 et p033, plus Fifohazana 248). Pas de
+    correctif Internet, elles partent avec la prochaine version des applis.
+  - Ne pas lire bible.com par script : ses conditions l'interdisent.
+  Le recueil imprimé reste à voir pour FFPM 655:3 et 825:4. Reste aussi à comparer FFPM, FF et Antema mot à mot
+  avec `text-check/ref/fihirana-org.json` et les diapositives FJKM. Outils de plus (scratchpad) : night.py (liste
+  à appliquer depuis une portion de nuit), review.py, next.sh, hy.js (un cantique avec ses autres copies),
+  pptxt.py (texte des diapositives FJKM).
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/
   - Générée par `scripts/buildDownloadPage.js` (tests :
     `__tests__/buildDownloadPage.test.ts`, 12 tests). Pour la refaire :

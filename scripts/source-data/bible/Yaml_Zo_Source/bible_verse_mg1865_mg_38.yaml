@@ -61,7 +61,7 @@ mg1865::mg_38::1::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nahita tamin''ny alina aho fa, indro, nisy lehilahy nitaingina soavaly mena ka nijanona teny amin''ny rotra* teny an-dohasaha*, ary teo aoriany nisy soavaly mena sy mavo ary fotsy. [*myrta] [**Na: amin''ny alokaloka]'
+  verse_text: 'Nahita tamin''ny alina aho fa, indro, nisy lehilahy nitaingina soavaly mena ka nijanona teny amin''ny rotra* teny an-dohasaha**, ary teo aoriany nisy soavaly mena sy mavo ary fotsy. [*myrta] [**Na: amin''ny alokaloka]'
 mg1865::mg_38::1::9:
   verse_version: mg1865
   verse_book: mg_38
@@ -197,7 +197,7 @@ mg1865::mg_38::2::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao taminy hoe: Mihazakazaha, ka milazà amin''io zatovo io hoe: Honenana toy ny tanana tsy mimanda Jerosalema noho ny hamaroan''ny olona sy ny biby fiompy ao aminy.'
+  verse_text: 'ka nanao taminy hoe: Mihazakazaha, ka milazà amin''io zatovo io hoe: Honenana toy ny tanàna tsy mimanda Jerosalema noho ny hamaroan''ny olona sy ny biby fiompy ao aminy.'
 mg1865::mg_38::2::9:
   verse_version: mg1865
   verse_book: mg_38
@@ -269,7 +269,7 @@ mg1865::mg_38::2::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mangina eo anatrehan''i Jehovah, ry nofo rehetra! fa nifoha avy ao amin''ny fitoerany masina Izy.'
+  verse_text: 'Mangìna eo anatrehan''i Jehovah, ry nofo rehetra! fa nifoha avy ao amin''ny fitoerany masina Izy.'
 mg1865::mg_38::3::1:
   verse_version: mg1865
   verse_book: mg_38
@@ -517,7 +517,7 @@ mg1865::mg_38::5::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: '(ary, indro, nisy vongam-piraka boribory naingaina) ary io no vehivavy iray mipetraka ao anatin''ny vata famarana*. [*Hebreo: efaha]'
+  verse_text: '(ary, indro, nisy vongam-piraka boribory naingaina); ary io no vehivavy iray mipetraka ao anatin''ny vata famarana*. [*Hebreo: efaha]'
 mg1865::mg_38::5::8:
   verse_version: mg1865
   verse_book: mg_38
@@ -869,7 +869,7 @@ mg1865::mg_38::8::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa amin''izay kosa dia tsy ho toy ny tamin''ny fahiny intsony amin''ny sisa amin''ity firenena ity Aho, hoy Jehovah, Tompon''ny maro.'
+  verse_text: 'Fa amin''izao kosa dia tsy ho toy ny tamin''ny fahiny intsony amin''ny sisa amin''ity firenena ity Aho, hoy Jehovah, Tompon''ny maro.'
 mg1865::mg_38::8::12:
   verse_version: mg1865
   verse_book: mg_38
@@ -901,7 +901,7 @@ mg1865::mg_38::8::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia ho toy izany kosa no hisainako hanisy soa an''i Jerosalema sy ny taranak''i Joda amin''izao andro izao: aza matahotra ianareo.'
+  verse_text: 'dia ho toy izany kosa no nisainako hanisy soa an''i Jerosalema sy ny taranak''i Joda amin''izao andro izao: aza matahotra ianareo.'
 mg1865::mg_38::8::16:
   verse_version: mg1865
   verse_book: mg_38
@@ -973,7 +973,7 @@ mg1865::mg_38::9::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny handravana ny firenena maro, sy ny voninahitra ho azon''i Ziona kosa'
-  verse_text: 'Teny faminaniana avy tamin''i Jehovah ny amin''ny loza hanjo ny tany Hadraka, Ary Damaskosy no hiharany — Fa ny mason''i Jehovah mandinika ny olombelona* Mbamin''ny firenena rehetra amin''ny Isiraely - [*Na: fa mijery an''i Jehovah ny mason''ny olombelona]'
+  verse_text: 'Teny faminaniana avy tamin''i Jehovah ny amin''ny loza hanjo ny tany Hadraka, Ary Damaskosy no hiharany — Fa ny mason''i Jehovah mandinika ny olombelona* Mbamin''ny firenena rehetra amin''ny Isiraely — [*Na: fa mijery an''i Jehovah ny mason''ny olombelona]'
 mg1865::mg_38::9::2:
   verse_version: mg1865
   verse_book: mg_38
@@ -1069,7 +1069,7 @@ mg1865::mg_38::9::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa nohenjaniko ho Ahy Joda, Efraima nataoko zana-tsipïka; Ary hotairiko ny zanakao, ry Ziona, hiady amin''ny zanakao, ry Grisia, Ary hataoko toy ny sabatry ny lehilahy mahery ianao,'
+  verse_text: 'Fa nohenjaniko ho Ahy Joda, Efraima nataoko zana-tsipìka; Ary hotairiko ny zanakao, ry Ziona, hiady amin''ny zanakao, ry Grisia, Ary hataoko toy ny sabatry ny lehilahy mahery ianao,'
 mg1865::mg_38::9::14:
   verse_version: mg1865
   verse_book: mg_38
@@ -1077,7 +1077,7 @@ mg1865::mg_38::9::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jehovah hiseho ao aminy, Ka handeha toy ny helatra ny zana-tsipïkany, Jehovah Tompo hitsoka anjomara Ka handeha amin''ny tafio-drivotra any atsimo.'
+  verse_text: 'Ary Jehovah hiseho ao aminy, Ka handeha toy ny helatra ny zana-tsipìkany, Jehovah Tompo hitsoka anjomara Ka handeha amin''ny tafio-drivotra any atsimo.'
 mg1865::mg_38::9::15:
   verse_version: mg1865
   verse_book: mg_38
@@ -1133,7 +1133,7 @@ mg1865::mg_38::10::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Avy ao aminy no hihavian''ny fehizoro, Avy ao aminy no hihavian''ny fihantonan-javatra, Avy ao aminy no hihavian''ny tsipïka fiadiana, Avy ao aminy no hihavian''ny mpampahory rehetra.'
+  verse_text: 'Avy ao aminy no hihavian''ny fehizoro, Avy ao aminy no hihavian''ny fihantonan-javatra, Avy ao aminy no hihavian''ny tsipìka fiadiana, Avy ao aminy no hihavian''ny mpampahory rehetra.'
 mg1865::mg_38::10::5:
   verse_version: mg1865
   verse_book: mg_38
@@ -1221,7 +1221,7 @@ mg1865::mg_38::11::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Injay! fidradradradran''ny mpiandry ondry! Fa rava ny voninahiny; Injay! fieron''ny liona tanora! Fa rava ny kirihitrala eny amoron*''i Jordana [*heb. reharehany]'
+  verse_text: 'Injay! fidradradradran''ny mpiandry ondry! Fa rava ny voninahiny; Injay! fieron''ny liona tanora! Fa rava ny kirihitrala eny amoron*''i Jordana [*Hebreo: reharehany]'
 mg1865::mg_38::11::4:
   verse_version: mg1865
   verse_book: mg_38
@@ -1493,7 +1493,7 @@ mg1865::mg_38::13::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hisy hanao aminy hoe: Ka inona itony ratra amin*''ny tananao itony? Dia hovaliany hoe: Naratra tao an-tranon''ny sakaizako ireny. [*heb. anelanelan'']'
+  verse_text: 'Dia hisy hanao aminy hoe: Ka inona itony ratra amin*''ny tananao itony? Dia hovaliany hoe: Naratra tao an-tranon''ny sakaizako ireny. [*Hebreo: anelanelan'']'
 mg1865::mg_38::13::7:
   verse_version: mg1865
   verse_book: mg_38
@@ -1517,7 +1517,7 @@ mg1865::mg_38::13::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ho entiko miditra amin''ny afo ny ampahatelony, ary harendrika toy ny fandrendrika volafotsy izy, ary hizahako toetra toy ny fizaha toetra ny volamena izy; hiantso ny anarako izy, ary Izaho hamaly azy; Izaho hanao hoe: Oloko izy ary izy hanao hoe: Jehovah no Andriamanitro.'
+  verse_text: 'Ary ho entiko miditra amin''ny afo ny ampahatelony, ary harendriko toy ny fandrendrika volafotsy izy, ary hizahako toetra toy ny fizaha toetra ny volamena izy; hiantso ny anarako izy, ary Izaho hamaly azy; Izaho hanao hoe: Oloko izy ary izy hanao hoe: Jehovah no Andriamanitro.'
 mg1865::mg_38::14::1:
   verse_version: mg1865
   verse_book: mg_38

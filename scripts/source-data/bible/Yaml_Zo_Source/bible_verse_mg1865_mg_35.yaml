@@ -93,7 +93,7 @@ mg1865::mg_35::1::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy hatrizay hatrizay va Ianao, Jehovah Andriamanitro, Iray Masiko? Tsy ho faty izahay; Ry Jehovah ô, ho famaizana no nanendrenao ireny, Ry Vatolampy o, fananarana no nanangananao azy.'
+  verse_text: 'Tsy hatrizay hatrizay va Ianao, Jehovah Andriamanitro, Iray Masiko? Tsy ho faty izahay; Ry Jehovah ô, ho famaizana no nanendrenao ireny, Ry Vatolampy o, ho fananarana no nanangananao azy.'
 mg1865::mg_35::1::13:
   verse_version: mg1865
   verse_book: mg_35
@@ -133,7 +133,7 @@ mg1865::mg_35::1::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa noho izany dia hanaisotra ny ao amin''ny haratony va izy Ary hamono firenena mandrakariva ka tsy hiantra?'
+  verse_text: 'Koa noho izany dia hanaisotra ny ao amin''ny tandrohony* va izy Ary hamono firenena mandrakariva ka tsy hiantra? [*Dikany araka ny hebreo: haratony]'
 mg1865::mg_35::2::1:
   verse_version: mg1865
   verse_book: mg_35
@@ -181,7 +181,7 @@ mg1865::mg_35::2::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy hanao oha-teny hamelezana azy va ireto rehetra ireto? Tsy hanao eson-teny sy fitenenana* hanoherana azy va izy ka hanao hoe: Lozan''izay mahery mandroaka ny tsy azy! Mandra-pahoviana! dia ilay mivesatra ny zavatra nalaina ho tsatòka! [*Hebreo: fampanonona]'
+  verse_text: 'Tsy hanao oha-teny hamelezana azy va ireto rehetra ireto? Tsy hanao eson-teny sy fitenenana* hanoherana azy va izy ka hanao hoe: Lozan''izay mahery mandraoka ny tsy azy! Mandra-pahoviana! — dia ilay mivesatra ny zavatra nalaina ho tsatòka. [*Hebreo: fampanonona]'
 mg1865::mg_35::2::7:
   verse_version: mg1865
   verse_book: mg_35
@@ -205,7 +205,7 @@ mg1865::mg_35::2::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozan''izay fatra-pila harena amin''ny tsy marina ho an''ny taranany, Hanaovany ny akaniny any amin''ny avo, Mba tsy ho tratry ny tanan''ny loza!'
+  verse_text: 'Lozan''izay fatra-pila harena amin''ny tsy marina ho an''ny taranany, Hanaovany ny akaniny any amin''ny avo, Mba tsy ho tratry ny tanan''ny loza.'
 mg1865::mg_35::2::10:
   verse_version: mg1865
   verse_book: mg_35
@@ -253,7 +253,7 @@ mg1865::mg_35::2::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lozan''izay mampisotro divay ny namany Dia ianao izay manampy fahatezerana ka mampahamano* azy, Mba hijery ny fitanjahany; [*Dikany araka ny hebreo: mampamamo azy]'
+  verse_text: 'Lozan''izay mampisotro divay ny namany Dia ianao izay manampy fahatezerana ka mampahamamo azy, Mba hijery ny fitanjahany;'
 mg1865::mg_35::2::16:
   verse_version: mg1865
   verse_book: mg_35
@@ -293,7 +293,7 @@ mg1865::mg_35::2::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehovah dia ao amin''ny tempoliny masina; Mangina eo anatrehany, ry tany rehetra!'
+  verse_text: 'Jehovah dia ao amin''ny tempoliny masina; Mangìna eo anatrehany, ry tany rehetra!'
 mg1865::mg_35::3::1:
   verse_version: mg1865
   verse_book: mg_35
@@ -317,7 +317,7 @@ mg1865::mg_35::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tamy avy any Temana Andriamanitra, Dia ny iray Masina avy any an-tendrombohitra Parana*. Manarona ny lanitra ny voninahiny, Ary manenika ny tany ny fiderana Azy. [*Sela]'
+  verse_text: 'Tamy avy any Temana Andriamanitra, Dia ny iray Masina avy any an-tendrombohitra Parana. [Sela.] Manarona ny lanitra ny voninahiny, Ary manenika ny tany ny fiderana Azy.'
 mg1865::mg_35::3::4:
   verse_version: mg1865
   verse_book: mg_35
@@ -365,7 +365,7 @@ mg1865::mg_35::3::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nalan-tsarona ny tsipïkanao; Efa nianianana ny fikapohan''ny teny*. [*Sela] Namakivaky ny tany Ianao mba hisy ony. [*Na: ny fiainana tamin''ny firenena dia teny]'
+  verse_text: 'Nalan-tsarona ny tsipìkanao; Efa nianianana ny fikapohan''ny teny*. [Sela.] Namakivaky ny tany Ianao mba hisy ony. [*Na: ny fiainana tamin''ny firenena dia teny]'
 mg1865::mg_35::3::10:
   verse_version: mg1865
   verse_book: mg_35
@@ -381,7 +381,7 @@ mg1865::mg_35::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny masoandro sy ny volana niditra teo amin''ny fitoerany, Noho ny fahazavan''ny zana-tsipïkanao mitsoriaka Sy ny fanelatselatry ny lefonao mamirapiratra.'
+  verse_text: 'Ny masoandro sy ny volana niditra teo amin''ny fitoerany, Noho ny fahazavan''ny zana-tsipìkanao mitsoriaka Sy ny fanelatselatry ny lefonao mamirapiratra.'
 mg1865::mg_35::3::12:
   verse_version: mg1865
   verse_book: mg_35
@@ -397,7 +397,7 @@ mg1865::mg_35::3::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mivoaka hamonjy ny olonao Ianao, dia hamonjy ny voahosotrao; Torotoroinao ny tapenaky ny tranon*''ny ratsy fanahy, Ka ahariharinao hatreo an-tenatenany** ny fanorenany. [*sela, *Hebreo: lohan''] [**an-katony]'
+  verse_text: 'Mivoaka hamonjy ny olonao Ianao, dia hamonjy ny voahosotrao; Torotoroinao ny tapenaky ny tranon*''ny ratsy fanahy, Ka ahariharinao hatreo an-tenatenany** ny fanorenany. [*Hebreo: lohan''] [**an-katony] [Sela.]'
 mg1865::mg_35::3::14:
   verse_version: mg1865
   verse_book: mg_35

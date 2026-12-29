@@ -29,7 +29,7 @@ mg1865::mg_45::1::4:
   verse_number: 4
   verse_date_revised: '2022-07-22T12:33:58+0000'
   verse_title: null
-  verse_text: 'ary naseho* tamin-kery ho Zanak''Andriamanitra** araka ny fanahin''ny fahamasinana tamin''ny fitsanganany tamin''ny maty, - dia Jesoa Kristy Tompontsika, [*Na: notendrena] [** Na: naseho ho Zanak''Andriamanitra mahery]'
+  verse_text: 'ary naseho* tamin-kery ho Zanak''Andriamanitra** araka ny fanahin''ny fahamasinana tamin''ny fitsanganany tamin''ny maty, — dia Jesoa Kristy Tompontsika, [*Na: notendrena] [** Na: naseho ho Zanak''Andriamanitra mahery]'
 mg1865::mg_45::1::5:
   verse_version: mg1865
   verse_book: mg_45
@@ -45,7 +45,7 @@ mg1865::mg_45::1::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ianareo koa, izay isan''ireny, dia voantso ho an''i Jesoa Kristy, -'
+  verse_text: 'ary ianareo koa, izay isan''ireny, dia voantso ho an''i Jesoa Kristy, —'
 mg1865::mg_45::1::7:
   verse_version: mg1865
   verse_book: mg_45
@@ -85,7 +85,7 @@ mg1865::mg_45::1::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa maniry hahita anareo aho hanomezako anareo fahasoavam-panahy ho anareo, mba hampaharezina ianareo,'
+  verse_text: 'Fa maniry hahita anareo aho hanomezako fahasoavam-panahy ho anareo, mba hampaherezina ianareo,'
 mg1865::mg_45::1::12:
   verse_version: mg1865
   verse_book: mg_45
@@ -293,7 +293,7 @@ mg1865::mg_45::2::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny ditranao sy ny fonao tsy mibebaka no irakatenao* fahatezerana ho anao amin''ny andro fahatezerana sy fampisehoana ny fitsarana marin''Andriamanitra, [*Dikany araka ny grika: angoninao ho anao]'
+  verse_text: 'Fa ny ditranao sy ny fonao tsy mibebaka no iraketanao fahatezerana ho anao amin''ny andro fahatezerana sy fampisehoana ny fitsarana marin''Andriamanitra,'
 mg1865::mg_45::2::6:
   verse_version: mg1865
   verse_book: mg_45
@@ -509,7 +509,7 @@ mg1865::mg_45::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ahoana kosa ary? Raha tsy nino ny sasany, moa ny tsy finoanay va hahafoana ny fahamarinan''Andriamanitra?'
+  verse_text: 'Fa ahoana kosa ary? Raha tsy nino ny sasany, moa ny tsy finoany va hahafoana ny fahamarinan''Andriamanitra?'
 mg1865::mg_45::3::4:
   verse_version: mg1865
   verse_book: mg_45
@@ -525,7 +525,7 @@ mg1865::mg_45::3::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha ny tsy fahamarinantsika no mampiseho ny fahamarinan''Andriamanitra, ahoana ary no holazaintsika? Tsy marina angaha Andriamanitra Izay mandatsaka ny fahatezerany! - miteny araka ny fanaon''ny olona aho -'
+  verse_text: 'Fa raha ny tsy fahamarinantsika no mampiseho ny fahamarinan''Andriamanitra, ahoana ary no holazaintsika? Tsy marina angaha Andriamanitra Izay mandatsaka ny fahatezerany! — miteny araka ny fanaon''ny olona aho —'
 mg1865::mg_45::3::6:
   verse_version: mg1865
   verse_book: mg_45
@@ -861,7 +861,7 @@ mg1865::mg_45::4::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa finoana no andovana, mba ho araka ny fahasoavana, hahatò ny teny fikasana ho an''ny taranaka rehetra,- tsy ho an''izay amin''ny lalàna ihany, fa ho an''izay amin''ny finoan''i Abrahama koa, dia ilay razantsika rehetra -'
+  verse_text: 'Koa finoana no andovana, mba ho araka ny fahasoavana, hahatò ny teny fikasana ho an''ny taranaka rehetra,- tsy ho an''izay amin''ny lalàna ihany, fa ho an''izay amin''ny finoan''i Abrahama koa, dia ilay razantsika rehetra —'
 mg1865::mg_45::4::17:
   verse_version: mg1865
   verse_book: mg_45
@@ -869,7 +869,7 @@ mg1865::mg_45::4::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'araka ny voasoratra hoe: Nataoko ho rain''ny firenena maro ianao (Genesisy 17:5) - teo anatrehan''izay ninoany, dia Andriamanitra Izay mamelona ny maty sy miantso ny tsy misy toy ny misy.'
+  verse_text: 'araka ny voasoratra hoe: Nataoko ho rain''ny firenena maro ianao (Genesisy 17:5) — teo anatrehan''izay ninoany, dia Andriamanitra Izay mamelona ny maty sy miantso ny tsy misy toy ny misy.'
 mg1865::mg_45::4::18:
   verse_version: mg1865
   verse_book: mg_45
@@ -997,7 +997,7 @@ mg1865::mg_45::5::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Andriamanitra mampiseho* ny fitiavany antsika, fa fony mbola mpanota isika, dia maty hamonjy antsika Kristy.'
+  verse_text: 'Fa Andriamanitra mampiseho* ny fitiavany antsika, fa fony mbola mpanota isika, dia maty hamonjy antsika Kristy. [*Na: midera]'
 mg1865::mg_45::5::9:
   verse_version: mg1865
   verse_book: mg_45
@@ -1541,7 +1541,7 @@ mg1865::mg_45::8::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'satria fandrafiana an''Andriamanitra ny fihevitry ny nofo; fa tsy manaiky ny lalàn''Andriamanitra, sady tsy hainy akory izany.'
+  verse_text: 'satria fandrafiana an''Andriamanitra ny fihevitry ny nofo; fa tsy manaiky ny lalàn''Andriamanitra izy, sady tsy hainy akory izany.'
 mg1865::mg_45::8::8:
   verse_version: mg1865
   verse_book: mg_45
@@ -1565,7 +1565,7 @@ mg1865::mg_45::8::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha Kristy no mitoetra ao anatinareo, na dia maty ihany aza ny tena noho ny ota*, dia fiainana kosa ny fanahy noho ny fanamarinana. [*Na: na dia maty ny tena noho ny ota, fa]'
+  verse_text: 'Fa raha Kristy no mitoetra ao anatinareo, na dia maty ihany aza ny tena noho ny ota*, dia fiainana kosa ny fanahy noho ny fahamarinana. [*Na: na dia maty ny tena noho ny ota, fa]'
 mg1865::mg_45::8::11:
   verse_version: mg1865
   verse_book: mg_45
@@ -2189,7 +2189,7 @@ mg1865::mg_45::10::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa tsy izy rehetra no nanaiky ny teny soa mahafaly*. Fa hoy Isaia: Jehovah ô, iza no nino ny teny nampitondraina anay? (Isaia 53:1.)'
+  verse_text: 'Nefa tsy izy rehetra no nanaiky ny teny soa mahafaly*. Fa hoy Isaia: Jehovah ô, iza no nino ny teny nampitondraina anay? (Isaia 53:1.) [*Na: filazantsara]'
 mg1865::mg_45::10::17:
   verse_version: mg1865
   verse_book: mg_45
@@ -2205,7 +2205,7 @@ mg1865::mg_45::10::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy izaho: Sao tsy nahare izy? Tsia; fa Efa nivoaka ho any amin''ny tany rehetra ny feony, Ary ny teniny hatramin''ny faran''izao rehetra izao (Salamo 19:4). [*Na: filazantsara]'
+  verse_text: 'Fa hoy izaho: Sao tsy nahare izy? Tsia; fa Efa nivoaka ho any amin''ny tany rehetra ny feony, Ary ny teniny hatramin''ny faran''izao rehetra izao (Salamo 19:4).'
 mg1865::mg_45::10::19:
   verse_version: mg1865
   verse_book: mg_45
@@ -2349,7 +2349,7 @@ mg1865::mg_45::11::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha ny fanariana azy no fampihavanana izao tontolo izao, tsy ho fitsanganana* amin''ny maty ny fandraisana azy? [*Grika: fiainana]'
+  verse_text: 'Fa raha ny fanariana azy no fampihavanana izao tontolo izao, tsy ho fitsanganana* amin''ny maty va ny fandraisana azy? [*Grika: fiainana]'
 mg1865::mg_45::11::16:
   verse_version: mg1865
   verse_book: mg_45
@@ -2365,7 +2365,7 @@ mg1865::mg_45::11::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha notapahina ny sampany sasany, ary ianao izay tahaka ny hazo oliva maniry ho azy kosa no natsofoka teo aminy mba niombona ny fakan''ny menaky* ny hazo oliva [*Na: (fakany sy ny menaky)]'
+  verse_text: 'Fa raha notapahina ny sampany sasany, ary ianao izay tahaka ny hazo oliva maniry ho azy kosa no natsofoka teo aminy ka mba niombona ny fakan''ny menaky* ny hazo oliva [*Na: (fakany sy ny menaky)]'
 mg1865::mg_45::11::18:
   verse_version: mg1865
   verse_book: mg_45
@@ -2437,7 +2437,7 @@ mg1865::mg_45::11::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary amin''izany dia hovonjena avokoa ny Isiraely rehetra, - araka ny voasoratra hoe: Hivoaka avy any Ziona ny Mpanafaka, Ary hampiala ny haratsiam-panahy amin''i Jakoba Izy;'
+  verse_text: 'ary amin''izany dia hovonjena avokoa ny Isiraely rehetra, — araka ny voasoratra hoe: Hivoaka avy any Ziona ny Mpanafaka, Ary hampiala ny haratsiam-panahy amin''i Jakoba Izy;'
 mg1865::mg_45::11::27:
   verse_version: mg1865
   verse_book: mg_45
@@ -2469,7 +2469,7 @@ mg1865::mg_45::11::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tahaka anareo tsy nanaiky an''Andriamanitra fahiny, nefa ankehitriny ny tsy faneken''ireny no nahazoanareo famindram-po,'
+  verse_text: 'Fa tahaka anareo izay tsy nanaiky an''Andriamanitra fahiny, nefa ankehitriny ny tsy faneken''ireny no nahazoanareo famindram-po,'
 mg1865::mg_45::11::31:
   verse_version: mg1865
   verse_book: mg_45
@@ -2533,7 +2533,7 @@ mg1865::mg_45::12::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary aza manaraka ny fanaon''izao tontolo izao; fa miovà amin''ny fanavaozana ny saina, hamantaranareo ny sitrapon''Andriamanitra, dia izay tsara sady ankasitrahana no marina*. [*Grika: tanteraka].'
+  verse_text: 'Ary aza manaraka ny fanaon''izao tontolo izao; fa miovà amin''ny fanavaozana ny saina, hamantaranareo ny sitrapon''Andriamanitra, dia izay tsara sady ankasitrahana no marina*. [*Grika: tanteraka]'
 mg1865::mg_45::12::3:
   verse_version: mg1865
   verse_book: mg_45
@@ -2541,7 +2541,7 @@ mg1865::mg_45::12::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa noho ny fahasoavana nomena ahy dia izao no lazaiko amin''ny olona rehetra izay eo aminareo: Aza mihevitra mihoatra noho izay tokony hoheverina; fa mihevera izay onony araka ny ohatry ny finoana izay nozarain''Andriamanitra ho anareo avy.'
+  verse_text: 'Fa noho ny fahasoavana nomena ahy dia izao no lazaiko amin''ny olona rehetra izay eo aminareo: Aza miavonavon-kevitra ka mihevitra mihoatra noho izay tokony hoheverina; fa mihevera izay onony araka ny ohatry ny finoana izay nozarain''Andriamanitra ho anareo avy.'
 mg1865::mg_45::12::4:
   verse_version: mg1865
   verse_book: mg_45
@@ -2973,7 +2973,7 @@ mg1865::mg_45::14::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny finoana izay anananao dia hazony ho anao eo anatrehan''Andriamanitra. Sambatra izay tsy manameloka ny tenany amin''izay zavatra ekeny.'
+  verse_text: 'Ny finoana izay anananao dia hazòny ho anao eo anatrehan''Andriamanitra. Sambatra izay tsy manameloka ny tenany amin''izay zavatra ekeny.'
 mg1865::mg_45::14::23:
   verse_version: mg1865
   verse_book: mg_45
@@ -3437,7 +3437,7 @@ mg1865::mg_45::16::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: 24 Ho aminareo rehetra anie ny fahasoavan''i Jesoa Kristy Tompontsika Amena]'
+  verse_text: '* [*Ampio hoe: Ho aminareo rehetra anie ny fahasoavan''i Jesoa Kristy Tompontsika Amena]'
 mg1865::mg_45::16::25:
   verse_version: mg1865
   verse_book: mg_45

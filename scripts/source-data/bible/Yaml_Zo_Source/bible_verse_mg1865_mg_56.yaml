@@ -53,7 +53,7 @@ mg1865::mg_56::1::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny mpitandrina* dia tsy maintsy ho tsy manan-tsiny, fa mpitandrina ny an''Andriamanitra, tsy mitompo teny fantatra, tsy mora tezitra, tsy mpimamo lian''ady, tsy mpikapoka, tsy tia harena maloto,'
+  verse_text: 'Fa ny mpitandrina* dia tsy maintsy ho tsy manan-tsiny, fa mpitandrina ny an''Andriamanitra, tsy mitompo teny fantatra, tsy mora tezitra, tsy mpimamo lian''ady, tsy mpikapoka, tsy tia harena maloto, [*Grika: episkopo]'
 mg1865::mg_56::1::8:
   verse_version: mg1865
   verse_book: mg_56
@@ -77,7 +77,7 @@ mg1865::mg_56::1::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa maro no maditra, mpitaria foana* sy mpamitaka, indrindra fa ny avy amin''ny voafora - [*Dikany araka ny grika: mpiresaka foana tsy misy dikany]'
+  verse_text: 'Fa maro no maditra, mpitaria foana* sy mpamitaka, indrindra fa ny avy amin''ny voafora — [*Dikany araka ny grika: mpiresaka foana tsy misy dikany]'
 mg1865::mg_56::1::11:
   verse_version: mg1865
   verse_book: mg_56
@@ -101,7 +101,7 @@ mg1865::mg_56::1::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Marina izany vavolombelona izany. Ary noho izany dia anaro mafy izy mba hatanjaka amin''ny finoana, [*Grika: salama]'
+  verse_text: 'Marina izany vavolombelona izany. Ary noho izany dia anaro mafy izy mba hatanjaka* amin''ny finoana, [*Grika: salama]'
 mg1865::mg_56::1::14:
   verse_version: mg1865
   verse_book: mg_56

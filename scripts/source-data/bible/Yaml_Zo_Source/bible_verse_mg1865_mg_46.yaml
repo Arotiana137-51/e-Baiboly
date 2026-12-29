@@ -285,7 +285,7 @@ mg1865::mg_46::2::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'mba tsy niorenan''ny finoanareo amin''ny fahendren''ny olona, fa amin''ny herin''Andriamanitra ihany.'
+  verse_text: 'mba tsy hiorenan''ny finoanareo amin''ny fahendren''ny olona, fa amin''ny herin''Andriamanitra ihany.'
 mg1865::mg_46::2::6:
   verse_version: mg1865
   verse_book: mg_46
@@ -349,7 +349,7 @@ mg1865::mg_46::2::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany koa no lazainay, tsy amin''ny teny ampianarin''ny fahendren''olona fa amin''ny teny ampianarin''ny Fanahy, raha milaza zava-panahy amin''izay olona* araka ny Fanahy** izahay. [* * Na: teny] [** Na: raha mampikambana zava-panahy; na mampitaha zava-panahy]'
+  verse_text: 'Izany koa no lazainay, tsy amin''ny teny ampianarin''ny fahendren''olona fa amin''ny teny ampianarin''ny Fanahy, raha milaza zava-panahy amin''izay olona* araka ny Fanahy** izahay. [*Na: teny] [** Na: raha mampikambana zava-panahy; na mampitaha zava-panahy]'
 mg1865::mg_46::2::14:
   verse_version: mg1865
   verse_book: mg_46
@@ -757,7 +757,7 @@ mg1865::mg_46::5::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'amin''ny anaran''i Jesoa Tompontsika — rehefa tafangona ianareo sy ny fanahiko omban''ny herin''i Jesoa Tompontsika -'
+  verse_text: 'amin''ny anaran''i Jesoa Tompontsika — rehefa tafangona ianareo sy ny fanahiko omban''ny herin''i Jesoa Tompontsika —'
 mg1865::mg_46::5::5:
   verse_version: mg1865
   verse_book: mg_46
@@ -1045,7 +1045,7 @@ mg1865::mg_46::7::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tiako ho tahaka ahy ny olona rehetra; kanefa samy manana izay fanomezam-pahasoavana nomen''Andriamanitra ary avy, ka ny anankiray toy izao, ary ny anankiray toy izao kosa.'
+  verse_text: 'Fa tiako ho tahaka ahy ny olona rehetra; kanefa samy manana izay fanomezam-pahasoavana nomen''Andriamanitra azy avy, ka ny anankiray toy izao, ary ny anankiray toy izao kosa.'
 mg1865::mg_46::7::8:
   verse_version: mg1865
   verse_book: mg_46
@@ -1077,7 +1077,7 @@ mg1865::mg_46::7::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: '(nefa raha misy efa niala, dia aoka hitoetra tsy manam-bady, na aoka hody amin''ny lahy) ary ny lahy aoka tsy hiala amin''ny vavy.'
+  verse_text: '(nefa raha misy efa niala, dia aoka hitoetra tsy manam-bady, na aoka hody amin''ny lahy); ary ny lahy aoka tsy hiala amin''ny vavy.'
 mg1865::mg_46::7::12:
   verse_version: mg1865
   verse_book: mg_46
@@ -1549,7 +1549,7 @@ mg1865::mg_46::9::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha ny sitrapoko no anaovako izany, dia mahazo valim-pitia aho; fa raha tsy ny sitrapoko, dia natolotra aho ho andraikitro izany.'
+  verse_text: 'Fa raha ny sitrapoko no anaovako izany, dia mahazo valim-pitia aho; fa raha tsy ny sitrapoko, dia natolotra ahy ho andraikitro izany.'
 mg1865::mg_46::9::18:
   verse_version: mg1865
   verse_book: mg_46
@@ -2645,7 +2645,7 @@ mg1865::mg_46::14::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha misaotra am-panahy fotsiny ihany ianao, hataon''izay tsy mahay ahoana no hanao Amena, raha misaotra ianao, satria tsy mahalala izay lazainao izy?'
+  verse_text: 'Fa raha misaotra am-panahy fotsiny ihany ianao, hataon''izay tsy mahay ahoana no hanao Amena, raha misaotra ianao? satria tsy mahalala izay lazainao izy.'
 mg1865::mg_46::14::17:
   verse_version: mg1865
   verse_book: mg_46
@@ -3269,7 +3269,7 @@ mg1865::mg_46::15::54:
   verse_number: 54
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa rehefa mitafy ny tsy fahalovana ity mety lo ity ary mitafy ny tsy fahafatesana ity mety maty ity, dia ho tanteraka ny teny voasoratra hoe: Ny fahafatesana noresena ka levona* (Isaia 25:8). [*Grika: voatelina ka resy]'
+  verse_text: 'Fa rehefa mitafy ny tsy fahalovana ity mety lo ity, ary mitafy ny tsy fahafatesana ity mety maty ity, dia ho tanteraka ny teny voasoratra hoe: Ny fahafatesana noresena ka levona* (Isaia 25:8). [*Grika: voatelina ka resy]'
 mg1865::mg_46::15::55:
   verse_version: mg1865
   verse_book: mg_46
@@ -3341,7 +3341,7 @@ mg1865::mg_46::16::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hankaty aminareo aho, rehefa namaky an''i Makedonia — fa hamaky an''i Makedonia aho -'
+  verse_text: 'Hankaty aminareo aho, rehefa namaky an''i Makedonia — fa hamaky an''i Makedonia aho —'
 mg1865::mg_46::16::6:
   verse_version: mg1865
   verse_book: mg_46

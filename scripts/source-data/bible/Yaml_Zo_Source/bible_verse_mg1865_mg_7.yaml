@@ -141,7 +141,7 @@ mg1865::mg_7::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia afak''i Joda Gaza sy ny sisin-taniny sy Askelona sy ny sisin-taniny ary Ekrona sy ny sisin-taniny.'
+  verse_text: 'Dia afak''i Joda Gaza sy ny sisin-taniny ary Askelona sy ny sisin-taniny ary Ekrona sy ny sisin-taniny.'
 mg1865::mg_7::1::19:
   verse_version: mg1865
   verse_book: mg_7
@@ -661,7 +661,7 @@ mg1865::mg_7::3::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nivoaka izy, dia tonga teo kosa ny mpanompon''i Eglona; ary raha hitany fa, indro, voahidy ny varavaran''ny tilikambo, dia hoy izy: Miavela ato an-tilikambo fihatsiahana izy aloha.'
+  verse_text: 'Ary rehefa nivoaka izy, dia tonga teo kosa ny mpanompon''i Eglona; ary raha hitany fa, indro, voahidy ny varavaran''ny tilikambo, dia hoy izy: Miavela ato an-tilikambo fihatsiatsiahana izy angaloha.'
 mg1865::mg_7::3::25:
   verse_version: mg1865
   verse_book: mg_7
@@ -869,7 +869,7 @@ mg1865::mg_7::4::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Sisera taminy: Masïna ianao, omeo rano kely hosotroiko, fa mangetaheta aho izany. Dia nanokatra ny siny hoditra nisy ronono izy ka nomeny hosotroiny; ary dia norakofany indray izy.'
+  verse_text: 'Ary hoy Sisera taminy: Masìna ianao, omeo rano kely hosotroiko, fa mangetaheta aho izany. Dia nanokatra ny siny hoditra nisy ronono izy ka nomeny hosotroiny; ary dia norakofany indray izy.'
 mg1865::mg_7::4::20:
   verse_version: mg1865
   verse_book: mg_7
@@ -997,7 +997,7 @@ mg1865::mg_7::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Lavitra ny feon''ny mpandefa zana-tsipïka, dia eo amin''ny fantsakan-drano, no hiresahany ny asa marina nataon''i Jehovah, dia ny fahamarinany tamin''ny tany* Isiraely; Tamin''izany dia nidina ny olon''i Jehovah ho any am-bavahady. [*Na: tamin''ny fitondrany ny]'
+  verse_text: 'Lavitra ny feon''ny mpandefa zana-tsipìka, dia eo amin''ny fantsakan-drano, no hiresahany ny asa marina nataon''i Jehovah, dia ny fahamarinany tamin''ny tany* Isiraely; Tamin''izany dia nidina ny olon''i Jehovah ho any am-bavahady. [*Na: tamin''ny fitondrany ny]'
 mg1865::mg_7::5::12:
   verse_version: mg1865
   verse_book: mg_7
@@ -1005,7 +1005,7 @@ mg1865::mg_7::5::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mifohaza, mifohaza, ry Debora; Mifohaza, mifohaza, ka mihirà! Mitsangana, ry Baraka; ento ny babonao, ry zanakalahin''i Abinoama.'
+  verse_text: 'Mifohaza, mifohaza, ry Debora; Mifohaza, mifohaza, ka mihirà! Mitsangàna, ry Baraka; ento ny babonao, ry zanakalahin''i Abinoama.'
 mg1865::mg_7::5::13:
   verse_version: mg1865
   verse_book: mg_7
@@ -1093,7 +1093,7 @@ mg1865::mg_7::5::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ozony Meroza, hoy Ilay Anjelin''i Jehovah, Ozony dia ozony ny mponina ao, Satria tsy mba tonga hanampy an''i Jehovah izy, eny, tsy nanampy an''i Jehovah hamely* ny mahery. [*Na: isan'']'
+  verse_text: 'Ozòny Meroza, hoy Ilay Anjelin''i Jehovah, Ozòny dia ozòny ny mponina ao, Satria tsy mba tonga hanampy an''i Jehovah izy, eny, tsy nanampy an''i Jehovah hamely* ny mahery. [*Na: isan'']'
 mg1865::mg_7::5::24:
   verse_version: mg1865
   verse_book: mg_7
@@ -1349,7 +1349,7 @@ mg1865::mg_7::6::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Gideona nanorina alitara teo ho an''i Jehovah-saloma*; mbola ao Ofran''ny Abiezrita izany mandraka androany. [*Jehovah-saloma = Jehovah no fiadanana]'
+  verse_text: 'Ary Gideona nanorina alitara teo ho an''i Jehovah, ary ny anarany nataony hoe Jehovah-saloma*; mbola ao Ofran''ny Abiezrita izany mandraka androany. [*Jehovah-saloma = Jehovah no fiadanana]'
 mg1865::mg_7::6::25:
   verse_version: mg1865
   verse_book: mg_7
@@ -1485,7 +1485,7 @@ mg1865::mg_7::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifoha maraina koa Jerobala (Gideona izany) sy ny vahoaka rehetra teo aminy ka nitoby teo akaikin''ny loharano Haroda*; ary ny tobin''ny Midiana kosa teo avaratra, teo an-dohasaha anilan''ny havoana More. [*Haroda = Fangovitana; izahao Mpitsara 7:3]'
+  verse_text: 'Dia nifoha maraina koa Jerobala (Gideona izany) sy ny vahoaka rehetra teo aminy ka nitoby teo akaikin''ny loharano Haroda*; ary ny tobin''ny Midiana kosa teo avarany, teo an-dohasaha anilan''ny havoana More. [*Haroda = Fangovitana; izahao Mpitsara 7:3]'
 mg1865::mg_7::7::2:
   verse_version: mg1865
   verse_book: mg_7
@@ -1549,7 +1549,7 @@ mg1865::mg_7::7::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''izany alina izany dia hoy Jehovah tamin''i Gideona: Mitsangàna, midina ho any amin''ny toby ianao; fa efa natolotro eo an-tananao io.'
+  verse_text: 'Ary tamin''izany alina izany dia hoy Jehovah tamin''i Gideona: Mitsangàna, midìna ho any amin''ny toby ianao; fa efa natolotro eo an-tananao io.'
 mg1865::mg_7::7::10:
   verse_version: mg1865
   verse_book: mg_7
@@ -1669,7 +1669,7 @@ mg1865::mg_7::7::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Gideona naniraka olona hitety ny tany havoan''i Efraima rehetra ka nanao hoe: Midina hisakana ny Midiana, ka vonjeo ny rano eo alohany hatrany Beti-bara sy Jordana. Dia nivory ny lehilahy rehetra amin''ny Efraima ka namonjy ny rano hatrany Beti-bara sy Jordana.'
+  verse_text: 'Ary Gideona naniraka olona hitety ny tany havoan''i Efraima rehetra ka nanao hoe: Midìna hisakana ny Midiana, ka vonjeo ny rano eo alohany hatrany Beti-bara sy Jordana. Dia nivory ny lehilahy rehetra amin''ny Efraima ka namonjy ny rano hatrany Beti-bara sy Jordana.'
 mg1865::mg_7::7::25:
   verse_version: mg1865
   verse_book: mg_7
@@ -1717,7 +1717,7 @@ mg1865::mg_7::8::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izy tamin''ny mponina tao Sokota: Masïna ianareo, mba omeo mofo ny olona manaraka ahy, fa reraka izy, ary izaho manenjika an''i Zebaha sy Zalmona, mpanjakan''ny Midiana.'
+  verse_text: 'Ary hoy izy tamin''ny mponina tao Sokota: Masìna ianareo, mba omeo mofo ny olona manaraka ahy, fa reraka izy, ary izaho manenjika an''i Zebaha sy Zalmona, mpanjakan''ny Midiana.'
 mg1865::mg_7::8::6:
   verse_version: mg1865
   verse_book: mg_7
@@ -2741,7 +2741,7 @@ mg1865::mg_7::11::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa ankehitriny, Jehovah, Andriamanitry ny Isiraely, efa nandroaka ny Amorita teo anoloan''ny Isiraely olony: ary ianao kosa va te haka ny tany?'
+  verse_text: 'Koa ankehitriny, Jehovah, Andriamanitry ny Isiraely, efa nandroaka ny Amorita teo anoloan''ny Isiraely olony: ary ianao kosa va ta-haka ny tany?'
 mg1865::mg_7::11::24:
   verse_version: mg1865
   verse_book: mg_7
@@ -2773,7 +2773,7 @@ mg1865::mg_7::11::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izaho tsy nanota taminao, fa ianao no manisy ratsy ahy, fa miady amiko;'
+  verse_text: 'Izaho tsy nanota taminao, fa ianao no manisy ratsy ahy, fa miady amiko; aoka Jehovah Mpitsara no hitsara ny Zanak''Isiraely sy ny taranak''i Amona anio.'
 mg1865::mg_7::11::28:
   verse_version: mg1865
   verse_book: mg_7
@@ -2877,7 +2877,7 @@ mg1865::mg_7::11::40:
   verse_number: 40
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ny fandehanan''ny zazavavin''ny Isiraely isan-taona hankalaza* ny zanakavavin''i Jefta Gileadita efatra andro isan-taona. [*Na: hitomany]'
+  verse_text: 'ny fandehanan''ny zazavavin''ny Isiraely isan-taona hankalaza* ny zanakavavin''i Jefta Gileadita hefarana** isan-taona. [*Na: hitomany] [**Dikany araka ny hebreo: efatra andro]'
 mg1865::mg_7::12::1:
   verse_version: mg1865
   verse_book: mg_7
@@ -2925,7 +2925,7 @@ mg1865::mg_7::12::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hoy izy ireo taminy: Tonony ary ny hoe Shiboleta; fa hoy kosa izy: Siboleta, satria tsy nahay nanonona izany marina izy. Dia nisambotra azy ireo ka namono azy teo amin''ny fitàna ao Jordana; ary nahafatesana roa arivo sy efatra alina ny Efraimita tamin''izany andro izany.'
+  verse_text: 'dia hoy izy ireo taminy: Tonòny ary ny hoe Shiboleta; fa hoy kosa izy: Siboleta, satria tsy nahay nanonona izany marina izy. Dia nisambotra azy ireo ka namono azy teo amin''ny fitàna ao Jordana; ary nahafatesana roa arivo sy efatra alina ny Efraimita tamin''izany andro izany.'
 mg1865::mg_7::12::7:
   verse_version: mg1865
   verse_book: mg_7
@@ -3373,7 +3373,7 @@ mg1865::mg_7::15::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa hoy izy: Nataoko fa halanao mihitsy izy, ka dia nomeko ho an''ny namanao; moa tsy tsara tarehy noho izy va ny zandriny? Masïna ianao, aoka izy halainao ho solony.'
+  verse_text: 'fa hoy izy: Nataoko fa halanao mihitsy izy, ka dia nomeko ho an''ny namanao; moa tsy tsara tarehy noho izy va ny zandriny? Masìna ianao, aoka izy halainao ho solony.'
 mg1865::mg_7::15::3:
   verse_version: mg1865
   verse_book: mg_7
@@ -3453,7 +3453,7 @@ mg1865::mg_7::15::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy kosa izy ireo taminy: Hamatotra anao no nidinanay, mba hatolotray ho eo an-tanan''ny Filistina ianao. Dia hoy Samsona taminy: Mianiana amiko ary fa tsy hamely ahy ianareo.'
+  verse_text: 'Dia hoy kosa izy ireo taminy: Hamatotra anao no nidinanay, mba hatolotray ho eo an-tanan''ny Filistina ianao. Dia hoy Samsona taminy: Mianiàna amiko ary fa tsy hamely ahy ianareo.'
 mg1865::mg_7::15::13:
   verse_version: mg1865
   verse_book: mg_7
@@ -3565,7 +3565,7 @@ mg1865::mg_7::16::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Delila tamin''i Samsona: Masïna ianao, lazao amiko izay itoeran''ny herinao lehibe sy izay hahazoana mamatotra anao hahafolaka anao.'
+  verse_text: 'Dia hoy Delila tamin''i Samsona: Masìna ianao, lazao amiko izay itoeran''ny herinao lehibe sy izay hahazoana mamatotra anao hahafolaka anao.'
 mg1865::mg_7::16::7:
   verse_version: mg1865
   verse_book: mg_7
@@ -3597,7 +3597,7 @@ mg1865::mg_7::16::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Delila tamin''i Samsona: Indro, efa namitaka ahy ianao ka nilaza lainga tamiko; ankehitriny, masïna ianao, lazao amiko izay hahazoana mamatotra anao.'
+  verse_text: 'Ary hoy Delila tamin''i Samsona: Indro, efa namitaka ahy ianao ka nilaza lainga tamiko; ankehitriny, masìna ianao, lazao amiko izay hahazoana mamatotra anao.'
 mg1865::mg_7::16::11:
   verse_version: mg1865
   verse_book: mg_7
@@ -3909,7 +3909,7 @@ mg1865::mg_7::18::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy izy ireo taminy: Masïna ianao, manontania amin''Andriamanitra mba ho fantatray na hambinina amin''ny lalana alehanay izahay, na tsia.'
+  verse_text: 'Dia hoy izy ireo taminy: Masìna ianao, manontania amin''Andriamanitra mba ho fantatray na hambinina amin''ny lalana alehanay izahay, na tsia.'
 mg1865::mg_7::18::6:
   verse_version: mg1865
   verse_book: mg_7
@@ -3965,7 +3965,7 @@ mg1865::mg_7::18::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niakatra ireo ka nitoby tany Kiriata-jearima any Joda (izany no nanaovana ny anaran''izany tany izany hoe mandraka androany Mahane-dana*; indro, eo andrefan''i Kiriata-jearima izany).'
+  verse_text: 'Ary niakatra ireo ka nitoby tany Kiriata-jearima any Joda (izany no nanaovana ny anaran''izany tany izany hoe mandraka androany Mahane-dana*; indro, eo andrefan''i Kiriata-jearima izany). [*Mahane-dana = Tobin''i Dana]'
 mg1865::mg_7::18::13:
   verse_version: mg1865
   verse_book: mg_7
@@ -4021,7 +4021,7 @@ mg1865::mg_7::18::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ireo taminy: Mangina ianao, tampeno ny tananao ny vavanao, ka andeha hiaraka aminay, dia ho rainay sy mpisoronay ianao; moa tsara ho anao va ny ho mpisorona ho an''ny olona iray trano noho ny ho mpisorona amin''ny firenena iray sy ny foko iray amin''ny Isiraely?'
+  verse_text: 'Dia hoy ireo taminy: Mangìna ianao, tampeno ny tananao ny vavanao, ka andeha hiaraka aminay, dia ho rainay sy mpisoronay ianao; moa tsara ho anao va ny ho mpisorona ho an''ny olona iray trano noho ny ho mpisorona amin''ny firenena iray sy ny foko iray amin''ny Isiraely?'
 mg1865::mg_7::18::20:
   verse_version: mg1865
   verse_book: mg_7
@@ -4189,7 +4189,7 @@ mg1865::mg_7::19::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha niainga handeha ralehilahy sy ny vaditsindranony ary ny ankizilahiny, dia hoy ny rafozany, rain-drazazavavy, taminy: Indro, efa ho hariva ny andro izao, koa masïna ianao, mandria re anio alina; indro, efa hilentika ny masoandro, ka mandria eto, mba hifalian''ny fonao; ary rahampitso dia hifoha maraina koa ianareo, ka handeha hody ianao.'
+  verse_text: 'Ary raha niainga handeha ralehilahy sy ny vaditsindranony ary ny ankizilahiny, dia hoy ny rafozany, rain-drazazavavy, taminy: Indro, efa ho hariva ny andro izao, koa masìna ianao, mandria re anio alina; indro, efa hilentika ny masoandro, ka mandria eto, mba hifalian''ny fonao; ary rahampitso dia hifoha maraina koa ianareo, ka handeha hody ianao.'
 mg1865::mg_7::19::10:
   verse_version: mg1865
   verse_book: mg_7
@@ -4197,7 +4197,7 @@ mg1865::mg_7::19::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy nety nijanona intsony ralehilahy tamin''izany alina izany, fa niainga ihany izy ka nandeha, dia tonga tandrifin''i Jebosa (Jerosalema izany) ary boriky roa samy voaisy lasely no nentiny, ary ny vaditsindranony niaraka taminy koa.'
+  verse_text: 'Fa tsy nety nijanona intsony ralehilahy tamin''izany alina izany, fa niainga ihany izy ka nandeha, dia tonga tandrifin''i Jebosa (Jerosalema izany); ary boriky roa samy voaisy lasely no nentiny, ary ny vaditsindranony niaraka taminy koa.'
 mg1865::mg_7::19::11:
   verse_version: mg1865
   verse_book: mg_7
@@ -4245,7 +4245,7 @@ mg1865::mg_7::19::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary, indro, nisy lehilahy anti-panahy avy niasa tany an-tsaha nony hariva, sady olona avy any amin''ny tany havoan''i Efraima koa izy, saingy nitoetra tany Gibea, fa ny mponina tao amin''izany tanana izany dia Benjamita.'
+  verse_text: 'Ary, indro, nisy lehilahy anti-panahy avy niasa tany an-tsaha nony hariva, sady olona avy any amin''ny tany havoan''i Efraima koa izy, saingy nitoetra tany Gibea, fa ny mponina tao amin''izany tanàna izany dia Benjamita.'
 mg1865::mg_7::19::17:
   verse_version: mg1865
   verse_book: mg_7
@@ -4253,7 +4253,7 @@ mg1865::mg_7::19::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nanopy ny masony izy ka nahita ilay vahiny teo an-kianjan''ny tanana, dia hoy ilay lehilahy anti-panahy: Hankaiza moa ianao? Ary avy taiza?'
+  verse_text: 'Ary rehefa nanopy ny masony izy ka nahita ilay vahiny teo an-kianjan''ny tanàna, dia hoy ilay lehilahy anti-panahy: Hankaiza moa ianao? Ary avy taiza?'
 mg1865::mg_7::19::18:
   verse_version: mg1865
   verse_book: mg_7
@@ -4301,7 +4301,7 @@ mg1865::mg_7::19::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nivoaka nankeo aminy ralehilahy tompo-trano ka nanao taminy hoe: Tsia, ry rahalahiko, masïna ianareo, aza manao ratsy; fa tonga ato an-tranoko ity lehilahy ity, koa aza manao izany zavatra fady indrindra* izany ianareo. [*Hebreo: fahadalana]'
+  verse_text: 'Dia nivoaka nankeo aminy ralehilahy tompo-trano ka nanao taminy hoe: Tsia, ry rahalahiko, masìna ianareo, aza manao ratsy; fa tonga ato an-tranoko ity lehilahy ity, koa aza manao izany zavatra fady indrindra* izany ianareo. [*Hebreo: fahadalana]'
 mg1865::mg_7::19::24:
   verse_version: mg1865
   verse_book: mg_7
@@ -4573,7 +4573,7 @@ mg1865::mg_7::20::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanontany tamin''i Jehovah ny Zanak''Isiraely (fa tao ny fiaran''ny faneken''Andriamanitra tamin''izany andro izany,)'
+  verse_text: 'Dia nanontany tamin''i Jehovah ny Zanak''Isiraely (fa tao ny fiaran''ny faneken''Andriamanitra tamin''izany andro izany)'
 mg1865::mg_7::20::28:
   verse_version: mg1865
   verse_book: mg_7
@@ -4741,7 +4741,7 @@ mg1865::mg_7::20::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lehilahy amin''ny Isiraely niverina indray tany amin''ny taranak''i Benjamina ka namely azy tamin''ny lelan-tsabatra, hatramin''ny olona tao an-tanàna ka hatramin''ny biby fiompy ary izay hitany dia nodorany tamin''ny afo avokoa.'
+  verse_text: 'Ary ny lehilahy amin''ny Isiraely niverina indray tany amin''ny taranak''i Benjamina ka namely azy tamin''ny lelan-tsabatra, hatramin''ny olona tao an-tanàna ka hatramin''ny biby fiompy ary izay rehetra hita; ary ny tanàna rehetra izay hitany dia nodorany tamin''ny afo avokoa.'
 mg1865::mg_7::21::1:
   verse_version: mg1865
   verse_book: mg_7

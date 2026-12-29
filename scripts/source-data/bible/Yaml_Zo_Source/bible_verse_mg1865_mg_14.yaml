@@ -21,7 +21,7 @@ mg1865::mg_14::1::3:
   verse_number: 3
   verse_date_revised: '2022-10-07T05:28:24+0000'
   verse_title: null
-  verse_text: 'ka dia niara-niakatra ho any amin''ny fitoerana avo tao Gibeona Solomona sy ny fiangonana rehetra; fa tao ilay trano-lay fihaonana izay an''Andriamanitra, ilay nataon''i Mosesy, mpanompon''i Jehovah, tany an''efitra.'
+  verse_text: 'ka dia niara-niakatra ho any amin''ny fitoerana avo tao Gibeona Solomona sy ny fiangonana rehetra; fa tao ny trano-lay fihaonana izay an''Andriamanitra, ilay nataon''i Mosesy, mpanompon''i Jehovah, tany an''efitra.'
 mg1865::mg_14::1::4:
   verse_version: mg1865
   verse_book: mg_14
@@ -69,7 +69,7 @@ mg1865::mg_14::1::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa ankehitriny, ry Jehovah Andriamanitra o, aoka ho tanteraka teninao tamin''i Davida raiko; fa Ianao efa nampanjaka ahy tamin''ny vahoaka maro be tahaka ny vovo-tany.'
+  verse_text: 'Koa ankehitriny, ry Jehovah Andriamanitra o, aoka ho tanteraka ny teninao tamin''i Davida raiko; fa Ianao efa nampanjaka ahy tamin''ny vahoaka maro be tahaka ny vovo-tany.'
 mg1865::mg_14::1::10:
   verse_version: mg1865
   verse_book: mg_14
@@ -381,7 +381,7 @@ mg1865::mg_14::3::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nivelatra ny elatr''ireo kerobima ireo, ka roa-polo hakiho ny halavany; nijoro tamin''ny tongony, tarehiny nanatrika ny trano.'
+  verse_text: 'Nivelatra ny elatr''ireo kerobima ireo, ka roa-polo hakiho ny halavany; nijoro tamin''ny tongony izy, ary ny tarehiny nanatrika ny trano.'
 mg1865::mg_14::3::14:
   verse_version: mg1865
   verse_book: mg_14
@@ -557,7 +557,7 @@ mg1865::mg_14::4::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Toy izany no nanaovan''i Solomona ireo fanaka rehetra ireo; fa tsy nozahana izay lanjan''ny varahina.'
+  verse_text: 'Toy izany no nanaovan''i Solomona ireo fanaka rehetra rehetra ireo; fa tsy nozahana izay lanjan''ny varahina.'
 mg1865::mg_14::4::19:
   verse_version: mg1865
   verse_book: mg_14
@@ -677,7 +677,7 @@ mg1865::mg_14::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony nivoaka avy tao amin''ny fitoerana masina ny mpisorona (fa ny mpisorona rehetra izay teo dia samy efa nanamasina ny tenany, fa tsy mba nifandimby isan-toko taminy izay),'
+  verse_text: 'Ary nony nivoaka avy tao amin''ny fitoerana masina ny mpisorona (fa ny mpisorona rehetra izay teo dia samy efa nanamasina ny tenany, fa tsy mba nifandimby isan-toko tamin''izay),'
 mg1865::mg_14::5::12:
   verse_version: mg1865
   verse_book: mg_14
@@ -805,7 +805,7 @@ mg1865::mg_14::6::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa efa nanao fitaingenana varahina izy, ary napetrany teo afovoan''ny kianja io (dimy hakiho ny lavany, ary dimy hakiho ny sakany, ary telo hakiho ny hahavony) dia nitsangana teo amin''io izy ka nandohalika teo anatrehan''ny fiangonana, dia ny Isiraely rehetra, ary namelatra ny tanany manandrify ny lanitra'
+  verse_text: 'fa efa nanao fitaingenana varahina izy, ary napetrany teo afovoan''ny kianja io (dimy hakiho ny lavany, ary dimy hakiho ny sakany, ary telo hakiho ny hahavony); dia nitsangana teo amin''io izy ka nandohalika teo anatrehan''ny fiangonana, dia ny Isiraely rehetra, ary namelatra ny tanany manandrify ny lanitra'
 mg1865::mg_14::6::14:
   verse_version: mg1865
   verse_book: mg_14
@@ -1101,7 +1101,7 @@ mg1865::mg_14::7::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''izany andro izany Solomona sy ny Isiraely rehetra izay teo aminy, dia ny fiangonana lehibe hatrany akaikin''i Hamata ka hatramin''ny lohasahan-driak''i Egypta, dia nitandrina ny andro firavoravoana hafitoana.'
+  verse_text: 'Ary tamin''izany andro izany Solomona sy ny Isiraely rehetra izay teo aminy, dia fiangonana lehibe hatrany akaikin''i Hamata ka hatramin''ny lohasahan-driak''i Egypta, dia nitandrina ny andro firavoravoana hafitoana.'
 mg1865::mg_14::7::9:
   verse_version: mg1865
   verse_book: mg_14
@@ -1189,7 +1189,7 @@ mg1865::mg_14::7::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha mivily kosa ianareo ka mahafoy ny didiko sy ny lalako, izay nataoko teo anoloanareo, ka mandeha manompo andriamanikafa sy miankohoka eo anatrehany'
+  verse_text: 'Fa raha mivily kosa ianareo ka mahafoy ny didiko sy ny lalàko, izay nataoko teo anoloanareo, ka mandeha manompo andriamanikafa sy miankohoka eo anatrehany'
 mg1865::mg_14::7::20:
   verse_version: mg1865
   verse_book: mg_14
@@ -1501,7 +1501,7 @@ mg1865::mg_14::9::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nisy ambaratonga enina amin''ny seza fiandrianana sy fitoeran-tongotra volamena, izay naraikitra tamin''ny seza fiandrianana, ary nisy fitehenana* teo an-daniny roa tamin''ny fipetrahana ary nisy sarin-diona roa teo an-danin''ny fitehenan-tanana; [*Dikany araka ny hebreo: fiankinana sandry]'
+  verse_text: 'Nisy ambaratonga enina tamin''ny seza fiandrianana sy fitoeran-tongotra volamena, izay naraikitra tamin''ny seza fiandrianana, ary nisy fitehenana* teo an-daniny roa tamin''ny fipetrahana ary nisy sarin-diona roa teo an-danin''ny fitehenan-tanana; [*Dikany araka ny hebreo: fiankinana sandry]'
 mg1865::mg_14::9::19:
   verse_version: mg1865
   verse_book: mg_14
@@ -1709,7 +1709,7 @@ mg1865::mg_14::10::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Rehoboama mpanjaka nanao teny mafy tamin''ny olona, fa nandà ny hevitra nomen''ireo zoki-olona azy'
+  verse_text: 'Ary Rehoboama mpanjaka nanao teny mafy tamin''ny olona, fa nandà ny hevitra nomen''ireo zoki-olona azy izy'
 mg1865::mg_14::10::14:
   verse_version: mg1865
   verse_book: mg_14
@@ -1717,7 +1717,7 @@ mg1865::mg_14::10::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka niteny taminy araka ny hevitra nomen''ireo tovolahy hoe: Nampitondra zioga mavesatra anareo ny raiko, fa izaho kosa mainka hanampy izany; kotopia no namaizan''ny raiko anareo, fa maingoka fikapohana kosa hamaizako anareo.'
+  verse_text: 'ka niteny taminy araka ny hevitra nomen''ireo tovolahy hoe: Nampitondra zioga mavesatra anareo ny raiko, fa izaho kosa mainka hanampy izany; kotopia no namaizan''ny raiko anareo, fa maingoka fikapohana kosa no hamaizako anareo.'
 mg1865::mg_14::10::15:
   verse_version: mg1865
   verse_book: mg_14
@@ -1949,7 +1949,7 @@ mg1865::mg_14::12::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Rehoboama, rehefa nampandry ny fanjakany sady efa nahery, dia nahafoy ny lalan''i Jehovah izy sy ny Isiraely rehetra.'
+  verse_text: 'Ary Rehoboama, rehefa nampandry ny fanjakany sady efa nahery, dia nahafoy ny lalàn''i Jehovah izy sy ny Isiraely rehetra.'
 mg1865::mg_14::12::2:
   verse_version: mg1865
   verse_book: mg_14
@@ -2045,7 +2045,7 @@ mg1865::mg_14::12::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Rehoboama mpanjaka dia nitombo hery tany Jerosalema, ka dia nanjaka; iraika amby efa-polo taona izy, fony vao nanjaka, ary fito ambin''ny folo taona no nanjakany tany Jerosalema, ilay tanana nofidin''i Jehovah tamin''ny firenen''Isiraely rehetra hampitoerany ny anarany. Ary ny anaran-dreniny dia Nama Amonita.'
+  verse_text: 'Ary Rehoboama mpanjaka dia nitombo hery tany Jerosalema, ka dia nanjaka; iraika amby efa-polo taona izy, fony vao nanjaka, ary fito ambin''ny folo taona no nanjakany tany Jerosalema, ilay tanàna nofidin''i Jehovah tamin''ny firenen''Isiraely rehetra hampitoerany ny anarany. Ary ny anaran-dreniny dia Nama Amonita.'
 mg1865::mg_14::12::14:
   verse_version: mg1865
   verse_book: mg_14
@@ -2301,7 +2301,7 @@ mg1865::mg_14::14::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy izy tamin''ny Joda: Andeha hamboarintsika ireto tanana ireto ka hasiantsika manda manodidina sy tilikambo ary vavahady mihidy, raha mbola azontsika zakaina ny tany; fa efa nitady an''i Jehovah Andriamanitsika isika; eny, nitady Azy isika, ka nanome antsika fiadanana amin''ny manodidina Izy. Ary dia namboariny avokoa izany ka tontosa tsara.'
+  verse_text: 'Dia hoy izy tamin''ny Joda: Andeha hamboarintsika ireto tanàna ireto ka hasiantsika manda manodidina sy tilikambo ary vavahady mihidy, raha mbola azontsika zakaina ny tany; fa efa nitady an''i Jehovah Andriamanitsika isika; eny, nitady Azy isika, ka nanome antsika fiadanana amin''ny manodidina Izy. Ary dia namboariny avokoa izany ka tontosa tsara.'
 mg1865::mg_14::14::7:
   verse_version: mg1865
   verse_book: mg_14
@@ -2309,7 +2309,7 @@ mg1865::mg_14::14::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Asa nanana miaramila, dia telo hetsy mpitana ampinga lehibe sy lefona avy tamin''ny Joda, ary valo alina amby roa hetsy mpitana ampinga sy tsipïka avy amin''ny Benjamina; ireo rehetra ireo dia lehilahy mahery avokoa.'
+  verse_text: 'Ary Asa nanana miaramila, dia telo hetsy mpitana ampinga lehibe sy lefona avy tamin''ny Joda, ary valo alina amby roa hetsy mpitana ampinga sy tsipìka avy amin''ny Benjamina; ireo rehetra ireo dia lehilahy mahery avokoa.'
 mg1865::mg_14::14::8:
   verse_version: mg1865
   verse_book: mg_14
@@ -2357,7 +2357,7 @@ mg1865::mg_14::14::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary namely ny tanàna rehetra manodidina an''i Gerara izy; fa ny fahatahorana an''i Jehovah nahazo ireo, ka nobaboiny ny tanana rehetra, fa be ny babo tao.'
+  verse_text: 'Ary namely ny tanàna rehetra manodidina an''i Gerara izy; fa ny fahatahorana an''i Jehovah nahazo ireo, ka nobaboiny ny tanàna rehetra, fa be ny babo tao.'
 mg1865::mg_14::14::14:
   verse_version: mg1865
   verse_book: mg_14
@@ -2765,7 +2765,7 @@ mg1865::mg_14::17::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny Benjamina dia Eliada, lehilahy mahery, ary ny fehiny dia lehilahy roa hetsy mitondra tsipïka sy ampinga;'
+  verse_text: 'Ary tamin''ny Benjamina dia Eliada, lehilahy mahery, ary ny fehiny dia lehilahy roa hetsy mitondra tsipìka sy ampinga;'
 mg1865::mg_14::17::18:
   verse_version: mg1865
   verse_book: mg_14
@@ -2813,7 +2813,7 @@ mg1865::mg_14::18::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Josafata tamin''ny mpanjakan''ny Isiraely: Masïna ianao, anontanio aloha ny tenin''i Jehovah.'
+  verse_text: 'Ary hoy Josafata tamin''ny mpanjakan''ny Isiraely: Masìna ianao, anontanio aloha ny tenin''i Jehovah.'
 mg1865::mg_14::18::5:
   verse_version: mg1865
   verse_book: mg_14
@@ -2877,7 +2877,7 @@ mg1865::mg_14::18::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ilay iraka izay nandeha naka an''i Mikaia niteny taminy hoe: Indro, fa efa iray teny avokoa izao ny mpaminany, ka samy milaza soa ho an''ny mpanjaka: masïna ianao, aoka re ny teninao mba ho tahaka ny an''ny anankiray amin''ireo, ka mba mitenena soa koa.'
+  verse_text: 'Ary ilay iraka izay nandeha naka an''i Mikaia niteny taminy hoe: Indro, fa efa iray teny avokoa izao ny mpaminany, ka samy milaza soa ho an''ny mpanjaka: masìna ianao, aoka re ny teninao mba ho tahaka ny an''ny anankiray amin''ireo, ka mba mitenena soa koa.'
 mg1865::mg_14::18::13:
   verse_version: mg1865
   verse_book: mg_14
@@ -2997,7 +2997,7 @@ mg1865::mg_14::18::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy Mikaia: Raha tahiny ho tafaverina soa aman-tsara ianao, dia tsy nampitenenin''i Jehovah aho tsy akory. Ary hoy koa izy: Samia mihaino izany, ry firenena rehetra.'
+  verse_text: 'Fa hoy Mikaia: Raha tàhiny ho tafaverina soa aman-tsara ianao, dia tsy nampitenenin''i Jehovah aho tsy akory. Ary hoy koa izy: Samia mihaino izany, ry firenena rehetra.'
 mg1865::mg_14::18::28:
   verse_version: mg1865
   verse_book: mg_14
@@ -3045,7 +3045,7 @@ mg1865::mg_14::18::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy lehilahy anankiray nandefa zana-tsipïka kitoatoa ka nahavoa ny mpanjakan''ny Isiraely teo anelenalen''ny fiarovan-tratrany sy ny eo ambaniny, ka dia hoy izy tamin''ny mpampandeha ny kalesiny: Ahodino, ka ento miala eto amin''ny mpiady aho, fa voa.'
+  verse_text: 'Ary nisy lehilahy anankiray nandefa zana-tsipìka kitoatoa ka nahavoa ny mpanjakan''ny Isiraely teo anelenalen''ny fiarovan-tratrany sy ny eo ambaniny, ka dia hoy izy tamin''ny mpampandeha ny kalesiny: Ahodino, ka ento miala eto amin''ny mpiady aho, fa voa.'
 mg1865::mg_14::18::34:
   verse_version: mg1865
   verse_book: mg_14
@@ -3277,7 +3277,7 @@ mg1865::mg_14::20::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy ianareo anefa no hiady amin''ity; mijanona tsara, fa ho hitanareo ny hamonjen''i Jehovah anareo, ry Joda sy Jerosalema. Aza matahotra na mivadi-po, fa rahampitso dia mivoaha hiady aminy; fa Jehovah no momba anareo.'
+  verse_text: 'Tsy ianareo anefa no hiady amin''ity; mijanòna tsara, fa ho hitanareo ny hamonjen''i Jehovah anareo, ry Joda sy Jerosalema. Aza matahotra na mivadi-po, fa rahampitso dia mivoaha hiady aminy; fa Jehovah no momba anareo.'
 mg1865::mg_14::20::18:
   verse_version: mg1865
   verse_book: mg_14
@@ -3301,7 +3301,7 @@ mg1865::mg_14::20::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nifoha maraina koa izy, dia niainga nankany an''efitr''i Tekoa, ary nony nivoaka izy, dia nitsangana teo Josafata ka nanao hoe: Mihainoa ahy, ry Joda, sy ianareo, ry mponina eto Jerosalema: Minoa an''i Jehovah Andriamanitrareo, dia ho tafatoetra ianareo; minoa ny mpaminaniny, dia hambinina ianareo.'
+  verse_text: 'Ary nifoha maraina koa izy, dia niainga nankany an''efitr''i Tekoa; ary nony nivoaka izy, dia nitsangana teo Josafata ka nanao hoe: Mihainoa ahy, ry Joda, sy ianareo, ry mponina eto Jerosalema: Minoa an''i Jehovah Andriamanitrareo, dia ho tafatoetra ianareo; minoa ny mpaminaniny, dia hambinina ianareo.'
 mg1865::mg_14::20::21:
   verse_version: mg1865
   verse_book: mg_14
@@ -3805,7 +3805,7 @@ mg1865::mg_14::23::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa nasain''i Joiada navoaky ny kapiteny mpifehy ny miaramila, izy, ka hoy izy tamin''ireo: Avoahy eny ivelan''ny filaharana izy, ary izay manaraka azy dia vonoy amin''ny sabatra. Fa ny mpisorona efa nandrara hoe: Aza vonoina eto an-tranon''i Jehovah izy.'
+  verse_text: 'Fa nasain''i Joiada navoaky ny kapiteny, mpifehy ny miaramila, izy, ka hoy izy tamin''ireo: Avoahy eny ivelan''ny filaharana izy, ary izay manaraka azy dia vonoy amin''ny sabatra. Fa ny mpisorona efa nandrara hoe: Aza vonoina eto an-tranon''i Jehovah izy.'
 mg1865::mg_14::23::15:
   verse_version: mg1865
   verse_book: mg_14
@@ -3861,7 +3861,7 @@ mg1865::mg_14::23::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifaly ny vahoaka rehetra; ary nandry fahizay ny tanana, fa Atalia efa novonoiny tamin''ny sabatra.'
+  verse_text: 'Dia nifaly ny vahoaka rehetra; ary nandry fahizay ny tanàna, fa Atalia efa novonoiny tamin''ny sabatra.'
 mg1865::mg_14::24::1:
   verse_version: mg1865
   verse_book: mg_14
@@ -4413,7 +4413,7 @@ mg1865::mg_14::26::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Ozia namboatra ampinga sy lefona sy fiarovan-doha sy akanjo fiarovan-tratra sy tsipïka ary vaton''antsamotady ho an''ireo miaramila rehetra ireo.'
+  verse_text: 'Ary Ozia namboatra ampinga sy lefona sy fiarovan-doha sy akanjo fiarovan-tratra sy tsipìka ary vaton''antsamotady ho an''ireo miaramila rehetra ireo.'
 mg1865::mg_14::26::15:
   verse_version: mg1865
   verse_book: mg_14
@@ -4421,7 +4421,7 @@ mg1865::mg_14::26::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanao fiadiana lehibe tany Jerosalema izy, natao araka ny marika vitan''ny mahay zavatra, hapetraka eo amin''ny tilikambo sy eo an-tampon''ny manda mba handefasana zana-tsipïka sy vato lehibe. Ary niely lavitra ny lazan''i Ozia; fa mahagaga ny nanampiana azy, ka tonga mahery tokoa izy.'
+  verse_text: 'Ary nanao fiadiana lehibe tany Jerosalema izy, natao araka ny marika vitan''ny mahay zavatra, hapetraka eo amin''ny tilikambo sy eo an-tampon''ny manda mba handefasana zana-tsipìka sy vato lehibe. Ary niely lavitra ny lazan''i Ozia; fa mahagaga ny nanampiana azy, ka tonga mahery tokoa izy.'
 mg1865::mg_14::26::16:
   verse_version: mg1865
   verse_book: mg_14
@@ -5445,7 +5445,7 @@ mg1865::mg_14::31::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny raharaha rehetra izay natombony ny amin''ny fanompoana ao an-tranon''Andriamanitra sy ny lalàna ary ny didy hitadiavana an''Andriamaniny dia nataony tamin''ny fony rehetra, fa nambinina izy.'
+  verse_text: 'Ary ny raharaha rehetra izay natombony ny amin''ny fanompoana ao an-tranon''Andriamanitra sy ny lalàna ary ny didy hitadiavana an''Andriamaniny dia nataony tamin''ny fony rehetra, ka nambinina izy.'
 mg1865::mg_14::32::1:
   verse_version: mg1865
   verse_book: mg_14
@@ -5637,7 +5637,7 @@ mg1865::mg_14::32::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: 'Ny nahararian''i Hezekia sy ny nanaretany, ary ny hareny amam-boninahiny, sy ny nampietrena azy, ary ny nahafatesany.'
-  verse_text: 'Tamin''izany andro izany dia narary saika maty Hezekia, koa dia nivavaka tamin''i Jehovah izy, ary Jehovah niteny taminy ka nanome azy famantarana.'
+  verse_text: 'Tamin''izany andro izany dia narary efa saiky maty Hezekia, koa dia nivavaka tamin''i Jehovah izy, ary Jehovah niteny taminy ka nanome azy famantarana.'
 mg1865::mg_14::32::25:
   verse_version: mg1865
   verse_book: mg_14
@@ -6293,7 +6293,7 @@ mg1865::mg_14::35::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpihira, taranak''i Asafa, nitoetra teo amin''ny fitoerany, araka ny didin''i Davida sy Asafa sy Hemana ary Jedotona, mpahitan''ny mpanjaka, ary ny mpiandry varavarana teo amin''ny isam-bavahady; fa tsy afaka niala tamin''ny fanompoany ireo, ka ny Levita rahalahiny no nanamboatra ho azy.'
+  verse_text: 'Ary ny mpihira, taranak''i Asafa, nitoetra teo amin''ny fitoerany, araka ny didin''i Davida sy Asafa sy Hemana ary Jedotona, mpahitan''ny mpanjaka, ary ny mpiandry varavarana dia teo amin''ny isam-bavahady; fa tsy afaka niala tamin''ny fanompoany ireo, ka ny Levita rahalahiny no nanamboatra ho azy.'
 mg1865::mg_14::35::16:
   verse_version: mg1865
   verse_book: mg_14
@@ -6357,7 +6357,7 @@ mg1865::mg_14::35::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mpandefa tsipïka nahavoa an''i Josia mpanjaka; dia hoy ny mpanjaka tamin''ny mpanompony: Ento miala eto aho; fa voa mafy aho.'
+  verse_text: 'Ary ny mpandefa tsipìka nahavoa an''i Josia mpanjaka; dia hoy ny mpanjaka tamin''ny mpanompony: Ento miala eto aho; fa voa mafy aho.'
 mg1865::mg_14::35::24:
   verse_version: mg1865
   verse_book: mg_14

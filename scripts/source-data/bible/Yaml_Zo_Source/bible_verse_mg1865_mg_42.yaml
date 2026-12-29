@@ -669,7 +669,7 @@ mg1865::mg_42::2::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Josefa koa niakatra avy tany Galilia, dia avy tao an-tanàna Nazareta, hankany Jodia, ho ao an-tanànan''i Davida, izay atao hoe Betlehema (satria avy tamin''ny taranak''i Davida sy ny mpianakaviny),'
+  verse_text: 'Ary Josefa koa niakatra avy tany Galilia, dia avy tao an-tanàna Nazareta, hankany Jodia, ho ao an-tanànan''i Davida, izay atao hoe Betlehema (satria avy tamin''ny taranak''i Davida sy ny mpianakaviny izy),'
 mg1865::mg_42::2::5:
   verse_version: mg1865
   verse_book: mg_42
@@ -1021,7 +1021,7 @@ mg1865::mg_42::2::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nahita Azy izy, dia talanjona, ka hoy ny reniny taminy: Anaka, nahoana no nanao toy izay taminay Ianao? He! izato alahelon-drainao sy izaho nitady Anao!'
+  verse_text: 'Ary raha nahita Azy izy, dia talanjona, ka hoy ny reniny taminy: Anaka, nahoana no nanao toy izany taminay Ianao? He! izato alahelon-drainao sy izaho nitady Anao!'
 mg1865::mg_42::2::49:
   verse_version: mg1865
   verse_book: mg_42
@@ -1061,7 +1061,7 @@ mg1865::mg_42::3::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nataon''i Jaona Mpanao-batisa, ary ny nampamatoran''i Heroda azy.'
-  verse_text: 'Ary tamin''ny taona fahadimy ambin''ny folo nanjakan''i Tiberia Kaisara, fony Pontio Pilato no governora tany Jodia, ary Heroda no mpanapaka tany Galilia, ary Filipo rahalahiny no mpanapaka ny tany Itoria sy Trakonitisy, ary Lysania no mpanapaka tany Abilena,'
+  verse_text: 'Ary tamin''ny taona fahadimy ambin''ny folo nanjakan''i Tiberio Kaisara, fony Pontio Pilato no governora tany Jodia, ary Heroda no mpanapaka tany Galilia, ary Filipo rahalahiny no mpanapaka ny tany Itoria sy Trakonitisy, ary Lysania no mpanapaka tany Abilena,'
 mg1865::mg_42::3::2:
   verse_version: mg1865
   verse_book: mg_42
@@ -1189,7 +1189,7 @@ mg1865::mg_42::3::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'eny an-tanany ny fikororohany hanadiovany tsara ny am-pamoloany ka hanangonany ny vary ho any amin''ny sompiny; fa ny akofa sy ny mololo hodorany amin''ny afo tsy azo vonoina.'
+  verse_text: 'eny an-tanany ny fikororohany hanadiovany tsara ny ao am-pamoloany ka hanangonany ny vary ho any amin''ny sompiny; fa ny akofa sy ny mololo hodorany amin''ny afo tsy azo vonoina.'
 mg1865::mg_42::3::18:
   verse_version: mg1865
   verse_book: mg_42
@@ -1253,7 +1253,7 @@ mg1865::mg_42::3::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'zanak''i Matitia, zanak''i Amosa, zanak''i Nahoma, zanak''i Esly, zanak''i Nagay,'
+  verse_text: 'zanak''i Matatia, zanak''i Amosa, zanak''i Nahoma, zanak''i Esly, zanak''i Nagay,'
 mg1865::mg_42::3::26:
   verse_version: mg1865
   verse_book: mg_42
@@ -1637,7 +1637,7 @@ mg1865::mg_42::4::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Jesoa niteny mafy azy ka nanao hoe: Mangina ianao, ka mivoaha aminy. Ary ny demonia, nony namotraka azy teo afovoan''ny olona, dia nivoaka taminy, nefa tsy naharatra azy.'
+  verse_text: 'Fa Jesoa niteny mafy azy ka nanao hoe: Mangìna ianao, ka mivoaha aminy. Ary ny demonia, nony namotraka azy teo afovoan''ny olona, dia nivoaka taminy, nefa tsy naharatra azy.'
 mg1865::mg_42::4::36:
   verse_version: mg1865
   verse_book: mg_42
@@ -2005,7 +2005,7 @@ mg1865::mg_42::5::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tsy misy olona manisy divay vaovao no anaty siny hoditra tonta; fa raha izany, ny divay vaovao mahatriatra ny siny hoditra, ka ho raraka ny divay, sady ho simba foana ny siny hoditra;'
+  verse_text: 'Ary tsy misy olona manisy divay vaovao ao anaty siny hoditra tonta; fa raha izany, ny divay vaovao mahatriatra ny siny hoditra, ka ho raraka ny divay, sady ho simba foana ny siny hoditra;'
 mg1865::mg_42::5::38:
   verse_version: mg1865
   verse_book: mg_42
@@ -2029,7 +2029,7 @@ mg1865::mg_42::6::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanotazan''ny mpianatra salohim-bary tamin''ny Sabata, sy ny naninian''ny Fariseo Azy.'
-  verse_text: 'Ary tamin''ny Sabata anankiray* dia nandeha namaky ny tanimbary Jesoa, ary ny mpianany nanoty ny salohim-bary, ka rehefa nokosokosohiny tamin''ny tanany, dia nohaniny. [*Na: faharoa manaraka ny voalohany].'
+  verse_text: 'Ary tamin''ny Sabata anankiray* dia nandeha namaky ny tanimbary Jesoa, ary ny mpianany nanoty ny salohim-bary, ka rehefa nokosokosohiny tamin''ny tanany, dia nohaniny. [*Na: faharoa manaraka ny voalohany]'
 mg1865::mg_42::6::2:
   verse_version: mg1865
   verse_book: mg_42
@@ -2069,7 +2069,7 @@ mg1865::mg_42::6::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: 'Ny nahasitranan''i Jesoa ny lehilahy anankiray maty tànana tamin''ny Sabata, sy ny fahatezeran''ny Fariseo tamin''izany.'
-  verse_text: 'Ary nony tamin''ny Sabata hafa koa niditra tao amin''ny synagoga Jesoa ka nampianatra; ary nisy lehilahy anankiray maty* tanana tao. [*Grika: efa maina, na malazo]'
+  verse_text: 'Ary nony tamin''ny Sabata hafa koa niditra tao amin''ny synagoga Jesoa ka nampianatra; ary nisy lehilahy anankiray maty* tanana ankavanana tao. [*Grika: efa maina, na malazo]'
 mg1865::mg_42::6::7:
   verse_version: mg1865
   verse_book: mg_42
@@ -2109,7 +2109,7 @@ mg1865::mg_42::6::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia safotry ny hatezerana* izy ireo ka nioko ny amin''izay hanaovany an''i Jesoa.'
+  verse_text: 'Dia safotry ny hatezerana* izy ireo ka nioko ny amin''izay hanaovany an''i Jesoa. [*Na: very saina]'
 mg1865::mg_42::6::12:
   verse_version: mg1865
   verse_book: mg_42
@@ -2301,7 +2301,7 @@ mg1865::mg_42::6::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tiava ny fahavalonareo, ary manaova soa, dia mampisambotra, fa aza kivy na amin''inona na amin''inona*, dia ho lehibe ny valim-pitianareo, ary ho zanaky ny Avo Indrindra ianareo; fa Izy mora fanahy amin''izay tsy misaotra sy ny ratsy fanahy. [*Na: aza manantena valiny]'
+  verse_text: 'Fa tiava ny fahavalonareo, ary manaova soa, dia mampisambora, fa aza kivy na amin''inona na amin''inona*, dia ho lehibe ny valim-pitianareo, ary ho zanaky ny Avo Indrindra ianareo; fa Izy mora fanahy amin''izay tsy misaotra sy ny ratsy fanahy. [*Na: aza manantena valiny]'
 mg1865::mg_42::6::36:
   verse_version: mg1865
   verse_book: mg_42
@@ -2381,7 +2381,7 @@ mg1865::mg_42::6::45:
   verse_number: 45
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny olona tsara fanahy dia mamoaka ny tsara avy amin''ny rakitra tsaran''ny fony; ary ny ratsy fanahy kosa dia mamoaka ny ratsy; fa amin''ny haben''ny ao am-pony no itenenan''ny vavany.'
+  verse_text: 'Ny olona tsara fanahy dia mamoaka ny tsara avy amin''ny rakitra tsaran''ny fony; ary ny ratsy fanahy kosa dia mamoaka ny ratsy avy amin''ny ratsy; fa amin''ny haben''ny ao am-pony no itenenan''ny vavany.'
 mg1865::mg_42::6::46:
   verse_version: mg1865
   verse_book: mg_42
@@ -2501,7 +2501,7 @@ mg1865::mg_42::7::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: 'Ny nananganan''i Jesoa ny zanakalahin''ilay mpitondratena tao Naina.'
-  verse_text: 'Ary taoriana kelin''izany* Jesoa dia nankany an-tanana atao hoe Naina; ary nanaraka Azy ny mpianany sy ny vahoaka betsaka. [*Na: (nony ampitson''iny)]'
+  verse_text: 'Ary taoriana kelin''izany* Jesoa dia nankany an-tanàna atao hoe Naina; ary nanaraka Azy ny mpianany sy ny vahoaka betsaka. [*Na: (nony ampitson''iny)]'
 mg1865::mg_42::7::12:
   verse_version: mg1865
   verse_book: mg_42
@@ -2941,7 +2941,7 @@ mg1865::mg_42::8::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy misy olona mampirehitra jiro ka manarona azy, na nametraka azy ao ambanin''ny farafara; fa ataony eo amin''ny fanaovan-jiro izy, mba ho hitan''izay miditra ny mazava.'
+  verse_text: 'Tsy misy olona mampirehitra jiro ka manarona azy, na mametraka azy ao ambanin''ny farafara; fa ataony eo amin''ny fanaovan-jiro izy, mba ho hitan''izay miditra ny mazava.'
 mg1865::mg_42::8::17:
   verse_version: mg1865
   verse_book: mg_42
@@ -3461,7 +3461,7 @@ mg1865::mg_42::9::25:
   verse_number: 25
   verse_date_revised: '2022-07-14T09:27:31+0000'
   verse_title: null
-  verse_text: 'Fa inona no soa azon''ny olona, raha mahazo izao tontolo izao aza, kanefa very ny ainy*, na maty antoka izy? [*Na: ny fanahiny]'
+  verse_text: 'Fa inona no soa azon''ny olona, raha mahazo izao tontolo izao aza, kanefa very ny ainy*, na matiantoka izany izy? [*Na: ny fanahiny]'
 mg1865::mg_42::9::26:
   verse_version: mg1865
   verse_book: mg_42
@@ -3949,7 +3949,7 @@ mg1865::mg_42::10::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa lazaiko aminareo fa mpaminany sy mpanjaka maro no naniry hahita izay hitanareo, fa tsy nahita, ary naniry nahare izay renareo, fa tsy nahare.'
+  verse_text: 'Fa lazaiko aminareo fa mpaminany sy mpanjaka maro no naniry hahita izay hitanareo, fa tsy nahita, ary naniry hahare izay renareo, fa tsy nahare.'
 mg1865::mg_42::10::25:
   verse_version: mg1865
   verse_book: mg_42
@@ -4125,7 +4125,7 @@ mg1865::mg_42::11::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mamelà ny helokay; fa izahay koa mamela izay rehetra meloka aminay. Ary aza mitondra anay ho amin''ny fakam-panahy. *Ampio hoe: [*fa manafaha anay amin''ny ratsy].'
+  verse_text: 'Ary mamelà ny helokay; fa izahay koa mamela izay rehetra meloka aminay. Ary aza mitondra anay ho amin''ny fakam-panahy*. [*Ampio hoe: fa manafaha anay amin''ny ratsy]'
 mg1865::mg_42::11::5:
   verse_version: mg1865
   verse_book: mg_42
@@ -4165,7 +4165,7 @@ mg1865::mg_42::11::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Izaho aminareo: Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dondony, dia hovohana ianareo.'
+  verse_text: 'Ary hoy Izaho aminareo: Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dòndòny, dia hovohana ianareo.'
 mg1865::mg_42::11::10:
   verse_version: mg1865
   verse_book: mg_42
@@ -5277,7 +5277,7 @@ mg1865::mg_42::13::35:
   verse_number: 35
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, avela ho anareo ny tranonareo; ary lazaiko aminareo: Tsy hahita Ahy intsony ianareo mandra-pilazanareo hoe: Isaorana anie Izay avy amin''ny anaran''i Jehovah (Salamo 118:26).'
+  verse_text: 'Indro, avela ho anareo ny tranonareo! ary lazaiko aminareo: Tsy hahita Ahy intsony ianareo mandra-pilazanareo hoe: Isaorana anie Izay avy amin''ny anaran''i Jehovah (Salamo 118:26).'
 mg1865::mg_42::14::1:
   verse_version: mg1865
   verse_book: mg_42
@@ -5421,7 +5421,7 @@ mg1865::mg_42::14::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa izy rehetra dia nitovy saina, ka samy nanao fialàna. Hoy ny voalohany taminy: Efa nividy tany aho ka tsy maintsy mandeha hizaha azy; masïna ianao, ekeo ny fandavako.'
+  verse_text: 'Fa izy rehetra dia nitovy saina, ka samy nanao fialàna. Hoy ny voalohany taminy: Efa nividy tany aho ka tsy maintsy mandeha hizaha azy; masìna ianao, ekeo ny fandavako.'
 mg1865::mg_42::14::19:
   verse_version: mg1865
   verse_book: mg_42
@@ -5429,7 +5429,7 @@ mg1865::mg_42::14::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny anankiray koa: Efa nividy omby folo aho ka handeha hamantatra azy; masïna ianao, ekeo ny fandavako.'
+  verse_text: 'Ary hoy ny anankiray koa: Efa nividy omby folo aho ka handeha hamantatra azy; masìna ianao, ekeo ny fandavako.'
 mg1865::mg_42::14::20:
   verse_version: mg1865
   verse_book: mg_42
@@ -6013,7 +6013,7 @@ mg1865::mg_42::16::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy Abrahama: Anaka, tsarovy fa ianao efa nahazo ny zava-tsoanao tamin''ny andro niainanao, ary Lazarosy kosa ny zava-dratsy; fa ankehitriny izy no ampifalinay aty, ary ianao kosa no fadiranovana.'
+  verse_text: 'Fa hoy Abrahama: Anaka, tsarovy fa ianao efa nahazo ny zava-tsoanao tamin''ny andro niainanao, ary Lazarosy kosa ny zava-dratsy; fa ankehitriny izy no ampifalina aty, ary ianao kosa no fadiranovana.'
 mg1865::mg_42::16::26:
   verse_version: mg1865
   verse_book: mg_42
@@ -6021,7 +6021,7 @@ mg1865::mg_42::16::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mihoatra noho izany rehetra izany, misy tevana makadiry ajadona ao anelanelantsika, mba tsy ho afa-mita hankeny aminareo izay te-hiala ety, ary ny tsy afa-mita hankety aminay izay eny.'
+  verse_text: 'Ary mihoatra noho izany rehetra izany, misy tevana makadiry ajadona ao anelanelantsika, mba tsy ho afa-mita hankeny aminareo izay te-hiala ety, ary tsy ho afa-mita hankety aminay izay eny.'
 mg1865::mg_42::16::27:
   verse_version: mg1865
   verse_book: mg_42
@@ -6037,7 +6037,7 @@ mg1865::mg_42::16::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: '(fa manana rahalahy dimy aho), mba hilaza tsara aminy, fandrao mba ho tonga amin''ity fijaliana ity koa izy.'
+  verse_text: '(fa manana rahalahy dimy aho), mba hilaza tsara aminy, fandrao mba ho tonga aty amin''ity fijaliana ity koa izy.'
 mg1865::mg_42::16::29:
   verse_version: mg1865
   verse_book: mg_42
@@ -7037,7 +7037,7 @@ mg1865::mg_42::19::42:
   verse_number: 42
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao hoe: Raha mba nahafantatra mantsy ianao na dia amin''ity andro ity aza izay momba ny fiadanana! - fa ankehitriny miafina amin''ny masonao izany.'
+  verse_text: 'ka nanao hoe: Raha mba nahafantatra mantsy ianao na dia amin''ity andro ity aza izay momba ny fiadanana! — fa ankehitriny miafina amin''ny masonao izany.'
 mg1865::mg_42::19::43:
   verse_version: mg1865
   verse_book: mg_42
@@ -7461,7 +7461,7 @@ mg1865::mg_42::20::47:
   verse_number: 47
   verse_date_revised: '2022-04-29T04:40:02+0000'
   verse_title: null
-  verse_text: 'ary mandany ny tranon''ny mpitondratena sy manao vavaka lavareny mba ho fiolahana; ireo dia hahazo fanamelohana mafimafy kokoa.'
+  verse_text: 'ary mandany ny tranon''ny mpitondratena sy manao vavaka lavareny mba ho fiolahana; ireo dia hahazo fahamelohana mafimafy kokoa.'
 mg1865::mg_42::21::1:
   verse_version: mg1865
   verse_book: mg_42
@@ -7469,7 +7469,7 @@ mg1865::mg_42::21::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nideran''i Jesoa ilay mpitondratena nandatsaka farantsakely roa.'
-  verse_text: 'Ary Jesoa nanopy ny masony nahita ny mpanankarena mandatsa-drakitra tao amin''ny fandatsahan-drakitra;'
+  verse_text: 'Ary Jesoa nanopy ny masony ka nahita ny mpanankarena mandatsa-drakitra tao amin''ny fandatsahan-drakitra;'
 mg1865::mg_42::21::2:
   verse_version: mg1865
   verse_book: mg_42
@@ -7477,7 +7477,7 @@ mg1865::mg_42::21::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nahita mpitondratena malahelo anankiray koa mandatsaka farantsakely** roa* teo Izy. [*Grika: lepta roa, dia farantsakely varahina izany = kodranta iray, tokony ho variroaventy] [**Dikany araka ny grika: ilay vola fandoavana hetra (denaria, vola romana)]'
+  verse_text: 'ary nahita mpitondratena malahelo anankiray koa mandatsaka farantsakely roa* teo Izy. [*Grika: lepta roa, dia farantsakely varahina izany = kodranta iray, tokony ho variroaventy]'
 mg1865::mg_42::21::3:
   verse_version: mg1865
   verse_book: mg_42
@@ -7749,7 +7749,7 @@ mg1865::mg_42::21::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa miambena* ka mivavaha mandrakariva, mba hahery ianareo ka handositra izany zavatra ho avy rehetra izany ary hitsangana eo anatrehan''ny Zanak''olona.'
+  verse_text: 'Fa miambena* ka mivavaha mandrakariva, mba hahery ianareo ka handositra izany zavatra ho avy rehetra izany ary hitsangana eo anatrehan''ny Zanak''olona. [*Grika: miareta tory]'
 mg1865::mg_42::21::37:
   verse_version: mg1865
   verse_book: mg_42
@@ -8413,7 +8413,7 @@ mg1865::mg_42::23::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny lohan''ny mpisorona sy ny mpanora-dalàna nijanona teo dia nitompo teny fatratra hiampanga Azy.'
+  verse_text: 'Ary ny lohan''ny mpisorona sy ny mpanora-dalàna nijanona teo dia nitompo teny fantatra niampanga Azy.'
 mg1865::mg_42::23::11:
   verse_version: mg1865
   verse_book: mg_42
@@ -8469,7 +8469,7 @@ mg1865::mg_42::23::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: 17 Fa tsy maintsy mandefa ny anankiray ho an''ny olona izy amin''ny andro firavoravoana]'
+  verse_text: '* [*Ampio hoe: Fa tsy maintsy mandefa ny anankiray ho an''ny olona izy amin''ny andro firavoravoana]'
 mg1865::mg_42::23::18:
   verse_version: mg1865
   verse_book: mg_42
@@ -8509,7 +8509,7 @@ mg1865::mg_42::23::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony? Tsy hitako izay helony tokony hahafaty Azy, koa hofaizako Izy, dia halefako.'
+  verse_text: 'Fa hoy izy taminy fanintelony: Ka inona ary no ratsy nataony? Tsy hitako izay helony tokony hahafaty Azy; koa hofaizako Izy, dia halefako.'
 mg1865::mg_42::23::23:
   verse_version: mg1865
   verse_book: mg_42

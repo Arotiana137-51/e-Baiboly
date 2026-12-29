@@ -141,7 +141,7 @@ mg1865::mg_66::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia Ilay velona; efa maty Aho, nefa, indro, velona mandrakizay mandrakizay sady manana ny fanalahidin''ny fahafatesana sy ny fiainan-tsy hita. [*Grika: Hades]'
+  verse_text: 'dia Ilay velona; efa maty Aho, nefa, indro, velona mandrakizay mandrakizay sady manana ny fanalahidin''ny fahafatesana sy ny fiainan-tsy hita*. [*Grika: Hadesy]'
 mg1865::mg_66::1::19:
   verse_version: mg1865
   verse_book: mg_66
@@ -645,7 +645,7 @@ mg1865::mg_66::4::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia hiankohoka eo anoloan''izay mipetraka eo ambonin''ny seza fiandrianana ny loholona* efatra amby roa-polo ka hivavaka amin''izay velona mandrakizay mandrakizay, dia hanipy ny satro-boninahiny eo anoloan''ny seza fiandrianana ka hanao hoe:'
+  verse_text: 'dia hiankohoka eo anoloan''izay mipetraka eo ambonin''ny seza fiandrianana ny loholona* efatra amby roa-polo ka hivavaka amin''izay velona mandrakizay mandrakizay, dia hanipy ny satro-boninahiny eo anoloan''ny seza fiandrianana ka hanao hoe: [*Grika: presbytera]'
 mg1865::mg_66::4::11:
   verse_version: mg1865
   verse_book: mg_66
@@ -725,7 +725,7 @@ mg1865::mg_66::5::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nihira fihiram-baovao izy ka nanao hoe: Ianao no miendrika haka ny boky sy hamaha ny tombo-kaseny; Fa voavono Ianao, Ary ny rànao no nanavotanao* ho an''Andriamanitra olona avy tamin''ny fokom-pirenena rehetra sy ny samy hafa fiteny sy ny olona ary ny firenena rehetra;'
+  verse_text: 'Ary nihira fihiram-baovao izy ka nanao hoe: Ianao no miendrika haka ny boky sy hamaha ny tombo-kaseny; Fa voavono Ianao, Ary ny rànao no nanavotanao* ho an''Andriamanitra olona avy tamin''ny fokom-pirenena rehetra sy ny samy hafa fiteny sy ny olona ary ny firenena rehetra; [*Grika: nividiananao]'
 mg1865::mg_66::5::10:
   verse_version: mg1865
   verse_book: mg_66
@@ -781,7 +781,7 @@ mg1865::mg_66::6::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hitako fa, indro, nisy soavaly fotsy; ary izay nitaingina azy dia nanana tsipïka; ary nomena satro-boninahitra izy; dia nivoaka izy ka naharesy sady mbola haharesy.'
+  verse_text: 'Ary hitako fa, indro, nisy soavaly fotsy; ary izay nitaingina azy dia nanana tsipìka; ary nomena satro-boninahitra izy; dia nivoaka izy ka naharesy sady mbola haharesy.'
 mg1865::mg_66::6::3:
   verse_version: mg1865
   verse_book: mg_66
@@ -813,7 +813,7 @@ mg1865::mg_66::6::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nahare aho, ka toa nisy feo teo afovoan''ny zava-manan''aina efatra nanao hoe: venty* ny vary tritika eran''ny fatam-bary kely**, ary venty* koa ny vary hordea intelon''ny fatam-bary**; ary aza manimba ny diloilo na ny divay ianao. [*Grika: denaria] [** Grika: koiniksa]'
+  verse_text: 'Ary nahare aho, ka toa nisy feo teo afovoan''ny zava-manan''aina efatra nanao hoe: venty* ny vary tritika eran''ny fatam-bary kely**, ary venty* koa ny vary hordea intelon''ny fatam-bary kely**; ary aza manimba ny diloilo na ny divay ianao. [*Grika: denaria] [** Grika: koiniksa]'
 mg1865::mg_66::6::7:
   verse_version: mg1865
   verse_book: mg_66
@@ -829,7 +829,7 @@ mg1865::mg_66::6::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hitako fa, indro, nisy soavaly hatsatra, ary ny anaran''izay nitaingina ary atao hoe Fahafatesana, ary ny Fiainan-tsy hita* nanaraka azy. Ary nomena fahefana tamin''ny ampahefatry ny tany ireo hamono amin''ny sabatra sy ny mosary sy ny fahafatesana sy ny bibi-dia ety an-tany. [*Grika: Hadesy]'
+  verse_text: 'Ary hitako fa, indro, nisy soavaly hatsatra, ary ny anaran''izay nitaingina azy atao hoe Fahafatesana, ary ny Fiainan-tsy hita* nanaraka azy. Ary nomena fahefana tamin''ny ampahefatry ny tany ireo hamono amin''ny sabatra sy ny mosary sy ny fahafatesana sy ny bibi-dia ety an-tany. [*Grika: Hadesy]'
 mg1865::mg_66::6::9:
   verse_version: mg1865
   verse_book: mg_66
@@ -909,7 +909,7 @@ mg1865::mg_66::7::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny niarovana ny Isiraely marina mba tsy hosimban''ny loza ho avy, sy ny fahasambaran''ny tonga any an-danitra ka afaka amin''ny fahoriana lehibe'
-  verse_text: 'Rehefa afaka izany, dia hitako fa, indreo, nisy anjely efatra nitsangana teo amin''ny vazan-tany efatra, nihazona ny rivotra efatra amin''ny tany, mba tsy nisy rivotra hitsoka amin''ny tany, na amin''ny ranomasina, na amin''ny hazo akory aza.'
+  verse_text: 'Rehefa afaka izany, dia hitako fa, indreo, nisy anjely efatra nitsangana teo amin''ny vazan-tany efatra, nihazona ny rivotra efatra amin''ny tany, mba tsy hisy rivotra hitsoka amin''ny tany, na amin''ny ranomasina, na amin''ny hazo akory aza.'
 mg1865::mg_66::7::2:
   verse_version: mg1865
   verse_book: mg_66
@@ -1157,7 +1157,7 @@ mg1865::mg_66::9::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nanokatra ny lavaka tsy hita noanoa izy, dia nisy setroka niakatra avy tamin''ny lavaka, tahaka ny setroka avy amin''ny lafaoro lehibe, ary tonga maizina ny masoandro sy ny habahabaka noho ny setroka avy tao amin''ny lavaka.'
+  verse_text: 'Ary nanokatra ny lavaka tsy hita noanoa izy, dia nisy setroka niakatra avy tamin''ny lavaka, tahaka ny setroka avy amin''ny lafaoro lehibe, ary tonga maizina ny masoandro sy ny habakabaka noho ny setroka avy tao amin''ny lavaka.'
 mg1865::mg_66::9::3:
   verse_version: mg1865
   verse_book: mg_66
@@ -1277,7 +1277,7 @@ mg1865::mg_66::9::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary toy izao no nahitako ny soavaly teo amin''ny fahitana sy izay nitaingina azy: manam-piarovan-tratra tahaka ny afo sy ny setroka ary ny solifara izy; ary ny lohan''ny soavaly dia tahaka ny lohan''ny liona; ary misy afo sy setroka ary solifara mivoaka avy amin''ny vavany.'
+  verse_text: 'Ary toy izao no nahitako ny soavaly teo amin''ny fahitana sy izay nitaingina azy: manam-piarovan-tratra tahaka ny afo sy ny hyakinta ary ny solifara izy; ary ny lohan''ny soavaly dia tahaka ny lohan''ny liona; ary misy afo sy setroka ary solifara mivoaka avy amin''ny vavany.'
 mg1865::mg_66::9::18:
   verse_version: mg1865
   verse_book: mg_66
@@ -1293,7 +1293,7 @@ mg1865::mg_66::9::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny herin*''ny soavaly dia eo amin''ny vavany sy ny rambony; fa ny rambony dia tahaka ny menarana sady manan-doha, ka ireny no entiny mampahory.'
+  verse_text: 'Fa ny herin*''ny soavaly dia eo amin''ny vavany sy ny rambony; fa ny rambony dia tahaka ny menarana sady manan-doha, ka ireny no entiny mampahory. [*Grika: fahefana]'
 mg1865::mg_66::9::20:
   verse_version: mg1865
   verse_book: mg_66
@@ -1525,7 +1525,7 @@ mg1865::mg_66::11::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny loholona* efatra amby roa-polo, izay mipetraka eo ambonin''ny seza fiandrianany eo anatrehan''Andriamanitra, dia niankohoka ka nivavaka tamin''Andriamanitra [*presbytera]'
+  verse_text: 'Ary ny loholona* efatra amby roa-polo, izay mipetraka eo ambonin''ny seza fiandrianany eo anatrehan''Andriamanitra, dia niankohoka ka nivavaka tamin''Andriamanitra [*Grika: presbytera]'
 mg1865::mg_66::11::17:
   verse_version: mg1865
   verse_book: mg_66
@@ -1725,7 +1725,7 @@ mg1865::mg_66::13::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nomena lela* miteny zavatra mihoapampana sy fitenenan-dratsy** izy, ary nomena fahefana mba hiasa*** roa amby efa-polo volana. [*Grika: vava] [** Grika: manao blasfemia; izahao Matio 9:3] [*Na: haharitra]'
+  verse_text: 'Dia nomena lela* miteny zavatra mihoapampana sy fitenenan-dratsy** izy, ary nomena fahefana mba hiasa*** roa amby efa-polo volana. [*Grika: vava] [** Grika: manao blasfemia; izahao Matio 9:3] [***Na: haharitra]'
 mg1865::mg_66::13::6:
   verse_version: mg1865
   verse_book: mg_66
@@ -1949,7 +1949,7 @@ mg1865::mg_66::14::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy anjely iray koa nivoaka avy tao amin''ny tempoly, niantso tamin''ny feo mahery ka nanao tamin''ilay nipetraka teo ambonin''ny rahona hoe: Arosoy ny fijinjanao, ka mijinjà*, satria tonga ny andro* fijinjana; fa masaka dia masaka ny vokatry ny tany. [*Grika: ora]'
+  verse_text: 'Ary nisy anjely iray koa nivoaka avy tao amin''ny tempoly, niantso tamin''ny feo mahery ka nanao tamin''ilay nipetraka teo ambonin''ny rahona hoe: Arosoy ny fijinjanao, ka mijinjà, satria tonga ny andro* fijinjana; fa masaka dia masaka ny vokatry ny tany. [*Grika: ora]'
 mg1865::mg_66::14::16:
   verse_version: mg1865
   verse_book: mg_66
@@ -1997,7 +1997,7 @@ mg1865::mg_66::15::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny lovia fito nisy ny loza fito, izay nentin''ny anjely fito ka naidiny tamin''ny tany'
-  verse_text: 'Ary hitako fa, indro, nisy famantarana iray koa tany an-danitra, sady lehibe mahagaga, dia anjely fito izay nanana ny loza fito farany, satria ireny no enti-mahatanteraka ny fahatezeran''Andriamanitra.'
+  verse_text: 'Ary hitako fa, indro, nisy famantarana iray koa tany an-danitra, sady lehibe no mahagaga, dia anjely fito izay nanana ny loza fito farany, satria ireny no enti-mahatanteraka ny fahatezeran''Andriamanitra.'
 mg1865::mg_66::15::2:
   verse_version: mg1865
   verse_book: mg_66
@@ -2029,7 +2029,7 @@ mg1865::mg_66::15::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa afaka izany, dia nahita aho fa, indro, novohana ny tempoly, dia* ny tabernakelin''ny vavolombelona** tany an-danitra; [*Na: tao amin''] [*Dia ny Didy Folo]'
+  verse_text: 'Ary rehefa afaka izany, dia nahita aho fa, indro, novohana ny tempoly, dia* ny tabernakelin''ny vavolombelona** tany an-danitra; [*Na: tao amin''] [**Dia ny Didy Folo]'
 mg1865::mg_66::15::6:
   verse_version: mg1865
   verse_book: mg_66
@@ -2309,7 +2309,7 @@ mg1865::mg_66::17::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny bibi-dia izay teo ihany ary tsy eo izao, dia izy no naman''ny fito mahavalo ary lasa ho amin''ny fandringanana.'
+  verse_text: 'Ary ny bibi-dia izay teo ihany ary tsy eo izao, dia izy no naman''ny fito mahavalo azy ka lasa ho amin''ny fandringanana.'
 mg1865::mg_66::17::12:
   verse_version: mg1865
   verse_book: mg_66
@@ -2413,7 +2413,7 @@ mg1865::mg_66::18::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mamalia azy araka izay nataony, ka omeo azy indroa heny toy ny nataony izy; ny kapoaka izay nofenoiny*, dia fenoy** indroa heny ho azy. [*Grika: noharoharoiny] [*Grika: haroharoy]'
+  verse_text: 'Mamalia azy araka izay nataony, ka omeo azy indroa heny toy ny nataony izy; ny kapoaka izay nofenoiny*, dia fenoy** indroa heny ho azy. [*Grika: noharoharoiny] [**Grika: haroharoy]'
 mg1865::mg_66::18::7:
   verse_version: mg1865
   verse_book: mg_66
@@ -2445,7 +2445,7 @@ mg1865::mg_66::18::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'eny, hijanona eny lavitra eny izy noho ny fahatahorana ny fanaintainany ka hanao hoe: Indrisy! Indrisy! Babylona, izay tanàna lehibe! ry ilay tanàna mafy! fa tamin''ny ora iray monja dia tonga ny fitsarana anao.'
+  verse_text: 'eny, hijanona eny lavitra eny izy noho ny fahatahorana ny fanaintainany ka hanao hoe: Indrisy! Indrisy! Babylona, ilay tanàna lehibe! ry ilay tanàna mafy! fa tamin''ny ora iray monja dia tonga ny fitsarana anao.'
 mg1865::mg_66::18::11:
   verse_version: mg1865
   verse_book: mg_66
@@ -2541,7 +2541,7 @@ mg1865::mg_66::18::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny feon''ny mpitendry lokanga sy ny mpitsoka mozika sy mpitsoka sodina ary ny mpitsoka trompetra dia tsy ho re eo aminao intsony; ary ny mpiasa rehetra mahay zavatra na inona na inona tsy ho hita eo aminao intsony; ary ny feon''ny vato fikosoham-bary tsy ho re eo aminao intsony;'
+  verse_text: 'Ary ny feon''ny mpitendry lokanga sy ny mpitsoka mozika sy ny mpitsoka sodina ary ny mpitsoka trompetra dia tsy ho re eo aminao intsony; ary ny mpiasa rehetra mahay zavatra na inona na inona tsy ho hita eo aminao intsony; ary ny feon''ny vato fikosoham-bary tsy ho re eo aminao intsony;'
 mg1865::mg_66::18::23:
   verse_version: mg1865
   verse_book: mg_66
@@ -2557,7 +2557,7 @@ mg1865::mg_66::18::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary teo anatiny no nahitana ny ran''ny mpaminany sy ny olona masina sy itsy rehetra novonoina teny ambonin''ny tany.'
+  verse_text: 'Ary teo anatiny no nahitana ny ran''ny mpaminany sy ny olona masina sy izay rehetra novonoina teny ambonin''ny tany.'
 mg1865::mg_66::19::1:
   verse_version: mg1865
   verse_book: mg_66
@@ -2661,7 +2661,7 @@ mg1865::mg_66::19::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary miakanjo akanjo voafafy rà* Izy; ary ny anarany atao hoe Ny Tenin''Andriamanitra.'
+  verse_text: 'Ary miakanjo akanjo voafafy rà* Izy; ary ny anarany atao hoe Ny Tenin''Andriamanitra. [*Na: voatsoboka tamin''ny rà]'
 mg1865::mg_66::19::14:
   verse_version: mg1865
   verse_book: mg_66
@@ -2693,7 +2693,7 @@ mg1865::mg_66::19::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hitako fa, indro, nisy anjely anankiray koa nitsangana teo amin''ny masoandro, ary niantso tamin''ny feo mahery izy ka nanao tamin''ny voro-manidina rehetra teo afovoan''ny habakabaka hoe: Avia, ka miangona ho amin''ny fanasana lehiben''Andriamanitra,'
+  verse_text: 'Ary hitako fa, indro, nisy anjely anankiray koa nitsangana teo amin''ny masoandro, ary niantso tamin''ny feo mahery izy ka nanao tamin''ny voro-manidina rehetra teo afovoan''ny habakabaka hoe: Avia, ka miangòna ho amin''ny fanasana lehiben''Andriamanitra,'
 mg1865::mg_66::19::18:
   verse_version: mg1865
   verse_book: mg_66
@@ -2805,7 +2805,7 @@ mg1865::mg_66::20::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny devoly izay namitaka azy dia natsipy tany amin''ny farihy afo sy solifara, izay misy ilay bibi-dia sy ilay mpaminany sandoka koa, ary hampijalina andro amin''alina mandrakizay mandrakizay ireo.'
+  verse_text: 'Ary ny devoly izay namitaka azy dia natsipy tany amin''ny farihy afo sy solifara, izay misy ilay bibi-dia sy ilay mpaminany sandoka koa, ary hampijalina andro aman''alina mandrakizay mandrakizay ireo.'
 mg1865::mg_66::20::11:
   verse_version: mg1865
   verse_book: mg_66
@@ -3005,7 +3005,7 @@ mg1865::mg_66::21::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ny fahadimy sardonyksa, ny fahenina karneola, ny fahafito krysolita, ny fahavalo beryla, ny fahasivy topaza, ny fahafolo krysopraso, ny faharaika ambin''ny folo hyakinta, ny faharoa ambin''ny folo ametysta.'
+  verse_text: 'ny fahadimy sardonyksa, ny fahenina karneola, ny fahafito krysolita, ny fahavalo beryla, ny fahasivy topaza, ny fahafolo krysopraso, ny fahiraika ambin''ny folo hyakinta, ny faharoa ambin''ny folo ametysta.'
 mg1865::mg_66::21::21:
   verse_version: mg1865
   verse_book: mg_66

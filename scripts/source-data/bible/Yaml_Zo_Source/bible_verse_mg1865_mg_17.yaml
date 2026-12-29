@@ -77,7 +77,7 @@ mg1865::mg_17::1::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny andro fahafito, nony faly ny fon''ny mpanjaka azon''ny divay, dia nomeny teny Mehomana sy Bizta sy Harbona sy Bigta sy Abagta sy Zetara sy Karkasa, tsindranolahy* fito izay nanompo teo anatrehan''i Ahasoerosy mpanjaka, [*Hebreo: ionoka]'
+  verse_text: 'Ary tamin''ny andro fahafito, nony faly ny fon''ny mpanjaka azon''ny divay, dia nomeny teny Mehomana sy Bizta sy Harbona sy Bigta sy Abagta sy Zetara ary Karkasa, tsindranolahy* fito izay nanompo teo anatrehan''i Ahasoerosy mpanjaka, [*Hebreo: ionoka]'
 mg1865::mg_17::1::11:
   verse_version: mg1865
   verse_book: mg_17
@@ -293,7 +293,7 @@ mg1865::mg_17::2::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tonga ny anjara-andron''i Estera, zanakavavin''i Abihaila, rahalahin-drain''i Mordekay izay efa nandray azy ho zananivavy, hidirany ao an-tranon''ny mpanjaka, dia tsy nila na inona na inona izy mihoatra noho izay notononin''i Hegay, tsindranolahin*'' ny mpanjaka, mpitandrina ny vehivavy. Ary Estera nahita fitia teo imason''ny olona rehetra izay nijery azy.'
+  verse_text: 'Ary rehefa tonga ny anjara-andron''i Estera, zanakavavin''i Abihaila, rahalahin-drain''i Mordekay izay efa nandray azy ho zananivavy, hidirany ao an-tranon''ny mpanjaka, dia tsy nila na inona na inona izy mihoatra noho izay notononin''i Hegay, tsindranolahin*''ny mpanjaka, mpitandrina ny vehivavy. Ary Estera nahita fitia teo imason''ny olona rehetra izay nijery azy. [*Heb: ionoka]'
 mg1865::mg_17::2::16:
   verse_version: mg1865
   verse_book: mg_17
@@ -517,7 +517,7 @@ mg1865::mg_17::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Estera niantso an''i Hatàka, tsindranolahin*'' ny mpanjaka, izay notendreny hanompo azy, ka nampitondra teny azy ho any amin''i Mordekay, mba hahafantarany izay anton''izany.'
+  verse_text: 'Ary Estera niantso an''i Hatàka, tsindranolahin*''ny mpanjaka, izay notendreny hanompo azy, ka nampitondra teny azy ho any amin''i Mordekay, mba hahafantarany izay anton''izany. [*Heb: ionoka]'
 mg1865::mg_17::4::6:
   verse_version: mg1865
   verse_book: mg_17
@@ -837,7 +837,7 @@ mg1865::mg_17::6::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha mbola niresaka taminy ihany ireo, dia tonga ny tsindranolahin*'' ny mpanjaka ka naka faingana an''i Hamana ho ny amin''ny fanasana izay efa namboarin''i Estera. [*Hebreo: ionoka]'
+  verse_text: 'Ary raha mbola niresaka taminy ihany ireo, dia tonga ny tsindranolahin*''ny mpanjaka ka naka faingana an''i Hamana ho any amin''ny fanasana izay efa namboarin''i Estera. [*Hebreo: ionoka]'
 mg1865::mg_17::7::1:
   verse_version: mg1865
   verse_book: mg_17
@@ -869,7 +869,7 @@ mg1865::mg_17::7::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa namidy izahay, dia izaho sy ny fireneko, mba haringana sy hovonoina ary haripaka; fa raha tahìny namidy ho andevolahy sy ho andevovavy izahay, dia ho nangina ihany aho; kanefa anie tsy mahonitra* ny fatiantoky ny mpanjaka tsinona ilay fahavalo e. [*Dikany araka ny hebreo: tsy ho ampy hanonerana ny fatiantoky ny mpanjaka]'
+  verse_text: 'fa namidy izahay, dia izaho sy ny fireneko, mba haringana sy hovonoina ary haripaka; fa raha tàhiny namidy ho andevolahy sy ho andevovavy izahay, dia ho nangina ihany aho; kanefa anie tsy mahonitra* ny fatiantoky ny mpanjaka tsinona ilay fahavalo e. [*Dikany araka ny hebreo: tsy ho ampy hanonerana ny fatiantoky ny mpanjaka]'
 mg1865::mg_17::7::5:
   verse_version: mg1865
   verse_book: mg_17
@@ -981,7 +981,7 @@ mg1865::mg_17::8::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ianareo kosa dia manorata amin''ny anaran''ny mpanjaka izay sitrakareo hamonjy ny Jiosy, ka tombohy amin''ny peratra fanombohan''ny mpanjaka izany; fa tsy misy mahavadika ny soratra izay efa voasoratra tamin''ny anaran''ny mpanjaka sy efa voatomboka tamin''ny peratra fanombohan''ny mpanjaka.'
+  verse_text: 'ary ianareo kosa dia manorata amin''ny anaran''ny mpanjaka araka izay sitrakareo hamonjy ny Jiosy, ka tombohy amin''ny peratra fanombohan''ny mpanjaka izany; fa tsy misy mahavadika ny soratra izay efa voasoratra tamin''ny anaran''ny mpanjaka sy efa voatomboka tamin''ny peratra fanombohan''ny mpanjaka.'
 mg1865::mg_17::8::9:
   verse_version: mg1865
   verse_book: mg_17
@@ -989,7 +989,7 @@ mg1865::mg_17::8::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nantsoina tamin''izay ny mpanoratry ny mpanjaka, tamin''ny andro fahatelo amby roa-polo tamin''ny volana fahatelo (volana Sivana izany) ary nosoratana araka izay rehetra nandidian''i Mordekay izany ho any amin''ny Jiosy sy ny solo-mpanjaka sy ny governora ary ny mpanapaka amin''ny isan-tokony hatrany India ka hatrany Etiopia, dia fito amby roa-polo amby zato toko, ny isan-tokony araka ny sorany avy, ary ny isam-pireneny araka ny fiteniny avy, ary ny Jiosy araka ny sorany sy araka ny fiteniny.'
+  verse_text: 'Dia nantsoina tamin''izay ny mpanoratry ny mpanjaka, tamin''ny andro fahatelo amby roa-polo tamin''ny volana fahatelo (volana Sivana izany); ary nosoratana araka izay rehetra nandidian''i Mordekay izany ho any amin''ny Jiosy sy ny solo-mpanjaka sy ny governora ary ny mpanapaka amin''ny isan-tokony hatrany India ka hatrany Etiopia, dia fito amby roa-polo amby zato toko, ny isan-tokony araka ny sorany avy, ary ny isam-pireneny araka ny fiteniny avy, ary ny Jiosy araka ny sorany sy araka ny fiteniny.'
 mg1865::mg_17::8::10:
   verse_version: mg1865
   verse_book: mg_17
@@ -1333,4 +1333,4 @@ mg1865::mg_17::10::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Mordekay Jiosy no nanarakaraka an''i Ahasoerosy mpanjaka sady nalaza tamin''ny Jiosy ka nankasitrahan''ny rahalahiny maro, satria nitady hihasoa ny fireneny izy sady nilaza fiadanana tamin''ny olona rehetra iray firazanana aminy.'
+  verse_text: 'Fa Mordekay Jiosy no nanarakaraka an''i Ahasoerosy mpanjaka sady nalaza tamin''ny Jiosy ka nankasitrahan''ny rahalahiny maro, satria nitady hahasoa ny fireneny izy sady nilaza fiadanana tamin''ny olona rehetra iray firazanana aminy.'

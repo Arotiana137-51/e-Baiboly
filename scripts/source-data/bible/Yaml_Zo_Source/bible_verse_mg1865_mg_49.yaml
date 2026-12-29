@@ -269,7 +269,7 @@ mg1865::mg_49::2::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: 'Ny famindram-pon''Andriamanitra amin''ny jentilisa amin''ny andraisany azy ho ao amin''ny fiangonana'
-  verse_text: 'Koa tsarovy fa fahiny ianareo izay jentilisa araka ny nofo, ka nolazain''ny voaforan-tanana teo amin''ny nofo hoe tsy voafora -'
+  verse_text: 'Koa tsarovy fa fahiny ianareo izay jentilisa araka ny nofo, ka nolazain''ny voaforan-tanana teo amin''ny nofo hoe tsy voafora —'
 mg1865::mg_49::2::12:
   verse_version: mg1865
   verse_book: mg_49
@@ -365,7 +365,7 @@ mg1865::mg_49::3::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nanendrena an''i Paoly ho Apostolin''ny jentilisa, sy ny vavaka aman-tsaotra nataony ho an''ny fiangonana tao Efesosy'
-  verse_text: 'Ary noho izany, izaho Paoly, mpifatotra an''i Kristy Jesoa, noho ny aminareo jentilisa, -'
+  verse_text: 'Ary noho izany, izaho Paoly, mpifatotra an''i Kristy Jesoa, noho ny aminareo jentilisa, —'
 mg1865::mg_49::3::2:
   verse_version: mg1865
   verse_book: mg_49
@@ -669,7 +669,7 @@ mg1865::mg_49::4::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa efa tonga maizin-tsaina sy olon-ko azy* amin''ny fiainan''Andriamanitra ireny noho ny tsy fahalalana ny anatiny, noho ny hamafin''ny fony, [*Dikany araka ny grika: lavitra sy tsy anisan''ny]'
+  verse_text: 'fa efa tonga maizin-tsaina sy olon-ko azy* amin''ny fiainan''Andriamanitra ireny noho ny tsy fahalalana ao anatiny, noho ny hamafin''ny fony, [*Dikany araka ny grika: lavitra sy tsy anisan''ny]'
 mg1865::mg_49::4::19:
   verse_version: mg1865
   verse_book: mg_49
@@ -1173,7 +1173,7 @@ mg1865::mg_49::6::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ho fanampin''izany rehetra izany dia tano ny finoana ho ampinga, izay hahazoanareo hamono ny zana-tsipïka mirehitra rehetra izay alefan''ilay ratsy.'
+  verse_text: 'ary ho fanampin''izany rehetra izany dia tano ny finoana ho ampinga, izay hahazoanareo hamono ny zana-tsipìka mirehitra rehetra izay alefan''ilay ratsy.'
 mg1865::mg_49::6::17:
   verse_version: mg1865
   verse_book: mg_49

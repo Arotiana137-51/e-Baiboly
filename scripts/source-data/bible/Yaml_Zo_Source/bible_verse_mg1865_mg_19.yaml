@@ -237,7 +237,7 @@ mg1865::mg_19::4::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tezera*, fa aza manota; mieritrereta eo am-pandrianareo, ka mangina. [*Na: Mangovita] [Sela.]'
+  verse_text: 'Tezera*, fa aza manota; mieritrereta eo am-pandrianareo, ka mangìna. [*Na: Mangovita] [Sela.]'
 mg1865::mg_19::4::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -253,7 +253,7 @@ mg1865::mg_19::4::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Maro no niteny hoe: iza no haneho soa antsika? Asandrato aminay ny fahazavan''ny tavanao, Jehovah ô.'
+  verse_text: 'Maro no miteny hoe: Iza no haneho soa antsika? Asandrato aminay ny fahazavan''ny tavanao, Jehovah ô.'
 mg1865::mg_19::4::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -477,7 +477,7 @@ mg1865::mg_19::7::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha namaly ratsy izay tsara fihavanana tamiko aho, novonjeko aza izay nampahory ahy tsy ahoan-tsy ahoana*; [*Na: Ka nandroba izay nampahory ahy tsy ahoan-tsy ahoana]'
+  verse_text: 'Raha namaly ratsy izay tsara fihavanana tamiko aho — novonjeko aza izay nampahory ahy tsy ahoan-tsy ahoana* — [*Na: Ka nandroba izay nampahory ahy tsy ahoan-tsy ahoana]'
 mg1865::mg_19::7::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -541,7 +541,7 @@ mg1865::mg_19::7::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tsy ibebahana* Izy, dia hanasa ny sabany; efa manenjana ny tsipïkany Izy ka manamboatra azy, [*Na: iverenana]'
+  verse_text: 'Raha tsy ibebahana* Izy, dia hanasa ny sabany; efa manenjana ny tsipìkany Izy ka manamboatra azy, [*Na: iverenana]'
 mg1865::mg_19::7::13:
   verse_version: mg1865
   verse_book: mg_19
@@ -549,7 +549,7 @@ mg1865::mg_19::7::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ireo dia kendreny amin''ny fiadiana mahafaty; ny zana-tsipïkany ataony mirehitra.'
+  verse_text: 'Ary ireo dia kendreny amin''ny fiadiana mahafaty; ny zana-tsipìkany ataony mirehitra.'
 mg1865::mg_19::7::14:
   verse_version: mg1865
   verse_book: mg_19
@@ -973,7 +973,7 @@ mg1865::mg_19::11::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa, indro, ny ratsy fanahy manenjana ny tsipïkany; efa nanamboatra ny zana-tsipïkany eo amin''ny kofehy izy, nikendry tao amin''ny maizina hitifitra ny mahitsy fo.'
+  verse_text: 'Fa, indro, ny ratsy fanahy manenjana ny tsipìkany; efa nanamboatra ny zana-tsipìkany eo amin''ny kofehy izy, nikendry tao amin''ny maizina hitifitra ny mahitsy fo.'
 mg1865::mg_19::11::3:
   verse_version: mg1865
   verse_book: mg_19
@@ -1437,7 +1437,7 @@ mg1865::mg_19::18::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fitantaran''i Davida ny namonjen''Andriamanitra azy. Ho an''ny mpiventy hira. Nataon''i Davida, mpanompon''i Jehovah, izay nilaza tamin''i Jehovah ny tenin''ity fihirana ity tamin''ny andro namonjen''i Jehovah azy tamin''ny tanan''ny fahavalony rehetra, indrindra fa tamin''ny tanan''i Saoly; dia hoy izy:'
-  verse_text: 'mamiko indrindra Ianao, Jehovah Heriko o.'
+  verse_text: 'Mamiko indrindra Ianao, Jehovah Heriko o.'
 mg1865::mg_19::18::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -1541,7 +1541,7 @@ mg1865::mg_19::18::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nandefa ny zana-tsipïkany Izy ka nampiely ny fahavaloko. Ary nampandeha helatra be ka nampifanaritaka* azy. [*Dikany araka ny hebreo: nampikorontana sy nampiparitaka]'
+  verse_text: 'Dia nandefa ny zana-tsipìkany Izy ka nampiely ny fahavaloko. Ary nampandeha helatra be ka nampifanaritaka* azy. [*Dikany araka ny hebreo: nampikorontana sy nampiparitaka]'
 mg1865::mg_19::18::15:
   verse_version: mg1865
   verse_book: mg_19
@@ -1701,7 +1701,7 @@ mg1865::mg_19::18::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mampianatra ny tanako hiady Izy, ka mahahenjana tsipïka varahina ny sandriko.'
+  verse_text: 'Mampianatra ny tanako hiady Izy, ka mahahenjana tsipìka varahina ny sandriko.'
 mg1865::mg_19::18::35:
   verse_version: mg1865
   verse_book: mg_19
@@ -2109,7 +2109,7 @@ mg1865::mg_19::21::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hampiamboho azy ianao; ny tsipïkanao no ikendrenao ny tavany.'
+  verse_text: 'Fa hampiamboho azy ianao; ny tsipìkanao no ikendrenao ny tavany.'
 mg1865::mg_19::21::13:
   verse_version: mg1865
   verse_book: mg_19
@@ -2269,7 +2269,7 @@ mg1865::mg_19::22::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Ianao, Jehovah ô, aza manalavitra; ry Heriko o, faingana hamonjy ahy.'
+  verse_text: 'Fa Ianao, Jehovah ô, aza manalavitra; ry Heriko o, faingàna hamonjy ahy.'
 mg1865::mg_19::22::20:
   verse_version: mg1865
   verse_book: mg_19
@@ -2349,7 +2349,7 @@ mg1865::mg_19::22::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hihinana sy hiankohoka ny mpanefoefo* rehetra ambonin''ny tany, eo anatrehany no hiondrehan''izay rehetra efa hidina any amin''ny vovoka ka tsy mahavelona ny ainy. [*Hebreo: matavy]'
+  verse_text: 'Hihinana sy hiankohoka ny mpanefohefo* rehetra ambonin''ny tany, eo anatrehany no hiondrehan''izay rehetra efa hidina any amin''ny vovoka ka tsy mahavelona ny ainy. [*Hebreo: matavy]'
 mg1865::mg_19::22::30:
   verse_version: mg1865
   verse_book: mg_19
@@ -4197,7 +4197,7 @@ mg1865::mg_19::37::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny ratsy fanahy nampitsoaka ny sabany ka nanenjana ny tsipïkany mba hampikarapoka* ny ory sy ny malahelo, ary hamono ny mahitsy lalana. [*Dikany araka ny hebreo: lavo mianjera mafy]'
+  verse_text: 'Ny ratsy fanahy nampitsoaka ny sabany ka nanenjana ny tsipìkany mba hampikarapoka* ny ory sy ny malahelo, ary hamono ny mahitsy lalana. [*Dikany araka ny hebreo: lavo mianjera mafy]'
 mg1865::mg_19::37::15:
   verse_version: mg1865
   verse_book: mg_19
@@ -4205,7 +4205,7 @@ mg1865::mg_19::37::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny sabany hitsatoka amin''ny fony ihany, ary ny tsipïkany ho tapatapaka.'
+  verse_text: 'Ny sabany hitsatoka amin''ny fony ihany, ary ny tsipìkany ho tapatapaka.'
 mg1865::mg_19::37::16:
   verse_version: mg1865
   verse_book: mg_19
@@ -4309,7 +4309,7 @@ mg1865::mg_19::37::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Jehovah tia rariny sady tsy hahafoy ny olony masina; Harovana mandrakizay ireo; Fa taranaky ny ratsy fanahy hofongorana,'
+  verse_text: 'Fa Jehovah tia rariny sady tsy hahafoy ny olony masina; Harovana mandrakizay ireo; Fa ny taranaky ny ratsy fanahy hofongorana,'
 mg1865::mg_19::37::29:
   verse_version: mg1865
   verse_book: mg_19
@@ -4357,7 +4357,7 @@ mg1865::mg_19::37::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miandrasa an''i Jehovah, ka tandremo ny lalàny, dia hanandratra anao handova ny tany Izy; Ho faly hahita ny hamongorana ny ratsy fanahy ianao.'
+  verse_text: 'Miandrasa an''i Jehovah, ka tandremo ny lalany, dia hanandratra anao handova ny tany Izy; Ho faly hahita ny hamongorana ny ratsy fanahy ianao.'
 mg1865::mg_19::37::35:
   verse_version: mg1865
   verse_book: mg_19
@@ -4373,7 +4373,7 @@ mg1865::mg_19::37::36:
   verse_number: 36
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanjo nandalo izy ka, indro, tsy teo intsony; Ary nitady azy ka tsy hita izy.'
+  verse_text: 'Kanjo nandalo izy ka, indro, tsy teo intsony; Ary nitady azy aho, fa tsy hita izy.'
 mg1865::mg_19::37::37:
   verse_version: mg1865
   verse_book: mg_19
@@ -4381,7 +4381,7 @@ mg1865::mg_19::37::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Diniho ny mahitsy, ka jereo ny marina; Fa misy farany* ho an''ny olona tia fihavanana*. [*Na: taranaka] [**Na: Fa fiadanana no faran''izany olona izany]'
+  verse_text: 'Diniho ny mahitsy, ka jereo ny marina; Fa misy farany* ho an''ny olona tia fihavanana**. [*Na: taranaka] [**Na: Fa fiadanana no faran''izany olona izany]'
 mg1865::mg_19::37::38:
   verse_version: mg1865
   verse_book: mg_19
@@ -4421,7 +4421,7 @@ mg1865::mg_19::38::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa mitsatoka amiko ny zana-tsipïkanao, ary manindry ahy mafy ny tananao,'
+  verse_text: 'Fa mitsatoka amiko ny zana-tsipìkanao, ary manindry ahy mafy ny tananao,'
 mg1865::mg_19::38::3:
   verse_version: mg1865
   verse_book: mg_19
@@ -4501,7 +4501,7 @@ mg1865::mg_19::38::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mamela-pandrika izay mitady ny aiko; ary izay mitady hanimba ahy miteny fanimbana, sy misaim-pitaka mandrakariva.'
+  verse_text: 'Mamela-pandrika izay mitady ny aiko; ary izay mitady hanimba ahy miteny fandozana, sy misaim-pitaka mandrakariva.'
 mg1865::mg_19::38::13:
   verse_version: mg1865
   verse_book: mg_19
@@ -4525,7 +4525,7 @@ mg1865::mg_19::38::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Ianao no antenaiko Jehovah ô; Ianao no hamaly, ry Tompo Andriamanitra o.'
+  verse_text: 'Fa Ianao no antenaiko Jehovah ô; Ianao no hamaly, ry Tompo Andriamanitro o.'
 mg1865::mg_19::38::16:
   verse_version: mg1865
   verse_book: mg_19
@@ -4533,7 +4533,7 @@ mg1865::mg_19::38::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa hoy izaho: sao dia hifalian''izy ireo anie aho; ary raha mibolisatra* ny tongotro, dia hirehareha amiko izy. [*Dikany araka ny hebreo: solafaka]'
+  verse_text: 'Fa hoy izaho: sao dia hifalian''izy ireo anie aho; ary raha mibolasitra ny tongotro, dia hirehareha amiko izy.'
 mg1865::mg_19::38::17:
   verse_version: mg1865
   verse_book: mg_19
@@ -4725,7 +4725,7 @@ mg1865::mg_19::40::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nohamaroinao ny fahagaganao sy ny hevitrao izay nataonao ho anay, Jehovah Andriamanitra o. Tsy misy azo ampitahaina aminao; Raha tiako hambara sy holazaina ireny, dia, indro, maro loatra izy ka tsy tambo isaina.'
+  verse_text: 'Nohamaroinao ny fahagaganao sy ny hevitrao izay nataonao ho anay, Jehovah Andriamanitro o — Tsy misy azo ampitahaina aminao — Raha tiako hambara sy holazaina ireny, dia, indro, maro loatra izy ka tsy tambo isaina.'
 mg1865::mg_19::40::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -4733,7 +4733,7 @@ mg1865::mg_19::40::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fanatitra alatsa-drà sy ny fanatitra hohanina tsy mba sitrakao; ny sofiko nataonao malady*; ny fanatitra dorana sy ny fanatitra noho ny ota tsy mba nilainao; [*Hebreo: Ny sofiko no nohadinao]'
+  verse_text: 'Ny fanatitra alatsa-drà sy ny fanatitra hohanina tsy mba sitrakao — Ny sofiko nataonao malady* — Ny fanatitra dorana sy ny fanatitra noho ny ota tsy mba nilainao; [*Hebreo: Ny sofiko no nohadinao]'
 mg1865::mg_19::40::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -4741,7 +4741,7 @@ mg1865::mg_19::40::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy izaho: inty aho tonga; ao amin''ny horonam-boky no nanoratana ahy.'
+  verse_text: 'Dia hoy izaho: Inty aho tonga — ao amin''ny horonam-boky no nanoratana ahy —'
 mg1865::mg_19::40::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -4749,7 +4749,7 @@ mg1865::mg_19::40::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny hanao ny sitraponao, Andriamanitra o, no sitrako; ary ny lalanao no ato anatiko.'
+  verse_text: 'Ny hanao ny sitraponao, Andriamanitro o, no sitrako; ary ny lalànao no ato anatiko.'
 mg1865::mg_19::40::9:
   verse_version: mg1865
   verse_book: mg_19
@@ -4893,7 +4893,7 @@ mg1865::mg_19::41::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Eny, ny sakaizako, izay maha-toky ahy sady nihinana ny haniko, no nanangana ny ombelahin-tongony* hamely ahy. [*Dikany araka ny hebreo: ny voditongotra (fr. talon)]'
+  verse_text: 'Eny, ny sakaizako, izay nahatoky ahy sady nihinana ny haniko, no nanangana ny ombelahin-tongony* hamely ahy. [*Dikany araka ny hebreo: ny voditongotra (fr. talon)]'
 mg1865::mg_19::41::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -5293,7 +5293,7 @@ mg1865::mg_19::45::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary mitaingena handroso soa aman-tsara amin''ny voninahitrao, noho ny teny marina ny fahalemem-panahim-pahamarinana; ary hampianatra anao zava-mahatsiravina ny tananao ankavanana.'
+  verse_text: 'Ary mitaingena handroso soa aman-tsara amin''ny voninahitrao, noho ny teny marina sy ny fahalemem-panahim-pahamarinana; ary hampianatra anao zava-mahatsiravina ny tananao ankavanana.'
 mg1865::mg_19::45::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -5301,7 +5301,7 @@ mg1865::mg_19::45::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zana-tsipïkanao dia voaranitra — Firenena maro no ringana ka hitsakitsahinao — ka mitsatoka ao am-pon''ny fahavalon''ny mpanjaka.'
+  verse_text: 'Ny zana-tsipìkanao dia voaranitra — Firenena maro no ringana ka hitsakitsahinao — ka mitsatoka ao am-pon''ny fahavalon''ny mpanjaka.'
 mg1865::mg_19::45::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -5405,7 +5405,7 @@ mg1865::mg_19::46::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fahatokiana an''Andriamanitra fiarovana mafy. Ho an''ny mpiventy hira'
-  verse_text: 'Nataon''ny Koraita; At-alamoth; Tonon-kira. Andriamanitra no aro sy hery ho antsika; Mpamonjy mora azo indrindra amin''ny fahoriana Izy.'
+  verse_text: 'Nataon''ny Koraita; Al-alamoth; Tonon-kira. Andriamanitra no aro sy hery ho antsika; Mpamonjy mora azo indrindra amin''ny fahoriana Izy.'
 mg1865::mg_19::46::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -5469,7 +5469,7 @@ mg1865::mg_19::46::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mampitsahatra ady hatramin''ny faran''ny tany Izy; manapaka ny tsipïka sy manito ny lefona Izy, ary mandoro ny sariety amin''ny afo.'
+  verse_text: 'Mampitsahatra ady hatramin''ny faran''ny tany Izy; manapaka ny tsipìka sy manito ny lefona Izy, ary mandoro ny sariety amin''ny afo.'
 mg1865::mg_19::46::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -5789,7 +5789,7 @@ mg1865::mg_19::49::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Andriamanitra kosa hamonjy ny aiko amin''ny herin''ny fiainan-tsy hita, satria handray ahy Izy*. [*Na: Rehefa azony aho] [Sela.]'
+  verse_text: 'Fa Andriamanitra kosa hamonjy ny aiko amin''ny herin''ny fiainan-tsy hita*, satria handray ahy Izy**. [*Hebreo: Sheola] [**Na: Rehefa azony aho] [Sela.]'
 mg1865::mg_19::49::16:
   verse_version: mg1865
   verse_book: mg_19
@@ -5813,7 +5813,7 @@ mg1865::mg_19::49::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Na dia miarahaba tena aza izy, raha mbola velona — Fa hidera anao ny olona, raha manisy soa ny tenanao ianao -'
+  verse_text: 'Na dia miarahaba tena aza izy, raha mbola velona — Fa hidera anao ny olona, raha manisy soa ny tenanao ianao —'
 mg1865::mg_19::49::19:
   verse_version: mg1865
   verse_book: mg_19
@@ -6437,7 +6437,7 @@ mg1865::mg_19::55::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy fahavalo no nanaratsy ahy, - fa raha izany, dia niaritra ihany aho; tsy olona nankahala ahy no nanandra-tena namely ahy, fa raha izany, dia niery azy aho;'
+  verse_text: 'Fa tsy fahavalo no nanaratsy ahy, — fa raha izany, dia niaritra ihany aho; tsy olona nankahala ahy no nanandra-tena namely ahy, fa raha izany, dia niery azy aho;'
 mg1865::mg_19::55::13:
   verse_version: mg1865
   verse_book: mg_19
@@ -6661,7 +6661,7 @@ mg1865::mg_19::57::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fanahiko dia eo afovoan''ny liona; handry eo amin''ny masiaka aho, dia eo amin''ny zanak''olombelona, - lefona sy zana-tsipïka ny nifiny, ary sabatra maranitra ny lelany.'
+  verse_text: 'Ny fanahiko dia eo afovoan''ny liona; handry eo amin''ny masiaka aho, dia eo amin''ny zanak''olombelona, — lefona sy zana-tsipìka ny nifiny, ary sabatra maranitra ny lelany.'
 mg1865::mg_19::57::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -6773,7 +6773,7 @@ mg1865::mg_19::58::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka ho ritra tahaka ny ranotrambo izy; raha atraniny ny zana-tsipïkany, dia aoka ho tapa-doha ireny;'
+  verse_text: 'Aoka ho ritra tahaka ny ranotrambo izy; raha atraniny ny zana-tsipìkany, dia aoka ho tapa-doha ireny;'
 mg1865::mg_19::58::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -7309,7 +7309,7 @@ mg1865::mg_19::64::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay mandranitra ny lelany ho tahaka ny sabatra, ka mikendry handefa ny zana-tsipïkany, dia teny mangidy.'
+  verse_text: 'Izay mandranitra ny lelany ho tahaka ny sabatra, ka mikendry handefa ny zana-tsipìkany, dia teny mangidy.'
 mg1865::mg_19::64::4:
   verse_version: mg1865
   verse_book: mg_19
@@ -7341,7 +7341,7 @@ mg1865::mg_19::64::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitifitra azy Andriamanitra; tampoka toy ny fiantefan''ny zana-tsipïka no fahavoazany.'
+  verse_text: 'Mitifitra azy Andriamanitra; tampoka toy ny fiantefan''ny zana-tsipìka no fahavoazany.'
 mg1865::mg_19::64::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -7717,7 +7717,7 @@ mg1865::mg_19::68::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihirà ho an''Andriamanitra, mankalazà ny anarany; manamboara lalana ho an''izay mitaingina mamaky ny efitra; Jehovah no anarany, ary mifalia eo anatrehany.'
+  verse_text: 'Mihirà ho an''Andriamanitra, mankalazà ny anarany; manamboara lalana ho an''izay mitaingina mamaky ny efitra — Jehovah no anarany — ary mifalia eo anatrehany.'
 mg1865::mg_19::68::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -7821,7 +7821,7 @@ mg1865::mg_19::68::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny kalesin''Andriamanitra dia roa alina, eny, arivo arivo; ny Tompo no eo aminy; Sinay dia eo amin''ny itoerana masina*. [*Na: amin''ny fahamasinana]'
+  verse_text: 'Ny kalesin''Andriamanitra dia roa alina, eny, arivo arivo; ny Tompo no eo aminy; Sinay dia eo amin''ny fitoerana masina*. [*Na: amin''ny fahamasinana]'
 mg1865::mg_19::68::18:
   verse_version: mg1865
   verse_book: mg_19
@@ -7829,7 +7829,7 @@ mg1865::mg_19::68::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Efa niakatra ho any amin''ny avo Ianao ka mitondra babo; efa nandray fanomezana teo amin''ny olombelona Ianao — eny, teo amin''ny maditra aza, - mba hitoeran''i Jehovah Andriamanitra any*. [*Na: ao aminy; na: mba hitoeranao any, ry Jehovah Andriamanitra; na: Efa nandray olona ho fanomezana Ianao Eny, na dia ny maditra aza mba hitoeranay ao amin''i Jehovah Andriamanitra]'
+  verse_text: 'Efa niakatra ho any amin''ny avo Ianao ka nitondra babo; efa nandray fanomezana teo amin''ny olombelona Ianao — eny, teo amin''ny maditra aza, — mba hitoeran''i Jehovah Andriamanitra any*. [*Na: ao aminy; na: mba hitoeranao any, ry Jehovah Andriamanitra; na: Efa nandray olona ho fanomezana Ianao Eny, na dia ny maditra aza mba hitoeranay ao amin''i Jehovah Andriamanitra]'
 mg1865::mg_19::68::19:
   verse_version: mg1865
   verse_book: mg_19
@@ -8765,7 +8765,7 @@ mg1865::mg_19::73::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tahiny aho nanao hoe: Hiteny izany aho, dia ho namitaka ireo zanakao.'
+  verse_text: 'Raha tàhiny aho nanao hoe: Hiteny izany aho, dia ho namitaka ireo zanakao.'
 mg1865::mg_19::73::16:
   verse_version: mg1865
   verse_book: mg_19
@@ -9157,7 +9157,7 @@ mg1865::mg_19::76::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Teo no nanapatapahany ny zana-tsipïka manelatra, sy ny ampinga sy ny sabatra ary ny fiadiana. [Sela.]'
+  verse_text: 'Teo no nanapatapahany ny zana-tsipìka manelatra, sy ny ampinga sy ny sabatra ary ny fiadiana. [Sela.]'
 mg1865::mg_19::76::4:
   verse_version: mg1865
   verse_book: mg_19
@@ -9365,7 +9365,7 @@ mg1865::mg_19::77::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nandatsaka ranonorana ny rahona; nikotrokotroka ny lanitra; nifanaretsaka koa ny zana-tsipïkanao.'
+  verse_text: 'Nandatsaka ranonorana ny rahona; nikotrokotroka ny lanitra; nifanaretsaka koa ny zana-tsipìkanao.'
 mg1865::mg_19::77::18:
   verse_version: mg1865
   verse_book: mg_19
@@ -9461,7 +9461,7 @@ mg1865::mg_19::78::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny zanak''i Efraima, izay nitondra tsipïka hitifirany, dia niamboho tamin''ny andro fiadiana.'
+  verse_text: 'Ny zanak''i Efraima, izay nitondra tsipìka hitifirany, dia niamboho tamin''ny andro fiadiana.'
 mg1865::mg_19::78::10:
   verse_version: mg1865
   verse_book: mg_19
@@ -9845,7 +9845,7 @@ mg1865::mg_19::78::57:
   verse_number: 57
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nihemotra izy ka nivadika tahaka ny razany. Dia nania tahaka ny tsipïka manjiona.'
+  verse_text: 'Ary nihemotra izy ka nivadika tahaka ny razany. Dia nania tahaka ny tsipìka manjiona.'
 mg1865::mg_19::78::58:
   verse_version: mg1865
   verse_book: mg_19
@@ -9949,7 +9949,7 @@ mg1865::mg_19::78::70:
   verse_number: 70
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nifidy an''i Davida mpanompony ka naka azy avy tany am-balan''ondry;'
+  verse_text: 'Dia nifidy an''i Davida mpanompony Izy ka naka azy avy tany am-balan''ondry;'
 mg1865::mg_19::78::71:
   verse_version: mg1865
   verse_book: mg_19
@@ -10005,7 +10005,7 @@ mg1865::mg_19::79::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mandra-pahoviana, Jehovah ô, no hanontolo fo Ianao, ka hirehitra tahaka ny afo ny fahasaro-piaoronao*? [*Dikany araka ny hebreo: ny fahasaro-piaronao (fr. jalousie)]'
+  verse_text: 'Mandra-pahoviana, Jehovah ô, no hanontolo fo Ianao, ka hirehitra tahaka ny afo ny fahasaro-piaronao?'
 mg1865::mg_19::79::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -10077,7 +10077,7 @@ mg1865::mg_19::80::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fivavahana ho an''ny Isiraely, voalobok''i Jehovah. Ho an''ny mpiventy hira'
-  verse_text: 'Al-shoshanim-edoth. Salamo nataon''i Asafa. Ry Mpiandry ny Isiraely o, mihainoa, Ianao Izay mitondra an''i Josefa toy ny ondry; Ianao, Izay mipetraka amin''ny kerobima, mamirapiratra.'
+  verse_text: 'Al-shoshanim-edoth. Salamo nataon''i Asafa. Ry Mpiandry ny Isiraely o, mihainoa, Ianao Izay mitondra an''i Josefa toy ny ondry; Ianao, Izay mipetraka amin''ny kerobima, mamirapiratà.'
 mg1865::mg_19::80::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -10181,7 +10181,7 @@ mg1865::mg_19::80::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ry Andriamanitry ny maro o, miverena, ka tsilovy* any an-danitra, ary jereo, ka vangio ity voaloboka ity. [*Dikany araka ny hebreo: jereo avy any an-danitra]'
+  verse_text: 'Ry Andriamanitry ny maro o, miverena, ka tsinjovy any an-danitra, ary jereo, ka vangio ity voaloboka ity.'
 mg1865::mg_19::80::15:
   verse_version: mg1865
   verse_book: mg_19
@@ -10285,7 +10285,7 @@ mg1865::mg_19::81::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mihainoa, ry oloko, dia hambarako aminao; enga anie hihaino Ahy ianao, ry Isiraely.'
+  verse_text: 'Mihainoa, ry oloko, dia hambarako aminao; enga anie ka hihaino Ahy ianao, ry Isiraely.'
 mg1865::mg_19::81::9:
   verse_version: mg1865
   verse_book: mg_19
@@ -10501,7 +10501,7 @@ mg1865::mg_19::83::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ataovy tahaka an''i Oreba sy Zeba ny mpanapaka azy. Eny, ny andrianany rehetra dia ataovy tahaka an''i Zebaha sy Zaimona,'
+  verse_text: 'Ataovy tahaka an''i Oreba sy Zeba ny mpanapaka azy. Eny, ny andrianany rehetra dia ataovy tahaka an''i Zebaha sy Zalmona,'
 mg1865::mg_19::83::12:
   verse_version: mg1865
   verse_book: mg_19
@@ -10541,7 +10541,7 @@ mg1865::mg_19::83::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Sarony henatra ny tavany, mba hitadiavany ny anaranao, Jehovah ô.'
+  verse_text: 'Saròny henatra ny tavany, mba hitadiavany ny anaranao, Jehovah ô.'
 mg1865::mg_19::83::17:
   verse_version: mg1865
   verse_book: mg_19
@@ -11237,7 +11237,7 @@ mg1865::mg_19::89::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa an''i Jehovah ny ampinganay; Ary an''ny Iray Masin''ny Isiraely ny mpanjakanay*.'
+  verse_text: 'Fa an''i Jehovah ny ampinganay; Ary an''ny Iray Masin''ny Isiraely ny mpanjakanay*. [*Na: Fa ny ampinganay dia an''i Jehovah, dia ny Iray Masin''ny Isiraely Mpanjakanay]'
 mg1865::mg_19::89::19:
   verse_version: mg1865
   verse_book: mg_19
@@ -11493,7 +11493,7 @@ mg1865::mg_19::89::50:
   verse_number: 50
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tompo o, tsarovy ny latsa manjo ny mpanomponao, Ny tratrako vesaran''ny firenena rehetra*,'
+  verse_text: 'Tompo o, tsarovy ny latsa manjo ny mpanomponao, Ny tratrako vesaran''ny firenena rehetra,'
 mg1865::mg_19::89::51:
   verse_version: mg1865
   verse_book: mg_19
@@ -11685,7 +11685,7 @@ mg1865::mg_19::91::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy hatahotra ny horohoro nony alina ianao, Na ny zana-tsipïka manidina nony andro,'
+  verse_text: 'Tsy hatahotra ny horohoro nony alina ianao, Na ny zana-tsipìka manidina nony andro,'
 mg1865::mg_19::91::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -11941,7 +11941,7 @@ mg1865::mg_19::94::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fitarainana amin''Andriamanitra noho ny fampahoriana ataon''ny lozabe'
-  verse_text: 'Jehovah, Andriamanitra Mpamaly ny natao, o, Andriamanitra, Mpamaly ny natao, o, mamirapiratra.'
+  verse_text: 'Jehovah, Andriamanitra Mpamaly ny natao, o, Andriamanitra, Mpamaly ny natao, o, mamirapiratà.'
 mg1865::mg_19::94::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -12213,7 +12213,7 @@ mg1865::mg_19::96::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Hira fifaliana noho ny hihavian''ny fanjakan''Andriamanitra'
-  verse_text: 'Mihira fihiram-baovao ho an''i Jehovah; Mihirà ho an''i Jehovah ry tany rehetra.'
+  verse_text: 'Mihirà fihiram-baovao ho an''i Jehovah; Mihirà ho an''i Jehovah ry tany rehetra.'
 mg1865::mg_19::96::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -13109,7 +13109,7 @@ mg1865::mg_19::104::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Noho ny teny mafy nataonao dia nandositra ny tendrombohitra, Noho ny feon''ny kotrokoranao dia nirifatra izy;'
+  verse_text: 'Noho ny teny mafy nataonao dia nandositra ny tendrombohitra, Noho ny feon''ny kotrokoranao dia nirifatra izy —'
 mg1865::mg_19::104::8:
   verse_version: mg1865
   verse_book: mg_19
@@ -13117,7 +13117,7 @@ mg1865::mg_19::104::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nisondrotra ny tendrombohitra, nietry ny lohasaha ho any amin''izay namboarinao hitoerany.'
+  verse_text: 'Nisondrotra ny tendrombohitra, nietry ny lohasaha — ho any amin''izay namboarinao hitoerany.'
 mg1865::mg_19::104::9:
   verse_version: mg1865
   verse_book: mg_19
@@ -13413,7 +13413,7 @@ mg1865::mg_19::105::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izay naoriny ho lalana ho an''i Jakoba, Sy ho fanekena mandrakizay ho an''Isiraely,'
+  verse_text: 'Izay naoriny ho lalàna ho an''i Jakoba, Sy ho fanekena mandrakizay ho an''Isiraely,'
 mg1865::mg_19::105::11:
   verse_version: mg1865
   verse_book: mg_19
@@ -14629,7 +14629,7 @@ mg1865::mg_19::109::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aoka ho fongora ny taranany; Ary aoka hovonoina amin''ny taranaka mandimby ny anarany.'
+  verse_text: 'Aoka ho fongotra ny taranany; Ary aoka hovonoina amin''ny taranaka mandimby ny anarany.'
 mg1865::mg_19::109::14:
   verse_version: mg1865
   verse_book: mg_19
@@ -15637,7 +15637,7 @@ mg1865::mg_19::118::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mifona aminao aho, Jehovah ô, vonjeo o! Mifona aminao aho, Jehovah ô, ambino o!'
+  verse_text: 'Mifona aminao aho, Jehovah ô, vonjeo è! Mifona aminao aho, Jehovah ô, ambino è!'
 mg1865::mg_19::118::26:
   verse_version: mg1865
   verse_book: mg_19
@@ -15909,7 +15909,7 @@ mg1865::mg_19::119::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny lalàn''ny fahamarinanao no fidiko; Apetrako eo anatrehako ny fitsipikao.'
+  verse_text: 'Ny lalan''ny fahamarinanao no fidiko; Apetrako eo anatrehako ny fitsipikao.'
 mg1865::mg_19::119::31:
   verse_version: mg1865
   verse_book: mg_19
@@ -16629,7 +16629,7 @@ mg1865::mg_19::119::120:
   verse_number: 120
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mipararetra ny nofoko ny fahatahorana Anao, Ary matahotra ny fitsaranao aho.'
+  verse_text: 'Mipararetra ny nofoko noho ny fahatahorana Anao, Ary matahotra ny fitsaranao aho.'
 mg1865::mg_19::119::121:
   verse_version: mg1865
   verse_book: mg_19
@@ -16741,7 +16741,7 @@ mg1865::mg_19::119::134:
   verse_number: 134
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Vonjeo amin''ny fampahorian''ny olona Dia hitandrina ny didinao.'
+  verse_text: 'Vonjeo amin''ny fampahorian''ny olona aho, Dia hitandrina ny didinao.'
 mg1865::mg_19::119::135:
   verse_version: mg1865
   verse_book: mg_19
@@ -17109,7 +17109,7 @@ mg1865::mg_19::120::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Zana-tsipïkan''ny mahery sady voaranitra, Mbamin''ny vain''afon''anjavidy*. [*Izahao I Mpanjaka 19:4]'
+  verse_text: 'Zana-tsipìkan''ny mahery sady voaranitra, Mbamin''ny vain''afon''anjavidy*. [*Izahao I Mpanjaka 19:4]'
 mg1865::mg_19::120::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -17141,7 +17141,7 @@ mg1865::mg_19::121::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Fahatokian''izay manana an''i Jehovah ho Mpiaro azy'
-  verse_text: 'Fihirana fiakarana*. Manopy ny masoko ho amin''ny tendrombohitra aho; Avy aiza ny famonjena ahy**? [**Na: Fihirana misy hevitra ambaratonga] [**Na: Izay ihavian''ny famonjena ahy]'
+  verse_text: 'Fihirana fiakarana*. Manopy ny masoko ho amin''ny tendrombohitra aho; Avy aiza ny famonjena ahy**? [*Na: Fihirana misy hevitra ambaratonga] [**Na: Izay ihavian''ny famonjena ahy]'
 mg1865::mg_19::121::2:
   verse_version: mg1865
   verse_book: mg_19
@@ -17485,7 +17485,7 @@ mg1865::mg_19::127::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tahaka ny zana-tsipïka eo an-tanan''ny mahery Ny zanaky ny fahatanorana.'
+  verse_text: 'Tahaka ny zana-tsipìka eo an-tanan''ny mahery Ny zanaky ny fahatanorana.'
 mg1865::mg_19::127::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -17493,7 +17493,7 @@ mg1865::mg_19::127::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Sambatra izay mameno ny tranon-jana-tsipïkany amin''ireny; Tsy ho menatra ireny, raha mifamaly amin''ny fahavalo eo am-bavahady.'
+  verse_text: 'Sambatra izay mameno ny tranon-jana-tsipìkany amin''ireny; Tsy ho menatra ireny, raha mifamaly amin''ny fahavalo eo am-bavahady.'
 mg1865::mg_19::128::1:
   verse_version: mg1865
   verse_book: mg_19
@@ -18293,7 +18293,7 @@ mg1865::mg_19::137::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa ho nataontsika ahoana no hihira ny fihiran''i Jehovah Tany an-tany nivahiniana?'
+  verse_text: 'Nefa ho nataontsika ahoana no fihira ny fihiran''i Jehovah Tany an-tany nivahiniana?'
 mg1865::mg_19::137::5:
   verse_version: mg1865
   verse_book: mg_19
@@ -18477,7 +18477,7 @@ mg1865::mg_19::139::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia mbola entin''ny tananao ihany aho, na dia izany aza, Sy hazonin''ny tananao ankavanana.'
+  verse_text: 'Dia mbola entin''ny tananao ihany aho, na dia any aza, Sy hazonin''ny tananao ankavanana.'
 mg1865::mg_19::139::11:
   verse_version: mg1865
   verse_book: mg_19
@@ -18965,7 +18965,7 @@ mg1865::mg_19::144::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Jehovah ô, aondreho* ny lanitrao, ka midina; Tendreo ny tendrombohitra, dia hidonaka ireny. [*Dikany araka ny hebreo: ampidino]'
+  verse_text: 'Jehovah ô, aondreho* ny lanitrao, ka midìna; Tendreo ny tendrombohitra, dia hidonaka ireny. [*Dikany araka ny hebreo: ampidino]'
 mg1865::mg_19::144::6:
   verse_version: mg1865
   verse_book: mg_19
@@ -18973,7 +18973,7 @@ mg1865::mg_19::144::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ampitselatselaro ny helatra, ka ampielezo ireo; Alefao ny zana-tsipïkanao, ka ampifanaritaho ireo;'
+  verse_text: 'Ampitselatselaro ny helatra, ka ampielezo ireo; Alefao ny zana-tsipìkanao, ka ampifanaritaho ireo;'
 mg1865::mg_19::144::7:
   verse_version: mg1865
   verse_book: mg_19
@@ -19229,7 +19229,7 @@ mg1865::mg_19::146::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hidera an''i Jehovah aho, raha mbola miaina koa; Eny, hankalaza an''Andriamanitra aho, raha mbola velona koa.'
+  verse_text: 'Hidera an''i Jehovah aho, raha mbola miaina koa; Eny, hankalaza an''Andriamanitro aho, raha mbola velona koa.'
 mg1865::mg_19::146::3:
   verse_version: mg1865
   verse_book: mg_19
@@ -19325,7 +19325,7 @@ mg1865::mg_19::147::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Milaza ny isan''ny kintana Izy: Samy tononiny amin''ny anarany ireny rehetra ireny.'
+  verse_text: 'Milaza ny isan''ny kintana Izy: Samy tononiny amin''ny anarany avy ireny rehetra ireny.'
 mg1865::mg_19::147::5:
   verse_version: mg1865
   verse_book: mg_19

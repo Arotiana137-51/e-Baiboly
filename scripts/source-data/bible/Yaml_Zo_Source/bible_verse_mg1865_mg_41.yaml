@@ -149,7 +149,7 @@ mg1865::mg_41::1::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa nandroso kelikely Izy, nahita an''i Jakoba, zanak''i Zebedio, Jaona rahalahiny, izay teo an-tsambokely koa namboatra ny haratony.'
+  verse_text: 'Ary rehefa nandroso kelikely Izy, dia nahita an''i Jakoba, zanak''i Zebedio, sy Jaona rahalahiny, izay teo an-tsambokely koa namboatra ny haratony.'
 mg1865::mg_41::1::20:
   verse_version: mg1865
   verse_book: mg_41
@@ -197,7 +197,7 @@ mg1865::mg_41::1::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jesoa niteny mafy azy ka nanao hoe: Mangina ianao ka mivoaha aminy.'
+  verse_text: 'Ary Jesoa niteny mafy azy ka nanao hoe: Mangìna ianao ka mivoaha aminy.'
 mg1865::mg_41::1::26:
   verse_version: mg1865
   verse_book: mg_41
@@ -1173,7 +1173,7 @@ mg1865::mg_41::4::39:
   verse_number: 39
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nifoha Izy, dia niteny mafy ny rivotra sady nilaza tamin''ny ranomasina hoe: Mangina, mitsahara. Ary dia nitsahatra ny rivotra, ka tony tsara ny andro.'
+  verse_text: 'Ary nifoha Izy, dia niteny mafy ny rivotra sady nilaza tamin''ny ranomasina hoe: Mangìna, mitsahara. Ary dia nitsahatra ny rivotra, ka tony tsara ny andro.'
 mg1865::mg_41::4::40:
   verse_version: mg1865
   verse_book: mg_41
@@ -1277,7 +1277,7 @@ mg1865::mg_41::5::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nisy kisoa maro andiany izay nandrasana teny akaikin''ny tendrombohitra.'
+  verse_text: 'Ary nisy kisoa maro andiany iray nandrasana teny akaikin''ny tendrombohitra.'
 mg1865::mg_41::5::12:
   verse_version: mg1865
   verse_book: mg_41
@@ -2101,7 +2101,7 @@ mg1865::mg_41::7::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tsy ny zavatra avy eo ivelany izay miditra ao anatin''ny olona no mahaloto azy; fa izay mivoaka avy ao anatin''ny olona no mahaloto azy*. [*Ampio hoe:]'
+  verse_text: 'Fa tsy ny zavatra avy eo ivelany izay miditra ao anatin''ny olona no mahaloto azy; fa izay mivoaka avy ao anatin''ny olona no mahaloto azy.'
 mg1865::mg_41::7::16:
   verse_version: mg1865
   verse_book: mg_41
@@ -2109,7 +2109,7 @@ mg1865::mg_41::7::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha misy manan-tsofina ho enti-mihaino, aoka izy hihaino.'
+  verse_text: '* [*Ampio hoe: Raha misy manan-tsofina ho enti-mihaino, aoka izy hihaino]'
 mg1865::mg_41::7::17:
   verse_version: mg1865
   verse_book: mg_41
@@ -2309,7 +2309,7 @@ mg1865::mg_41::8::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ny mpianany namaly Azy hoe: Aiza no hahazoana mofo aty an''efitra hahavoky ireto olona ireto?'
+  verse_text: 'Fa ny mpianany namaly Azy hoe: Aiza no hahazoana mofo aty an''efitra hahavoky ireto olona ireto!'
 mg1865::mg_41::8::5:
   verse_version: mg1865
   verse_book: mg_41
@@ -2773,7 +2773,7 @@ mg1865::mg_41::9::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niaraka tamin''izay dia niantso* ny rain-drazazalahy ka nanao hoe: Mino aho; vonjeo mba ho afaka amin''ny tsy finoako. [*Ampio hoe: sady nandrotsa-dranomaso].'
+  verse_text: 'Ary niaraka tamin''izay dia niantso* ny rain-drazazalahy ka nanao hoe: Mino aho; vonjeo mba ho afaka amin''ny tsy finoako. [*Ampio hoe: sady nandrotsa-dranomaso]'
 mg1865::mg_41::9::25:
   verse_version: mg1865
   verse_book: mg_41
@@ -2813,7 +2813,7 @@ mg1865::mg_41::9::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Izy taminy: Iny karazana iny tsy mba azo avoaka na amin''inona na amin''inona, afa-tsy amin''ny fivavahana* ihany. [*Ampio hoe: sy ny fifadian-kanina].'
+  verse_text: 'Ary hoy Izy taminy: Iny karazana iny tsy mba azo avoaka na amin''inona na amin''inona, afa-tsy amin''ny fivavahana* ihany. [*Ampio hoe: sy ny fifadian-kanina]'
 mg1865::mg_41::9::30:
   verse_version: mg1865
   verse_book: mg_41
@@ -3605,7 +3605,7 @@ mg1865::mg_41::11::26:
   verse_number: 26
   verse_date_revised: '2022-06-27T11:55:12+0000'
   verse_title: null
-  verse_text: '(Ampio hoe:) Fa raha ianareo tsy mamela heloka, ny Rainareo Izay any an-danitra kosa tsy hamela ny helokareo.'
+  verse_text: '* [*Ampio hoe: Fa raha ianareo tsy mamela heloka, ny Rainareo Izay any an-danitra kosa tsy hamela ny helokareo]'
 mg1865::mg_41::11::27:
   verse_version: mg1865
   verse_book: mg_41
@@ -3989,7 +3989,7 @@ mg1865::mg_41::12::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: 'Ny amin''ilay mpitondratena nandatsa-bola tao amin''ny fandatsahan-drakitra.'
-  verse_text: 'Ary raha nipetraka tandrifin''ny fandatsahan-drakitra Jesoa, dia nijery ny fandatsaky ny vahoaka tao; ary maro ny mpanankarena nandatsaka be tao.'
+  verse_text: 'Ary raha nipetraka tandrifin''ny fandatsahan-drakitra Jesoa, dia nijery ny fandatsaky ny vahoaka vola tao Izy; ary maro ny mpanankarena nandatsaka be tao.'
 mg1865::mg_41::12::42:
   verse_version: mg1865
   verse_book: mg_41
@@ -4741,7 +4741,7 @@ mg1865::mg_41::14::54:
   verse_number: 54
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Petera efa nanaraka Azy teny lavidavitra eny hatrany amin''ny kianjan''ny tranon''ny mpisoronabe; ary niara-nipetraka teo amin''ny mpiandry raharaha izy namindro teo anilan''ny afo.'
+  verse_text: 'Ary Petera efa nanaraka Azy teny lavidavitra eny hatrany amin''ny kianjan''ny tranon''ny mpisoronabe; ary niara-nipetraka teo amin''ny mpiandry raharaha izy ka namindro teo anilan''ny afo.'
 mg1865::mg_41::14::55:
   verse_version: mg1865
   verse_book: mg_41
@@ -4957,7 +4957,7 @@ mg1865::mg_41::15::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa Pilato namaly azy ka nanao hoe: Tianareo va mba ny Mpanjakan''ny Jiosy no halefako ho anareo?'
+  verse_text: 'Fa Pilato namaly azy ka nanao hoe: Tianareo va raha ny Mpanjakan''ny Jiosy no halefako ho anareo?'
 mg1865::mg_41::15::10:
   verse_version: mg1865
   verse_book: mg_41
@@ -5013,7 +5013,7 @@ mg1865::mg_41::15::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: 'Ny nanomboana an''i Jesoa tamin''ny hazo fijaliana.'
-  verse_text: 'Ary ny miaramila nitondra an''i Jesoa ho eo an-kianja, dia ao anati-rova*, sady nanangona ny miaramila namany rehetra.'
+  verse_text: 'Ary ny miaramila nitondra an''i Jesoa ho eo an-kianja, dia ao anati-rova*, sady nanangona ny miaramila namany rehetra. [*Grika: pretoria]'
 mg1865::mg_41::15::17:
   verse_version: mg1865
   verse_book: mg_41
@@ -5085,7 +5085,7 @@ mg1865::mg_41::15::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny ora fahatelo no nanomboany tamin''ny hazo fijaliana.'
+  verse_text: 'Ary tamin''ny ora fahatelo no nanomboany Azy tamin''ny hazo fijaliana.'
 mg1865::mg_41::15::26:
   verse_version: mg1865
   verse_book: mg_41
@@ -5109,7 +5109,7 @@ mg1865::mg_41::15::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: 28 Dia tanteraka ny Soratra Masina izay manao hoe: Ary natao ho isan''ny mpanota Izy (Isaia 53:12)]'
+  verse_text: '* [*Ampio hoe: Dia tanteraka ny Soratra Masina izay manao hoe: Ary natao ho isan''ny mpanota Izy (Isaia 53:12)]'
 mg1865::mg_41::15::29:
   verse_version: mg1865
   verse_book: mg_41

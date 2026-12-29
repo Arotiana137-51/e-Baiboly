@@ -845,7 +845,7 @@ mg1865::mg_1::4::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Seta koa niteraka zazalahy; ary ny anarany nataony hoe Enosy. Tamin''izany vao niantso ny anaran''i Jehovah ny olona.'
+  verse_text: 'Ary Seta koa niteraka zazalahy; ary ny anarany nataony hoe Enosy. Tamin''izany no vao niantsoana ny anaran''i Jehovah.'
 mg1865::mg_1::5::1:
   verse_version: mg1865
   verse_book: mg_1
@@ -1205,7 +1205,7 @@ mg1865::mg_1::6::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Andriamanitra tamin''i Noa: Ny faran''ny nofo rehetra efa mby eto anatrehako, satria efa heni-doza ny tany noho ny amin''olona, ka, indro, efa handringana azy mbamin''ny tany Aho.'
+  verse_text: 'Dia hoy Andriamanitra tamin''i Noa: Ny faran''ny nofo rehetra efa mby eto anatrehako, satria efa heni-doza ny tany noho ny amin''ny olona, ka, indro, efa handringana azy mbamin''ny tany Aho.'
 mg1865::mg_1::6::14:
   verse_version: mg1865
   verse_book: mg_1
@@ -2493,7 +2493,7 @@ mg1865::mg_1::12::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Masïna ianao, lazao fa anabaviko ianao, mba hasiany soa aho noho ny aminao, ka ianao no hamelomany ahy.'
+  verse_text: 'Masìna ianao, lazao fa anabaviko ianao, mba hasiany soa aho noho ny aminao, ka ianao no hamelomany ahy.'
 mg1865::mg_1::12::14:
   verse_version: mg1865
   verse_book: mg_1
@@ -2621,7 +2621,7 @@ mg1865::mg_1::13::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Moa tsy eo anoloanao va ny tany rehetra? Masïna ianao, aoka hisaraka amiko ianao; raha hianavaratra ianao, dia hianatsimo aho; fa raha hianatsimo ianao, dia hianavaratra kosa aho.'
+  verse_text: 'Moa tsy eo anoloanao va ny tany rehetra? Masìna ianao, aoka hisaraka amiko ianao; raha hianavaratra ianao, dia hianatsimo aho; fa raha hianatsimo ianao, dia hianavaratra kosa aho.'
 mg1865::mg_1::13::10:
   verse_version: mg1865
   verse_book: mg_1
@@ -2661,7 +2661,7 @@ mg1865::mg_1::13::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jehovah niteny tamin''i Abrama taorian''ny nisarahan''i Lota taminy ka nanao hoe: Atopazy ny masonao, ka hatramin''ity tany itoeranao ity dia mitazana mianavaratra sy mianatsimo ary miantsinanana sy miankandrefana;'
+  verse_text: 'Ary Jehovah niteny tamin''i Abrama taorian''ny nisarahan''i Lota taminy ka nanao hoe: Atopazy ny masonao, ka hatramin''ity tany itoeranao ity dia mitazàna mianavaratra sy mianatsimo ary miantsinanana sy miankandrefana;'
 mg1865::mg_1::13::15:
   verse_version: mg1865
   verse_book: mg_1
@@ -3069,7 +3069,7 @@ mg1865::mg_1::16::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Saray tamin''i Abrama: Indro, efa tsy nanome zanaka ahy Jehovah; masïna ianao, mivadia amin''ny mpanompovaviko; angamba hahazo zaza aminy aho. Dia neken''i Abrama ny tenin''i Saray.'
+  verse_text: 'Ary hoy Saray tamin''i Abrama: Indro, efa tsy nanome zanaka ahy Jehovah; masìna ianao, mivadia amin''ny mpanompovaviko; angamba hahazo zaza aminy aho. Dia neken''i Abrama ny tenin''i Saray.'
 mg1865::mg_1::16::3:
   verse_version: mg1865
   verse_book: mg_1
@@ -3157,7 +3157,7 @@ mg1865::mg_1::16::13:
   verse_number: 13
   verse_date_revised: '2022-05-06T07:13:05+0000'
   verse_title: null
-  verse_text: 'Ary Hagara nanonona ny anaran''i Jehovah, Izay niteny taminy hoe: Ianao no Andriamanitra Izay mahita; fa hoy izy: Tsy teto va no mbola velona aho aorian''ny fahitana?'
+  verse_text: 'Ary Hagara nanao ny anaran''i Jehovah, Izay niteny taminy, hoe: Ianao no Andriamanitra Izay mahita; fa hoy izy: Tsy teto va no mbola velona aho aorian''ny fahitana?'
 mg1865::mg_1::16::14:
   verse_version: mg1865
   verse_book: mg_1
@@ -3421,7 +3421,7 @@ mg1865::mg_1::18::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao hoe: Tompo o, raha mahita fitia eto imasonao aho, masïna ianao, aza dia mandalo ny mpanomponao.'
+  verse_text: 'ka nanao hoe: Tompo o, raha mahita fitia eto imasonao aho, masìna ianao, aza dia mandalo ny mpanomponao.'
 mg1865::mg_1::18::4:
   verse_version: mg1865
   verse_book: mg_1
@@ -3549,7 +3549,7 @@ mg1865::mg_1::18::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa efa nifidy azy Aho mba handidy ny zanany sy ny taranany mandimby azy hitandreman''ireo ny lalàn''i Jehovah hanao izay marina sy mahitsy, mba hitondran''i Jehovah amin''i Abrahama izay efa nolazainy taminy.'
+  verse_text: 'Fa efa nifidy azy Aho mba handidy ny zanany sy ny taranany mandimby azy hitandreman''ireo ny lalan''i Jehovah hanao izay marina sy mahitsy, mba hitondran''i Jehovah amin''i Abrahama izay efa nolazainy taminy.'
 mg1865::mg_1::18::20:
   verse_version: mg1865
   verse_book: mg_1
@@ -3717,7 +3717,7 @@ mg1865::mg_1::19::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary hoy izy: Masïna ianareo, ry rahalahiko, aza manao ratsy.'
+  verse_text: 'ary hoy izy: Masìna ianareo, ry rahalahiko, aza manao ratsy.'
 mg1865::mg_1::19::8:
   verse_version: mg1865
   verse_book: mg_1
@@ -3725,7 +3725,7 @@ mg1865::mg_1::19::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro, manan-janaka roa vavy aho, izay tsy mbola nahalala lahy; masïna ianareo, aoka re ireo no havoakako ho eto aminareo, ka hataonareo aminy izay sitraponareo; fa ireo lehilahy ireo kosa dia aza anaovanareo na inona na inona; fa tonga hialoka eto ambanin''ny tafon-tranoko izy.'
+  verse_text: 'Indro, manan-janaka roa vavy aho, izay tsy mbola nahalala lahy; masìna ianareo, aoka re ireo no havoakako ho eto aminareo, ka hataonareo aminy izay sitraponareo; fa ireo lehilahy ireo kosa dia aza anaovanareo na inona na inona; fa tonga hialoka eto ambanin''ny tafon-tranoko izy.'
 mg1865::mg_1::19::9:
   verse_version: mg1865
   verse_book: mg_1
@@ -3821,7 +3821,7 @@ mg1865::mg_1::19::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'indro, io vohitra io dia akaiky handosirana sady kely; masïna ianao, aoka handositra ao aho (tsy kely va izy io?), dia ho velona ny aiko.'
+  verse_text: 'indro, io vohitra io dia akaiky handosirana sady kely; masìna ianao, aoka handositra ao aho (tsy kely va izy io?), dia ho velona ny aiko.'
 mg1865::mg_1::19::21:
   verse_version: mg1865
   verse_book: mg_1
@@ -4237,7 +4237,7 @@ mg1865::mg_1::21::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia lasa izy ka nipetraka tery lavidavitra tandrifiny, tokony ho tra-tsipïka; fa hoy izy: Aza mba ho hitako anie izay hahafatesan''ny zaza. Ary nipetraka tandrifiny izy, dia nanandratra ny feony nitomany.'
+  verse_text: 'Dia lasa izy ka nipetraka tery lavidavitra tandrifiny, tokony ho tra-tsipìka; fa hoy izy: Aza mba ho hitako anie izay hahafatesan''ny zaza. Ary nipetraka tandrifiny izy, dia nanandratra ny feony nitomany.'
 mg1865::mg_1::21::17:
   verse_version: mg1865
   verse_book: mg_1
@@ -4253,7 +4253,7 @@ mg1865::mg_1::21::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mitsangana, areno ny zaza, ka tantano; fa hataoko firenena lehibe izy.'
+  verse_text: 'Mitsangàna, areno ny zaza, ka tantano; fa hataoko firenena lehibe izy.'
 mg1865::mg_1::21::19:
   verse_version: mg1865
   verse_book: mg_1
@@ -4269,7 +4269,7 @@ mg1865::mg_1::21::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nomban''Andriamanitra ny zaza, dia nitombo izy; ary nonina tany an''efitra izy ka nony efa lehibe dia tonga mpandefa tsipïka.'
+  verse_text: 'Ary nomban''Andriamanitra ny zaza, dia nitombo izy; ary nonina tany an''efitra izy ka nony efa lehibe dia tonga mpandefa tsipìka.'
 mg1865::mg_1::21::21:
   verse_version: mg1865
   verse_book: mg_1
@@ -4421,7 +4421,7 @@ mg1865::mg_1::22::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Abrahama tamin''ny zatovony: Mijanona eto amin''ny boriky ianareo, fa izaho sy ny zazalahy handeha hankery; ary hivavaka izahay dia hiverina eto aminareo indray.'
+  verse_text: 'Ary hoy Abrahama tamin''ny zatovony: Mijanòna eto amin''ny boriky ianareo, fa izaho sy ny zazalahy handeha hankery; ary hivavaka izahay dia hiverina eto aminareo indray.'
 mg1865::mg_1::22::6:
   verse_version: mg1865
   verse_book: mg_1
@@ -5533,7 +5533,7 @@ mg1865::mg_1::25::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Jakoba: Mianiana ary amiko aloha. Dia nianiana taminy izy; ka dia namidiny tamin''i Jakoba ny fizokiany.'
+  verse_text: 'Ary hoy Jakoba: Mianiàna ary amiko aloha. Dia nianiana taminy izy; ka dia namidiny tamin''i Jakoba ny fizokiany.'
 mg1865::mg_1::25::34:
   verse_version: mg1865
   verse_book: mg_1
@@ -5845,7 +5845,7 @@ mg1865::mg_1::27::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'koa ankehitriny, masïna ianao, alao ny fitifiranao dia ny tranon-jana-tsipïkanao sy ny tsipïkanao, ary mankanesa any an-tsaha, ka ihazao aho;'
+  verse_text: 'koa ankehitriny, masìna ianao, alao ny fitifiranao dia ny tranon-jana-tsipìkanao sy ny tsipìkanao, ary mankanesa any an-tsaha, ka ihazao aho;'
 mg1865::mg_1::27::4:
   verse_version: mg1865
   verse_book: mg_1
@@ -5973,7 +5973,7 @@ mg1865::mg_1::27::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Jakoba tamin-drainy: Izaho no Esao zanakao lahimatoa; efa nanao araka izay nasainao nataoko aho; masïna ianao, miarena, dia mipetraha, ka hano ny hazako, mba hitsofan''ny fanahinao rano ahy.'
+  verse_text: 'Ary hoy Jakoba tamin-drainy: Izaho no Esao zanakao lahimatoa; efa nanao araka izay nasainao nataoko aho; masìna ianao, miarena, dia mipetraha, ka hano ny hazako, mba hitsofan''ny fanahinao rano ahy.'
 mg1865::mg_1::27::20:
   verse_version: mg1865
   verse_book: mg_1
@@ -5989,7 +5989,7 @@ mg1865::mg_1::27::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Isaka tamin''i Jakoba: Mba manatona kely hoe hitsapako anao, anaka, hahafantarako na Esao zanako tokoa ianao, na tsia.'
+  verse_text: 'Ary hoy Isaka tamin''i Jakoba: Mba manatòna kely hoe hitsapako anao, anaka, hahafantarako na Esao zanako tokoa ianao, na tsia.'
 mg1865::mg_1::27::22:
   verse_version: mg1865
   verse_book: mg_1
@@ -6029,7 +6029,7 @@ mg1865::mg_1::27::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Isaka rainy taminy: Mba manatona kely ka manoroha ahy, anaka.'
+  verse_text: 'Ary hoy Isaka rainy taminy: Mba manatòna kely ka manoroha ahy, anaka.'
 mg1865::mg_1::27::27:
   verse_version: mg1865
   verse_book: mg_1
@@ -6053,7 +6053,7 @@ mg1865::mg_1::27::29:
   verse_number: 29
   verse_date_revised: '2022-06-25T06:39:40+0000'
   verse_title: null
-  verse_text: 'Hanompo anao anie ny firenena maro, Ary hiankohoka eo anatrehanao ny firenena samy hafa. Ho tompoin''ny rahalahinao anie ianao, ary aoka hiankohoka eo anatrehanao ny zanaky ny reninao. Ho voaozona anie izay rehetra manozona anao, ary hohasoavina anie izay manisy soa anao.'
+  verse_text: 'Hanompo anao anie ny firenena maro, Ary hiankohoka eo anatrehanao ny firenena samy hafa. Ho tompon''ny rahalahinao anie ianao, ary aoka hiankohoka eo anatrehanao ny zanaky ny reninao. Ho voaozona anie izay rehetra manozona anao, ary hohasoavina anie izay manisy soa anao.'
 mg1865::mg_1::27::30:
   verse_version: mg1865
   verse_book: mg_1
@@ -6205,7 +6205,7 @@ mg1865::mg_1::28::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miainga ka mankanesa any Mesopotamia, any amin''ny tranon''i Betoela rain-dreninao; dia makà vady any, avy amin''ny zanakavavin''i Labana anadahin-dreninao.'
+  verse_text: 'Miaingà ka mankanesa any Mesopotamia, any amin''ny tranon''i Betoela rain-dreninao; dia makà vady any, avy amin''ny zanakavavin''i Labana anadahin-dreninao.'
 mg1865::mg_1::28::3:
   verse_version: mg1865
   verse_book: mg_1
@@ -6861,7 +6861,7 @@ mg1865::mg_1::30::27:
   verse_number: 27
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Labana taminy: Masïna ianao, raha nahita fitia eo imasonao aho, mitoera eto amiko, efa namantatra aho, ka fantatro fa avy taminao no nitahian''i Jehovah ahy.'
+  verse_text: 'Ary hoy Labana taminy: Masìna ianao, raha nahita fitia eo imasonao aho, mitoera eto amiko, efa namantatra aho, ka fantatro fa avy taminao no nitahian''i Jehovah ahy.'
 mg1865::mg_1::30::28:
   verse_version: mg1865
   verse_book: mg_1
@@ -6869,7 +6869,7 @@ mg1865::mg_1::30::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy koa izy: Tonony izay ho karamanao, dia homeko anao.'
+  verse_text: 'Ary hoy koa izy: Tonòny izay ho karamanao, dia homeko anao.'
 mg1865::mg_1::30::29:
   verse_version: mg1865
   verse_book: mg_1
@@ -7357,7 +7357,7 @@ mg1865::mg_1::31::46:
   verse_number: 46
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Jakoba tamin''ireo havany: Manangona vato; dia naka vato izy, ka nataony antontany; ary dia nihinana teo anilan''ny antontam-bato izy rehetra.'
+  verse_text: 'Ary hoy Jakoba tamin''ireo havany: Manangòna vato; dia naka vato izy, ka nataony antontany; ary dia nihinana teo anilan''ny antontam-bato izy rehetra.'
 mg1865::mg_1::31::47:
   verse_version: mg1865
   verse_book: mg_1
@@ -7389,7 +7389,7 @@ mg1865::mg_1::31::50:
   verse_number: 50
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha tahiny hampahory ny zanako-vavy ianao, na hanambady afa-tsy ireo zanako-vavy ireo ihany, tsy misy olona eto amintsika, fa, indro, Andriamanitra no ho vavolombelona amintsika.'
+  verse_text: 'Raha tàhiny hampahory ny zanako-vavy ianao, na hanambady afa-tsy ireo zanako-vavy ireo ihany, tsy misy olona eto amintsika, fa, indro, Andriamanitra no ho vavolombelona amintsika.'
 mg1865::mg_1::31::51:
   verse_version: mg1865
   verse_book: mg_1
@@ -7469,7 +7469,7 @@ mg1865::mg_1::32::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary manana omby sy boriky sy ondry aman''osy ary andevolahy aho; dia efa mba naniraka hanambara aminao tompokolahy ihany aho mba hahitako fitia eo imasonao.'
+  verse_text: 'ary manana omby sy boriky sy ondry aman''osy ary andevolahy sy andevovavy aho; dia efa mba naniraka hanambara aminao tompokolahy ihany aho mba hahitako fitia eo imasonao.'
 mg1865::mg_1::32::7:
   verse_version: mg1865
   verse_book: mg_1
@@ -7661,7 +7661,7 @@ mg1865::mg_1::32::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanontany Jakoba ka nanao hoe: Masïna Ianao, lazao kely izay anaranao. Ary hoy Izy: Ahoana no anontanianao ny anarako? Dia nitahy azy teo Izy.'
+  verse_text: 'Dia nanontany Jakoba ka nanao hoe: Masìna Ianao, lazao kely izay anaranao. Ary hoy Izy: Ahoana no anontanianao ny anarako? Dia nitahy azy teo Izy.'
 mg1865::mg_1::32::31:
   verse_version: mg1865
   verse_book: mg_1
@@ -7805,7 +7805,7 @@ mg1865::mg_1::33::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Esao: Masïna ianao, aoka ary mba hamelako hiaraka aminao ny olona izay momba ahy. Fa hoy Jakoba: Ahoana no anaovanao izany? Aoka hahita fitia eto imason''itompokolahy aho.'
+  verse_text: 'Ary hoy Esao: Masìna ianao, aoka ary mba hamelako hiaraka aminao ny olona izay momba ahy. Fa hoy Jakoba: Ahoana no anaovanao izany? Aoka hahita fitia eto imason''itompokolahy aho.'
 mg1865::mg_1::33::16:
   verse_version: mg1865
   verse_book: mg_1
@@ -7909,7 +7909,7 @@ mg1865::mg_1::34::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Hamora nidinika taminy ka nanao hoe: Ny fon''i Sekema zanakolahy efa raiki-pitia amin''ny zanakareo-vavy; koa masïna ianareo, mba omeo azy ho vadiny.'
+  verse_text: 'Ary Hamora nidinika taminy ka nanao hoe: Ny fon''i Sekema zanakolahy efa raiki-pitia amin''ny zanakareo-vavy; koa masìna ianareo, mba omeo azy ho vadiny.'
 mg1865::mg_1::34::9:
   verse_version: mg1865
   verse_book: mg_1
@@ -8173,7 +8173,7 @@ mg1865::mg_1::35::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Andriamanitra taminy: Jakoba no anaranao; nefa tsy hatao hoe Jakoba intsony ny anaranao, fa Isiraely ny anaranao; dia nataony hoe Isiraely no anarany.'
+  verse_text: 'Ary hoy Andriamanitra taminy: Jakoba no anaranao; nefa tsy hatao hoe Jakoba intsony ny anaranao, fa Isiraely no ho anaranao; dia nataony hoe Isiraely no anarany.'
 mg1865::mg_1::35::11:
   verse_version: mg1865
   verse_book: mg_1
@@ -8781,7 +8781,7 @@ mg1865::mg_1::37::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy ny rainy taminy: Masïna ianao, andeha, izahao na tsara ihany ny rahalahinao sy ny ondry aman''osy, na manao ahoana; ka miverena hilaza amiko. Dia nirahiny hiala avy teo amin''ny lohasahan''i Hebrona izy, dia nankany Sekema.'
+  verse_text: 'Ary hoy ny rainy taminy: Masìna ianao, andeha, izahao na tsara ihany ny rahalahinao sy ny ondry aman''osy, na manao ahoana; ka miverena hilaza amiko. Dia nirahiny hiala avy teo amin''ny lohasahan''i Hebrona izy, dia nankany Sekema.'
 mg1865::mg_1::37::15:
   verse_version: mg1865
   verse_book: mg_1
@@ -8797,7 +8797,7 @@ mg1865::mg_1::37::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy kosa izy: Ny rahalahiko no tadiaviko; koa masïna ianao, mba lazao amiko izay iandrasany ondry.'
+  verse_text: 'Dia hoy kosa izy: Ny rahalahiko no tadiaviko; koa masìna ianao, mba lazao amiko izay iandrasany ondry.'
 mg1865::mg_1::37::17:
   verse_version: mg1865
   verse_book: mg_1
@@ -9157,7 +9157,7 @@ mg1865::mg_1::38::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa navoaka izy, dia naniraka tany amin''ny rafozany ka nanao hoe: Ny lehilahy izay tompon''ireto no nananako anaka; ary hoy koa izy: Masïna ianao, fantaro izay tompon''ireto fanombohan-kase sy kofehy ary tehina ireto.'
+  verse_text: 'Ary rehefa navoaka izy, dia naniraka tany amin''ny rafozany ka nanao hoe: Ny lehilahy izay tompon''ireto no nananako anaka; ary hoy koa izy: Masìna ianao, fantaro izay tompon''ireto fanombohan-kase sy kofehy ary tehina ireto.'
 mg1865::mg_1::38::26:
   verse_version: mg1865
   verse_book: mg_1
@@ -9445,7 +9445,7 @@ mg1865::mg_1::40::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izy roa lahy taminy: Nanonofy izahay, ka tsy misy mahalaza ny heviny. Dia hoy Josefa taminy: Tsy avy amin''Andriamanitra va ny filazana ny hevitry ny nofy? Masïna ianareo, lazao amiko izany.'
+  verse_text: 'Ary hoy izy roa lahy taminy: Nanonofy izahay, ka tsy misy mahalaza ny heviny. Dia hoy Josefa taminy: Tsy avy amin''Andriamanitra va ny filazana ny hevitry ny nofy? Masìna ianareo, lazao amiko izany.'
 mg1865::mg_1::40::9:
   verse_version: mg1865
   verse_book: mg_1
@@ -10013,7 +10013,7 @@ mg1865::mg_1::41::56:
   verse_number: 56
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mosary dia tany amin''ny tany rehetra. Ary Josefa namoha ny trano fitehirizam-bary ka nivaro-bary tamin''ny Egyptiana.'
+  verse_text: 'Ary ny mosary dia tany amin''ny tany rehetra. Ary Josefa namoha ny trano fitehirizam-bary ka nivaro-bary tamin''ny Egyptiana; ary efa mafy ny mosary eran''ny tany Egypta.'
 mg1865::mg_1::41::57:
   verse_version: mg1865
   verse_book: mg_1
@@ -10285,7 +10285,7 @@ mg1865::mg_1::42::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy ralehilahy, tompon''ny tany, taminay: Izao ary no hahafantarako fa olo-marina ianareo: ny anankiray aminareo mirahalahy avy dia avelao aty amiko, ka mitondra vary noho ny mosary any amin''ny tranonareo, dia mandehana;'
+  verse_text: 'Dia hoy ralehilahy, tompon''ny tany, taminay: Izao ary no hahafantarako fa olo-marina ianareo: ny anankiray aminareo mirahalahy avy dia avelao aty amiko, ka mitondrà vary noho ny mosary any amin''ny tranonareo, dia mandehana;'
 mg1865::mg_1::42::34:
   verse_version: mg1865
   verse_book: mg_1
@@ -10421,7 +10421,7 @@ mg1865::mg_1::43::12:
   verse_number: 12
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary mitondra vola indroa toraka ny teo eny an-tananareo; ary ilay vola izay naverina teo am-bavan''ny lasakanareo dia ento miverina indray; angamba fahadisoana izany.'
+  verse_text: 'ary mitondra vola toraka ny teo eny an-tananareo; ary ilay vola izay naverina teo am-bavan''ny lasakanareo dia ento miverina indray; angamba fahadisoana izany.'
 mg1865::mg_1::43::13:
   verse_version: mg1865
   verse_book: mg_1
@@ -10629,7 +10629,7 @@ mg1865::mg_1::44::4:
   verse_number: 4
   verse_date_revised: '2022-05-18T05:12:46+0000'
   verse_title: null
-  verse_text: 'Ary rehefa tafavoaka ny tanàna izy ka tsy mbola lasan-davitra, dia hoy Josefa tamin''ny mpikarakara ny tao an-tranony: Andeha araho ireny lehilahy ireny; ary rehefa tratranao izy, dia ataovy aminy hoe: Nahoana ianareo namaly ratsy ny soa?'
+  verse_text: 'Ary rehefa tafavoaka ny tanàna izy ka tsy mbola lasan-davitra, dia hoy Josefa tamin''ny mpikarakara ny tao an-tranony: Andeha araho ireny lehilahy ireny; ary rehefa tratrao izy, dia ataovy aminy hoe: Nahoana ianareo no namaly ratsy ny soa?'
 mg1865::mg_1::44::5:
   verse_version: mg1865
   verse_book: mg_1
@@ -11365,7 +11365,7 @@ mg1865::mg_1::46::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: 'dia izao no havalinareo: Miompy omby aman''ondry no raharaha fanaon''ny mpanomponao, hatry ny fony vao zaza ka ambaraka ankehitriny, dia izahay sy ny razanay koa; mba hahazoanareo monina ao amin''ny tany Gosena, satria fahavetavetana amin''ny Egyptiana ny mpiandry ondry rehetra.'
+  verse_text: 'dia izao no havalinareo: Miompy omby aman''ondry no raharaha fanaon''ny mpanomponao, hatry ny fony vao zaza ka ambaraka ankehitriny, dia izahay sy ny razanay koa — mba hahazoanareo monina ao amin''ny tany Gosena, satria fahavetavetana amin''ny Egyptiana ny mpiandry ondry rehetra.'
 mg1865::mg_1::47::1:
   verse_version: mg1865
   verse_book: mg_1
@@ -11573,7 +11573,7 @@ mg1865::mg_1::47::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nataon''i Josefa ho lalana tany amin''ny tany Egypta mandraka androany izany; fa ho an''i Farao ny ampahadiminy; fa ny tanin''ny mpisorona ihany no tsy mba lasan''i Farao.'
+  verse_text: 'Dia nataon''i Josefa ho lalàna tany amin''ny tany Egypta mandraka androany izany; fa ho an''i Farao ny ampahadiminy; fa ny tanin''ny mpisorona ihany no tsy mba lasan''i Farao.'
 mg1865::mg_1::47::27:
   verse_version: mg1865
   verse_book: mg_1
@@ -11597,7 +11597,7 @@ mg1865::mg_1::47::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa antomotra ny andro hahafatesan''Isiraely, dia nampaka an''i Josefa zanany izy ka nanao taminy hoe: Raha mba nahita fitia eo imasonao aho, masïna ianao, ataovy ato ambanin''ny feko ny tananao, ka ataovy amiko izay soa sy izay marina; masïna ianao aza alevina aty Egypta aho.'
+  verse_text: 'Ary rehefa antomotra ny andro hahafatesan''Isiraely, dia nampaka an''i Josefa zanany izy ka nanao taminy hoe: Raha mba nahita fitia eo imasonao aho, masìna ianao, ataovy ato ambanin''ny feko ny tananao, ka ataovy amiko izay soa sy izay marina; masìna ianao aza alevina aty Egypta aho.'
 mg1865::mg_1::47::30:
   verse_version: mg1865
   verse_book: mg_1
@@ -11613,7 +11613,7 @@ mg1865::mg_1::47::31:
   verse_number: 31
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Jakoba: Mianiana ary amiko. Dia nianiana taminy izy. Dia niankohoka teo an-dohan''ny farafara Isiraely.'
+  verse_text: 'Ary hoy Jakoba: Mianiàna ary amiko. Dia nianiana taminy izy. Dia niankohoka teo an-dohan''ny farafara Isiraely.'
 mg1865::mg_1::48::1:
   verse_version: mg1865
   verse_book: mg_1
@@ -11685,7 +11685,7 @@ mg1865::mg_1::48::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Josefa tamin-drainy: Zanako ireto, izay nomen''Andriamanitra ahy taty. Ary hoy izy: Masïna ianao, ento eto amiko izy, dia hotsofiko rano.'
+  verse_text: 'Ary hoy Josefa tamin-drainy: Zanako ireto, izay nomen''Andriamanitra ahy taty. Ary hoy izy: Masìna ianao, ento eto amiko izy, dia hotsofiko rano.'
 mg1865::mg_1::48::10:
   verse_version: mg1865
   verse_book: mg_1
@@ -11805,7 +11805,7 @@ mg1865::mg_1::49::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Miangona, ka mandrenesa, ry zanakalahin''i Jakoba, eny, mihainoa an''Isiraely rainareo:'
+  verse_text: 'Miangòna, ka mandrenesa, ry zanakalahin''i Jakoba, eny, mihainoa an''Isiraely rainareo:'
 mg1865::mg_1::49::3:
   verse_version: mg1865
   verse_book: mg_1
@@ -11877,7 +11877,7 @@ mg1865::mg_1::49::11:
   verse_number: 11
   verse_date_revised: '2022-05-20T06:15:28+0000'
   verse_title: null
-  verse_text: 'Mamatotra ny borikiny tanora eo amin''ny tahom-boaloboka izy, Ary ny zanaky ny borikivaviny eo amin''ny tahom-boaloboka tsara; nanasa ny fitafiany tamin''ny divay izy, ary ny akanjony tamin''ny ranom-boaloboka.'
+  verse_text: 'Mamatotra ny borikiny tanora eo amin''ny tahom-boaloboka izy, Ary ny zanaky ny borikivaviny eo amin''ny tahom-boaloboka tsara; nanasa ny fitafiany tamin''ny divay izy, ary ny akanjony tamin''ny ram-boaloboka.'
 mg1865::mg_1::49::12:
   verse_version: mg1865
   verse_book: mg_1
@@ -11981,7 +11981,7 @@ mg1865::mg_1::49::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Kanefa mateza hery ny tsipïkany, ary mailamailaka ny sandrin-tanany, avy amin''ny tanan''Ilay Maherin''i Jakoba, dia avy ao amin''ny Mpiandry, Izay Vatolampin''ny Isiraely,'
+  verse_text: 'Kanefa mateza hery ny tsipìkany, ary mailamailaka ny sandrin-tanany, avy amin''ny tanan''Ilay Maherin''i Jakoba, dia avy ao amin''ny Mpiandry, Izay Vatolampin''ny Isiraely,'
 mg1865::mg_1::49::25:
   verse_version: mg1865
   verse_book: mg_1
@@ -11989,7 +11989,7 @@ mg1865::mg_1::49::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Avy amin''ny Andriamanitry ny rainao, ka Izy hamonjy anao; Avy amin''ny Tsitoha, ka Izy hitahy anao: Dia fitahiana avy amin''ny lanitra any ambony, sy fitahiana avy amin''ny lalina, izay mamitsaka any ambany, ary fitahiana avy amin''ny nono sy ny kibo.'
+  verse_text: 'Avy amin''ny Andriamanitry ny rainao, ka Izy hamonjy anao — Avy amin''ny Tsitoha, ka Izy hitahy anao: Dia fitahiana avy amin''ny lanitra any ambony, sy fitahiana avy amin''ny lalina, izay mamitsaka any ambany, ary fitahiana avy amin''ny nono sy ny kibo.'
 mg1865::mg_1::49::26:
   verse_version: mg1865
   verse_book: mg_1
@@ -12085,7 +12085,7 @@ mg1865::mg_1::50::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tapitra ny andro nisaonana azy, Josefa dia niteny tamin''ny tao an-tranon''i Farao ka nanao hoe: Raha mba nahita fitia eo imasonareo aho, masïna ianareo, lazao amin''i Farao, ka ataovy hoe:'
+  verse_text: 'Ary rehefa tapitra ny andro nisaonana azy, Josefa dia niteny tamin''ny tao an-tranon''i Farao ka nanao hoe: Raha mba nahita fitia eo imasonareo aho, masìna ianareo, lazao amin''i Farao, ka ataovy hoe:'
 mg1865::mg_1::50::5:
   verse_version: mg1865
   verse_book: mg_1
@@ -12189,7 +12189,7 @@ mg1865::mg_1::50::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka nanao hoe: Izao no holazainareo amin''i Josefa: Mamela re ny fahadisoan''ny rahalahinao sy ny fahotany, fa efa nanao ratsy taminao izy; eny, mamela ankehitriny ny fahadisoan''ny mpanompon''ny Andriamanitry ny rainao. Dia nitomany Josefa, raha niteny taminy izy ireo.'
+  verse_text: 'ka nanao hoe: Izao no holazainareo amin''i Josefa: Mamelà re ny fahadisoan''ny rahalahinao sy ny fahotany, fa efa nanao ratsy taminao izy; eny, mamelà ankehitriny ny fahadisoan''ny mpanompon''ny Andriamanitry ny rainao. Dia nitomany Josefa, raha niteny taminy izy ireo.'
 mg1865::mg_1::50::18:
   verse_version: mg1865
   verse_book: mg_1

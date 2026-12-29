@@ -13,7 +13,7 @@ mg1865::mg_62::1::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: '(fa efa naseho ny fiainana, ary efa nahita azy izahay, dia tonga vavolombelona ka manambara aminareo ny fiainana mandrakizay, izay tao amin''ny Ray ka efa naseho taminay), -'
+  verse_text: '(fa efa naseho ny fiainana, ary efa nahita azy izahay, dia tonga vavolombelona ka manambara aminareo ny fiainana mandrakizay, izay tao amin''ny Ray ka efa naseho taminay), —'
 mg1865::mg_62::1::3:
   verse_version: mg1865
   verse_book: mg_62
@@ -797,7 +797,7 @@ mg1865::mg_62::5::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha misy mahita ny rahalahiny manao ota tsy mahafaty, dia aoka hifona ho azy izy, ary Andriamanitra no hanome azy fiainana* ho an''izay manao ota tsy mahafaty*. Misy ota mahafaty**; tsy mba lazaiko fa tokony hangataka ny amin''izany izy. [*Grika: ota tsy ho amin''ny fahafatesana] [** Grika: ota ho amin''ny fahafatesana]'
+  verse_text: 'Raha misy mahita ny rahalahiny manao ota tsy mahafaty, dia aoka hifona ho azy izy, ary Andriamanitra no hanome azy fiainana* ho an''izay manao ota tsy mahafaty**. Misy ota mahafaty***; tsy mba lazaiko fa tokony hangataka ny amin''izany izy. [*Na: ary hanome fiainana ho azy, dia] [**Grika: ota tsy ho amin''ny fahafatesana] [***Grika: ota ho amin''ny fahafatesana]'
 mg1865::mg_62::5::17:
   verse_version: mg1865
   verse_book: mg_62

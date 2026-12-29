@@ -149,7 +149,7 @@ mg1865::mg_5::1::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nony niala tany Horeba isika, dia nandeha namaky ilay efitra lehibe sy mahatahotra izay hitanareo teny amin''ny lalana mankany amin''ny tany havoan''ny Amorita, araka izay efa nandidian''i Jehovah Andriamanitsika; dia tonga tao Kadesi-barnea isika.'
+  verse_text: 'Ary nony niala tany Horeba isika, dia nandeha namaky ilay efitra lehibe sy mahatahotra izay hitanareo teny amin''ny lalana mankany amin''ny tany havoan''ny Amorita, araka izay efa nandidian''i Jehovah Andriamanitsika antsika; dia tonga tao Kadesi-barnea isika.'
 mg1865::mg_5::1::20:
   verse_version: mg1865
   verse_book: mg_5
@@ -725,7 +725,7 @@ mg1865::mg_5::3::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nalaintsika tamin''izany andro izany tamin''ny mpanjaka roan''ny Amorita ny tany izay any an-dafin''i Jordana, hatramin''ny lohasahan-driaka Arnona ka hatramin''ny tendrombohitra Hermona;'
+  verse_text: 'Ary nalaintsika tamin''izany andro izany tamin''ny mpanjaka roan''ny Amorita ny tany izay any an-dafin''i Jordana, hatramin''ny lohasahan-driaka Arnona ka hatramin''ny tendrombohitra Hermona'
 mg1865::mg_5::3::9:
   verse_version: mg1865
   verse_book: mg_5
@@ -733,7 +733,7 @@ mg1865::mg_5::3::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Hermona nataon''ny Sidoniana hoe Siriona; ary ny Amorita kosa nanao azy hoe Senira,'
+  verse_text: '(Hermona nataon''ny Sidoniana hoe Siriona; ary ny Amorita kosa nanao azy hoe Senira),'
 mg1865::mg_5::3::10:
   verse_version: mg1865
   verse_book: mg_5
@@ -941,7 +941,7 @@ mg1865::mg_5::4::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa tandremo ary ataovy izany, fa izany no ho fahendrenareo sy ho fanananareo saina eny imason''ny firenen-tsamy hafa; fa handre izany lalàna rehetra izany izy ka hanao hoe: Olona hendry sy manan-tsaina tokoa io firenena io.'
+  verse_text: 'Koa tandremo ary ataovy izany, fa izany no ho fahendrenareo sy ho fanananareo saina eny imason''ny firenen-tsamy hafa; fa handre izany lalàna rehetra izany izy ka hanao hoe: Olona hendry sy manan-tsaina tokoa io firenena lehibe io.'
 mg1865::mg_5::4::7:
   verse_version: mg1865
   verse_book: mg_5
@@ -949,7 +949,7 @@ mg1865::mg_5::4::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa iza no firenena, na dia lehibe aza, no mba manana andriamanitra akaiky azy tahaka an''i Jehovah Andriamanitsika amin''izay rehetra iantsoantsika Azy?'
+  verse_text: 'Fa iza no firenena, na dia lehibe aza, no mba manana andriamanitra akaiky azy tahaka an''i Jehovah Andriamanitra amin''izay rehetra iantsoantsika Azy?'
 mg1865::mg_5::4::8:
   verse_version: mg1865
   verse_book: mg_5
@@ -1437,7 +1437,7 @@ mg1865::mg_5::5::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ireo teny ireo no nolazain''i Jehovah tamin''ny feo mahery tao amin''ny afo sy ny rahona ary ny aizim-pito, raha nivory tany an-tendrombohitra ianareo, ka dia tsy nampiany intsony; ary nosoratany tamin''ny vato fisaka roa ireo ka natolony ahy.'
+  verse_text: 'Ireo teny ireo no nolazain''i Jehovah taminareo, tamin''ny feo mahery tao amin''ny afo sy ny rahona ary ny aizim-pito, raha nivory tany an-tendrombohitra ianareo, ka dia tsy nampiany intsony; ary nosoratany tamin''ny vato fisaka roa ireo ka natolony ahy.'
 mg1865::mg_5::5::20:
   verse_version: mg1865
   verse_book: mg_5
@@ -1477,7 +1477,7 @@ mg1865::mg_5::5::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Manatona ianao, ka mihainoa izay rehetra holazain''i Jehovah Andriamanitsika; ary ianao no aoka hilaza aminay izay rehetra holazain''i Jehovah Andriamanitsika aminao, dia hohenoinay ka harahinay izany.'
+  verse_text: 'Manatòna ianao, ka mihainoa izay rehetra holazain''i Jehovah Andriamanitsika; ary ianao no aoka hilaza aminay izay rehetra holazain''i Jehovah Andriamanitsika aminao, dia hohenoinay ka harahinay izany.'
 mg1865::mg_5::5::25:
   verse_version: mg1865
   verse_book: mg_5
@@ -2277,7 +2277,7 @@ mg1865::mg_5::9::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary raha nampandehanin''i Jehovah niala tao Kadesi-barnea ianareo ka nataony hoe: Miakara, ka lovao ny tany izay nomeko anareo, dia nandà ny tenin''i Jehovah Andriamanitrareo ianareo, fa tsy nihaino Azy, na nino ny feony.'
+  verse_text: 'Ary raha nampandehanin''i Jehovah niala tao Kadesi-barnea ianareo ka nataony hoe: Miakara, ka lovao ny tany izay nomeko anareo, dia nandà ny tenin''i Jehovah Andriamanitrareo ianareo, fa tsy nino Azy, na nihaino ny feony.'
 mg1865::mg_5::9::24:
   verse_version: mg1865
   verse_book: mg_5
@@ -3117,7 +3117,7 @@ mg1865::mg_5::13::14:
   verse_number: 14
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nisy olona tena ratsy fanahy nivoaka avy teo aminao ka nitaona ny mponina ao an-tanànany nanao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrareo);'
+  verse_text: 'Nisy olona tena ratsy fanahy nivoaka avy teo aminao ka nitaona ny mponina ao an-tanànany nanao hoe: Andeha isika hanompo andriamani-kafa (izay tsy fantatrareo),'
 mg1865::mg_5::13::15:
   verse_version: mg1865
   verse_book: mg_5
@@ -3757,7 +3757,7 @@ mg1865::mg_5::17::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Aza vonoina hatao fanatitra ho an''i Jehovah Andriamanitrao izay misy kilema maharatsy azy, na omby na ondry, fa fahavetavetana eo imason''i Jehovah Andriamanitrao ny manao izany.'
+  verse_text: 'Aza vonoina hatao fanatitra ho an''i Jehovah Andriamanitrao izay misy kilema maharatsy azy, na omby na ondry na osy, fa fahavetavetana eo imason''i Jehovah Andriamanitrao ny manao izany.'
 mg1865::mg_5::17::2:
   verse_version: mg1865
   verse_book: mg_5
@@ -3885,7 +3885,7 @@ mg1865::mg_5::17::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary aoka tsy hamporafy* maro izy, fandrao hivily ny fony; ary aoka tsy hamory volafotsy na volamena be ho azy izy. [*Dikany araka ny hebreo: haka vady maro]'
+  verse_text: 'Ary aoka tsy hampirafy* maro izy, fandrao hivily ny fony; ary aoka tsy hamory volafotsy na volamena be ho azy izy. [*Dikany araka ny hebreo: haka vady maro]'
 mg1865::mg_5::17::18:
   verse_version: mg1865
   verse_book: mg_5
@@ -3909,7 +3909,7 @@ mg1865::mg_5::17::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'mba tsy hiavonavonan''ny fony amin''ny rahalahiny, ary mba tsy hiviliany hiala amin''ny lalàna, na ho amin''ny ankavanana, na ho amin''ny ankavia, mba ho maro andro amin''ny fanjakany eo amin''ny Isiraely, izy sy ny taranany.'
+  verse_text: 'mba tsy hiavonavonan''ny fony amin''ny rahalahiny, ary mba tsy hiviliany hiala amin''ny lalàna, na ho amin''ny ankavanana, na ho amin''ny ankavia, mba ho maro andro amin''ny fanjakany eo amin''ny Isiraely izy sy ny taranany.'
 mg1865::mg_5::18::1:
   verse_version: mg1865
   verse_book: mg_5
@@ -4421,7 +4421,7 @@ mg1865::mg_5::21::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny amin''ny fanesoran-keloka, raha misy faty hita, nefa tsy fantatra izay nahafaty azy'
-  verse_text: 'Raha tahìny misy maty novonoin''olona hita miampatra any an-tsaha amin''ny tany izay omen''i Jehovah Andriamanitrao anao holovana, ary tsy fantatra izay nahafaty azy,'
+  verse_text: 'Raha tàhiny misy maty novonoin''olona hita miampatra any an-tsaha amin''ny tany izay omen''i Jehovah Andriamanitrao anao holovana, ary tsy fantatra izay nahafaty azy,'
 mg1865::mg_5::21::2:
   verse_version: mg1865
   verse_book: mg_5
@@ -4533,7 +4533,7 @@ mg1865::mg_5::21::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: 'Ny amin''ny lovan''ny lahimatoa'
-  verse_text: 'Raha misy lehilahy mamporafy*, ka ny anankiray tiany, fa ny anankiray kosa tsy tiany, ary samy miteraka zaza aminy izy roa vavy, na ny tiany na ny tsy tiany, ary zanak''ilay tsy tiany no lahimatoa: [*Dikany araka ny hebreo: manana vady roa]'
+  verse_text: 'Raha misy lehilahy mampirafy*, ka ny anankiray tiany, fa ny anankiray kosa tsy tiany, ary samy miteraka zaza aminy izy roa vavy, na ny tiany na ny tsy tiany, ary zanak''ilay tsy tiany no lahimatoa: [*Dikany araka ny hebreo: manana vady roa]'
 mg1865::mg_5::21::16:
   verse_version: mg1865
   verse_book: mg_5
@@ -4645,7 +4645,7 @@ mg1865::mg_5::22::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha sendra mahita akanim-borona eo anoloanao eny an-dàlana ianao, na amin''ny efa foy, na mbola atodiny, ary ny reniny manomba ny efa foy, na mikotrika ny atodiny, dia aza maka ny reniny mbamin''ny zanany.'
+  verse_text: 'Raha sendra mahita akanim-borona eo anoloanao eny an-dàlana ianao, na amin''ny hazo, na amin''ny tany, na misy efa foy, na mbola atodiny, ary ny reniny manomba ny efa foy, na mikotrika ny atodiny, dia aza maka ny reniny mbamin''ny zanany.'
 mg1865::mg_5::22::7:
   verse_version: mg1865
   verse_book: mg_5
@@ -4837,7 +4837,7 @@ mg1865::mg_5::23::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy mahazo maka ny vadin-drainy ny olona, na maniry amin''izay nandrian-drainy.'
+  verse_text: 'Tsy mahazo maka ny vadin-drainy ny olona, na mandry amin''izay nandrian-drainy.'
 mg1865::mg_5::23::2:
   verse_version: mg1865
   verse_book: mg_5
@@ -5093,7 +5093,7 @@ mg1865::mg_5::24::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Raha misy olona hita mangalatra ny anankiray amin''ny Zanak''Isiraely rahalahiny ka manandevo azy, dia hatao maty izany mpangalatra izany; hofongoranao tsy ho eo aminao ny fanao ratsy.'
+  verse_text: 'Raha misy olona hita mangalatra ny anankiray amin''ny Zanak''Isiraely rahalahiny ka manandevo azy, dia hatao maty izany mpangalatra izany; ka dia hofongoranao tsy ho eo aminao ny fanao ratsy.'
 mg1865::mg_5::24::8:
   verse_version: mg1865
   verse_book: mg_5
@@ -5125,7 +5125,7 @@ mg1865::mg_5::24::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Mijanona eo ala-trano, ary ny lehilahy izay nampisamborinao no hamoaka ny antoka ho aminao eo ala-trano.'
+  verse_text: 'Mijanòna eo ala-trano, ary ny lehilahy izay nampisamborinao no hamoaka ny antoka ho aminao eo ala-trano.'
 mg1865::mg_5::24::12:
   verse_version: mg1865
   verse_book: mg_5
@@ -5741,7 +5741,7 @@ mg1865::mg_5::28::2:
   verse_number: 2
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ho tonga aminao sy ho azonao izao fitahiana rehetra izao, raha mihaino ny feon''i Jehovah Andriamanitrao ianao.'
+  verse_text: 'ary ho tonga aminao sy ho azonao izao fitahiana rehetra izao, raha mihaino ny feon''i Jehovah Andriamanitrao ianao:'
 mg1865::mg_5::28::3:
   verse_version: mg1865
   verse_book: mg_5
@@ -6109,7 +6109,7 @@ mg1865::mg_5::28::48:
   verse_number: 48
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Any amin''ny fahanoanana sy ny hetaheta sy ny fitanjahana ary ny tsy fananana na inona na inona no hanompoanao ny fahavalonao izay hampandehanin''i Jehovah hiady aminao; dia hanisy zioga vy amin''ny vozonao ireny mandra-pandringany anao.'
+  verse_text: 'Ary amin''ny fahanoanana sy ny hetaheta sy ny fitanjahana ary ny tsy fananana na inona na inona no hanompoanao ny fahavalonao izay hampandehanin''i Jehovah hiady aminao; dia hanisy zioga vy amin''ny vozonao ireny mandra-pandringany anao.'
 mg1865::mg_5::28::49:
   verse_version: mg1865
   verse_book: mg_5
@@ -6117,7 +6117,7 @@ mg1865::mg_5::28::49:
   verse_number: 49
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ho entin''i Jehovah hiady aminao izay firenena avy lavitra, dia ny avy amin''ny faran''ny tany -- tahaka ny fanidin''ny voromahery no fihaviny, sady firenena izay tsy ho fantatrao ny fiteniny,'
+  verse_text: 'Ho entin''i Jehovah hiady aminao izay firenena avy lavitra, dia ny avy amin''ny faran''ny tany — tahaka ny fanidin''ny voromahery no fihaviny, sady firenena izay tsy ho fantatrao ny fiteniny,'
 mg1865::mg_5::28::50:
   verse_version: mg1865
   verse_book: mg_5
@@ -6125,7 +6125,7 @@ mg1865::mg_5::28::50:
   verse_number: 50
   verse_date_revised: null
   verse_title: null
-  verse_text: 'firenena masiaka endrika, izay tsy hanaja ny antitra, na hiantra ny tanora --'
+  verse_text: 'firenena masiaka endrika, izay tsy hanaja ny antitra, na hiantra ny tanora —'
 mg1865::mg_5::28::51:
   verse_version: mg1865
   verse_book: mg_5
@@ -6245,7 +6245,7 @@ mg1865::mg_5::28::65:
   verse_number: 65
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary any amin''ireo firenena ireo dia tsy hisy hiadananao, na hitsaharan''ny faladianao; fa any no hanomezan''i Jehovah anao fo miemponempona sy maso pahina ary fahakiviam-panahy.'
+  verse_text: 'Ary any amin''ireo firenena ireo dia tsy hisy hiainanao, na hitsaharan''ny faladianao; fa any no hanomezan''i Jehovah anao fo miemponempona sy maso pahina ary fahakiviam-panahy.'
 mg1865::mg_5::28::66:
   verse_version: mg1865
   verse_book: mg_5
@@ -6445,7 +6445,7 @@ mg1865::mg_5::29::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hiteny ny taranaka any aoriana, dia ny zanakareo izay hitsangana handimby anareo, sy ny vahiny avy amin''ny tany lavitra, raha mahita ny kapoka natao tamin''ity tany ity sy ny faharariana izay nampahararian''i Jehovah azy --'
+  verse_text: 'Ary hiteny ny taranaka any aoriana, dia ny zanakareo izay hitsangana handimby anareo, sy ny vahiny avy amin''ny tany lavitra, raha mahita ny kapoka natao tamin''ity tany ity sy ny faharariana izay nampahararian''i Jehovah azy —'
 mg1865::mg_5::29::22:
   verse_version: mg1865
   verse_book: mg_5
@@ -6453,7 +6453,7 @@ mg1865::mg_5::29::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa ho solifara sy sira ary fahamaizana ny tany rehetra eo: tsy hofafazana izy, na hanirian-javatra, sady tsy hisy ahitra akory hitrebona ao, tahaka ny nandravana an''i Sodoma sy Gomora sy Adma ary Zeboima, izay noravan''i Jehovah tamin''ny fahavinirany sy ny fahatezerany --'
+  verse_text: 'fa ho solifara sy sira ary fahamaizana ny tany rehetra eo: tsy hofafazana izy, na hanirian-javatra, sady tsy hisy ahitra akory hitrebona ao, tahaka ny nandravana an''i Sodoma sy Gomora sy Adma ary Zeboima, izay noravan''i Jehovah tamin''ny fahavinirany sy ny fahatezerany —'
 mg1865::mg_5::29::23:
   verse_version: mg1865
   verse_book: mg_5
@@ -7485,7 +7485,7 @@ mg1865::mg_5::33::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nizaha izay tsara indrindra ho an''ny tenany izy, Fa teo ny anaran''ny mpanao lalàna no efa voatokana. Niaraka tamin''ny lohan''ny firenena izy, Ary araka ny fahamarinan''i Jehovah ny nataony, Sy araka ny fitsipiny izay iombonany amin''ny Isiraely.'
+  verse_text: 'Nizaha izay tsara indrindra ho an''ny tenany izy, Fa teo ny anjaran''ny mpanao lalàna no efa voatokana. Niaraka tamin''ny lohan''ny firenena izy, Ary araka ny fahamarinan''i Jehovah no nataony, Sy araka ny fitsipiny izay iombonany amin''ny Isiraely.'
 mg1865::mg_5::33::22:
   verse_version: mg1865
   verse_book: mg_5

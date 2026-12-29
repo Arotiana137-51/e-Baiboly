@@ -1005,7 +1005,7 @@ mg1865::mg_4::3::38:
   verse_number: 38
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny mitoby eo anoloan''ny tabernakely atsinanany, dia eo anoloan''ny trano-lay fihaonana, tandrifin''ny fiposahan''ny masoandro, dia Mosesy sy Arona ary ny zanany izay mpitandrina ny anjara-raharaha momba ny fitoerana masina, dia ny anjara-raharahan''ny Zanak''Isiraely; ary raha olon-kafa no manakaiky, dia hatao maty izy.'
+  verse_text: 'Ary ny mitoby eo anoloan''ny tabernakely atsinanany, dia eo anoloan''ny trano-lay fihaonana, tandrifin''ny fiposahan''ny masoandro, dia Mosesy sy Arona ary ny zanany, izay mpitandrina ny anjara-raharaha momba ny fitoerana masina, dia ny anjara-raharahan''ny Zanak''Isiraely; ary raha olon-kafa no manakaiky, dia hatao maty izy.'
 mg1865::mg_4::3::39:
   verse_version: mg1865
   verse_book: mg_4
@@ -2389,7 +2389,7 @@ mg1865::mg_4::7::53:
   verse_number: 53
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary ho fanati-pihavanana dia omby roa, ondrilahy dimy, osilahy dimy, zanak''ondry dimy izay iray taona; ireo no fanatitr''i Elisama, zanak''i Amihoda.'
+  verse_text: 'ary ho fanati-pihavanana dia omby roa, ondrilahy dimy, osilahy dimy, zanak''ondrilahy dimy izay iray taona; ireo no fanatitr''i Elisama, zanak''i Amihoda.'
 mg1865::mg_4::7::54:
   verse_version: mg1865
   verse_book: mg_4
@@ -2493,7 +2493,7 @@ mg1865::mg_4::7::66:
   verse_number: 66
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary tamin''ny andro fahafolo dia Ahiezera, zanak''i Amisaday, lohan''ny taranak''i Dana, no nanatitra.'
+  verse_text: 'Ary tamin''ny andro fahafolo Ahiezera, zanak''i Amisaday, lohan''ny taranak''i Dana, no nanatitra.'
 mg1865::mg_4::7::67:
   verse_version: mg1865
   verse_book: mg_4
@@ -2653,7 +2653,7 @@ mg1865::mg_4::7::86:
   verse_number: 86
   verse_date_revised: null
   verse_title: null
-  verse_text: 'lovia kely volamena roa ambin''ny folo, feno ditin-kazo manitra, dia sekely masina; ny lanjan''ny lovia kely volamena rehetra dia sekely roa-polo amby zato.'
+  verse_text: 'lovia kely volamena roa ambin''ny folo, feno ditin-kazo manitra, dia sekely folo isan-dovia kely, araka ny sekely masina; ny lanjan''ny lovia kely volamena rehetra dia sekely roa-polo amby zato.'
 mg1865::mg_4::7::87:
   verse_version: mg1865
   verse_book: mg_4
@@ -2661,7 +2661,7 @@ mg1865::mg_4::7::87:
   verse_number: 87
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny isan''ny biby rehetra izay natao fanatitra dorana dia vantotr''ombilahy roa ambin''ny folo, ondrilahy roa ambin''ny folo, zanak''ondry roa ambin''ny folo, izay samy iray taona, mbamin''ny fanatitra hohanina momba azy, ary osilahy roa ambin''ny folo ho fanatitra noho ny ota.'
+  verse_text: 'Ny isan''ny biby rehetra izay natao fanatitra dorana dia vantotr''ombilahy roa ambin''ny folo, ondrilahy roa ambin''ny folo, zanak''ondry roa ambin''ny folo, izay samy iray taona*, mbamin''ny fanatitra hohanina momba azy, ary osilahy roa ambin''ny folo ho fanatitra noho ny ota. [*Na: hatramin''ny iray taona no ho midina]'
 mg1865::mg_4::7::88:
   verse_version: mg1865
   verse_book: mg_4
@@ -2853,7 +2853,7 @@ mg1865::mg_4::8::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa afaka izany, dia niditra ny Levita hanao ny fanompoana ao amin''ny trano-lay fihaonana teo anatrehan''i Arona sy ny zanany; araka izay efa nandidian''i Jehovah an''i Mosesy ny amin''ny Levita no nataony taminy.'
+  verse_text: 'Ary rehefa afaka izany, dia niditra ny Levita hanao ny fanompoany ao amin''ny trano-lay fihaonana teo anatrehan''i Arona sy ny zanany; araka izay efa nandidian''i Jehovah an''i Mosesy ny amin''ny Levita no nataony taminy.'
 mg1865::mg_4::8::23:
   verse_version: mg1865
   verse_book: mg_4
@@ -3477,7 +3477,7 @@ mg1865::mg_4::11::15:
   verse_number: 15
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa raha izao no ataonao amiko, masïna Ianao, vonoy mihitsy aho, raha nahita fitia eo imasonao; fa aza avela hahita ny fahoriako aho.'
+  verse_text: 'Koa raha izao no ataonao amiko, masìna Ianao, vonoy mihitsy aho, raha nahita fitia eo imasonao; fa aza avela hahita ny fahoriako aho.'
 mg1865::mg_4::11::16:
   verse_version: mg1865
   verse_book: mg_4
@@ -3485,7 +3485,7 @@ mg1865::mg_4::11::16:
   verse_number: 16
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Jehovah tamin''i Mosesy: Manangona fito-polo lahy amin''ny loholon''ny Isiraely ho ety amiko, dia izay fantatrao ho loholona amin''ny fireneny sy mpifehy azy; ary ento miaraka aminao ho ao amin''ny trano-lay fihaonana izy.'
+  verse_text: 'Dia hoy Jehovah tamin''i Mosesy: Manangòna fito-polo lahy amin''ny loholon''ny Isiraely ho ety amiko, dia izay fantatrao ho loholona amin''ny fireneny sy mpifehy azy; ary ento miaraka aminao ho ao amin''ny trano-lay fihaonana izy.'
 mg1865::mg_4::11::17:
   verse_version: mg1865
   verse_book: mg_4
@@ -3501,7 +3501,7 @@ mg1865::mg_4::11::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa lazao amin''ny olona hoe: Manamasïna ny tenanareo ho amin''ny ampitso, dia hihinan-kena ianareo; fa nitomany teo anatrehan''i Jehovah ianareo ka nanao hoe: Enga anie ka hisy hanome hena hohaninay! fa soa no hitanay tany Egypta; dia homen''i Jehovah hena ianareo, ka hohaninareo.'
+  verse_text: 'Koa lazao amin''ny olona hoe: Manamasìna ny tenanareo ho amin''ny ampitso, dia hihinan-kena ianareo; fa nitomany teo anatrehan''i Jehovah ianareo ka nanao hoe: Enga anie ka hisy hanome hena hohaninay! fa soa no hitanay tany Egypta; dia homen''i Jehovah hena ianareo, ka hohaninareo.'
 mg1865::mg_4::11::19:
   verse_version: mg1865
   verse_book: mg_4
@@ -3725,7 +3725,7 @@ mg1865::mg_4::12::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy Arona tamin''i Mosesy: Indrisy, tompoko, masïna ianao, aza atao ho helokay ny nanaovanay adaladala sy ny nanotanay.'
+  verse_text: 'Ary hoy Arona tamin''i Mosesy: Indrisy, tompoko, masìna ianao, aza atao ho helokay ny nanaovanay adaladala sy ny nanotanay.'
 mg1865::mg_4::12::12:
   verse_version: mg1865
   verse_book: mg_4
@@ -5293,7 +5293,7 @@ mg1865::mg_4::18::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izao no ho anao amin''ny zavatra masina indrindra, avy amin''ny fanatitra atao amin''ny afo; ny fanatiny rehetra sy ny fanatiny hohanina rehetra sy ny fanatiny noho ny ota rehetra ary ny fanati-panonerany rehetra, izay hanonerany ho Ahy; ho masina indrindra ho anao sy ny taranakao izany.'
+  verse_text: 'Izao no ho anao amin''ny zavatra masina indrindra, avy amin''ny fanatitra atao amin''ny afo; ny fanatiny rehetra, dia ny fanatiny hohanina rehetra sy ny fanatiny noho ny ota rehetra ary ny fanati-panonerany rehetra, izay hanonerany ho Ahy; ho masina indrindra ho anao sy ny taranakao izany.'
 mg1865::mg_4::18::10:
   verse_version: mg1865
   verse_book: mg_4
@@ -5453,7 +5453,7 @@ mg1865::mg_4::18::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny zavatra rehetra omena anareo no hanateranareo ny fanatitra rehetra izay alaina ho an''i Jehovah, dia amin''izay rehetra tsara indrindra avy aminy, dia izay zavatra masina avy aminy.'
+  verse_text: 'Ary amin''ny zavatra rehetra omena anareo no hanateranareo ny fanatitra rehetra izay alaina ho an''i Jehovah, dia amin''izay rehetra tsara indrindra avy aminy, dia izay zavatra masina avy aminy.'
 mg1865::mg_4::18::30:
   verse_version: mg1865
   verse_book: mg_4
@@ -5893,7 +5893,7 @@ mg1865::mg_4::21::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nandresen''ny Isiraely ny mpanjakan''i Arada'
-  verse_text: 'Ary raha ren''ilay Kananita, mpanjakan''i Arada, izay nonina teo amin''ny tany atsimo, fa efa mandeha amin''ny lalana mankany Atarima ny Isiraely, dia niady taminy izy, ka nentiny ho babo ny sasany tamin''ny Isiraely.'
+  verse_text: 'Ary raha ren''ilay Kananita, mpanjakan''i Arada, izay nonina teo amin''ny tany atsimo, fa efa mandeha amin''ny lalana mankany Atarima* ny Isiraely, dia niady taminy izy, ka nentiny ho babo ny sasany tamin''ny Isiraely. [*Na: amin''ny lalan''ny mpisafo-tany]'
 mg1865::mg_4::21::2:
   verse_version: mg1865
   verse_book: mg_4
@@ -5925,7 +5925,7 @@ mg1865::mg_4::21::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary niteny nanome tsiny an''Andriamanitra sy Mosesy ny olona ka nanao hoe: Nahoana no nentinao niakatra avy tany Egypta amin''ny lalan''ny mpisafo-tany* izahay ho faty aty an''efitra? fa tsy misy mofo na rano aty ary mahamonamonaina ny fanahinay itony mofomofo foana itony. [*Dikany araka ny hebreo: mpitsikilo (fr. espions)]'
+  verse_text: 'Ary niteny nanome tsiny an''Andriamanitra sy Mosesy ny olona ka nanao hoe: Nahoana no nentinao niakatra avy tany Egypta izahay ho faty aty an''efitra? fa tsy misy mofo na rano aty ary mahamonamonaina ny fanahinay itony mofomofo foana itony.'
 mg1865::mg_4::21::6:
   verse_version: mg1865
   verse_book: mg_4
@@ -6213,7 +6213,7 @@ mg1865::mg_4::22::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'koa ankehitriny mba mankanesa aty, ka ozony ho ahy ity firenena ity, fa mahery noho izaho izy; angamba hahazo mamely azy isika, ka handroaka azy hiala amin''ny tany aho; satria fantatro fa izay tsofinao rano dia voatahy, ary izay ozoninao dia voaozona.'
+  verse_text: 'koa ankehitriny mba mankanesa aty, ka ozòny ho ahy ity firenena ity, fa mahery noho izaho izy; angamba hahazo mamely azy isika, ka handroaka azy hiala amin''ny tany aho; satria fantatro fa izay tsofinao rano dia voatahy, ary izay ozoninao dia voaozona.'
 mg1865::mg_4::22::7:
   verse_version: mg1865
   verse_book: mg_4
@@ -6253,7 +6253,7 @@ mg1865::mg_4::22::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Indro ny firenena izay nivoaka avy tany Egypta mandrakotra ny tany rehetra; koa mankanesa aty ankehitriny, ka ozony ho ahy izy; angamba haharesy azy aho ka haharoaka azy.'
+  verse_text: 'Indro ny firenena izay nivoaka avy tany Egypta mandrakotra ny tany rehetra; koa mankanesa aty ankehitriny, ka ozòny ho ahy izy; angamba haharesy azy aho ka haharoaka azy.'
 mg1865::mg_4::22::12:
   verse_version: mg1865
   verse_book: mg_4
@@ -6301,7 +6301,7 @@ mg1865::mg_4::22::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa hanome anao voninahitra lehibe indrindra aho, ary izay rehetra holazainao amiko dia hataoko avokoa; koa masïna ianao, mankanesa aty, ozony ho ahy ity firenena ity.'
+  verse_text: 'fa hanome anao voninahitra lehibe indrindra aho, ary izay rehetra holazainao amiko dia hataoko avokoa; koa masìna ianao, mankanesa aty, ozòny ho ahy ity firenena ity.'
 mg1865::mg_4::22::18:
   verse_version: mg1865
   verse_book: mg_4
@@ -6549,7 +6549,7 @@ mg1865::mg_4::23::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanao oha-teny Balama ka nilaza hoe: Balaka nampaka ahy avy tany Arama, Ny mpanjakan''i Moaba nampaka ahy avy tany amin''ny tendrombohitra atsinanana: Avia, ka ozony ho ahy Jakoba; ary mankanesa aty, ka sahatoy ny Isiraely.'
+  verse_text: 'Dia nanao oha-teny Balama ka nilaza hoe: Balaka nampaka ahy avy tany Arama, Ny mpanjakan''i Moaba nampaka ahy avy tany amin''ny tendrombohitra atsinanana: Avia, ka ozòny ho ahy Jakoba; ary mankanesa aty, ka sahatoy ny Isiraely.'
 mg1865::mg_4::23::8:
   verse_version: mg1865
   verse_book: mg_4
@@ -6597,7 +6597,7 @@ mg1865::mg_4::23::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia hoy Balaka taminy: Andeha mba hiaraka amiko ho any amin''ny tany hafa izay hahitanao azy; kanefa ny sisiny ihany no ho hitanao eo, fa tsy ho hitanao avokoa izy rehetra; ka ozony ho ahy ao izy.'
+  verse_text: 'Dia hoy Balaka taminy: Andeha mba hiaraka amiko ho any amin''ny tany hafa izay hahitanao azy; kanefa ny sisiny ihany no ho hitanao eo, fa tsy ho hitanao avokoa izy rehetra; ka ozòny ho ahy ao izy.'
 mg1865::mg_4::23::14:
   verse_version: mg1865
   verse_book: mg_4
@@ -6661,7 +6661,7 @@ mg1865::mg_4::23::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Tsy mijery faharatsiana eo amin''i Jakoba Izy. Ary tsy mahita fahoriana eo amin''ny Isiraely; Jehovah Andriamaniny no nomba azy, Ary hoby fanao amin''andriana no re eo aminy.'
+  verse_text: 'Tsy mijery faharatsiana eo amin''i Jakoba Izy. Ary tsy mahita fahoriana eo amin''ny Isiraely; Jehovah Andriamaniny no momba azy, Ary hoby fanao amin''andriana no re eo aminy.'
 mg1865::mg_4::23::22:
   verse_version: mg1865
   verse_book: mg_4
@@ -6757,7 +6757,7 @@ mg1865::mg_4::24::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia nanao oha-teny izy ka nilaza hoe: Hoy Balama, zanak''i Beora, dia ny lehilahy izay voakimpy ny masony;'
+  verse_text: 'Dia nanao oha-teny izy ka nilaza hoe: Hoy Balama, zanak''i Beora, dia ny lehilahy izay voakimpy ny masony,'
 mg1865::mg_4::24::4:
   verse_version: mg1865
   verse_book: mg_4
@@ -6797,7 +6797,7 @@ mg1865::mg_4::24::8:
   verse_number: 8
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nentin''Andriamanitra nivoaka avy tany Egypta izy. Ary manan-kery toy ny ombimanga; Handany ny jentilisa fahavalony izy, ka hotapatapahiny ny taolany, ary haripany amin''ny zana-tsipïkany.'
+  verse_text: 'Nentin''Andriamanitra nivoaka avy tany Egypta izy. Ary manan-kery toy ny ombimanga; Handany ny jentilisa fahavalony izy, ka hotapatapahiny ny taolany, ary haripany amin''ny zana-tsipìkany.'
 mg1865::mg_4::24::9:
   verse_version: mg1865
   verse_book: mg_4

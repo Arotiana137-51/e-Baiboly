@@ -141,7 +141,7 @@ mg1865::mg_55::1::18:
   verse_number: 18
   verse_date_revised: null
   verse_title: null
-  verse_text: '(ny Tompo anie hampahita azy famindram-po amin''ny Tompo amin''izay andro izay) ary ny hafatratry ny nanompoany ahy tany Efesosy dia fantatrao tsara.'
+  verse_text: '(ny Tompo anie hampahita azy famindram-po amin''ny Tompo amin''izay andro izay); ary ny hafatratry ny nanompoany ahy tany Efesosy dia fantatrao tsara.'
 mg1865::mg_55::2::1:
   verse_version: mg1865
   verse_book: mg_55
@@ -221,7 +221,7 @@ mg1865::mg_55::2::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izany no iaretako ny zavatra rehetra noho ny amin''ny olom-boafidy, mba hahazoan''ireny koa famonjena, dia izay ao amin''i Kristy Jesoa mbamin''ny voninahitra mandrakizay.'
+  verse_text: 'Izany no iaretako ny zavatra rehetra noho ny amin''ny olom-boafidy, mba hahazoan''ireny koa famonjena, dia izay ao amin''i Kristy Jesoa, mbamin''ny voninahitra mandrakizay.'
 mg1865::mg_55::2::11:
   verse_version: mg1865
   verse_book: mg_55
@@ -525,7 +525,7 @@ mg1865::mg_55::4::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa ianao kosa mahonona tena amin''ny zavatra rehetra, miareta fahoriana, ataovy ny asan''ny evanjelista, tanteraho ny fanompoanao.'
+  verse_text: 'Fa ianao kosa mahonòna tena amin''ny zavatra rehetra, miareta fahoriana, ataovy ny asan''ny evanjelista, tanteraho ny fanompoanao.'
 mg1865::mg_55::4::6:
   verse_version: mg1865
   verse_book: mg_55

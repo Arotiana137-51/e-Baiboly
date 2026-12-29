@@ -285,7 +285,7 @@ mg1865::mg_52::3::6:
   verse_number: 6
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa raha vao tonga aty aminay ankehitriny Timoty avy taty aminareo ka nilaza teny taminay ny amin''ny finoanareo sy ny fitiavanareo ary ny fahatsiarovana anareo tsara anay mandrakariva, ka maniry hahita anay indrindra ianareo, tahaka anay aminareo koa,'
+  verse_text: 'Fa raha vao tonga aty aminay ankehitriny Timoty avy taty aminareo ka nilaza teny soa taminay ny amin''ny finoanareo sy ny fitiavanareo ary ny fahatsiarovanareo tsara anay mandrakariva, ka maniry hahita anay indrindra ianareo, tahaka anay aminareo koa,'
 mg1865::mg_52::3::7:
   verse_version: mg1865
   verse_book: mg_52
@@ -325,7 +325,7 @@ mg1865::mg_52::3::11:
   verse_number: 11
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Andriamanitra Raintsika anie sy Jesoa Tompontsika hanitsy ny làlanay ho aty.'
+  verse_text: 'Ary Andriamanitra Raintsika anie sy Jesoa Tompontsika hanitsy ny làlanay ho aty aminareo.'
 mg1865::mg_52::3::12:
   verse_version: mg1865
   verse_book: mg_52
@@ -653,7 +653,7 @@ mg1865::mg_52::5::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fantaro ny zavatra rehetra; hazony mafy izay tsara.'
+  verse_text: 'Fantaro ny zavatra rehetra; hazòny mafy izay tsara.'
 mg1865::mg_52::5::22:
   verse_version: mg1865
   verse_book: mg_52

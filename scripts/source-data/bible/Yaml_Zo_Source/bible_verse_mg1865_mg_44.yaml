@@ -101,7 +101,7 @@ mg1865::mg_44::1::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa tafiditra izy, dia niakatra ho any an-trano ambony, izay fitoerany, - dia Petera sy Jaona sy Jakoba sy Andrea, Filipo sy Tomasy, Bartolomeo sy Matio, Jakoba zanak''i Alfeo, sy Simona Zelota ary Jodasy, zanak*''i Jakoba. [*Na: rahalahin'']'
+  verse_text: 'Ary rehefa tafiditra izy, dia niakatra ho any an-trano ambony, izay fitoerany, — dia Petera sy Jaona sy Jakoba sy Andrea, Filipo sy Tomasy, Bartolomeo sy Matio, Jakoba zanak''i Alfeo, sy Simona Zelota ary Jodasy, zanak*''i Jakoba. [*Na: rahalahin'']'
 mg1865::mg_44::1::14:
   verse_version: mg1865
   verse_book: mg_44
@@ -277,7 +277,7 @@ mg1865::mg_44::2::9:
   verse_number: 9
   verse_date_revised: null
   verse_title: null
-  verse_text: '- dia Partiana sy Mediana sy Elamita, ary mponina any Mesopotamia, sy Jodia sy Kapadokia sy Ponto sy Asia'
+  verse_text: '— dia Partiana sy Mediana sy Elamita, ary mponina any Mesopotamia, sy Jodia sy Kapadokia sy Ponto sy Asia'
 mg1865::mg_44::2::10:
   verse_version: mg1865
   verse_book: mg_44
@@ -605,7 +605,7 @@ mg1865::mg_44::3::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'nony nahita an''i Petera sy Jaona efa niditra eo an-kianjan''ny tempoly izy, dia nangataka mba homena fiantrana.'
+  verse_text: 'nony nahita an''i Petera sy Jaona efa hiditra eo an-kianjan''ny tempoly izy, dia nangataka mba homena fiantrana.'
 mg1865::mg_44::3::4:
   verse_version: mg1865
   verse_book: mg_44
@@ -1429,7 +1429,7 @@ mg1865::mg_44::6::1:
   verse_number: 1
   verse_date_revised: '2022-08-24T08:44:01+0000'
   verse_title: 'Ny nifidianana ny fito lahy, sy ny nandrosoan''ny fiangonana'
-  verse_text: 'Ary tamin''izany andro izany, rehefa nihamaro ny isan''ny mpianatra, dia nimonomonona tamin''ny Hebreo ny Helenista, satria tsy mba henina* tamin''ny fiantrana isan''andro ny mpitondratenany. [*Dikany araka ny grika: tsy noraharahaina, nadinoina]'
+  verse_text: 'Ary tamin''izany andro izany, rehefa nihamaro ny isan''ny mpianatra, dia nimonomonona tamin''ny Hebreo ny Helenista, satria tsy mba enina* tamin''ny fiantrana isan''andro ny mpitondratenany. [*Dikany araka ny grika: tsy noraharahaina, nadinoina]'
 mg1865::mg_44::6::2:
   verse_version: mg1865
   verse_book: mg_44
@@ -1909,7 +1909,7 @@ mg1865::mg_44::7::46:
   verse_number: 46
   verse_date_revised: null
   verse_title: null
-  verse_text: 'izy nahita fitia anatrehan''Andriamanitra ka nangataka hahita trano ho an''Andriamanitr''i Jakoba.'
+  verse_text: 'izy nahita fitia teo anatrehan''Andriamanitra ka nangataka hahita trano ho an''Andriamanitr''i Jakoba.'
 mg1865::mg_44::7::47:
   verse_version: mg1865
   verse_book: mg_44
@@ -2028,8 +2028,8 @@ mg1865::mg_44::8::1:
   verse_chapter: 8
   verse_number: 1
   verse_date_revised: null
-  verse_title: null
-  verse_text: 'Ary Saoly mba nankasitraka ny namonoana azy koa. [*Ny nielezan''ny mpianatra noho ny fanenjehana, sy ny nitorian''ny Filipo tany Samaria sy tamin''ilay tandapa Etiopiana] Ary tamin''izany andro izany dia nisy fanenjehana mafy tamin''ny fiangonana tany Jerosalema; ka dia niely teny amin''ny tany Jodia sy Samaria izy rehetra, afa-tsy ny Apostoly ihany.'
+  verse_title: 'Ny nielezan''ny mpianatra noho ny fanenjehana, sy ny nitorian''i Filipo tany Samaria sy tamin''ilay tandapa Etiopiana'
+  verse_text: 'Ary Saoly mba nankasitraka ny namonoana azy koa. Ary tamin''izany andro izany dia nisy fanenjehana mafy tamin''ny fiangonana tany Jerosalema; ka dia niely teny amin''ny tany Jodia sy Samaria izy rehetra, afa-tsy ny Apostoly ihany.'
 mg1865::mg_44::8::2:
   verse_version: mg1865
   verse_book: mg_44
@@ -2285,7 +2285,7 @@ mg1865::mg_44::8::33:
   verse_number: 33
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ny fietren-tena no nanaovana Azy resy lahatra; Ary iza no hahalaza ny amin''ny niara-belona taminy *? Fa ny ainy nesorina tamin''ny tany (Isaia 53:7-8). [*Na: ny fianakaviany]'
+  verse_text: 'Ny fietren-tena no nanaovana Azy resy lahatra; Ary iza no hahalaza ny amin''ny niara-belona taminy*? Fa ny ainy nesorina tamin''ny tany (Isaia 53:7-8). [*Na: ny fianakaviany]'
 mg1865::mg_44::8::34:
   verse_version: mg1865
   verse_book: mg_44
@@ -2317,7 +2317,7 @@ mg1865::mg_44::8::37:
   verse_number: 37
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: 37 Dia hoy Filipo: raha mino amin''ny fonao rehetra ianao, dia azo atao ihany. Ary namaly izy ka nanao hoe: Mino aho fa Kristy no Zanak''Andriamanitra]'
+  verse_text: '* [*Ampio hoe: Dia hoy Filipo: raha mino amin''ny fonao rehetra ianao, dia azo atao ihany. Ary namaly izy ka nanao hoe: Mino aho fa Kristy no Zanak''Andriamanitra]'
 mg1865::mg_44::8::38:
   verse_version: mg1865
   verse_book: mg_44
@@ -2509,7 +2509,7 @@ mg1865::mg_44::9::21:
   verse_number: 21
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary talanjona izay rehetra nandre ka nanao hoe: Tsy ity va ilay nandringana izay niantso izany anarana izany tany Jerosalema, ary tonga koa izy mba hitondra azy mifatotra ho any amin''ny mpisoronabe?'
+  verse_text: 'Ary talanjona izay rehetra nandre ka nanao hoe: Tsy ity va ilay nandringana izay niantso izany anarana izany tany Jerosalema? ary tonga aty koa izy mba hitondra azy mifatotra ho any amin''ny mpisoronabe.'
 mg1865::mg_44::9::22:
   verse_version: mg1865
   verse_book: mg_44
@@ -2845,7 +2845,7 @@ mg1865::mg_44::10::20:
   verse_number: 20
   verse_date_revised: null
   verse_title: null
-  verse_text: 'fa mitsangàna ianao, dia midina, ary mandehana miaraka aminy, ka aza misalasala, fa Izaho no naniraka azy.'
+  verse_text: 'fa mitsangàna ianao, dia midìna, ary mandehana miaraka aminy, ka aza misalasala, fa Izaho no naniraka azy.'
 mg1865::mg_44::10::21:
   verse_version: mg1865
   verse_book: mg_44
@@ -3205,7 +3205,7 @@ mg1865::mg_44::11::17:
   verse_number: 17
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Koa raha mba homen''Andriamanitra azy ny fanomezana, tahaka antsika fony isika vao nino an''i Jesoa Kristy Tompo dia iza moa aho no hahasakana an''Andriamanitra?'
+  verse_text: 'Koa raha mba nomen''Andriamanitra azy ny fanomezana, tahaka antsika fony isika vao nino an''i Jesoa Kristy Tompo dia iza moa aho no hahasakana an''Andriamanitra?'
 mg1865::mg_44::11::18:
   verse_version: mg1865
   verse_book: mg_44
@@ -3613,7 +3613,7 @@ mg1865::mg_44::13::13:
   verse_number: 13
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Paoly sy ny namany, rehefa niondrana an-tsambo niala avy tany Pafo, dia tonga tany Peryga any Pamfyha; fa Jaona nandao azy ka niverina nankany Jerosalema.'
+  verse_text: 'Ary Paoly sy ny namany, rehefa niondrana an-tsambo niala avy tany Pafo, dia tonga tany Peryga any Pamfylia; fa Jaona nandao azy ka niverina nankany Jerosalema.'
 mg1865::mg_44::13::14:
   verse_version: mg1865
   verse_book: mg_44
@@ -3709,7 +3709,7 @@ mg1865::mg_44::13::25:
   verse_number: 25
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary Jaona, rehefa nadiva no nahatanteraka ny nalehany, dia nanao hoe: Ataonareo ho iza moa aho? Tsy Izy aho; fa, indro, misy Anankiray avy ao aoriako, ka izaho tsy miendrika hamaha ny kapa eo an-tongony akory.'
+  verse_text: 'Ary Jaona, rehefa nadiva ho nahatanteraka ny nalehany, dia nanao hoe: Ataonareo ho iza moa aho? Tsy Izy aho; fa, indro, misy Anankiray avy ao aoriako, ka izaho tsy miendrika hamaha ny kapa eo an-tongony akory.'
 mg1865::mg_44::13::26:
   verse_version: mg1865
   verse_book: mg_44
@@ -3837,7 +3837,7 @@ mg1865::mg_44::13::41:
   verse_number: 41
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Izahaonareo mpamotsifotsy, dia gagà, ka levona; Fa Izaho manao asa amin''ny andronareo, Dia asa izay tsy hinoanareo akory, na dia hisy hilaza aminareo aza (Habakoka 1:5).'
+  verse_text: 'Izahaonareo mpamotsifotsy, dia gagà, ka levòna; Fa Izaho manao asa amin''ny andronareo, Dia asa izay tsy hinoanareo akory, na dia hisy hilaza aminareo aza (Habakoka 1:5).'
 mg1865::mg_44::13::42:
   verse_version: mg1865
   verse_book: mg_44
@@ -3933,7 +3933,7 @@ mg1865::mg_44::14::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: 'Ny nitorian''ny Paoly sy Barnabasy teny tany Ikonioma sy Lystra ary Derbe, sy ny niverenany nankany Antiokia indray.'
-  verse_text: 'Ary nony tany Ikonioma Paoly sy Barnabasy dia niara-niditra tao amin''ny synagogan''ny Jiosy izy ka nitori-teny, ka dia olona betsaka no nino, na Jiosy na jentilisa*. [*Grika: Grika]'
+  verse_text: 'Ary nony tany Ikonioma Paoly sy Barnabasy, dia niara-niditra tao amin''ny synagogan''ny Jiosy izy ka nitori-teny, ka dia olona betsaka no nino, na Jiosy na jentilisa*. [*Grika: Grika]'
 mg1865::mg_44::14::2:
   verse_version: mg1865
   verse_book: mg_44
@@ -3949,7 +3949,7 @@ mg1865::mg_44::14::3:
   verse_number: 3
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary nitoetra ela teo izy, dia nitory tamin''ny fahasahiana noho ny fahatokiany ny Tompo, Izay nanome vavolombelona hahamarina ny tenin''ny fahasoavany.'
+  verse_text: 'Ary nitoetra ela teo izy, dia nitory tamin''ny fahasahiana noho ny fahatokiany ny Tompo, Izay nanome vavolombelona hahamarina ny tenin''ny fahasoavany ka nampanao azy roa lahy famantarana sy fahagagana.'
 mg1865::mg_44::14::4:
   verse_version: mg1865
   verse_book: mg_44
@@ -4333,7 +4333,7 @@ mg1865::mg_44::15::23:
   verse_number: 23
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ary nanoratra taratasy izy ho entin''ireo, dia izao: Ny Apostoly sy ny rahalahy loholona miarahaba ny rahalahy avy amin''ny jentilisa izay any Antiokia sy Syria ary Kilikia. [*Grika: presbytera]'
+  verse_text: 'ary nanoratra taratasy izy ho entin''ireo, dia izao: Ny Apostoly sy ny rahalahy loholona* miarahaba ny rahalahy avy amin''ny jentilisa izay any Antiokia sy Syria ary Kilikia. [*Grika: presbytera]'
 mg1865::mg_44::15::24:
   verse_version: mg1865
   verse_book: mg_44
@@ -4341,7 +4341,7 @@ mg1865::mg_44::15::24:
   verse_number: 24
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Satria efa renay fa ny sasany izay avy tany aminay efa nanao teny nampitabataba anareo ka namadika ny sainareo, kanefa tsy nasainay nanao izany izy,'
+  verse_text: 'Satria efa renay fa ny sasany izay avy taty aminay efa nanao teny nampitabataba anareo ka namadika ny sainareo, kanefa tsy nasainay nanao izany izy,'
 mg1865::mg_44::15::25:
   verse_version: mg1865
   verse_book: mg_44
@@ -4421,7 +4421,7 @@ mg1865::mg_44::15::34:
   verse_number: 34
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: 34 Nefa mbola sitrak''i Silasy ny hitoetra ao]'
+  verse_text: '* [*Ampio hoe: Nefa mbola sitrak''i Silasy ny hitoetra ao]'
 mg1865::mg_44::15::35:
   verse_version: mg1865
   verse_book: mg_44
@@ -4485,7 +4485,7 @@ mg1865::mg_44::16::1:
   verse_number: 1
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Dia tonga tany Derbe sy Lystra koa izy; ary, indro, nisy mpianatra anankiray teo atao hoe Timoty — zanaky ny vehivavy Jiosy izay nino, fa jentilisa* rainy - [*Grika: Grika]'
+  verse_text: 'Dia tonga tany Derbe sy Lystra koa izy; ary, indro, nisy mpianatra anankiray teo atao hoe Timoty — zanaky ny vehivavy Jiosy izay nino, fa jentilisa* rainy — [*Grika: Grika]'
 mg1865::mg_44::16::2:
   verse_version: mg1865
   verse_book: mg_44
@@ -5469,7 +5469,7 @@ mg1865::mg_44::19::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary ny roa lahy tamin''izay nanompo ary, dia Timoty sy Erasto, no nirahiny nankany Makedonia; fa izy mbola nitoetra tany Asia andro vitsivitsy kosa.'
+  verse_text: 'Ary ny roa lahy tamin''izay nanompo azy, dia Timoty sy Erasto, no nirahiny nankany Makedonia; fa izy mbola nitoetra tany Asia andro vitsivitsy kosa.'
 mg1865::mg_44::19::23:
   verse_version: mg1865
   verse_book: mg_44
@@ -5501,7 +5501,7 @@ mg1865::mg_44::19::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hitanareo sy renareo fa tsy eto Efesosy ihany, fa saiky manerana an''i Asia rehetra dia mitaona olona betsaka izany Paoly izany ka mampivily ny samy manao hoe: Tsy Andriamanitra izay zavatra nataon-tanana.'
+  verse_text: 'Ary hitanareo sy renareo fa tsy eto Efesosy ihany, fa saiky manerana an''i Asia rehetra dia mitaona olona betsaka izany Paoly izany ka mampivily ny sainy manao hoe: Tsy Andriamanitra izay zavatra nataon-tanana.'
 mg1865::mg_44::19::27:
   verse_version: mg1865
   verse_book: mg_44
@@ -6149,7 +6149,7 @@ mg1865::mg_44::21::28:
   verse_number: 28
   verse_date_revised: null
   verse_title: null
-  verse_text: 'ka dia niantso hoe: Avia, ry lehilahy Isiraely, fa io no lehilahy mampianatra ny olona rehetra ombieniombieny manohitra ny olona Isiraely sy ny lalàna sy ity fitoerana ity, sady nampiditra jentilisa* teo an-kianjan''ny tempoly izy ka nandoto ity fitoerana masina. [*Grika: Grika]'
+  verse_text: 'ka dia niantso hoe: Avia, ry lehilahy Isiraely, fa io no lehilahy mampianatra ny olona rehetra ombieniombieny manohitra ny olona Isiraely sy ny lalàna sy ity fitoerana ity, sady nampiditra jentilisa* teo an-kianjan''ny tempoly izy ka nandoto ity fitoerana masina ity. [*Grika: Grika]'
 mg1865::mg_44::21::29:
   verse_version: mg1865
   verse_book: mg_44
@@ -6325,7 +6325,7 @@ mg1865::mg_44::22::10:
   verse_number: 10
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary hoy izaho: Tompoko, inona no hataoko? Dia hoy ny Tompo tamiko: Mitsangana, ka mandehana ho any Damaskosy; fa any no holazaina aminao izay rehetra voatendry hataonao.'
+  verse_text: 'Ary hoy izaho: Tompoko, inona no hataoko? Dia hoy ny Tompo tamiko: Mitsangàna, ka mandehana ho any Damaskosy; fa any no holazaina aminao izay rehetra voatendry hataonao.'
 mg1865::mg_44::22::11:
   verse_version: mg1865
   verse_book: mg_44
@@ -6725,7 +6725,7 @@ mg1865::mg_44::23::30:
   verse_number: 30
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa voalaza tamiko fa nisy nikasa hanotrika hisambotra an-dralehilahy, dia naniraka faingana hitondra azy aminao aho, ary ny mpiampanga koa nasaiko hilaza aty anatrehanao izay iampangany azy. [*Ampio hoe: Veloma]'
+  verse_text: 'Ary rehefa voalaza tamiko fa nisy nikasa hanotrika hisambotra an-dralehilahy, dia naniraka faingana hitondra azy aminao aho, ary ny mpiampanga koa nasaiko hilaza aty anatrehanao izay iampangany azy*. [*Ampio hoe: Veloma]'
 mg1865::mg_44::23::31:
   verse_version: mg1865
   verse_book: mg_44
@@ -6765,7 +6765,7 @@ mg1865::mg_44::23::35:
   verse_number: 35
   verse_date_revised: '2022-11-12T13:12:15+0000'
   verse_title: null
-  verse_text: 'dia hoy izy: Hihaino tsara ny teninao aho, rehefa tonga ny mpiampanga anao. Dia nasainy nambenana tao an-dapan''i* Heroda izy. [*Grika: pretoria]'
+  verse_text: 'dia hoy izy: Hihaino tsara ny teninao aho, rehefa tonga aty ny mpiampanga anao. Dia nasainy nambenana tao an-dapan''i* Heroda izy. [*Grika: pretoria]'
 mg1865::mg_44::24::1:
   verse_version: mg1865
   verse_book: mg_44
@@ -6797,7 +6797,7 @@ mg1865::mg_44::24::4:
   verse_number: 4
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa mba tsy hanahirana anao ela loatra aho, trarantitra ianao, henoy kely amin''ny faharetana izahay.'
+  verse_text: 'Fa mba tsy hanahirana anao ela loatra aho, trarantitra ianao, henoy kely amin''ny faharetanao izahay.'
 mg1865::mg_44::24::5:
   verse_version: mg1865
   verse_book: mg_44
@@ -6821,7 +6821,7 @@ mg1865::mg_44::24::7:
   verse_number: 7
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Fa tonga Lysia, mpifehy arivo, dia nanao an-keriny ka naka azy teo an-tananay. Ary nasainy nankaty aminao ny mpiampanga azy'
+  verse_text: '* [*Ampio hoe: Fa tonga Lysia, mpifehy arivo, dia nanao an-keriny ka naka azy teo an-tananay. Ary nasainy nankaty aminao ny mpiampanga azy]'
 mg1865::mg_44::24::8:
   verse_version: mg1865
   verse_book: mg_44
@@ -6917,7 +6917,7 @@ mg1865::mg_44::24::19:
   verse_number: 19
   verse_date_revised: null
   verse_title: null
-  verse_text: '- tokony hiseho eto anatrehanao ireo mba hiampanga ahy, raha tàhiny misy izay hiampangany ahy.'
+  verse_text: '— tokony hiseho eto anatrehanao ireo mba hiampanga ahy, raha tàhiny misy izay hiampangany ahy.'
 mg1865::mg_44::24::20:
   verse_version: mg1865
   verse_book: mg_44
@@ -6941,7 +6941,7 @@ mg1865::mg_44::24::22:
   verse_number: 22
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary satria fantatr''i Feliksa tsaratsara kokoa ny amin''izany fampianarana* izany, dia nampandeha azy rehetra izy aloha ka nanao hoe: Rehefa tafidinay Lysia, mpifehy arivo, dia hofotorako** tsara ny raharahanareo. [*Grika: lalàna] [**Dikany araka ny grika: hodinihiko tsara]'
+  verse_text: 'Ary satria fantatr''i Feliksa tsaratsara kokoa ny amin''izany fampianarana* izany, dia nampandeha azy rehetra izy aloha ka nanao hoe: Rehefa tafidina aty Lysia, mpifehy arivo, dia hofotorako** tsara ny raharahanareo. [*Grika: lalàna] [**Dikany araka ny grika: hodinihiko tsara]'
 mg1865::mg_44::24::23:
   verse_version: mg1865
   verse_book: mg_44
@@ -7493,7 +7493,7 @@ mg1865::mg_44::27::5:
   verse_number: 5
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Ary rehefa namaky ny ranomasina tany Kilikia sy Pamfilia izahay, dia tonga tany Myra any Lykia.'
+  verse_text: 'Ary rehefa namaky ny ranomasina tany Kilikia sy Pamfylia izahay, dia tonga tany Myra any Lykia.'
 mg1865::mg_44::27::6:
   verse_version: mg1865
   verse_book: mg_44
@@ -7661,7 +7661,7 @@ mg1865::mg_44::27::26:
   verse_number: 26
   verse_date_revised: null
   verse_title: null
-  verse_text: 'Nefa tsy maintsy fefika ihany eo amin''ny nosy anankiray isika.'
+  verse_text: 'Nefa tsy maintsy ho fefika ihany eo amin''ny nosy anankiray isika.'
 mg1865::mg_44::27::27:
   verse_version: mg1865
   verse_book: mg_44
@@ -8037,7 +8037,7 @@ mg1865::mg_44::28::29:
   verse_number: 29
   verse_date_revised: null
   verse_title: null
-  verse_text: '* [*Ampio hoe: 29 Ary rehefa nilaza izany izy, dia lasa ny Jiosy ka niady hevitra fatratra]'
+  verse_text: '* [*Ampio hoe: Ary rehefa nilaza izany izy, dia lasa ny Jiosy ka niady hevitra fatratra]'
 mg1865::mg_44::28::30:
   verse_version: mg1865
   verse_book: mg_44
