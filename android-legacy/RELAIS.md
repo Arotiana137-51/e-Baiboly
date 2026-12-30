@@ -190,11 +190,13 @@ fichier est le témoin qu'on se passe.
     correctif Internet, elles partent avec la prochaine version des applis.
   - Ne pas lire bible.com par script : ses conditions l'interdisent.
   - Cantiques 20261231 (30 déc.) : FFPM, FF 1 à 54 et Antema comparés mot à mot avec fihirana.org et les diapositives
-    FJKM. 23 strophes corrigées, dont une ligne perdue (FFPM 281:1). Liste, limites et un choix à faire (FFPM 430:1) :
+    FJKM. 23 strophes corrigées, dont une ligne perdue (FFPM 281:1). Liste, limites :
     `text-check/portions/cantiques-compares.md`. Pas de correctif Internet, avec la prochaine version des applis.
   - Cantiques 20261232 (30 déc.) : FF 55 à 91 lus à côté des psaumes, accents, majuscules et ponctuation comparés.
     Même fichier, même règle (prochaine version des applis).
-  Le recueil imprimé reste à voir pour FFPM 655:3 et 825:4. Outils de plus (scratchpad) : night.py (liste
+  - Cantiques 20261233 (30 déc.) : points ouverts tranchés avec fihirana.org (FFPM 430:1, 655:3 ; 825:4 inchangé),
+    ponctuation, 5 chants Fifohazana. Rien ne reste ouvert dans les cantiques.
+  Outils de plus (scratchpad) : night.py (liste
   à appliquer depuis une portion de nuit), review.py, next.sh, hy.js (un cantique avec ses autres copies),
   pptxt.py (texte des diapositives FJKM).
 - **Page de téléchargement (en ligne) :** https://arotiana137-51.github.io/e-Baiboly/download/

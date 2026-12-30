@@ -1909,7 +1909,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Avia, ry mino !\nHifaly sy hihoby,\nAvia, avia hankany\nBetlehema :\nTeraka Jeso,\nTompon’ny anjely ;\nAvia hitsaoka Azy (in-3)\nIzay Tomponao !",
+                "tononkira": "Avia, ry mino !\nHifaly sy hihoby,\nAvia, avia hankany\nBetlehema ;\nTeraka Jeso,\nTompon’ny anjely ;\nAvia hitsaoka Azy (in-3)\nIzay Tomponao !",
                 "fiverenany": false
             },
             {
@@ -3045,7 +3045,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Tsinjovy ilay havoana,\nArý Jerosalema,\nFa io no Golgota !\nMba tadidio, ange !\nFa tao, nivesatra ota\nNy Tompo Masina ;\nNijaly sy nolavina,\nKa novonoina !",
+                "tononkira": "Tsinjovy ilay havoana,\nArý Jerosalema,\nFa io no Golgota !\nMba tadidio, ange !\nFa tao, nivesatra ota\nNy Tompo Masina ;\nNijaly sy nolavina,\nKa novonoina.",
                 "fiverenany": false
             },
             {
@@ -4896,7 +4896,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Jeso Mpanjaka Malaza,\nNo Tompo Mpanjakanay ;\nMahery sy tsara indrindra,\nKa Izy no Aronay.\nMendrika hankalazaina\nNoho ny heriny ;\nEran-tany sy lanitra koa\nNy zo aman-dazany :\nRy Tompo, Mpanjaka\nMahery ô ! Mihainoa !\nmihainoa !\nAvy manaiky tokoa izahay\nFa Tompon’ny hery rehetra\nHianao,\nTsy misy mihitsy ny toa Anao,\nTsy tratry ny saina ny herinao\nNy fiderana ‘zay entinay,\nRaiso re ! Ny haja atolotra Anao etý.\nRaiso izao !",
+                "tononkira": "Jeso Mpanjaka Malaza,\nNo Tompo Mpanjakanay ;\nMahery sy tsara indrindra,\nKa Izy no Aronay.\nMendrika hankalazaina\nNoho ny heriny ;\nEran-tany sy lanitra koa\nNy zo aman-dazany :\nRy Tompo, Mpanjaka\nMahery ô ! Mihainoa !\nmihainoa !\nAvy manaiky tokoa izahay\nFa Tompon’ny hery rehetra\nHianao,\nTsy misy mihitsy ny toa Anao,\nTsy tratry ny saina ny herinao\nNy fiderana ‘zay entinay,\nRaiso re ! Ny haja atolotra Anao etý,\nRaiso izao !",
                 "fiverenany": false
             },
             {
@@ -5074,7 +5074,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Ry Fanahy Mpanazava !\nMitariha anay izao\nHianaranay ny Teny\n‘Zay nampanoratinao !\n:,: Dia hifaly :,:\nIzahay tarihinao ! (in-2)",
+                "tononkira": "Ry Fanahy Mpanazava,\nMitariha anay izao\nHianaranay ny Teny\n‘Zay nampanoratinao !\n:,: Dia hifaly :,:\nIzahay tarihinao ! (in-2)",
                 "fiverenany": false
             },
             {
@@ -5130,7 +5130,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Ny Fanahy Masina efa tonga\ntokoa,\nMba homba ny mpitory ny Teny\nmahasoa.\nKoa mitsangàna izao,\nandeha ry mahery fo,\nHatramin’ny faran’ny tany,\nTorio ny Teny soa !",
+                "tononkira": "Ny Fanahy Masina efa tonga\ntokoa.\nMba homba ny mpitory ny Teny\nmahasoa.\nKoa mitsangàna izao,\nandeha ry mahery fo,\nHatramin’ny faran’ny tany,\nTorio ny Teny soa.",
                 "fiverenany": false
             },
             {
@@ -5140,12 +5140,12 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Ry fanahy voatafy hery,\nny Tompo anie\nKa efa miandry anao,\ninjay miteny hoe :\n« Angony, eny antsoy,\nhanatona avokoa\nNy firenena eran-tany,\nHo mpianatro tokoa ! »",
+                "tononkira": "Ry fanahy voatafy hery,\nny Tompo anie\nKa efa miandry anao,\ninjay miteny hoe :\n« Angony, eny antsoy,\nhanatona avokoa\nNy firenena eran-tany,\nHo mpianatro tokoa. »",
                 "fiverenany": false
             },
             {
                 "andininy": 4,
-                "tononkira": "Tompo tia ô, ekeko ny\nantsonao ;\nHafoiko ny hareko,\nny tenako izao,\nHo vavolombelona, hijoro,\nhanafika,\nHitory sy hamafy koa ;\nTafio ny herinao !",
+                "tononkira": "Tompo tia ô, ekeko ny\nantsonao ;\nHafoiko ny hareko,\nny tenako izao,\nHo vavolombelona, hijoro,\nhanafika,\nHitory sy hamafy koa ;\nTafio ny herinao.",
                 "fiverenany": false
             }
         ]
@@ -5828,7 +5828,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Ny teninao rehetra,\nRy Tompo tia anay !\nNo tsy mba manam-petra,\nFa tò mandrakizay ;\nHo levona avokoa,\nIzao rehetra izao,\nHaharitra tokoa\n‘Zao teninao izao.",
+                "tononkira": "Ny teninao rehetra,\nRy Tompo tia anay ;\nNo tsy mba manam-petra,\nFa tò mandrakizay ;\nHo levona avokoa,\nIzao rehetra izao,\nHaharitra tokoa\n‘Zao teninao izao.",
                 "fiverenany": false
             },
             {
@@ -6757,7 +6757,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Ry Jeso ô ! midina,\nJereo ‘zahay izao ;\nAtreho sao variana,\nKa tsy mahita Anao,\nHazoninao ny saina,\nHijery tsara Anao,\nMba tsy ho very maina,\n‘Zao fivoriana izao.",
+                "tononkira": "Ry Jeso ô ! midina,\nJereo ‘zahay izao ;\nAtreho sao variana,\nKa tsy mahita Anao.\nHazoninao ny saina,\nHijery tsara Anao.\nMba tsy ho very maina,\n‘Zao fivoriana izao.",
                 "fiverenany": false
             },
             {
@@ -7551,7 +7551,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "He, ny andon’ny maraina\nLatsaka ao an-tsaha re,\nKa mamelona ny maina,\nIzay maniry rano be !\nRavoravo e, ny tany,\nFa he, ny andro maina efa\nlany,\nKa mitsahatra ny fahantrany,\nManaroka ny hazo be.",
+                "tononkira": "He, ny andon’ny maraina\nLatsaka ao an-tsaha re,\nKa mamelona ny maina,\nIzay maniry rano be !\nRavoravo e, ny tany,\nFa he, ny andro maina efa\nlany,\nKa mitsahatra ny fahantrany,\nManaroka ny hazo be !",
                 "fiverenany": false
             },
             {
@@ -8204,7 +8204,7 @@
             },
             {
                 "andininy": 2,
-                "tononkira": "Dia mpiasa tsy an-tery\nKa mafana fo,\nTe-hanangona ondry very\nMarobe tokoa.\nTe-hitaona ny tanora\nSy ny zaza koa,\nTsy hifidy asa mora,\nFa ho mpankatò.",
+                "tononkira": "Dia mpiasa tsy an-tery\nKa mafana fo,\nTe-hanangona ondry very\nMarobe tokoa,\nTe-hitaona ny tanora\nSy ny zaza koa,\nTsy hifidy asa mora,\nFa ho mpankatò.",
                 "fiverenany": false
             },
             {
@@ -9706,12 +9706,12 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Andriamanitra !\nTahio ny mihaino ;\nNy tsy manao vava-poana\nHahazo ny iriny,\nAndriamanitra\nHo masoandrony ;\nKa ny Fanahy Masina\nMpitari-dàlana.",
+                "tononkira": "Andriamanitra !\nTahio ny mihaino ;\nNy tsy manao vava-poana\nHahazo ny iriny.\nAndriamanitra\nHo masoandrony ;\nKa ny Fanahy Masina\nMpitari-dàlana.",
                 "fiverenany": false
             },
             {
                 "andininy": 2,
-                "tononkira": "Ny Anaran’i Jeso\nNo voninahiny ;\nNy hamarinan’i Kristy\nNo fihaingoany,\nTiavo Jesosy,\nRy mino ny teny !\nKatsaho fihavanana,\nRy tsy mino rehetra !",
+                "tononkira": "Ny Anaran’i Jeso\nNo voninahiny ;\nNy hamarinan’i Kristy\nNo fihaingoany.\nTiavo Jesosy,\nRy mino ny teny !\nKatsaho fihavanana,\nRy tsy mino rehetra !",
                 "fiverenany": false
             }
         ]
@@ -11409,12 +11409,12 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "« Ry zaza mpiodina,\nmba miverena ! »\nAntsoin’ny Ray ;\nIsika hamaly am-po\ntsy terena :\n« Indreto izahay\nMiaiky fa ratsy\nMaratran’ny rafy ;\nSitrano izahay,\nFa simba ny toetranay. »",
+                "tononkira": "« Ry zaza mpiodina,\nmba miverena ! »\nAntsoin’ny Ray.\nIsika hamaly am-po\ntsy terena :\n« Indreto izahay\nMiaiky fa ratsy\nMaratran’ny rafy,\nSitrano izahay,\nFa simba ny toetranay. »",
                 "fiverenany": false
             },
             {
                 "andininy": 2,
-                "tononkira": "« Indrisy, nanota\nka mendrika ho faty\nSy very izahay !\nNy razanay dia nanompo ny\nmaty\nKa narahinay.\nRy Ray ô, jereo\nKa dia vonjeo,\nMba ho zanakao\nIzahay mitanondrika izao. »",
+                "tononkira": "« Indrisy, nanota\nka mendrika ho faty\nSy very izahay !\nNy razanay dia nanompo ny\nmaty\nKa narahinay,\nRy Ray ô, jereo\nKa dia vonjeo,\nMba ho zanakao\nIzahay mitanondrika izao. »",
                 "fiverenany": false
             },
             {
@@ -11989,22 +11989,22 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Endrika sariaka\nNo anompoako Anao,\nJehovah Ray\nFa tapaka ny hevitro :\nIzaho dia olonao\nmandrakizay.\nHe ny foko afa-jaly\nTena ravo, sady falifaly,\nKa : endrika sariaka\nNo anompoako Anao\nJehovah Ray.",
+                "tononkira": "Endrika sariaka\nNo anompoako Anao,\nJehovah Ray\nFa tafika nidika :\nIzaho dia olonao\nmandrakizay.\nHe ny foko afa-jaly\nTena ravo, sady falifaly,\nKa endrika sariaka\nNo anompoako Anao\nJehovah Ray.",
                 "fiverenany": false
             },
             {
                 "andininy": 2,
-                "tononkira": "Fa tsaroan’izany saiko,\nMandra-maty\nho tadidiko,\nNy nanavotanao\nny aiko,\nIlay fanahy sarobidiko.\nFa nomena fahendrena\nIzay ekena\nfa ny famonjena,\nKa : endrika ..sns.",
+                "tononkira": "Fa tsaroan’izany saiko,\nMandra-maty\nho tadidiko,\nNy nanavotanao\nny aiko,\nIlay fanahy sarobidiko.\nFa nomena fahendrena\nIzay ekena\nfa ny famonjena,\nKa endrika ..sns.",
                 "fiverenany": false
             },
             {
                 "andininy": 3,
-                "tononkira": "Be ny zavatra mihatra\nMampahory\nsy mandrera-po ;\nKanefa ireny\ntsy handratra\nNy arovanao,\nry Ilay Tsitoha.\nFa ny fony tena tony\nTsy mba kivy, \ntsy mba taitra intsony,\nKa : endrika ..sns.",
+                "tononkira": "Be ny zavatra mihatra\nMampahory\nsy mandrera-po ;\nKanefa ireny\ntsy handratra\nNy arovanao,\nry Ilay Tsitoha.\nFa ny fony tena tony\nTsy mba kivy, \ntsy mba taitra intsony,\nKa endrika ..sns.",
                 "fiverenany": false
             },
             {
                 "andininy": 4,
-                "tononkira": "Misy ve ny mampanahy\nSy ny zava-manahirana ?\nHe, tsy kivy ny fanahy\nFa hijoro, ka ho mirana,\nFa Jehovah,\nRay Mahery,\nMiandany\nsady koa mijery,\nKa : endrika ..sns.",
+                "tononkira": "Misy ve ny mampanahy\nSy ny zava-manahirana ?\nHe, tsy kivy ny fanahy\nFa hijoro, ka ho mirana,\nFa Jehovah,\nRay Mahery,\nMiandany\nsady koa mijery,\nKa endrika ..sns.",
                 "fiverenany": false
             }
         ]
@@ -12374,7 +12374,7 @@
             },
             {
                 "andininy": 2,
-                "tononkira": "Raiso ho Anao ny foko,\nRy Jesosy Tompo ô !\nTsy mba vola, fa ny foko\nNo atolotro Anao :\n:,: Raiso, Tompo !\nFa fanati-tsitrapo :,:",
+                "tononkira": "Raiso ho Anao ny foko,\nRy Jesosy Tompo ô !\nTsy mba vola, fa ny foko\nNo atolotro Anao :\n:,: Raiso, Tompo,\nFa fanati-tsitrapo :,:",
                 "fiverenany": false
             },
             {
@@ -13168,7 +13168,7 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Izay sakaizanao, Jeso, no\nampoky ny soa,\nFeno haravoana sy lavitra\nmanjo ;\nIzay rehetra ilaina anananao\ntokoa,\nRaha miaraka Aminao,\nmionona ny fo\nSambatra aho, Jeso,\nTretrika tokoa,\nRavo ny fanahiko, toloranao\nny soa. [*Dikany: « Tretrika » : sambatra dia sambatra, finaritra tanteraka]",
+                "tononkira": "Izay sakaizanao, Jeso, no\nampoky ny soa,\nFeno haravoana sy lavitra\nmanjo ;\nIzay rehetra ilaina anananao\ntokoa,\nRaha miaraka Aminao,\nmionona ny fo.\nSambatra aho, Jeso,\nTretrika tokoa,\nRavo ny fanahiko, toloranao\nny soa. [*Dikany: « Tretrika » : sambatra dia sambatra, finaritra tanteraka]",
                 "fiverenany": false
             },
             {
@@ -13422,7 +13422,7 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Fahefana, laza soa\nMahafatifaty koa ;\nNefa izao no tena soa :\nAhy Jeso : Ampy izay.\nAhy Jeso hatretý, ..sns.",
+                "tononkira": "Fahefana, laza soa\nMahafatifaty koa ;\nNefa izao no tena soa :\nAhy Jeso : Ampy izay,\nAhy Jeso hatretý, ..sns.",
                 "fiverenany": false
             },
             {
@@ -13432,7 +13432,7 @@
             },
             {
                 "andininy": 5,
-                "tononkira": "Jeso, aina, hery, zo ;\nJeso, lova tsy mba lo ;\nJeso, fiainam-po ;\nAhy Jeso : Ampy izay.\nAhy Jeso hatretý, ..sns.",
+                "tononkira": "Jeso, aina, hery, zo ;\nJeso, lova tsy mba lo ;\nJeso, fiainam-po ;\nAhy Jeso : Ampy izay,\nAhy Jeso hatretý, ..sns.",
                 "fiverenany": false
             }
         ]
@@ -13445,12 +13445,12 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Mamin’ny foko, ry Jeso ô !\nNy famonjena izay vitanao,\nNy hadisoako navelanao,\nTena afaka aho mandrakizay.\nJeso malala ô ! Mpamonjy soa !\nIndro ny aiko raiso ho Anao ;\nVelon-kanompo, velon-kanoa,\nVonon-kanao izay sitrakao.",
+                "tononkira": "Mamin’ny foko, ry Jeso ô !\nNy famonjena izay vitanao ;\nNy hadisoako navelanao,\nTena afaka aho mandrakizay.\nJeso malala ô ! Mpamonjy soa !\nIndro ny aiko raiso ho Anao ;\nVelon-kanompo, velon-kanoa,\nVonon-kanao izay sitrakao.",
                 "fiverenany": false
             },
             {
                 "andininy": 2,
-                "tononkira": "Tano ny foko, ry Jeso tia !\nZaza tsy mahasaraka Anao !\nMbola malemy, mora mania,\nTano hifikitra ao Aminao.\nJeso malala ô ! ..sns.",
+                "tononkira": "Tano ny foko, ry Jeso tia !\nZaza tsy mahasaraka Anao ;\nMbola malemy, mora mania,\nTano hifikitra ao Aminao.\nJeso malala ô ! ..sns.",
                 "fiverenany": false
             },
             {
@@ -15123,12 +15123,12 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Faly dia faly izahay \nmpanomponao,\nIzay mihira eto anatrehanao ;\nFa be fiantra Hianao, ry Jeso\nTompo tianay !\nKa feno haravoana tokoa\nizahay :\nFaly dia faly izahay \nmpanomponao,\nIzay mihira eto anatrehanao.",
+                "tononkira": "Faly dia faly izahay \nmpanomponao,\nIzay mihira eto anatrehanao.\nFa be fiantra Hianao, ry Jeso\nTompo tianay !\nKa feno haravoana tokoa\nizahay ;\nFaly dia faly izahay \nmpanomponao,\nIzay mihira eto anatrehanao.",
                 "fiverenany": false
             },
             {
                 "andininy": 2,
-                "tononkira": "Ela dia ela no nandavanay\nAnao,\nBe ny zava-dratsy efa vitanay,\nNa diso aza izahay, anefa faly\naminao,\nFa afakao ny helokay, ry\nTompo tianay !\nFaly dia faly ..sns.",
+                "tononkira": "Ela dia ela no nandavanay\nAnao ;\nBe ny zava-dratsy efa vitanay.\nNa diso aza izahay, anefa faly\naminao ;\nFa afakao ny helokay, ry\nTompo tianay !\nFaly dia faly ..sns.",
                 "fiverenany": false
             },
             {
@@ -16017,7 +16017,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Raha misy mampahory,\nIndro, Jeso Tomponao ;\nTsy afoiny tsy akory,\nAza kivy hianao.\nRaha rava ny harena,\nKa ho mafy ny manjo,\nMbola misy famonjena,\nAza mety kivy fo.\nRaha misy mampahory,\nIndro, Jeso Tomponao,\nTsy afoiny tsy akory,\nAza kivy hianao.",
+                "tononkira": "Raha misy mampahory,\nIndro, Jeso Tomponao ;\nTsy afoiny tsy akory,\nAza kivy hianao.\nRaha rava ny harena,\nKa ho mafy ny manjo,\nMbola misy famonjena,\nAza mety kivy fo.\nRaha misy mampahory,\nIndro, Jeso Tomponao ;\nTsy afoiny tsy akory,\nAza kivy hianao.",
                 "fiverenany": false
             },
             {
@@ -17782,7 +17782,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Aina no fetra, ry Jesosy\nTompo\nIzany no tenin'ity zanakao\nVonon-kanaraka Anao sy\nhanompo\nAmin'ny mora sy sarotra\nhatao :\nMandrakizay no tokim-\npanompoana\nMamin'ny olon’izay\nafakao,\nMandrakizay hekenay\nho faneva\nNy holatrao nanavotana\nanay.",
+                "tononkira": "Aina no fetra, ry Jesosy\nTompo\nIzany no tenin'ity zanakao\nVonon-kanaraka Anao sy\nhanompo\nAmin'ny mora sy sarotra\nhatao.\nMandrakizay no tokim-\npanompoana\nMamin'ny olon’izay\nafakao.\nMandrakizay hekenay\nho faneva\nNy holatrao nanavotana\nanay.",
                 "fiverenany": false
             },
             {
@@ -17797,7 +17797,7 @@
             },
             {
                 "andininy": 4,
-                "tononkira": "Vonon-kandeha na aiza\nna aiza,\nIreto mpanompo matoky\nAnao ;\nNa dia ny fahafatesana aza,\nTsy hahaleo anay\nmpianatrao ;\nMandrakizay, ..sns.",
+                "tononkira": "Vonon-kandeha na aiza\nna aiza,\nIreto mpanompo matoky\nAnao,\nNa dia ny fahafatesana aza,\nTsy hahaleo anay\nmpianatrao ;\nMandrakizay, ..sns.",
                 "fiverenany": false
             }
         ]
@@ -18368,7 +18368,7 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Kristy mampiananatra antsika\nhahery,\nIzy miaro antsika sao very,\nKa mba avia hifahatra ao,\nIndro ny ady mandroso izao\nMiantso antsika\nKristy Mpanjaka. [*Dikany: « hifahatra » : mijoro mafy, mitoetra tsy mihetsika]",
+                "tononkira": "Kristy mampiatrana antsika\nhahery,\nIzy miaro antsika sao very,\nKa mba avia hifahatra ao,\nIndro ny ady mandroso izao\nMiantso antsika\nKristy Mpanjaka. [*Dikany: « hifahatra » : mijoro mafy, mitoetra tsy mihetsika]",
                 "fiverenany": false
             },
             {
@@ -20472,7 +20472,7 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Mangamanga indray ny\nlanitra\nLoharanom-pitahiana\nSady foto-pifaliana,\nJeso Zanakan’Andriamanitra\nHomba anao, ..sns.",
+                "tononkira": "Mangamanga indray ny\nlanitra\nLoharanom-pitahiana\nSady foto-pifaliana.\nJeso Zanakan’Andriamanitra\nHomba anao, ..sns.",
                 "fiverenany": false
             },
             {
@@ -22627,7 +22627,7 @@
         "hira": [
             {
                 "andininy": 1,
-                "tononkira": "Eo an-tratranao, Jesosy,\nDia mahafinaritra ;\nFa ny hafa mampahory\nKa tsy mahasambatra.\nRaha Hianao no aro,\nAfaka ny tahotro,\nRaiso ho Anao ny foko,\nRy Jesosy tia ô !",
+                "tononkira": "Eo an-tratranao, Jesosy,\nDia mahafinaritra ;\nFa ny hafa mampahory\nKa tsy mahasambatra.\nRaha Hianao no aro,\nAfaka ny tahotro,\nRaiso ho Anao ny foko,\nRy Jesosy tia ô.",
                 "fiverenany": false
             },
             {
@@ -22637,7 +22637,7 @@
             },
             {
                 "andininy": 3,
-                "tononkira": "Izaho tena tsy tamana,\nRaha lavitra Anao,\nFa mitebiteby lava\nIzay tsy eo akaikinao.\nEo an-tratranao, Jesosy,\nTsara hitoerako ;\nEo ihany e ! no misy\nZava-tsoa mahafa-po.",
+                "tononkira": "Izaho tena tsy tamana,\nRaha lavitra Anao,\nFa mitebiteby lava\nIzay tsy eo akaikinao.\nEo an-tratranao, Jesosy,\nTsara hitoerako,\nEo ihany e ! no misy\nZava-tsoa mahafa-po.",
                 "fiverenany": false
             }
         ]
