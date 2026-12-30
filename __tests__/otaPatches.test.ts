@@ -99,5 +99,5 @@ describe.each(['bible', 'hymns'] as const)('%s', target => {
         ...t.fields(row),
       });
     }
-  });
+  }, 30000); // one query per patched row, and the patches keep growing
 });
